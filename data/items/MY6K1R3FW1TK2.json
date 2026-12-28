@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R3FW1TK2",
+ "title": "Productivity regimes and relative importance of urea in the three different environments",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Urea use drives niche separation between dominant marine ammonia oxidizing archaea",
+ "authors": "Stuehrenberg J, Kitzinger K, von Arx JN, Graf JS, Lavik G, Littmann S, Milucka J, Orsi WD, Schorn S, Speth DR, Vuillemin A, Wu S, Marchant HK, Kuypers MMM",
+ "url": "https://doi.org/10.1038/s41467-025-67048-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B5DAF4",
+  "#14ABB6",
+  "#706EAA",
+  "#57C3C7",
+  "#2E367E",
+  "#F2CC37",
+  "#F7D874",
+  "#316FB2"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Productivity regimes and relative importance of urea in the three different environments. a World map with inserts showing the three different environments and respective surface chlorophyll a values as a proxy for productivity (averaged over the time period between January 1st, 2016 and December 31st, 201975, (10.5067/AQUA/MODIS/L3M/CHL/2022). b The fraction of urea-N to combined ammonium-N + urea-N, concentrations of ammonium-N (c) and urea-N (d) in the upper water column of the Gulf of Mexico (<18.5 m, yellow), Black Sea (<145 m, turquoise) and Angola Gyre (<150 m, dark blue) (Supplementary Data 1). Boxplots depict the 25–75% quantile range, with the center line depicting the median (50% quantile); whiskers encompass data points within 10 to 90 percentiles. n = number of measurements per region. Four urea values from the Angola Gyre (0.59, 0.97 µM-N) and the Black Sea (1.42, 0.77 µM-N) are not depicted; but were included in all calculations. *** indicates significant difference between regions in two-sided Mann–Whitney–Wilcoxon tests. The fraction of urea-N to combined ammonium-N plus urea-N in the Gulf of Mexico is significantly lower than in the Black Sea and the Angola Gyre (W = 2462.5, P value = 7.4 × 10−8; W = 413.5, P value = 2.2 × 10−7; respectively). The fraction of urea-N to combined ammonium-N + urea-N did not differ significantly between the Black Sea and Angola Gyre (W = 6353, P value = 0.4). Ammonium concentrations in the Gulf of Mexico were significantly higher than those in the Black Sea and the Angola Gyre (W = 9876.5, P value = 1.4 × 10−10; W = 413.5, P value = 2.2 × 10−7, respectively), where ammonium concentrations did not differ significantly (W = 8647.5, P value = 0.6). Urea concentrations in the Angola Gyre were significantly lower than in the Bl",
+ "w": 1800,
+ "h": 1278
+}

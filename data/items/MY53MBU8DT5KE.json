@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBU8DT5KE",
+ "title": "Global status and distribution of floating kelp forest protection",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Global floating kelp forests have limited protection despite intensifying marine heatwave threats",
+ "authors": "Arafeh-Dalmau N, Villaseñor-Derbez JC, Schoeman DS, Mora-Soto A, Bell TW, Butler CL, Costa M, Dunga LV, Houskeeper HF, Lagger C, Pantano C, Del Pozo DL, Sink KJ, et al",
+ "url": "https://doi.org/10.1038/s41467-025-58054-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#002672",
+  "#CA011F",
+  "#72B2FF",
+  "#EA846D",
+  "#0083A5",
+  "#560D18",
+  "#940218",
+  "#06214D"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Global status and distribution of floating kelp forest protection. a Alluvial diagram with the distribution and protection of kelp by country and realm (% of total area), and radial plots showing percentage protection of kelp at the level of (b) country and (c) biogeographic realm. Protection categories are based on the Level of Fishing Protection (LFP)55 score assigned to each marine protected area. The dotted and dashed lines show the old 10%2 and the current 30%7 effective protection targets. Note that France and the United Kingdom have no floating kelp forests in their mainland and are all in their overseas territories in the Southern Ocean realm. We included the Malvinas/Falkland Islands as part of the United Kingdom territory, although we acknowledge that Argentina has ongoing legal claims for their sovereignty.",
+ "w": 1800,
+ "h": 1232
+}

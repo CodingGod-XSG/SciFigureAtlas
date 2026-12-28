@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6IR7UR6A",
+ "title": "Schematic overview of the various sampling events conducted during the Tara Pacific expedition while sampling on coral systems",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2023,
+ "paper": "Open science resources from the Tara Pacific expedition across coral reef and surface ocean ecosystems",
+ "authors": "Lombard F, Bourdin G, Pesant S, Agostini S, Baudena A, Boissin E, Cassar N, Clampitt M, Conan P, Da Silva O, Dimier C, Douville E, Elineau A, Fin J, Flores JM,, et al",
+ "url": "https://doi.org/10.1038/s41597-022-01757-w",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7D798",
+  "#146DB4",
+  "#2588C7",
+  "#104C94",
+  "#4EABDA",
+  "#8F5C39",
+  "#73BDE2",
+  "#B89772"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Schematic overview of the various sampling events conducted during the Tara Pacific expedition while sampling on coral systems. The different events are represented by the different numbers. (1) [SCUBA-3X10] and [SCUBA-SURVEY]; (2) [SNORKLE-SPEAR]; (3) [SCUBA-CORER]; (4) [SCUBA-PUMP]; (5) [ZODIAC-PUMP]; (6) [ZODIAC-NISKIN]; (7) [SCUBA-NET-20].",
+ "w": 1800,
+ "h": 901
+}

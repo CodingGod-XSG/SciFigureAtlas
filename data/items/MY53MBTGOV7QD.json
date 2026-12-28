@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBTGOV7QD",
+ "title": "Schematic diagrams illustrating the late Neoarchean subduction styles and magmatic processes in the NCC",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Mantle redox states reveal contrasting styles of late Archean lithospheric subduction",
+ "authors": "Gao L, Wang W, Cawood PA, Liu S, Qiu K, Hu F, Sun G, Jiang X, Hu J, Wang T",
+ "url": "https://doi.org/10.1126/sciadv.aeh2185",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E6C7A3",
+  "#EB8082",
+  "#E8A0A4",
+  "#B0966F",
+  "#99735E",
+  "#D8E280",
+  "#911E44",
+  "#F1DE1D"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Schematic diagrams illustrating the late Neoarchean subduction styles and magmatic processes in the NCC.(A) Cross-section a-a’ through the northeastern NCC, showing a reconstructed late Neoarchean tectonic configuration with two continental margin arc systems characterized by low slab-dip angles proximal to the Anshan-Benxi and Baishan continental nuclei, respectively (24, 29, 30). In addition, an intra-oceanic arc system with steep slab-dip angles develops between these two continental margin arc systems (29, 34). (B) Cross-section b-b’ through the EHB-WL and NHB terranes, illustrating a possible late Neoarchean tectonic scenario in which relatively shallow-dipping subduction and trench retreat occurred along parts of the Jiaoliao continental nucleus margin (22, 73). This schematic represents only one possible stage or segment of a long-lived convergent system and does not imply that shallow subduction persisted throughout the region or over its entire tectonic history. (C) Cross-section c-c’ through the WS terrane. A prolonged subduction process initiated along the southern margin of the Jiaoliao continental nucleus during ∼2.8 to 2.7 Ga, leading to continuous lithospheric thickening (23, 62, 75). Subsequently, lithospheric delamination occurred at ∼2.6 Ga, accompanied by a sharp reduction in lithospheric thickness from 173 km at ∼2.7 Ga to 105 km at ∼2.6 to 2.5 Ga (62, 74, 75). This process may have induced the transition to steep subduction. All three cross-sections are schematic and not to scale, illustrating inferred relative tectonic relationships rather than restored original dimensions.",
+ "w": 1800,
+ "h": 1001
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY572WY1EHZE2",
+ "title": "Structures of sea-level rise projections used globally",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Climate Projection"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Global survey shows planners use widely varying sea-level rise projections for coastal adaptation",
+ "authors": "Hirschfeld D, Behar D, Nicholls RJ, Cahill N, James T, Horton BP, Portman ME, Bell R, Campo M, Esteban M, Goble B, Rahman M, Addo KA, Chundeli FA, Aunger M, Bab, et al",
+ "url": "https://doi.org/10.1038/s43247-023-00703-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BDB001",
+  "#4563AC",
+  "#92A1D5",
+  "#E3DD92",
+  "#CBC242"
+ ],
+ "hues": [
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Structures of sea-level rise projections used globally. Respondents formally structure the use of sea-level rise projections for planning purposes in four ways: A is a singular estimate, B is a low and a high estimate, C is a low, intermediate, and high estimate, and D is a low, intermediate, high, and high-end estimate. Shown are aggregated responses for five distinct geographical regions and the globe.",
+ "w": 1800,
+ "h": 912
+}

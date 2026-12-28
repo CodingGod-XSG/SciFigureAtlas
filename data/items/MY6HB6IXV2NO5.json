@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6IXV2NO5",
+ "title": "The overall architecture of PGMG",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "A pharmacophore-guided deep learning approach for bioactive molecular generation",
+ "authors": "Zhu H, Zhou R, Cao D, Tang J, Li M",
+ "url": "https://doi.org/10.1038/s41467-023-41454-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0B3B3",
+  "#6EDFDE",
+  "#6DC689",
+  "#AAE7EC",
+  "#3EAA45",
+  "#4BB7D5",
+  "#A1E3A4",
+  "#C78A9A"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "The overall architecture of PGMG.a Construction of the pharmacophore networks. We use the shortest paths on the molecular graph to determine the distances between two pharmacophore features, based on which a fully connected graph was constructed to represent a pharmacophore hypothesis. Different colours represent different types of pharmacophore features. b Preprocessing of SMILES. We randomise a given canonical SMILES and corrupt it using the infilling scheme. c Pipelines for model training and inference. c represents the embedding vector sequences for the given pharmacophore hypothesis; x represents the embedding sequence of the input SMILES; and z represents the latent variables for a molecule. During inference, z is drawn from a predefined normal distribution N(0,I) while during training, it is sampled from a learned distribution N(μ,Σ). The transformer encoder and decoder blocks are stacked with N layers. ⊕ denotes the concatenation of two vectors and ⊗ matrix multiplication. The overlap between the training and inferencing processes is highlighted in the right panel. GatedGCN stands for Gated Graph Convolutional Network, and MLP stands for Multi-Layer Perceptron.",
+ "w": 1523,
+ "h": 1204
+}

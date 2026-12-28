@@ -1,0 +1,37 @@
+{
+ "id": "MY572XAP0QYX9",
+ "title": "Timeseries of ocean temperature in the core five scenarios",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century",
+ "authors": "Naughten KA, Holland PR, De Rydt J",
+ "url": "https://doi.org/10.1038/s41558-023-01818-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B4D5E8",
+  "#7FC4C5",
+  "#D9C6A6",
+  "#F7E2B5",
+  "#018795",
+  "#CC7DA6",
+  "#E09E07",
+  "#2F8BA3"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Timeseries of ocean temperature in the core five scenarios. Temperature is averaged over the continental shelf and the depth range 200–700 m, and a 2-yr running mean is applied. For each scenario, the solid line denotes the ensemble mean, while the shaded region shows the full ensemble range. Dashed vertical lines show the onset of future scenarios (2006) and the time at which RCP 8.5 diverges from the other three scenarios (2045).",
+ "w": 1800,
+ "h": 1138
+}

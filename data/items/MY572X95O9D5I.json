@@ -1,0 +1,39 @@
+{
+ "id": "MY572X95O9D5I",
+ "title": "Organic carbon (OC) stock in the upper 10 cm of marine sediments across geomorphic units and seas (50–90°N)",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Ocean",
+  "Carbon & Emissions",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Hotspots of Arctic and sub-Arctic marine sediment organic carbon are dominated by the Baltic, Barents and Chukchi Seas",
+ "authors": "Langley B, Burdett HL, Cameron K, Juul-Pedersen T, Rouillard A, Slaymark C, Kamenos NA",
+ "url": "https://doi.org/10.1038/s43247-026-03720-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1F9E89",
+  "#6DCE86",
+  "#345D88",
+  "#441961",
+  "#549262",
+  "#5AA89F",
+  "#235F4A",
+  "#7A6798"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Organic carbon (OC) stock in the upper 10 cm of marine sediments across geomorphic units and seas (50–90°N).a Contribution of each geomorphic unit to the total OC stock, expressed as a proportion of the total. b Total OC stock within IHO sea areas, ordered and coloured by decreasing mean depth-integrated OC density (g cm−2). c Spatial distribution of total OC stock by sea, displayed on a flat map of the study region with geomorphic units coloured according to (a).",
+ "w": 1800,
+ "h": 1901
+}

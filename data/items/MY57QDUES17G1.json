@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDUES17G1",
+ "title": "Effect and direction of background climate on LU and GDDreq for each species",
+ "types": [
+  "0601",
+  "0206"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Spatial variance of spring phenology in temperate deciduous forests is constrained by background climatic conditions",
+ "authors": "Peaucelle M, Janssens IA, Stocker BD, Descals Ferrando A, Fu YH, Molowny-Horas R, Ciais P, Peñuelas J",
+ "url": "https://doi.org/10.1038/s41467-019-13365-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2D75B4",
+  "#E58268",
+  "#D25A4B",
+  "#9AC9E0",
+  "#4391C2",
+  "#B5202F",
+  "#EF9C7D",
+  "#F5B69B"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Effect and direction of background climate on LU and GDDreq for each species. Relative importance of each variable (in percentage) in explaining leaf unfolding date (LU) and corresponding heat requirement (GDDreq, estimated as the sum of temperatures > 5 °C between 1 January and the LU date) for each species considering (a–c) all sites, (b–d) only drought prone sites. The sum of each row is equal to 100% of model R². Red colors indicate a positive correlation, while blue colors indicate a negative correlation. Color intensity reflects variable relative importance. Blanks represent variables that were discarded during the predictors selection. See caption of Fig. 1 for the description of each variable and Table 1 for samples size. The direction and importance of correlations among species is summarized by the size and color of arrows at the bottom of each panel. A double black arrow means that the direction of the response is species dependent. See Supplementary Tables 5–10 in appendix for a complete description of correlation coefficients.",
+ "w": 1800,
+ "h": 1376
+}

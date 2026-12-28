@@ -1,0 +1,36 @@
+{
+ "id": "MY54H7ZA9QWDB",
+ "title": "Comparison of ELUC by ORCHIDEE and the bookkeeping model",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Contribution of land use to the interannual variability of the land carbon cycle",
+ "authors": "Yue C, Ciais P, Houghton RA, Nassikas AA",
+ "url": "https://doi.org/10.1038/s41467-020-16953-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#008000",
+  "#FF4500",
+  "#E08D3C",
+  "#8A4413",
+  "#BB3501",
+  "#542409",
+  "#E5A161",
+  "#A4632B"
+ ],
+ "hues": [
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Comparison of ELUC by ORCHIDEE and the bookkeeping model. a ORCHIDEE model. b The HN2017 bookkeeping model. Refer to Fig. 1 for the meanings of the four component fluxes of ELUC.",
+ "w": 1800,
+ "h": 660
+}

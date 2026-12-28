@@ -1,0 +1,39 @@
+{
+ "id": "MY57QDVMWYRQ1",
+ "title": "Major meteorological impacts on tropical cyclone rainfall",
+ "types": [
+  "0905",
+  "0204"
+ ],
+ "topics": [
+  "Precipitation",
+  "Tropical Cyclone",
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Leading role of Saharan dust on tropical cyclone rainfall in the Atlantic Basin",
+ "authors": "Zhu L, Wang Y, Chavas D, Johncox M, Yung YL",
+ "url": "https://doi.org/10.1126/sciadv.adn6106",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B3E558",
+  "#D4DC3D",
+  "#8AEC72",
+  "#E6B42B",
+  "#57EE8B",
+  "#E5E5AC",
+  "#C1E588",
+  "#DDCD6D"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Major meteorological impacts on tropical cyclone rainfall. The SHAP value plots for (A) SST, (B) the equivalent potential temperature (E000) in the DOD Nogeo Tropics models. SST and E000 distributions are shown in histograms in bottom. The black curves are smoothed SHAP values calculated by the LOESS function.",
+ "w": 1800,
+ "h": 1035
+}

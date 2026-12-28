@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEMVBOHDR",
+ "title": "Modern precipitation and salinity climatologies, rivers, and surface currents",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Precipitation",
+  "Streamflow",
+  "River & Basin",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Precession-band variance missing from East Asian monsoon runoff",
+ "authors": "Clemens SC, Holbourn A, Kubota Y, Lee KE, Liu Z, Chen G, Nelson A, Fox-Kemper B",
+ "url": "https://doi.org/10.1038/s41467-018-05814-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D93928",
+  "#F48C5C",
+  "#3377B3",
+  "#FAC388",
+  "#185558",
+  "#FCDEB3",
+  "#EA5D41",
+  "#875D3B"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Modern precipitation and salinity climatologies, rivers, and surface currents. a Locations of IODP Site U1429 and sediment trap site JAST-0148 in the East China Sea. δ2Hwax records precipitation isotopes from the Pearl River Valley34 and the Loess Plateau10, deposited at IODP Site 1146 and Weinan, respectively. Boxes are area averages for CCSM3 model results. Kuroshio current (KC) and Tsushima warm current (TsWC) split south of U142990, 91. Taiwan warm current (TWC) enters from the south. Sanbao, Linzhu, and Hulu caves are the locations from which the composite δ18Ocave record was constructed15. b Modern rainfall in the Yangtze River Valley (brown) is highly correlated to salinity at East China Sea Site U1429 (green). At the annual cycle with the lag removed, r = 0.89 and the result is significant at p < 0.01. c Monthly climatology from b. Salinity from ORAS492. Rainfall from GPCC93. Base-map created using commercially available MATLAB software",
+ "w": 1800,
+ "h": 1544
+}

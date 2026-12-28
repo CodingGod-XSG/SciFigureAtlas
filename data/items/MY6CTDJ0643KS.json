@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDJ0643KS",
+ "title": "Design of single-cell integration benchmarking (scIB)",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Methods",
+ "year": 2022,
+ "paper": "Benchmarking atlas-level data integration in single-cell genomics",
+ "authors": "Luecken MD, Büttner M, Chaichoompu K, Danese A, Interlandi M, Mueller MF, Strobl DC, Zappia L, Dugas M, Colomé-Tatché M, Theis FJ",
+ "url": "https://doi.org/10.1038/s41592-021-01336-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDB14C",
+  "#5FC54B",
+  "#4CBBFD",
+  "#437B9F",
+  "#D59623",
+  "#BD6724",
+  "#33B11C",
+  "#0FA5FA"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Design of single-cell integration benchmarking (scIB).Schematic diagram of the benchmarking workflow. Here, 16 data integration methods with four preprocessing decisions are tested on 13 integration tasks. Integration results are evaluated using 14 metrics that assess batch removal, conservation of biological variance from cell identity labels (label conservation) and conservation of biological variance beyond labels (label-free conservation). The scalability and usability of the methods are also evaluated.",
+ "w": 1800,
+ "h": 1056
+}

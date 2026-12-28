@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R3T51UMV",
+ "title": "Location of study sites worldwide and general summary of observations",
+ "types": [
+  "1001",
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Groundwater releases CO<sub>2</sub> to diverse global coastal ecosystems",
+ "authors": "Tomer AS, McKenzie T, Majtényi-Hill C, Cabral A, Yau YYY, Call M, Chen X, Correa RE, Davis K, Jeffrey L, Sadat-Noori M, Tait D, Webb J, Maher DT, Henriksson L,, et al",
+ "url": "https://doi.org/10.1126/sciadv.adr3240",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#685FB6",
+  "#C3D897",
+  "#97C3F0",
+  "#91B535",
+  "#7AAABA",
+  "#6C7721",
+  "#F0A1EF",
+  "#A987CA"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Location of study sites worldwide and general summary of observations. (A) The map depicts 40 observation sites across 5 continents and 14 countries. The symbol size represents the mean CO2 saturation levels in surface water, and the color scale represents the ecosystem type. The inset highlights locations along the east coast of Australia. Details about specific locations and sources of data are summarized in fig. S1 and table S1. (B) The panels show the distribution of Pco2, 222Rn, and DO levels in surface water categorized by ecosystem type. Boxplots reveal the median levels of the three parameters along with their interquartile ranges. Jittered dots representing individual data points enable identification of outliers falling outside whiskers. Additional details about surface water observations can be found in table S4.",
+ "w": 1800,
+ "h": 1558
+}

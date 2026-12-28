@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0SUEF5EHM",
+ "title": "Modelled dispersal of hominins between hydro-refugia through a wet–dry climate cycle",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Groundwater",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Modelling the role of groundwater hydro-refugia in East African hominin evolution and dispersal",
+ "authors": "Cuthbert MO, Gleeson T, Reynolds SC, Bennett MR, Newton AC, McCormack CJ, Ashley GM",
+ "url": "https://doi.org/10.1038/ncomms15696",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#84A7BC",
+  "#4D89BA",
+  "#FAF1BA",
+  "#F3AA7D",
+  "#ED8D67",
+  "#EE6A4C",
+  "#EC3B2F",
+  "#905951"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Modelled dispersal of hominins between hydro-refugia through a wet–dry climate cycle. As the climate changes from the driest (a) to wettest (c) state envisaged during a precessional cycle, the modelled dispersal of hominins between hydro-refugia increases until dispersal is almost ubiquitous. Agent-based modelling results based on three hydrological scenarios, using a maximum three-day travel distance of 150 km and surface roughness as the cost layer scaled according to Supplementary Fig. 11. The black lines shown represent the tracks of agents in the model. It is important to note that just because the model shows a potential pathway between two water sources it does not necessarily mean that it was actually followed. (a) Driest scenario using persistent springs (Fig. 1), geothermal springs, fresh water lakes, major rivers with a flow >5 km3 y−1 (Run-4). Note the networks of springs acting as hydro-refugia, which persist irrespective of the topographic cost layer and scaling used in the model (Supplementary Figs 9–12). (b) Dry scenario using modern springs (perennial+geothermal), lakes (fresh+saline), perennial wetlands and major rivers with a flow >0 km3 y−1 (Run-3). Note the potential for dispersal transverse to the rift axis (white dashed line) and the absence of along-axis dispersal routes. Springs act to connect rivers on the rift flank with those of the rift floor. The cross-rift movement in the vicinity of Lake Abaya (Ethiopia), where the rift cuts the Ethiopian Highlands, is sensitive to the topographic cost layer and scaling used in the model (Supplementary Fig. 9); however, the principle holds in southern Kenya. The next stage in the increased water availability continuum is shown in Supplementary Fig. 10, which includes perennial streams and reveals a progres",
+ "w": 1800,
+ "h": 1297
+}

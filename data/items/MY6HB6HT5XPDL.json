@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HT5XPDL",
+ "title": "Schematic diagram of precipitation banding anomaly formation in the Asia-Pacific region",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Rossby wave-modulated orbital precipitation anomalies in the Asia-Pacific region",
+ "authors": "Yu Z, Song L, Jian Z, Mohtadi M, Rosenthal Y, Yun KS, Tang X, Zhang L, Li Y, Xie M, Hu P, Song Z, Bassinot F, Colin C, Wan S",
+ "url": "https://doi.org/10.1038/s41467-026-74368-3",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#819CC2",
+  "#F1DFB5",
+  "#BE7844",
+  "#3B567E",
+  "#A5DAD4",
+  "#925818",
+  "#D5B369",
+  "#80C8BD"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Schematic diagram of precipitation banding anomaly formation in the Asia-Pacific region. Precession-regulated insolation alters deep convection (gray clouds) over the IPWP, generating a Rossby wave source (red shading) and upper-tropospheric (200 hPa) divergence (yellow arrows). The resulting poleward extension of Rossby wave activity (blue curves) and moisture transport along the South Asian and western Pacific pathways (gray arrows) bridge tropical forcing to extratropical circulation, organizing coherent precipitation banding anomalies. This wave activity is locally excited by deep convection over the IPWP and disperses poleward within each hemisphere, with no cross-equatorial wave propagation invoked or implied. Only Northern Hemisphere results are presented here.",
+ "w": 1800,
+ "h": 1062
+}

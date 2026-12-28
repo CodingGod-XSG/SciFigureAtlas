@@ -1,0 +1,32 @@
+{
+ "id": "MY52STHE4XZAQ",
+ "title": "Partial dependences showing the effects of predictors on mineral-associated and particulate organic carbon",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Global turnover of soil mineral-associated and particulate organic carbon",
+ "authors": "Zhou Z, Ren C, Wang C, Delgado-Baquerizo M, Luo Y, Luo Z, Du Z, Zhu B, Yang Y, Jiao S, Zhao F, Cai A, Yang G, Wei G",
+ "url": "https://doi.org/10.1038/s41467-024-49743-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EB7161",
+  "#E6523D",
+  "#82664E",
+  "#F19E93"
+ ],
+ "hues": [
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Partial dependences showing the effects of predictors on mineral-associated and particulate organic carbon. a Partial dependences for mean annual temperature (MAT). b Partial dependences for mean annual precipitation (MAP). c Partial dependences for net primary productivity (NPP). d Partial dependences for upper sampling depth. e Partial dependences for bottom sampling depth. f Partial dependences for clay plus silt content (clay+silt). g Partial dependences for pH. h Partial dependences for elevation. i Partial dependences for land cover. F forests, GS grasslands and shrublands. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1581
+}

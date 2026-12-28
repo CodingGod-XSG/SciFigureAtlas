@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6LCYE8VF",
+ "title": "Overview. A user wears YSuit (Left) to capture their full-body motion data (Right) unobtrusively",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Textile suit for anywhere full-body motion capture",
+ "authors": "Sun H, Feng Y, Kao PC, Black MJ, Kramer-Bottiglio R",
+ "url": "https://doi.org/10.1126/sciadv.aea2646",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EBAD9F",
+  "#B98272",
+  "#DC8C83",
+  "#A26956",
+  "#B0BCEE",
+  "#8996D7",
+  "#7F4E3C",
+  "#F7CBBD"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Overview. A user wears YSuit (Left) to capture their full-body motion data (Right) unobtrusively. The data are analyzed from multiple perspectives using different pipelines: frame-by-frame body joint angles (“A”), short-term movement pattern (“P”), human expertise (“E”), and large language model (“GPT-4V”). LK, left knee; RK, right knee; RT, right thigh; LT, left thigh.",
+ "w": 1800,
+ "h": 1102
+}

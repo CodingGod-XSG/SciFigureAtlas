@@ -1,0 +1,36 @@
+{
+ "id": "MY6CTDJCLJB51",
+ "title": "Spatial emergence dynamics of SARS-CoV-2 lineage B.1.1.7 in England",
+ "types": [
+  "1001",
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "Spatiotemporal invasion dynamics of SARS-CoV-2 lineage B.1.1.7 emergence",
+ "authors": "Kraemer MUG, Hill V, Ruis C, Dellicour S, Bajaj S, McCrone JT, Baele G, Parag KV, Battle AL, Gutierrez B, Jackson B, Colquhoun R, O'Toole Á, Klein B, Vespignani, et al",
+ "url": "https://doi.org/10.1126/science.abj0113",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EDDF3A",
+  "#1F564F",
+  "#2F7071",
+  "#BAD23F",
+  "#6AAF6A",
+  "#43824D",
+  "#3C9C78",
+  "#96BC55"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Spatial emergence dynamics of SARS-CoV-2 lineage B.1.1.7 in England. (A and B) Continuous phylogeographic reconstruction with phylogeny nodes colored according to their time of occurrence and dispersal direction of phylogeny branches indicated by edge curvature (counterclockwise). From left to right, data to 5 November, 1 December, and 20 December 2020, respectively. (B) Map of the entire reconstruction, up to 19 January 2021. (C) Estimated number of weekly exports of lineage B.1.1.7 from the Greater London area, inferred from the continuous phylogeographic analysis (red), and estimated from mobility and prevalence survey data (black). (D) Estimated number of cumulative B.1.1.7 introductions inferred from phylogeographic analysis into each administrative area (UTLA) by 12 December 2020.",
+ "w": 1800,
+ "h": 2079
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEP3AKV1R",
+ "title": "The main migration of soil moisture frequency between regimes under global warming",
+ "types": [
+  "1001",
+  "0105"
+ ],
+ "topics": [
+  "Soil Moisture",
+  "Evapotranspiration",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Soil moisture-evaporation coupling shifts into new gears under increasing CO<sub>2</sub>",
+ "authors": "Hsu H, Dirmeyer PA",
+ "url": "https://doi.org/10.1038/s41467-023-36794-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7FB1D2",
+  "#FA7F72",
+  "#FEFFB2",
+  "#8DD3C7",
+  "#FDB361",
+  "#F79F94",
+  "#F8C2B2"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "The main migration of soil moisture frequency between regimes under global warming. For each climate model, the change in the percentage of days (1pctCO2 minus piControl) that soil moisture (SM) is in each regime is calculated, and its significance is tested by a chi-square test of independence with p < 0.05. If no significant difference in at least one SM regime is found, that grid cell is classified as experiencing no migration (blank). If there is a significant difference in any SM regime, net migration is classified as a shift from the SM regime with the largest decrease in frequency to the regime that has the largest increase. The main migration is obtained by the mode among the climate models. Grid cells with an agreement of at least 5 of 10 models are marked with dots; agreements of at least 7 of 10 models are marked with crosses. The color key also displays the percentage of land area (60°S–60°N) experiencing each migration in a warming climate (24.9% of the global land area shows no migration). (Source data are provided as a Source Data file78).",
+ "w": 1800,
+ "h": 873
+}

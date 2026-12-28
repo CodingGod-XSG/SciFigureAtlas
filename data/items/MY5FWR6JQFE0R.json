@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR6JQFE0R",
+ "title": "Difference in present estimates of LULUCF carbon fluxes under NGHGI and model-based accounting conventions",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Aligning climate scenarios to emissions inventories shifts global benchmarks",
+ "authors": "Gidden MJ, Gasser T, Grassi G, Forsell N, Janssens I, Lamb WF, Minx J, Nicholls Z, Steinhauser J, Riahi K",
+ "url": "https://doi.org/10.1038/s41586-023-06724-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8FDEEA",
+  "#528893",
+  "#C6EEF4",
+  "#F2CDB0",
+  "#B0E1D4",
+  "#EBB78F",
+  "#8FD4C1",
+  "#6FD0E1"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Difference in present estimates of LULUCF carbon fluxes under NGHGI and model-based accounting conventions. Schematic showing the difference in accounting conventions between NGHGIs (green) and scientific models (bookkeeping models in red and vegetation models in blue). Models such as IAMs are based on bookkeeping approaches and consider direct fluxes due to land use (for example, wood harvest) and land-cover changes. Additional indirect fluxes due to evolving environmental conditions can be estimated by processed-based vegetation models. NGHGIs consider a wider managed land area and are generally based on physical observations, and thus include both direct and indirect fluxes. We use the term ‘unmanaged’ to describe land not considered managed by NGHGIs to be consistent with previous literature, but recognize that this includes land that has been managed by indigenous and traditional communities for centuries to millienia38,39. In this study, we estimate the alignment factor to translate between both conventions (the indirect flux considered in NGHGIs but not in models, blue). This factor will change over time based on future land-use decisions and overall mitigation efforts because of, for example, changing atmospheric CO2 levels.",
+ "w": 1800,
+ "h": 1023
+}

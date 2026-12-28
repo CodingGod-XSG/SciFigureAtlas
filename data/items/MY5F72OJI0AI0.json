@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72OJI0AI0",
+ "title": "Future changes in the return periods of concurrent meteorological drivers of compound flooding",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Flood",
+  "Sea Level & Coast"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2020,
+ "paper": "More meteorological events that drive compound coastal flooding are projected under climate change",
+ "authors": "Bevacqua E, Vousdoukas MI, Zappa G, Hodges K, Shepherd TG, Maraun D, Mentaschi L, Feyen L",
+ "url": "https://doi.org/10.1038/s43247-020-00044-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D63128",
+  "#F16D44",
+  "#F8AC65",
+  "#F6D79D",
+  "#373A92",
+  "#6C87BD",
+  "#F50FF3",
+  "#9A0621"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Future changes in the return periods of concurrent meteorological drivers of compound flooding. a Ensemble median projected change (%) of joint return period (or inverse probability) between future (2070–2099) and baseline (1970–2004) climate. Dots with a grey background indicate locations where the projected change is robust, i.e. the ensemble median change lies outside the present-day 95% confidence interval and at least five out of six models agree on the sign of the change. Magenta indicates locations with high model disagreement, i.e. where at least two models project large (lying outside the present-day 95% confidence interval) positive trends and at least two models project large negative trends. b Coastline fraction per 5o of latitude (smoothing spline) with a robust negative change (red dotted line), robust positive change (blue dashed line), and high model disagreement (magenta solid line).",
+ "w": 1800,
+ "h": 819
+}

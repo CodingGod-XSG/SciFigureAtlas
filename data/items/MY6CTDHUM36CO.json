@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDHUM36CO",
+ "title": "Overview of LocScale-2.0",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Confidence-guided cryo-EM map optimisation with LocScale-2.0",
+ "authors": "Bharadwaj A, de Bruin R, Jakobi AJ",
+ "url": "https://doi.org/10.1038/s41467-026-75327-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3CAE49",
+  "#72BADC",
+  "#509BC4",
+  "#0D7C3F",
+  "#094B2B",
+  "#6FBB43",
+  "#3D789E",
+  "#27536D"
+ ],
+ "hues": [
+  "green",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Overview of LocScale-2.0.LocScale-2.0 provides two complementary workflows for map optimisation. The physics-informed workflow leverages priors on electron-scattering properties to generate reference maps, which are then used to locally scale radially averaged Fourier amplitudes. The deep neural network (DNN)-based workflow employs EMmerNet, a network trained to emulate the physics-informed process, to directly predict an optimised map. This predicted map can either serve as a scaling reference or, when generated with a variational inference-enhanced network (MC-EMmerNet), as a directly interpretable feature-enhanced map. Confidence scores are calibrated against amplitude-modified baseline maps, enabling systematic identification of high- versus low-confidence regions for structural interpretation (see LocScale-FEM).",
+ "w": 1800,
+ "h": 1077
+}

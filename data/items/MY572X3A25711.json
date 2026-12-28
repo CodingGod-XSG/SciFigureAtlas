@@ -1,0 +1,40 @@
+{
+ "id": "MY572X3A25711",
+ "title": "Ensemble-mean spatial patterns of surface air temperature and precipitation change per unit global temperature change in response to aerosols",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Aerosol & Air Quality",
+  "Temperature & Heat",
+  "Precipitation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Stratospheric aerosol injection can weaken the carbon dioxide greenhouse effect",
+ "authors": "He H, Soden BJ, Vecchi GA, Yang W",
+ "url": "https://doi.org/10.1038/s43247-025-02466-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#67ABD0",
+  "#9DCBE0",
+  "#F0DCB1",
+  "#D5A764",
+  "#327BB7",
+  "#31414C",
+  "#7FCCBF",
+  "#377E8A"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Ensemble-mean spatial patterns of surface air temperature and precipitation change per unit global temperature change in response to aerosols. The ensemble-mean time-mean spatial patterns of (a, b) surface air temperature (K K−1) and (c, d) precipitation (10−1 mm day−1 K−1) change per unit global temperature change, in response to the (a, c) 0.5 Tg BC and (b, d) 5 Tg SO4 aerosols, horizontal-uniformly prescribed at the second highest sigma level of aerosol inputs, beginning from the preindustrial control runs by the GFDL-CM2.1 model.",
+ "w": 1800,
+ "h": 1099
+}

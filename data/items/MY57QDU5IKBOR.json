@@ -1,0 +1,40 @@
+{
+ "id": "MY57QDU5IKBOR",
+ "title": "Spatial distribution of unconstrained and constrained changes in precipitation and runoff",
+ "types": [
+  "0503",
+  "0205"
+ ],
+ "topics": [
+  "Precipitation",
+  "Climate Projection",
+  "Streamflow",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Observationally constrained projection of Afro-Asian monsoon precipitation",
+ "authors": "Chen Z, Zhou T, Chen X, Zhang W, Zhang L, Wu M, Zou L",
+ "url": "https://doi.org/10.1038/s41467-022-30106-z",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#61A4CE",
+  "#990001",
+  "#003366",
+  "#CB8A8A",
+  "#B25254",
+  "#9A2429",
+  "#7490AC",
+  "#466E93"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of unconstrained and constrained changes in precipitation and runoff. The probability distribution functions (PDFs) are aggregated by the land area fraction that experienced a certain change of precipitation (a1–d1) and runoff (a2–d2). The shadings and percentages in the subplots are the land area fraction which will experience a significant increase in the unconstrained (blue) and constrained (red) projections. The significant increase is defined as the increase exceeds the range of inter-model standard deviation (see Methods). The constrained projection of runoff is based on the relationship between runoff changes and precipitation changes (see Methods).",
+ "w": 1800,
+ "h": 1145
+}

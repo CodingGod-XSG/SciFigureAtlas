@@ -1,0 +1,38 @@
+{
+ "id": "MY572X9B6BSNO",
+ "title": "Illustration of the trophic functions and topography of the soil food web",
+ "types": [
+  "0802"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Tree community resource economics control soil food web multifunctionality",
+ "authors": "Henneron L, Wardle DA, Berg MP, Hättenschwiler S, Bauhus J, Buscot F, Coq S, Decaëns T, Fromin N, Ganault P, Gillespie LM, Goldmann K, Matula R, Milcu A, Muys B, et al",
+ "url": "https://doi.org/10.1038/s41586-026-10455-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE0000",
+  "#3B9CFE",
+  "#FC477C",
+  "#0A5882",
+  "#52F601",
+  "#742D40",
+  "#F76003",
+  "#DB0606"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Illustration of the trophic functions and topography of the soil food web.Dominant taxonomic groups in faunal trophic groups are shown with text within the figure. Arrows indicate energy flows among trophic groups, with arrow widths corresponding to trophic interaction strengths. Arrow colours show how energy fluxes were aggregated by resource and consumer types to quantify trophic functions of the soil food web. These are related to five broad trophic functions: carnivory, the consumption of fauna; microbivory, the consumption of microbes (‘bacterivory’ and ‘fungivory’); plant C allocation to soil by living roots, the consumption of photosynthates and rhizodeposits from plant roots by mycorrhizal fungi and decomposer microbes; herbivory, the consumption of plant roots by microbes (‘root pathogenicity’) or fauna (‘rhizophagy’); and detritivory, the consumption of detritus (‘plant litter’ or ‘soil organic matter, SOM’) by microbes (‘decomposition’) or fauna (‘engineering’). Decomposition refers to the assimilation and mineralization of dead organic matter through respiration. Engineering refers to the physical modification, maintenance or creation of habitats by feeding activity (Methods). Italicized functions are subsets of broader functions (not italicized) between the dotted lines. Trophic functions in blue-green and dark red indicate those mediated by microbes and fauna, respectively. Trophic interaction strengths shown here are based on biomass data averaged across all 64 plots, but plot-specific biomass data were used to calculate trophic interaction strengths for each local food web. To simplify the representation, trophic guilds (finer level) were aggregated into trophic groups (coarser level) by averaging their trophic interaction strengths, weighted by the rela",
+ "w": 1800,
+ "h": 1134
+}

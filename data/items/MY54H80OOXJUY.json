@@ -1,0 +1,38 @@
+{
+ "id": "MY54H80OOXJUY",
+ "title": "Sketch of the causal model evaluation framework",
+ "types": [
+  "0802",
+  "0906"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Causal networks for climate model evaluation and constrained projections",
+ "authors": "Nowack P, Runge J, Eyring V, Haigh JD",
+ "url": "https://doi.org/10.1038/s41467-020-15195-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A6CCE2",
+  "#F3BDA6",
+  "#76A5C6",
+  "#FAD4C0",
+  "#A61628",
+  "#F2A27A",
+  "#DFA198",
+  "#770E22"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Sketch of the causal model evaluation framework. a Gridded Earth system data, here daily-mean sea level pressure from the NCEP-NCAR reanalysis (approximating observations)52, is dimension-reduced using PCA-Varimax to (b) a set of regionally confined climate modes of variability. The same transformation is subsequently applied to climate model data (Methods). Core component regions (in this case for the season December–January–February) are indicated in red. Each component is associated with a time series and serves as one of the network nodes. Here, the component time series are afterwards 3-day-averaged. c PCMCI estimates directed lagged links among these nodes giving rise to (d) data set-characteristic causal fingerprints, which can be used for model evaluation and intercomparison. Node colours in d indicate the level of autocorrelation (auto-MCI) as the self-links of each component and link colours the interdependency strength (cross-MCI). Link-associated time lags (unit = 3 days) are indicated by small labels. Only the around 200 most significant links each for the reanalysis and for data from 4 climate models are shown. Links with lag zero, for which directions cannot be easily causally resolved, are not shown.",
+ "w": 1800,
+ "h": 2375
+}

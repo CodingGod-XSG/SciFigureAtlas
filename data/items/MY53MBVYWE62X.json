@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBVYWE62X",
+ "title": "Joint temperature-humidity response to anthropogenic LULCC",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "The impact of anthropogenic land use and land cover change on regional climate extremes",
+ "authors": "Findell KL, Berg A, Gentine P, Krasting JP, Lintner BR, Malyshev S, Santanello JA, Shevliakova E",
+ "url": "https://doi.org/10.1038/s41467-017-01038-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDE2B3",
+  "#D4D48C",
+  "#1F5360",
+  "#F7AED0",
+  "#CC0841",
+  "#4183EC",
+  "#F58163",
+  "#9FDAF1"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Joint temperature-humidity response to anthropogenic LULCC. a Mean differences (AllHist–PotVeg) for the time period 1981–2005 for June–August (JJA) in the northern hemisphere and for December–February (DJF) for the southern hemisphere in (λq, c p T) phase space; differences of 2 m values of λq and c p T are plotted according to the two-dimensional colorgrid shown in panel b. q is specific humidity, λ is the latent heat of condensation, T is temperature, and c p is the specific heat of dry air at constant pressure. Colors reflect the vector differences of the means when plotted on conserved variable diagrams. Differences shown have at least one of the two variables passing a modified t-test at the 90% significance level. Contours every 0.5 kJ kg−1",
+ "w": 1800,
+ "h": 1692
+}

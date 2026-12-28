@@ -1,0 +1,36 @@
+{
+ "id": "MY53MBST6W8QA",
+ "title": "Synergies and trade-offs of single-policy portfolios compared to the baseline policy portfolio under the states of the w",
+ "types": [
+  "0402",
+  "0801"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Safeguarding China's long-term sustainability against systemic disruptors",
+ "authors": "Li K, Gao L, Guo Z, Dong Y, Moallemi EA, Kou G, Chen M, Lin W, Liu Q, Obersteiner M, Pedercini M, Bryan BA",
+ "url": "https://doi.org/10.1038/s41467-024-49725-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#466C87",
+  "#3AACE0",
+  "#6CA1D4",
+  "#E5B95E",
+  "#D14657",
+  "#659869",
+  "#78CC54",
+  "#51CAE7"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Synergies and trade-offs of single-policy portfolios compared to the baseline policy portfolio under the states of the world with the compound effects from all disruptors by 2030 and 2050.In each plot, each bar indicates single-policy portfolio performance differences as compared against the baseline policy portfolio in related SDGs by 2030 or 2050.",
+ "w": 1800,
+ "h": 1027
+}

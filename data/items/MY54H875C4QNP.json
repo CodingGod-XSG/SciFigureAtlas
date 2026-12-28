@@ -1,0 +1,40 @@
+{
+ "id": "MY54H875C4QNP",
+ "title": "Peak point temperature for percentile 99th extreme with daily mean temperature and extremes and relative humidity varying with temperature over four example regions",
+ "types": [
+  "1001",
+  "0202"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Streamflow",
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Large increase in global storm runoff extremes driven by climate and anthropogenic changes",
+ "authors": "Yin J, Gentine P, Zhou S, Sullivan SC, Wang R, Zhang Y, Guo S",
+ "url": "https://doi.org/10.1038/s41467-018-06765-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6268AF",
+  "#9ED7FA",
+  "#A90715",
+  "#1E037B",
+  "#2E3294",
+  "#FC7404",
+  "#F81903",
+  "#FDC90C"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Peak point temperature for percentile 99th extreme with daily mean temperature and extremes and relative humidity varying with temperature over four example regions. a, b Peak point temperature of precipitation extremes (a), and fast flow extremes (b). c, d Relationship between Tmean with precipitation extremes (c), and fast flow extremes (d). e–h Relative humidity on wet day varying with Tmean over four example regions, i.e., Region #1 (e), Region #2 (f), Region #3 (g) and Region #4 (h). Region #1 in north Japan (139°E–145°E, 41°N–47°N), Region #2 in western Asia (64°E–70°E, 35°N–41°N), Region #3 in southeastern China (113°E–119°E, 27°N–33°N) and Region #4 in Central America (81°W–87°W, 8°N–14°N). The solid curves in c, d are fitted with extreme-temperature scatters using the LOWESS method, while the solid lines are fitted by linear regression method (p value < 0.05). Dashed lines are C–C scaling",
+ "w": 1800,
+ "h": 1917
+}

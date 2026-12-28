@@ -1,0 +1,33 @@
+{
+ "id": "MY5ELZOOJYOER",
+ "title": "Response of tree water deficit (TWD) ratio to vapor pressure deficit (VPD, kPa) and relative extractable water (REW, uni",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "The 2018 European heatwave led to stem dehydration but not to consistent growth reductions in forests",
+ "authors": "Salomón RL, Peters RL, Zweifel R, Sass-Klaassen UGW, Stegehuis AI, Smiljanic M, Poyatos R, Babst F, Cienciala E, Fonti P, Lerink BJW, Lindner M, Martinez-Vilalt, et al",
+ "url": "https://doi.org/10.1038/s41467-021-27579-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#78B7C6",
+  "#ECCC2B",
+  "#3B99B2",
+  "#E0AF01"
+ ],
+ "hues": [
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Response of tree water deficit (TWD) ratio to vapor pressure deficit (VPD, kPa) and relative extractable water (REW, unitless [-]) of broadleaf (a, c) and conifer (b, d) species in the hydrometeorological space. a–d Linear-mixed effect model output of the ratio of the daily minimum (a, b) and maximum (c, d) TWD during the 2018 heatwave compared to the 95th percentile of the control period (TWD2018:control), while VPD2018 and REW2018 refer to the absolute values during the 2018 heatwave. TWD2018:control above 1 indicates that a larger shrinkage was registered during the 2018 heatwave relative to the control period. From the hydrometeorological space range of the entire database (indicated in grey), models have been adjusted for the common climatic range of broadleaf and conifer species only (indicated with dotted lines). e Bars indicate the percentage of the hydrometeorological space covering different ranges of TWD2018:control values (see legend).",
+ "w": 1800,
+ "h": 1496
+}

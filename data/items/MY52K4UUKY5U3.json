@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4UUKY5U3",
+ "title": "The quantity and context of glacier ablation for principal drainage basins in High Mountain Asia",
+ "types": [
+  "0405",
+  "0104"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Health and sustainability of glaciers in High Mountain Asia",
+ "authors": "Miles E, McCarthy M, Dehecq A, Kneib M, Fugger S, Pellicciotti F",
+ "url": "https://doi.org/10.1038/s41467-021-23073-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E6B185",
+  "#317DB9",
+  "#C53739",
+  "#EBCE9B",
+  "#EFDFB9",
+  "#B08162",
+  "#665AC0",
+  "#6D3127"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The quantity and context of glacier ablation for principal drainage basins in High Mountain Asia.Analyzed glaciers are colored according to the portion of total annual ablation that is compensated by accumulation, which is greater than 100% for glaciers gaining mass. The portion of balance ablation derived from our results is shown for major river basins, indicating uncertainty with the dashed lines, and scaled by area according to the total estimated glacier ablation within each (“Methods”, Supplementary Tables 4, 5). Basin vulnerability is colored according to the global range3. Background is a hillshade of the GTOPO30 dataset sourced from the USGS (10.5066/F7DF6PQS).",
+ "w": 1800,
+ "h": 1459
+}

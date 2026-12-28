@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBUUKZSLD",
+ "title": "A schematic diagram for the teleconnection between Arctic sea-ice loss and increasing fire hazards over the western U",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Increasing large wildfires over the western United States linked to diminishing sea ice in the Arctic",
+ "authors": "Zou Y, Rasch PJ, Wang H, Xie Z, Zhang R",
+ "url": "https://doi.org/10.1038/s41467-021-26232-9",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5E8DBB",
+  "#7CA9D1",
+  "#3E6EA9",
+  "#611503",
+  "#12818D",
+  "#4FA25E",
+  "#7F811D",
+  "#1B475A"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "A schematic diagram for the teleconnection between Arctic sea-ice loss and increasing fire hazards over the western U.S.The L and H denote the cyclonic low pressure and anticyclonic high pressure circulation anomalies, respectively, induced by preceding Arctic sea-ice loss as suggested by the CESM-RESFire model sensitivity results shown in Fig. 2a. (Background image by NASA/Goddard Space Flight Center Scientific Visualization Studio).",
+ "w": 1523,
+ "h": 1064
+}

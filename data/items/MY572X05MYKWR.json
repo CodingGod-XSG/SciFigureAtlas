@@ -1,0 +1,38 @@
+{
+ "id": "MY572X05MYKWR",
+ "title": "Sea-ice and surface net heat-flux anomalies reveal increased ocean heat loss to the atmosphere in regions of JJ23 ice decline",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Ocean",
+  "Snow & Ice"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Record-low Antarctic sea ice in 2023 increased ocean heat loss and storms",
+ "authors": "Josey SA, Meijers AJS, Blaker AT, Grist JP, Mecking J, Ayres HC",
+ "url": "https://doi.org/10.1038/s41586-024-08368-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9FCFE7",
+  "#80B2CC",
+  "#79318D",
+  "#D96C59",
+  "#4E99BF",
+  "#493592",
+  "#4D64B1",
+  "#F9CEB6"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Sea-ice and surface net heat-flux anomalies reveal increased ocean heat loss to the atmosphere in regions of JJ23 ice decline. a, Sea-ice concentration anomaly (difference of fractional sea-ice concentration in JJ23 from the 1991–2020 climatological June–July mean). b, Net heat-flux anomaly (W m−2) within the sea-ice zone (climatological June–July sea-ice concentration > 0%). Boxes show the four regions used for subsequent analysis: BS, Bellingshausen Sea; EL, Enderby Land; nwRS, northwestern Ross Sea; nWS, northern Weddell Sea. Grey contours show 95% significance level of 2023 anomalies compared with the climatological baseline. Anomalies are determined with respect to 1991–2020 and fields are from the ERA5 reanalysis27 (see Methods). For context, the mean (rather than anomalous) climatological and JJ23 heat-flux fields are shown in Extended Data Fig. 3.",
+ "w": 1414,
+ "h": 2400
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY54H86PEX8KH",
+ "title": "Mass of river plastic flowing into oceans in tonnes per year",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "River & Basin",
+  "Ocean",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "River plastic emissions to the world's oceans",
+ "authors": "Lebreton LCM, van der Zwet J, Damsteeg JW, Slat B, Andrady A, Reisser J",
+ "url": "https://doi.org/10.1038/ncomms15611",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#33C0D8",
+  "#053853",
+  "#59C9DC",
+  "#83D6E4",
+  "#AFE5EE",
+  "#2695AE",
+  "#1C7A94",
+  "#6AACB7"
+ ],
+ "hues": [
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Mass of river plastic flowing into oceans in tonnes per year. River contributions are derived from individual watershed characteristics such as population density (in inhab km−2), mismanaged plastic waste (MPW) production per country (in kg inhab−1 d−1) and monthly averaged runoff (in mm d−1). The model is calibrated against river plastic concentration measurements from Europe, Asia, North and South America.",
+ "w": 1800,
+ "h": 716
+}

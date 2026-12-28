@@ -1,0 +1,35 @@
+{
+ "id": "MY572X601242P",
+ "title": "Regional effects of Arctic sea-ice loss",
+ "types": [
+  "1004"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Causes and consequences of Arctic amplification elucidated by coordinated multimodel experiments",
+ "authors": "Screen JA, Audette A, Blackport R, Deser C, England M, Feldl N, Gervais M, Hay S, Kushner PJ, Liang YC, Msadek R, Mudhar R, Sigmond M, Smith D, Sun L, Yu H",
+ "url": "https://doi.org/10.1038/s43247-025-03052-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ED6F23",
+  "#EF894A",
+  "#F7BF9A",
+  "#40AB86",
+  "#F9D4BD",
+  "#F4A772",
+  "#B3DDAF",
+  "#62BB9C"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Regional effects of Arctic sea-ice loss. Visual summary of the predominantly wintertime effects of Arctic sea-ice loss across the Northern Hemisphere, as simulated in the PAMIP experiments. The assessed confidence is based on expert judgement, considering the level of consistency between studies/models/experiments, knowledge of the mechanisms involved, and evidence that the simulated response is representative of that in the real world. The locations of features are approximate. The supporting references are examples and are not intended to provide a comprehensive list of all studies that have reported on each effect.",
+ "w": 1800,
+ "h": 1242
+}

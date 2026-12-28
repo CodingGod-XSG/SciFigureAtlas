@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72ONDAC4I",
+ "title": "Bivariate distribution of 20-year moving averages of summer maximum temperature and PDSI across four subregions of WNA",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Drought",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Increasing prevalence of hot drought across western North America since the 16th century",
+ "authors": "King KE, Cook ER, Anchukaitis KJ, Cook BI, Smerdon JE, Seager R, Harley GL, Spei B",
+ "url": "https://doi.org/10.1126/sciadv.adj4289",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BC211C",
+  "#FBA208",
+  "#F25704",
+  "#F9C557",
+  "#F7D581",
+  "#EFD3C3",
+  "#FBB12F",
+  "#E67B5F"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Bivariate distribution of 20-year moving averages of summer maximum temperature and PDSI across four subregions of WNA.Twenty-year moving averages of regionalized summer temperature z scores from the WNATA and PDSI values from the LBDA are relative to the full period (1553 to 2020 CE). Averages are calculated using a 20-year backward moving window beginning in 2020 CE. For each subregion, the average Tmax and PDSI anomaly for the 2000 to 2020 CE period is annotated in blue. Select 20-year periods capturing the Dust Bowl (e.g., 1921 to 1941 CE) and 16th-century megadroughts (e.g., 1570 to 1590 CE) are annotated in black.",
+ "w": 1800,
+ "h": 1719
+}

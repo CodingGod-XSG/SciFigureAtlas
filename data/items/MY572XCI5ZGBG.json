@@ -1,0 +1,38 @@
+{
+ "id": "MY572XCI5ZGBG",
+ "title": "Land-use and land-management projections with and without income groups disaggregated",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Climate Projection"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Within-country income inequality alters the quantity and composition of projected global food demand",
+ "authors": "Waxenberg K, Arendarczyk B, Eory V, Henry R, Alexander P",
+ "url": "https://doi.org/10.1038/s43016-026-01469-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EE7F0E",
+  "#9A529A",
+  "#4580AA",
+  "#E21B1E",
+  "#4FAC4E",
+  "#F5D0C2",
+  "#94C386",
+  "#EDAC94"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Land-use and land-management projections with and without income groups disaggregated. Projections of global cropland area, pasture area, fertilizer use and irrigation use by SSP scenario and modelling approach. Differences between the two modelling approaches are very small in percentage terms but are shown here on free axes to illustrate the directions of difference. Irrigation projections are based on input data given every 5 years, which explains the lack of smoothness in model output.",
+ "w": 1800,
+ "h": 1071
+}

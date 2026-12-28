@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SWB3D7PK",
+ "title": "Earth system model representation of the coastal interface",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Representing the function and sensitivity of coastal interfaces in Earth system models",
+ "authors": "Ward ND, Megonigal JP, Bond-Lamberty B, Bailey VL, Butman D, Canuel EA, Diefenderfer H, Ganju NK, Goñi MA, Graham EB, Hopkinson CS, Khangaonkar T, Langley JA, M, et al",
+ "url": "https://doi.org/10.1038/s41467-020-16236-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8DC73F",
+  "#1A75BC",
+  "#FDF8B6",
+  "#369CE7",
+  "#6EC1EC",
+  "#A9B766",
+  "#89A04E",
+  "#81AE29"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Earth system model representation of the coastal interface. Current Earth system models (ESMs) represent the land and ocean as disconnected systems, with freshwater discharge being the only meaningful connection. Next-generation models should represent land–sea connections by incorporating coastal features such as the tidal rivers, wetlands, estuaries, the continental shelf, and tidal exchange across the coastal terrestrial–aquatic interface. This likely necessitates coupling different models to produce details at the sub-grid scale.",
+ "w": 1489,
+ "h": 1597
+}

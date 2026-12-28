@@ -1,0 +1,37 @@
+{
+ "id": "MY57QDWH5QK0Z",
+ "title": "Lagrangian Hovmöller space analysis of sugar Trade Cumulus (TrCu) clouds",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "Not as random: the stable dynamics controlling shallow convective clouds",
+ "authors": "Koren I, Dror T, Shehter ER, Altaratz O",
+ "url": "https://doi.org/10.1038/s41612-025-00924-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBFC04",
+  "#44D359",
+  "#F30101",
+  "#81DE8F",
+  "#615607",
+  "#BBBB0E",
+  "#F9FB83",
+  "#F97A7C"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Lagrangian Hovmöller space analysis of sugar Trade Cumulus (TrCu) clouds. a GOES--16 satellite image taken over the Caribbean Sea on February 6, 2018. The yellow, red, and green polygons mark fields of non-precipitating small convective TrCu clouds. The dashed lines in each polygon indicate the location of the vertical trace extracted from each Lagrangian corrected image to form the LHS shown in (b, c, d). Each clear white segment in the panels represents a cloud. The thickness of the segment is proportional to the sampled cloud size (along the selected trace), while the segment length represents the cloud lifetime. Note the continuity of the lines, where many new segments appear along the same trajectory as previous clouds.",
+ "w": 1800,
+ "h": 1308
+}

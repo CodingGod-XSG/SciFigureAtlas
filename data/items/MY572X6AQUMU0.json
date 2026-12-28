@@ -1,0 +1,37 @@
+{
+ "id": "MY572X6AQUMU0",
+ "title": "Embodied fixed assets under EAT–Lancet dietary scenarios.‘Other ASF’ includes animal fats, offal and other meat",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Stranded assets in European agriculture during food system transformations",
+ "authors": "Kortleve AJ, Mogollón JM, Harwatt H, Bruckner M, Liu B, Behrens P",
+ "url": "https://doi.org/10.1038/s43016-025-01283-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4BA74D",
+  "#A02B2B",
+  "#E76B6B",
+  "#FF9D9D",
+  "#795E20",
+  "#791F1F",
+  "#66C76A",
+  "#C04747"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Embodied fixed assets under EAT–Lancet dietary scenarios.‘Other ASF’ includes animal fats, offal and other meat. Range markers represent sensitivity intervals of asset values (n = 6 years, 2014–2019; Methods provide details, and Supplementary Fig. 5 provides the mean deviation of each farm type–region combination).Source data",
+ "w": 1800,
+ "h": 1549
+}

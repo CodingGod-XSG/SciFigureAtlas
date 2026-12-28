@@ -1,0 +1,35 @@
+{
+ "id": "MY57QDWVAYYIY",
+ "title": "Sensitivity of the economically optimal temperature in 2100 to alternative initial rates of social time preference and generational inequality aversion",
+ "types": [
+  "0601",
+  "0904"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Paris Climate Agreement passes the cost-benefit test",
+ "authors": "Glanemann N, Willner SN, Levermann A",
+ "url": "https://doi.org/10.1038/s41467-019-13961-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#440256",
+  "#3D528B",
+  "#21928B",
+  "#482273",
+  "#32B47B",
+  "#6BCB68",
+  "#B5DD31"
+ ],
+ "hues": [
+  "green",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Sensitivity of the economically optimal temperature in 2100 to alternative initial rates of social time preference and generational inequality aversion. These simulations are based on the benchmark impact estimate as in Fig. 2 with an equilibrium climate sensitivity (ECS) of 2.9 °C. The unhatched box indicates the range of values recommended by the IPCC-AR5 report29. The black star depicts the DICE-201316 calibration. The red line marks the 2 °C isoquant.",
+ "w": 1170,
+ "h": 1088
+}

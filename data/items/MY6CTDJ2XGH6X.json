@@ -1,0 +1,36 @@
+{
+ "id": "MY6CTDJ2XGH6X",
+ "title": "Estimated Importation Intensity (EII) of Omicron BA.1 from selected potential exporters",
+ "types": [
+  "0303",
+  "0301"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2023,
+ "paper": "Genomic assessment of invasion dynamics of SARS-CoV-2 Omicron BA.1",
+ "authors": "Tsui JL, McCrone JT, Lambert B, Bajaj S, Inward RPD, Bosetti P, Pena RE, Tegally H, Hill V, Zarebski AE, Peacock TP, Liu L, Wu N, Davis M, Bogoch II, Khan K, Ka, et al",
+ "url": "https://doi.org/10.1126/science.adg6605",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3C6777",
+  "#DD5E58",
+  "#A48E63",
+  "#E89568",
+  "#9B5C5F",
+  "#498891",
+  "#EBBB75",
+  "#CA4540"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Estimated Importation Intensity (EII) of Omicron BA.1 from selected potential exporters. Estimated weekly number of Omicron BA.1 cases arriving in England from 27 countries (including Scotland and Northern Ireland independently) with the highest air passenger volumes arriving in England between November 2021 and January 2022 (collectively accounting for ~80% of total air passenger volume in this period). Thick solid lines represent EIIs from eight selected countries with notable contribution to the overall importation intensity at different points during the study period; thin grey lines represent all other countries. Inset shows a magnified view of early trends. (B) Relative proportion of weekly EII of Omicron BA.1 by country among selected potential exporters. Areas representing countries highlighted in (A) are labelled. See supplementary materials for sensitivity analyses.",
+ "w": 1800,
+ "h": 2235
+}

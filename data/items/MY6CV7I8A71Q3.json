@@ -1,0 +1,36 @@
+{
+ "id": "MY6CV7I8A71Q3",
+ "title": "Genetic connections to the Catoctin individuals among members of the African cohort",
+ "types": [
+  "1001",
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2023,
+ "paper": "The genetic legacy of African Americans from Catoctin Furnace",
+ "authors": "Harney É, Micheletti S, Bruwelheide KS, Freyman WA, Bryc K, Akbari A, Jewett E, Comer E, Gates HL, Heywood L, Thornton J, Curry R, Esselmann SA, Barca KG, Sedig, et al",
+ "url": "https://doi.org/10.1126/science.ade4995",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4A1A99",
+  "#AF85B9",
+  "#A25A70",
+  "#7B1D87",
+  "#EAE331",
+  "#872F3C",
+  "#29897E",
+  "#35487D"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Genetic connections to the Catoctin individuals among members of the African cohort. (A) The proportion of 23andMe participants in the African cohort who share IBD with Catoctin. Geographic coordinates are rounded to the nearest integer, and only coordinates that have at least 25 associated participants after 80% downsampling are shown. Marker size indicates the number of participants associated with each coordinate and color indicates the proportion of participants who share IBD with the Catoctin individuals. (B) IBD network demonstrating Catoctin individuals’ connections to members of the African cohort who share less than 700 cM of IBD with one another (N = 2,807). IBD clusters (represented by circles) are filled according to members’ average local African ancestry and arranged by average pairwise IBD sharing between clusters using a Force Atlas graph layout. Catoctin individuals, displayed as squares, are projected based on their average IBD shared with each cluster (shown as lines).",
+ "w": 1800,
+ "h": 1343
+}

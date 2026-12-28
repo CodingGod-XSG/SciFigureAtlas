@@ -1,0 +1,38 @@
+{
+ "id": "MY572XBGESENZ",
+ "title": "AMOC transitions in the five-box model",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Failure to track a stable AMOC state under rapid climate change",
+ "authors": "van Westen RM, Börner R, Dijkstra HA",
+ "url": "https://doi.org/10.1038/s41558-026-02730-w",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5E4FA1",
+  "#7C71B0",
+  "#F1F3A6",
+  "#466DE0",
+  "#B22126",
+  "#BBE2A4",
+  "#85C8AD",
+  "#DF6A4B"
+ ],
+ "hues": [
+  "purple",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "AMOC transitions in the five-box model. a,b, The AMOC strength (a) and the freshwater content difference (b, compared with the initial state) over the subpolar box for three different forcing paths (see legend in a for details); all forcing paths have EA¯=0.40Sv. Stars indicate the crossing of the shifting saddle-node bifurcation. c, Effective forcing paths in the forcing space of subpolar warming and effective freshwater flux. The position of the saddle-node bifurcation of the stable AMOC on state for increasing ΔTna divides the effective forcing space into two qualitative regimes (tracking/failing to track the AMOC on state). d, The critical temperature trend of Tna without collapsing the AMOC for varying EA¯ and temperature–freshwater coupling strength γ, the lowest explored trend is 1 × 10−5 °C per year. In the grey region, tracking the AMOC-on state fails for all trends considered.",
+ "w": 1800,
+ "h": 1419
+}

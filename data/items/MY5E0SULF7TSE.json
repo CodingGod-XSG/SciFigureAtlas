@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0SULF7TSE",
+ "title": "Sensitivity of net ecosystem exchange (NEE) to temperature (T) and terrestrial water storage (TWS) in boreal spring and summer",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Regional and seasonal partitioning of water and temperature controls on global land carbon uptake variability",
+ "authors": "Wang K, Bastos A, Ciais P, Wang X, Rödenbeck C, Gentine P, Chevallier F, Humphrey VW, Huntingford C, O'Sullivan M, Seneviratne SI, Sitch S, Piao S",
+ "url": "https://doi.org/10.1038/s41467-022-31175-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#87BAC1",
+  "#65A0BE",
+  "#F7A990",
+  "#EFCEAF",
+  "#E4A35E",
+  "#3C81BB",
+  "#6AAC93",
+  "#D6B595"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Sensitivity of net ecosystem exchange (NEE) to temperature (T) and terrestrial water storage (TWS) in boreal spring and summer. NEE is estimated by atmospheric inversions (a, d), DGVMs from the TRENDY project in simulation S2 (NEE output) (b, e), and FLUXCOM models (c, f). A positive sensitivity to TWS means drier conditions are correlated with more net carbon uptake, while a positive sensitivity to T means warmer conditions are correlated with less net carbon uptake.",
+ "w": 1800,
+ "h": 2101
+}

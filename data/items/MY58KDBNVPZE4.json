@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDBNVPZE4",
+ "title": "sea-level rise storylines and 2300 spatial patterns",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Flood",
+  "Climate Projection",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Quantifying UK coastal flood exposure under future sea-level rise to 2300",
+ "authors": "Palmer MD, Savage J, Bates PD, Neal J",
+ "url": "https://doi.org/10.1038/s41467-026-74982-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2089BB",
+  "#5EBEC7",
+  "#055589",
+  "#BC236F",
+  "#B8D5CE",
+  "#BB93C2",
+  "#233F96",
+  "#B65FA7"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "sea-level rise storylines and 2300 spatial patterns. a Time series of global mean sea-level (GMSL) rise for the five storylines presented in Palmer et al.10 as indicated in the figure legend. The grey-shaded region shows the overall IPCC AR6 likely range (i.e., the central two-thirds probability distribution) across the SSP1-2.6 and SSP5-8.5 greenhouse gas emissions scenarios to 2150. The grey dotted line shows the IPCC AR6 low-likelihood high-impact storyline presented in the Working Group I Summary for Policymakers3. b–f The spatial pattern of relative sea-level rise at 2300 associated with each storyline. All sea-level rise projections are expressed relative to the 1986–2005 average.",
+ "w": 1800,
+ "h": 1215
+}

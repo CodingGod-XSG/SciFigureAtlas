@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEMO86PB6",
+ "title": "Inundation, flood damages and protection needs for the urban cluster of Copenhagen at 2 m flood height",
+ "types": [
+  "0107",
+  "0108"
+ ],
+ "topics": [
+  "Flood",
+  "Urban & Population",
+  "Sea Level & Coast"
+ ],
+ "venue": "Scientific Data",
+ "year": 2018,
+ "paper": "Damage and protection cost curves for coastal floods within the 600 largest European cities",
+ "authors": "Prahl BF, Boettle M, Costa L, Kropp JP, Rybski D",
+ "url": "https://doi.org/10.1038/sdata.2018.34",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#01A2E1",
+  "#E84127",
+  "#A15199",
+  "#F5DF8B",
+  "#E9D3B0",
+  "#E58D3C",
+  "#63ABD0",
+  "#D79A96"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Inundation, flood damages and protection needs for the urban cluster of Copenhagen at 2 m flood height. (a) Identification of the urban cluster and its CORINE land-cover composition. (b) Inundation depths as calculated by the flood-fill algorithm. (c) Spatial distribution of damage costs within the urban cluster. (d) Urban protection course (UPC) of flood defenses (shown in purple) required to avoid the estimated damages.",
+ "w": 1800,
+ "h": 1148
+}

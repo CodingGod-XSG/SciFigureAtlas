@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7XFR6041",
+ "title": "Example climate grid for January precipitation (a–c) and January mean minimum temperature (d–f), including a difference",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "A high-resolution database of historical and future climate for Africa developed with deep neural networks",
+ "authors": "Namiiro SA, Hamann A, Wang T, Castellanos-Acuña D, Mahony CR",
+ "url": "https://doi.org/10.1038/s41597-025-05575-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B6AE7B",
+  "#AC6F49",
+  "#B86B0B",
+  "#D08C25",
+  "#D6BA2C",
+  "#60BF22",
+  "#1A991A",
+  "#AEAE12"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Example climate grid for January precipitation (a–c) and January mean minimum temperature (d–f), including a difference calculations (c,f) that highlight the effects of neural network fine-tuning. The color of circles in the inset indicates the weather station values (or residuals on the difference layer) on the same scale as the gridded data.",
+ "w": 1800,
+ "h": 1599
+}

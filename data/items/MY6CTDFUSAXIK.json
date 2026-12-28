@@ -1,0 +1,37 @@
+{
+ "id": "MY6CTDFUSAXIK",
+ "title": "Overview of the method",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Model-free estimation of completeness, uncertainties, and outliers in atomistic machine learning using information theory",
+ "authors": "Schwalbe-Koda D, Hamel S, Sadigh B, Zhou F, Lordi V",
+ "url": "https://doi.org/10.1038/s41467-025-59232-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EC8824",
+  "#446FB1",
+  "#972C58",
+  "#59265B",
+  "#CB4542",
+  "#6790C5",
+  "#E41A81",
+  "#97B6D8"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Overview of the method. a Typical workflow in machine learning interatomic potentials for training, evaluating, and retraining models that predict potential energy surfaces (PES). Challenges in the process are highlighted in magenta. b Overview of our method, Quick Uncertainty and Entropy from STructural Similarity (QUESTS), which computes the information entropy H of a non-parametric descriptor distribution p(x) containing n samples xi.",
+ "w": 1800,
+ "h": 1204
+}

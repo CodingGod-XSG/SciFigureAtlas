@@ -1,0 +1,41 @@
+{
+ "id": "MY552EIXXMDBG",
+ "title": "Illustration of the major threats to Antarctic biodiversity in the coming century",
+ "types": [
+  "1004",
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Snow & Ice",
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2019,
+ "paper": "Antarctic environmental change and biological responses",
+ "authors": "Convey P, Peck LS",
+ "url": "https://doi.org/10.1126/sciadv.aaz0888",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#091C3C",
+  "#ECDFB5",
+  "#E5C697",
+  "#B9DAED",
+  "#85ADD2",
+  "#C89F71",
+  "#25B14F",
+  "#939954"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Illustration of the major threats to Antarctic biodiversity in the coming century. Clockwise from top left: Warming reduces ice cover both in the sea and on land, which, combined with increased human activity, makes the establishment of non-native species much more likely (images are the invasive midge E. murphyi, and the noted but not established marine seaweed U. intestinalis and crab H. araneus); the reduction in sea ice and increased variability affects species dependent on sea ice for habitat, notably krill that are a key ecosystem resource for many penguins, seals, and whales [images are humpback whale, krill, copepod (Calanus propinquus), and emperor penguin chicks]; low-mobility (and many with limited dispersal) marine species affected by multiple factors, including warming, acidification, freshening, increased sedimentation, etc. [images are brachiopods (Liothyrella uva), nemertean worms (Parborlasia corrugatus), anemones (Isotaelia antarctica), and giant isopod (Glyptonotus antarcticus)]; large increases in human activity in terms of more infrastructure, increased tourism, and national field campaigns all directly affect environments on land and sea (images are Dash 7 aircraft, McMurdo station, tourist vessel, Rothera station building, Sir David Attenborough ship, and vehicle tracks on King George Island); reductions in coastal ice make new habitat for new biological productivity in the water column and on the seabed, acting to provide new food for ecosystems and against warming by sequestering carbon; warming, ice melt, and increased precipitation on the continent not only provide new ice-free areas and stimulate increases in populations of native species but also increase likelihood of establishment of non-natives and reduce the isolation and, hence, persiste",
+ "w": 1800,
+ "h": 1353
+}

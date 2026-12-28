@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7XZVB17B",
+ "title": "Causal discovery problem",
+ "types": [
+  "0803"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2019,
+ "paper": "Detecting and quantifying causal associations in large nonlinear time series datasets",
+ "authors": "Runge J, Nowack P, Kretschmer M, Flaxman S, Sejdinovic D",
+ "url": "https://doi.org/10.1126/sciadv.aau4996",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#73A2D3",
+  "#78B099",
+  "#FC3B10",
+  "#98BDDC",
+  "#BBD6EE",
+  "#58738D",
+  "#E5988D",
+  "#353F55"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 2,
+ "caption": "Causal discovery problem. Consider a large-scale time series dataset (A) from a complex system such as the Earth system of which we try to estimate the underlying causal dependencies (B), accounting for linear and nonlinear dependencies and including their time lags (link labels). Pairwise correlations yield spurious dependencies due to common drivers (e.g., X1 ← X2 → X3) or transitive indirect paths (e.g., X2 → X3 → X4). Causal discovery aims to unveil such spurious dependencies, leading to estimated causal networks that are, therefore, much sparser than correlation networks.",
+ "w": 1594,
+ "h": 926
+}

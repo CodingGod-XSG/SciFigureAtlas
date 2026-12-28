@@ -1,0 +1,39 @@
+{
+ "id": "MY54H871E19V8",
+ "title": "Spatial distribution of extreme wet-bulb temperature",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "North China Plain threatened by deadly heatwaves due to climate change and irrigation",
+ "authors": "Kang S, Eltahir EAB",
+ "url": "https://doi.org/10.1038/s41467-018-05252-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B0DFE6",
+  "#FDE002",
+  "#779AEF",
+  "#F4E5BB",
+  "#FBA302",
+  "#F94702",
+  "#AC8407",
+  "#EBC205"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of extreme wet-bulb temperature. Ensemble average of the 30-year maximum TWmax (°C) for irrigation activity and each GHG scenario: historical without irrigation activity (a), RCP4.5 without irrigation activity (b), RCP8.5 without irrigation activity (c), historical with irrigation activity (d), RCP4.5 with irrigation activity (e), and RCP8.5 with irrigation activity (f). Averages for irrigated region (IRR) and North China Plain (box in plot, NCP) are indicated in each plot. Extent of irrigated area is shown in Supplementary Fig. 1. TWmax is the maximum daily value from 6-h running average for each day (bias correction described in the Methods section). The figure was created using the NCAR Command Language (https://www.ncl.ucar.edu)",
+ "w": 1800,
+ "h": 2003
+}

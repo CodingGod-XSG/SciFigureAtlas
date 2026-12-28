@@ -1,0 +1,37 @@
+{
+ "id": "MY5ELZP6H5V4S",
+ "title": "Parameter study on seismic potential",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Frictional healing and induced earthquakes on conventionally stable faults",
+ "authors": "Li M, Niemeijer AR, van Dinther Y",
+ "url": "https://doi.org/10.1038/s41467-025-63482-3",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#983F2E",
+  "#4C4384",
+  "#EED74D",
+  "#99D1DE",
+  "#6871B1",
+  "#2A255D",
+  "#EA723C",
+  "#BED186"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Parameter study on seismic potential. The required healing time for the first induced earthquake to reach a slip rate of 1 m/s. The simulation results without dynamic weakening (DW) mechanism taken into consideration are shown by the color of the bottom right half of the circle, and the results with DW are shown by the color of the top left half of the circle. The blue quadrilateral labeled as “1” encloses the parameter range of the typical Groningen reservoir rock, the Slochteren sandstone. The other quadrilaterals enclose the parameter range of the typical lithologies above or below Groningen reservoirs (blue series labeled 1-3) and other reservoir rocks (green series labeled 4-6) documented in the laboratory experiments. Labels refer to the following experiments. Blue: Groningen lithologies under σn′=40 MPa, 100 ∘C, wet condition31,46; 1: Slochteren sandstone; 2: Basal Zechstein; 3: Ten Boer claystone and Carboniferous shale (same range). Green: other reservoir rocks under room temperature and wet condition; 4: carbonate from Monte Maggio (Italy) under σn′=10 MPa118; 5: clay-rich shale from Rochester (U.S.) under σn′=100 MPa23; 6: basalt from Xiashan landslide (China) under σn′=5 MPa25.",
+ "w": 1514,
+ "h": 1641
+}

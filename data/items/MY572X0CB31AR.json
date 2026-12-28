@@ -1,0 +1,38 @@
+{
+ "id": "MY572X0CB31AR",
+ "title": "Visualization of forecasts and tropical cyclone tracks",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Machine Learning",
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Probabilistic weather forecasting with machine learning",
+ "authors": "Price I, Sanchez-Gonzalez A, Alet F, Andersson TR, El-Kadi A, Masters D, Ewalds T, Stott J, Mohamed S, Battaglia P, Lam R, Willson M",
+ "url": "https://doi.org/10.1038/s41586-024-08252-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5AA2CF",
+  "#A6CDE4",
+  "#81BADB",
+  "#F168B5",
+  "#0302FF",
+  "#16BDCF",
+  "#236EAE",
+  "#C3BBFB"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Visualization of forecasts and tropical cyclone tracks. a, The ERA5 analysis state27 for specific humidity at 700 hPa, at validity time 06 UTC, 12 October 2019, shows Typhoon Hagibis near the centre of the frame, hours before making landfall in Japan. b–d, Sample 1 (b), sample 2 (c) and sample 3 (d) GenCast forecast states, initialized one day earlier, show how the samples are sharp and very similar to one another. e, The GenCast ensemble mean, obtained by computing the mean of 50 sample states such as in b–d, is somewhat blurry, showing how uncertainty results in a blurrier average state. f, Sample 1 forecast state from GenCast-Perturbed, initialized one day earlier as in b–e, is blurry, similar to a single-step ensemble mean. g, The spatial power spectrum of the states in a, b, e and f, in which the line colours match the frames of the panels, show how spectra of the GenCast samples closely match with that of ERA5, whereas the blurrier GenCast ensemble mean and GenCast-Perturbed states have less power at shorter wavelengths. h–m, These subplots are analogous to b–g, except the forecasts are initialized 15 days earlier. The GenCast samples are still sharp (h–j) and GenCast-Perturbed (l) is still equally blurry, whereas the GenCast ensemble mean (k) is even blurrier than at 1-day lead time. This is also reflected in the power spectrum (m). n–q, The trajectory of Typhoon Hagibis based on ERA527 (in red) and the ensemble of tropical cyclone trajectories from GenCast (in blue) up to a validity time 4 h before the cyclone made landfall in Japan. GenCast forecasts are shown at lead times of 7 days, 3 days, 5 days and 1 day. The blue and red circles show cyclone locations at the validity time. At long lead times, the cyclone trajectories have a substantial spread, whereas for",
+ "w": 1800,
+ "h": 1316
+}

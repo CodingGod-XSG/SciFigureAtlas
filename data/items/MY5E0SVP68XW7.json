@@ -1,0 +1,31 @@
+{
+ "id": "MY5E0SVP68XW7",
+ "title": "Block diagram showing the storm-flood-dominated delta with its characteristic deposits",
+ "types": [
+  "0705"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "The Chengjiang Biota inhabited a deltaic environment",
+ "authors": "Saleh F, Qi C, Buatois LA, Mángano MG, Paz M, Vaucher R, Zheng Q, Hou XG, Gabbott SE, Ma X",
+ "url": "https://doi.org/10.1038/s41467-022-29246-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4D633",
+  "#CCD879",
+  "#A69D6F",
+  "#D6A728",
+  "#847E49"
+ ],
+ "hues": [
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Block diagram showing the storm-flood-dominated delta with its characteristic deposits. Idealized core intervals are shown for each type of deposit. Animals inhabited an oxygen-rich delta front and were transported by different types of flows to a more distal setting where preservation occurred under oxygen-depleted conditions. HCS hummocky cross-stratification.",
+ "w": 1800,
+ "h": 1413
+}

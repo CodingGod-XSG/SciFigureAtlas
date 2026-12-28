@@ -1,0 +1,33 @@
+{
+ "id": "MY6HB6ISOSBZW",
+ "title": "Schematic overview of the various sampling events conducted during the Tara Pacific expedition while sampling on oceanic stations",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2023,
+ "paper": "Open science resources from the Tara Pacific expedition across coral reef and surface ocean ecosystems",
+ "authors": "Lombard F, Bourdin G, Pesant S, Agostini S, Baudena A, Boissin E, Cassar N, Clampitt M, Conan P, Da Silva O, Dimier C, Douville E, Elineau A, Fin J, Flores JM,, et al",
+ "url": "https://doi.org/10.1038/s41597-022-01757-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4499CF",
+  "#3E7BB5",
+  "#094C9A",
+  "#1571B7",
+  "#5AB0DD",
+  "#8ACAE9",
+  "#F0AC0E"
+ ],
+ "hues": [
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Schematic overview of the various sampling events conducted during the Tara Pacific expedition while sampling on oceanic stations. The different events are represented by the different numbers. (1) [INLINE-PUMP]; (2) [MAST-PUMP]; (3) [DOLPHIN] pumped water that is either used (4) [RAW], filtered at 20 µm to fill two 50 L (5) [CARBOY], or filtered though (6) [DECKNET-20]; (7) “high speed” [HSN-NET-300] or [MANTA-NET-300] plankton nets; (8) [HANDHELD-BOW-POLE].",
+ "w": 1800,
+ "h": 1268
+}

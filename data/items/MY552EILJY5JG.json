@@ -1,0 +1,38 @@
+{
+ "id": "MY552EILJY5JG",
+ "title": "Global impacts of slower silica dissolution under OA",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Ocean",
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Enhanced silica export in a future ocean triggers global diatom decline",
+ "authors": "Taucher J, Bach LT, Prowe AEF, Boxhammer T, Kvale K, Riebesell U",
+ "url": "https://doi.org/10.1038/s41586-022-04687-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#75E6FE",
+  "#B3FAFE",
+  "#FFF8CD",
+  "#F40E27",
+  "#FEE2A0",
+  "#FDBB7C",
+  "#FC7652",
+  "#4391FA"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Global impacts of slower silica dissolution under OA.a, Differences in the global vertical distribution of Si(OH)4 (zonally averaged for the Atlantic and Pacific Ocean), including a depiction of the OA-driven downward transport of Si and its trapping in the deep ocean. AABW, Antarctic bottom water; AAIW, Antarctic intermediate water; CDW, circumpolar deep water; NADW, North Atlantic deep water; NPDW, North Pacific deep water; SAMW, sub-Antarctic mode water. b, OA effect on global diatom biomass under RCP8.5 and RCP6.0 emission scenarios. c, Spatial distribution of the difference in diatom biomass. Results show the net effect of the OA-driven slowdown of silica dissolution (ΔOA), given as the difference to the standard model configuration (that is, including impacts of climate change, but excluding OA effects on Si dissolution). Panels a and c show results from year 2200 of the RCP8.5 simulation. See Extended Data Table 3 and Extended Data Fig. 5 for additional results and visualizations.",
+ "w": 1800,
+ "h": 1385
+}

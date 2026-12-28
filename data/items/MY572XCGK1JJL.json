@@ -1,0 +1,37 @@
+{
+ "id": "MY572XCGK1JJL",
+ "title": "Regional and sectoral carbon leakage hotspots along global recycling supply chains",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Neglected carbon leakage across global metal recycling supply chains",
+ "authors": "Xia Q, Chepeliev M, Sun X, Wang P, Ma S, Zheng H, Guan D, Meng J",
+ "url": "https://doi.org/10.1038/s41586-026-11371-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E7553B",
+  "#F8967F",
+  "#9CB1FD",
+  "#3083FF",
+  "#F37D64",
+  "#FDCFC3",
+  "#C1CAFC",
+  "#FCB6A4"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Regional and sectoral carbon leakage hotspots along global recycling supply chains. a–p, For each metal, the two largest net importers (a–h) and two largest net exporters (i–p) are shown. Each red cell displays net imported GHG emissions from a specific sector group (rows) in a specific partner region (columns) to the importer shown at the top of the grid. Each blue cell displays net exported GHG emissions from a specific sector group (rows) in the exporter shown at the top of the grid to a specific partner region (columns). For each region, the three largest net import or export flows are marked as shares (%) of total net imports or exports. Materials comprise metal-related production sectors and associated material inputs, including scrap feedstock and virgin metallic diluents. Energy supply includes the production of fuels and electricity used directly or indirectly along recycling supply chains. Transportation covers freight transport services. Other inputs comprise the remaining goods and services, such as machinery and business services. The complete sector-to-category mapping is provided in Supplementary Table 21. World regions: APC, Asia and Pacific; NAM, North America; LAM, Latin America and the Caribbean; EUR, Europe; EEA, Eastern Europe and West–Central Asia; MDE, Middle East; AFR, Africa. Detailed region classifications are provided in Supplementary Table 22.",
+ "w": 1800,
+ "h": 1505
+}

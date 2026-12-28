@@ -1,0 +1,37 @@
+{
+ "id": "MY5ELZP7S69L6",
+ "title": "Interpretation. a 3D schematic view cut along the strike of the PdC-FZ and the intruded near-vertical dike showing the p",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Fault-mediated magma propagation and triggered seismicity revealed by the 2022 São Jorge Azores unrest",
+ "authors": "Hicks SP, Gonzalez PJ, Lomax A, Ferreira AMG, Ramalho RS, Mitchell NC, Silveira G, Dias NA, Fontiela J, Fernandes R, Custódio S, Tsekhmistrenko M, Mendes V, Pim, et al",
+ "url": "https://doi.org/10.1038/s41467-026-71668-6",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E26D33",
+  "#DE9E7D",
+  "#C3734C",
+  "#B14027",
+  "#D98A5C",
+  "#5968AA",
+  "#D9B39E",
+  "#587735"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Interpretation. a 3D schematic view cut along the strike of the PdC-FZ and the intruded near-vertical dike showing the processes driving the São Jorge seismic-volcanic unrest in 2022. Note the exaggerated width of the dike. Our quadrangular model is uncertain about the exact depth of the dike. The broken interpreted flow arrows in the dike represent a possible scenario of vertical segmentation of diking dynamics.",
+ "w": 1800,
+ "h": 1433
+}

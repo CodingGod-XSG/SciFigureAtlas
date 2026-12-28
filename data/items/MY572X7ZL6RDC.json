@@ -1,0 +1,39 @@
+{
+ "id": "MY572X7ZL6RDC",
+ "title": "Projected global and regional food security in the baseline scenario",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Ozone pollution reduction partially offsets the negative impact of climate change mitigation efforts on global hunger",
+ "authors": "Xia S, Hasegawa T, Jansakoo T, Mason-D'Croz D, Tsuchiya K, Fujimori S, Chepeliev M, Kozicka M, Mishra A, van Zeist WJ, Zhao X, de Lange T, Diniz Oliveira T, Doe, et al",
+ "url": "https://doi.org/10.1038/s43016-026-01322-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9E7BF",
+  "#C3A290",
+  "#DA8004",
+  "#E5C6FB",
+  "#B2B2EA",
+  "#F1D29C",
+  "#5BB3E6",
+  "#A025ED"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Projected global and regional food security in the baseline scenario. a–f, Global (a–c) and regional (d–f) trends in the population at risk of hunger (a,d), food availability (b,e) and agricultural commodity prices (c,f). The solid lines represent the median values across multiple models. In c and f, the agricultural commodity price in 2020 is set at 1 (that is, the unit of this price in 2020 equals 1), as indicated by horizontal dashed lines. Agricultural commodities include both food products and feed crops grown for livestock consumption. The vertical dashed lines indicate the year before the first year of the projection. The shaded areas indicate the ranges across the model estimates, and the markers within the vertical bars indicate results from each global agricultural economic model in 2050: AIM-Hub, ENVISAGE, GCAM, GLOBIOM, IMPACT and MAGNET.",
+ "w": 1800,
+ "h": 1370
+}

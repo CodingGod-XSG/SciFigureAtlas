@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R41R9VXN",
+ "title": "Structural equation models (SEMs) were constructed to analyze the relationships between climate, succession, tree specie",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Forest carbon stocks increase with higher dominance of ectomycorrhizal trees in high latitude forests",
+ "authors": "Yan G, Fan C, Zheng J, Liu G, Yu J, Guo Z, Cao W, Wang L, Wang W, Meng Q, Zhang J, Li Y, Zheng J, Cui X, Wang X, Xu L, Sun Y, Zhang Z, Lü XT, Zhang Y, Shi R, Ha, et al",
+ "url": "https://doi.org/10.1038/s41467-024-50423-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CC8880",
+  "#FEDAB8",
+  "#162C51",
+  "#6EB5AB",
+  "#DFB4A9",
+  "#03888C",
+  "#314463",
+  "#CD6B0A"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Structural equation models (SEMs) were constructed to analyze the relationships between climate, succession, tree species richness, functional diversity, ectomycorrhizal (EcM) tree dominance, and carbon stocks in forests. a Tree carbon stocks; (b), soil carbon stocks; (c) forest carbon stocks. Tree carbon stocks, soil carbon stocks and forest carbon stocks were natural log-transformed. Additionally, SEMs were used to assess how climatic variables, successional stages, and tree species richness modulated the effects of EcM tree dominance on carbon stocks. In the diagrams, solid blue arrows indicate positive paths (p < 0.05, piecewise SEM), solid red arrows represent negative paths (p < 0.05, piecewise SEM), and solid gray arrows represent nonsignificant paths (p > 0.05, piecewise SEM). Path coefficients are reported as standardized effect sizes. The overall fit of the piecewise SEM was evaluated using Shipley’s test of d-separation, with all models showing p values > 0.05, indicating no missing paths.",
+ "w": 1800,
+ "h": 2287
+}

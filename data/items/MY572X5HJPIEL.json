@@ -1,0 +1,38 @@
+{
+ "id": "MY572X5HJPIEL",
+ "title": "Numerical evolutionary model of the formation and evolution of continental slivers in oceanic transform faults",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Ocean"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Presence of continental slivers in oceanic transform faults determined by rift inheritance",
+ "authors": "Balázs A, Gerya T, Tari G",
+ "url": "https://doi.org/10.1038/s41561-025-01795-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#322555",
+  "#CFC19E",
+  "#183F62",
+  "#297661",
+  "#964D58",
+  "#418546",
+  "#BDAB83",
+  "#7284A9"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Numerical evolutionary model of the formation and evolution of continental slivers in oceanic transform faults. Results are simulated by 3D magmatic-thermomechanical geodynamic and coupled surface processes models and shown by active deformation and velocity field on horizontal maps and rock composition (set-up is shown in Extended Data Fig. 2; strain rate maps are shown in Supplementary Figs. 1 and 2). a, Oblique rifting. b, Formation of a crustal-scale pull-apart basin. c, Strike-slip duplex formation. d, Oceanic transform fault formation. Sediments are transparent in this figure. Phase composition: (5) continental upper crust, (6) continental middle crust, (7) oceanic upper crust (basalt), (8) continental lower crust, (27) molten basalt, (30) partially molten peridotite.",
+ "w": 1800,
+ "h": 2261
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY6HY8X6A6JLU",
+ "title": "DPO optimizes for human preferences while avoiding reinforcement learning",
+ "types": [
+  "0702",
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "NeurIPS",
+ "year": 2023,
+ "paper": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+ "authors": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, Chelsea Finn",
+ "url": "https://arxiv.org/abs/2305.18290",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A73526",
+  "#4BA9A2",
+  "#E6A318",
+  "#84ACC2",
+  "#DCBA9E",
+  "#99CCCC",
+  "#B35244",
+  "#C87F78"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Figure 1: DPO optimizes for human preferences while avoiding reinforcement learning. Existing methods for fine-tuning language models with human feedback first fit a reward model to a dataset of prompts and human preferences over pairs of responses, and then use RL to find a policy that maximizes the learned reward. In contrast, DPO directly optimizes for the policy best satisfying the preferences with a simple classification objective, fitting an implicit reward model whose corresponding optimal policy can be extracted in closed form.",
+ "w": 1800,
+ "h": 361
+}

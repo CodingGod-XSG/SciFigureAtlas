@@ -1,0 +1,38 @@
+{
+ "id": "MY572X30R5ZJS",
+ "title": "Seafloor imprint on water-column εNd in the Pacific",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Ocean",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Abyssal seafloor as a key driver of ocean trace-metal biogeochemical cycles",
+ "authors": "Du J, Haley BA, McManus J, Blaser P, Rickli J, Vance D",
+ "url": "https://doi.org/10.1038/s41586-025-09038-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AB2C25",
+  "#5397B9",
+  "#C26346",
+  "#84B0C1",
+  "#CC836A",
+  "#DAAC9D",
+  "#CC79A7",
+  "#096EB0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Seafloor imprint on water-column εNd in the Pacific. a, Abyssal (>3,000 m) ocean εNd is altered towards more radiogenic (that is, positive) values with increasing water-mass age, because of prolonged exposure to a new benthic flux driven by weathering of sedimentary volcanic silicates. The black dots indicate seawater data and the coloured dots indicate the model grid. The colour refers to the model experiment, in which the new source accounts for 0% to 30% of the total benthic flux (see ‘Water-column model’ in Methods). In these experiments, the new source is added to all seafloor areas in the Pacific. Extended Data Fig. 10 shows experiments of adding the new source to various subregions of the seafloor. b, Relationship between the εNd of authigenic sediment and overlying seawater, indicating that new sources are needed to explain the authigenic data. Paired observations are binned into ocean boxes and indicated by black dots with standard deviations (see ‘Nd data compilation’ in Methods and Extended Data Fig. 8); the coloured lines indicate mixing between seawater and 0% to 30% of new benthic source. c, Modelled zonally averaged seawater εNd in the experiment where we add 30% new source to all Pacific seafloor areas (see Extended Data Fig. 9 for experiments with approximately 0–20% new source). Compiled Pacific data are indicated by coloured dots.",
+ "w": 1607,
+ "h": 1926
+}

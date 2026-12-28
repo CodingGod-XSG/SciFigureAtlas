@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R3HQDCBJ",
+ "title": "Geographical isotopic variability in C3 grains",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Environmentally adjusted &lt;i&gt;δ&lt;/i&gt; &lt;sup&gt;13&lt;/sup&gt;C thresholds for accurate detection of C&lt;sub&gt;4&lt;/sub&gt; plant consumption in Europe",
+ "authors": "Depaermentier MLC, Kempf M, Motuzaitė Matuzevičiūtė G",
+ "url": "https://doi.org/10.1038/s43247-025-03031-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5A3F7C",
+  "#F8E84D",
+  "#48A175",
+  "#CA4D9B",
+  "#5CB689",
+  "#BB6E0D",
+  "#305F7C",
+  "#439A99"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Geographical isotopic variability in C3 grains. A C3 grains δ13C values in Europe. B C3 grain δ13C variability compared to latitudinal bins within Europe. The middle line of the box represents the median value, the box is delimited by the quartiles Q1 on the left and Q3 on the right and contains the middle half of the sample, the horizontal lines completed by the outlier dots represent the extent of the data. The mean, median, mean absolute deviation (MAD) and standard deviation (1 SD) values for each region and each latitudinal bin are listed in Table 2. The results of the one-way ANOVA tests related to (A) and (B) and of the Pearson’s correlations related to the C3 grain δ13C versus latitude for the whole dataset and for specific subsets are reported in Supplementary data 2. Figure by Margaux L. C. Depaermentier, created using the open source R software.",
+ "w": 1514,
+ "h": 2400
+}

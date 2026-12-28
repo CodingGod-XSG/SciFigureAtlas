@@ -1,0 +1,38 @@
+{
+ "id": "MY54H81TZ1ANL",
+ "title": "Water storage times. Water storage time at each GNET station estimated from the proposed analytic model",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Water Resources",
+  "Snow & Ice"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Vertical bedrock shifts reveal summer water storage in Greenland ice sheet",
+ "authors": "Ran J, Ditmar P, van den Broeke MR, Liu L, Klees R, Khan SA, Moon T, Li J, Bevis M, Zhong M, Fettweis X, Liu J, Noël B, Shum CK, Chen J, Jiang L, van Dam T",
+ "url": "https://doi.org/10.1038/s41586-024-08096-3",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C8947C",
+  "#EFD68A",
+  "#E2B57F",
+  "#C8D285",
+  "#A9BB6F",
+  "#D6AFA3",
+  "#82AD56",
+  "#10927C"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Water storage times. Water storage time at each GNET station estimated from the proposed analytic model. Ice thickness from MEaSUREs is shown as a base map.",
+ "w": 1616,
+ "h": 2310
+}

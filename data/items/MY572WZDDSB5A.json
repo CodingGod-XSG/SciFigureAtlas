@@ -1,0 +1,38 @@
+{
+ "id": "MY572WZDDSB5A",
+ "title": "Method for projecting the feasible deployment of policy-driven technologies along the phases of technology growth using feasibility spaces",
+ "types": [
+  "0302",
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Feasible deployment of carbon capture and storage and the requirements of climate targets",
+ "authors": "Kazlou T, Cherp A, Jewell J",
+ "url": "https://doi.org/10.1038/s41558-024-02104-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8AB82A",
+  "#C4D891",
+  "#82E1D4",
+  "#30CDB9",
+  "#D5E2AE",
+  "#B6EDE5",
+  "#5FD8C8",
+  "#D09030"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Method for projecting the feasible deployment of policy-driven technologies along the phases of technology growth using feasibility spaces. To construct each feasibility space, we use a tailored set of metrics and reference cases most appropriate to each of the first three phases of the technology life-cycle—formative, acceleration and stable growth (Methods and Table 1). For the formative phase, we project feasible CCS deployment (Gt yr−1) based on project plans and their failure rates; for the acceleration phase, the acceleration rate of reference technologies; and for the stable growth rate, we use the maximum growth rate at the inflection point of the S-curve normalized to the market size. This approach can be applied not only to global but also to national and regional targets, as well as to other climate mitigation and energy technologies. Error bars are used to illustrate the uncertainty in feasible deployment over time.",
+ "w": 1800,
+ "h": 912
+}

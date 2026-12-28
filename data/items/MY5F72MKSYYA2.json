@@ -1,0 +1,40 @@
+{
+ "id": "MY5F72MKSYYA2",
+ "title": "Relationship between atmospheric rivers (ARs)/precipitation response strength and sea surface temperature forcing strength in the seasonal ensemble",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Precipitation",
+  "River & Basin",
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Ocean fronts and eddies force atmospheric rivers and heavy precipitation in western North America",
+ "authors": "Liu X, Ma X, Chang P, Jia Y, Fu D, Xu G, Wu L, Saravanan R, Patricola-DiRosario CM",
+ "url": "https://doi.org/10.1038/s41467-021-21504-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFDCC9",
+  "#F2A184",
+  "#CB6153",
+  "#A12A2D",
+  "#5B1A20",
+  "#4578A9",
+  "#97C1D4",
+  "#F8C0A9"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Relationship between atmospheric rivers (ARs)/precipitation response strength and sea surface temperature forcing strength in the seasonal ensemble. a, c same as Fig. 2b, d, but for four strong mesoscale SST forcing cases. b, d, same as Fig. 2b, d, but for four weak mesoscale SST forcing cases.",
+ "w": 1800,
+ "h": 967
+}

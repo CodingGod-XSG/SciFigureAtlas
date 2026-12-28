@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6IKV9M5H",
+ "title": "Schematic flow diagram illustrating the processes, models, and inputs to estimate hydropower generation through an integrated hydrology-hydropower modeling approach",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Reservoir & Dam"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "Monthly hydropower generation data for Western Canada to support Western-US interconnect power system studies",
+ "authors": "Son Y, Bracken C, Broman D, Voisin N",
+ "url": "https://doi.org/10.1038/s41597-025-05098-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#109ED4",
+  "#9ACB90",
+  "#E97032",
+  "#9F2C92",
+  "#4EA72D",
+  "#F3AB94",
+  "#8DC6EE",
+  "#155F82"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Schematic flow diagram illustrating the processes, models, and inputs to estimate hydropower generation through an integrated hydrology-hydropower modeling approach. Refer to the corresponding subsections for citations.",
+ "w": 1800,
+ "h": 835
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY572WWRDXQVF",
+ "title": "External cost of the production of consumed food and non-alcoholic drink on human health and ecosystems compared with reported final consumption expenditure",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Food",
+ "year": 2023,
+ "paper": "Low-carbon diets can reduce global ecological and health costs",
+ "authors": "Lucas E, Guo M, Guillén-Gosálbez G",
+ "url": "https://doi.org/10.1038/s43016-023-00749-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#572890",
+  "#81A0D1",
+  "#B5C538"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "External cost of the production of consumed food and non-alcoholic drink on human health and ecosystems compared with reported final consumption expenditure. Bars present the mean values for consumer cost (final consumption expenditure, FCE) and monetarized human health (Human healthEXT) and ecosystems (EcosystemsEXT) externalities of diets (annual per capita) for all countries in the analysis (global), LICs, LMICs, UMICs and HICs. Error bars indicate lower and upper bounds of the uncertainty range on the average external costs of diets, based on the 95% confidence interval values of life cycle impacts of food items (n = 1,000 Monte Carlo simulation runs) and the lower and upper bounds of the monetarization factors of DALYs and species loss. Error bars are not provided on bars showing average FCE, as confidence intervals on expenditure values were not available. Values in bubbles are the mean cost of externalities per US$1 of consumer expenditure on food and non-alcoholic drink consumption (total cost of externalities divided by FCE) for the global, LIC, LMIC, UMIC and HIC groups.",
+ "w": 1601,
+ "h": 1672
+}

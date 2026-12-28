@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6JTYPJWY",
+ "title": "Network architecture of scDCC",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Model-based deep embedding for constrained clustering analysis of single cell RNA-seq data",
+ "authors": "Tian T, Zhang J, Lin X, Wei Z, Hakonarson H",
+ "url": "https://doi.org/10.1038/s41467-021-22008-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CCEB8B",
+  "#CCE5FF",
+  "#FECB99",
+  "#A93F23",
+  "#FFCCCC",
+  "#8EB872",
+  "#C17E73"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Network architecture of scDCC.The autoencoder is a fully connected neural network. The number below each layer denotes the size of that layer.",
+ "w": 1800,
+ "h": 1155
+}

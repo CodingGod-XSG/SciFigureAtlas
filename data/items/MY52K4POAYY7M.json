@@ -1,0 +1,35 @@
+{
+ "id": "MY52K4POAYY7M",
+ "title": "Global estimates of populations at high risk from flood hazards: a comparison ofexposure-only and globally standardised vulnerability-adjusted approaches",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Flood",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Integrating social vulnerability into high-resolution global flood risk mapping",
+ "authors": "Fox S, Agyemang F, Hawker L, Neal J",
+ "url": "https://doi.org/10.1038/s41467-024-47394-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2D784A",
+  "#852B78",
+  "#8ABB98",
+  "#4C9B68",
+  "#A8659A",
+  "#BC84B1"
+ ],
+ "hues": [
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Fig. 1 | Global estimates of populations at high risk from flood hazards: a comparison ofexposure-only and globally standardised vulnerability-adjusted approaches. Globally standardised estimates of the size and share of populations living in areas classified in the top two risk quintiles. In a, flood risk is measured with",
+ "w": 1716,
+ "h": 2400
+}

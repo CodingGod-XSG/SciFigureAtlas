@@ -1,0 +1,38 @@
+{
+ "id": "MY5346YZL6WQU",
+ "title": "Spatial distribution of critical zone units in Guizhou",
+ "types": [
+  "0405",
+  "0103"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Bedrock geochemistry influences vegetation growth by regulating the regolith water holding capacity",
+ "authors": "Jiang Z, Liu H, Wang H, Peng J, Meersmans J, Green SM, Quine TA, Wu X, Song Z",
+ "url": "https://doi.org/10.1038/s41467-020-16156-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#718740",
+  "#0B6244",
+  "#407A48",
+  "#1F420F",
+  "#CFD16B",
+  "#92A657",
+  "#AEBB63",
+  "#435B21"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of critical zone units in Guizhou. The pie chart represents the location of the critical zone units considered in this study. The different colors within the pie charts represent the bedrock concentrations of the elements. Each critical zone unit has a meteorological observation station at the center with a radius of 20 km. the net primary productivity (NPP, g Cm-2 yr-1) is divided into five levels, i.e., I: 0.00–319.83, II: 319.83–513.40, III: 513.40–740.65, VI: 740.65–1060.48, V: > 1060.48.",
+ "w": 1800,
+ "h": 1217
+}

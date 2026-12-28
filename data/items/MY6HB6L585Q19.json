@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6L585Q19",
+ "title": "Concept of the experiment",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Realizing a deep reinforcement learning agent for real-time quantum feedback",
+ "authors": "Reuer K, Landgraf J, Fösel T, O'Sullivan J, Beltrán L, Akin A, Norris GJ, Remm A, Kerschbaum M, Besse JC, Marquardt F, Wallraff A, Eichler C",
+ "url": "https://doi.org/10.1038/s41467-023-42901-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2EFB8",
+  "#CF5657",
+  "#4760AA",
+  "#3B83A4",
+  "#CAA284",
+  "#24894D",
+  "#66381C",
+  "#956332"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Concept of the experiment. A reinforcement learning (RL) agent, realized as a neural network (NN, red) on a field-programmable gate array (FPGA), receives observations s (Observ., blue trace) from a quantum system, which constitutes the reinforcement learning environment. Here, the quantum system is realized as a transmon qubit coupled to a readout resonator fabricated on a chip (see photograph). The agent processes observations on sub-microsecond timescales to decide in real time on the next action a applied to the quantum system. The update of the agent’s parameters is performed by processing experimentally obtained batches of observations and actions on a PC.",
+ "w": 1523,
+ "h": 763
+}

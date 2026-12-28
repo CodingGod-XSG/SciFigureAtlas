@@ -1,0 +1,30 @@
+{
+ "id": "MY59F5EKH6RLS",
+ "title": "Structural equation model testing the role of shade tolerance in mediating biodiversity-complexity-productivity relationships in young tree communities",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Tree diversity increases productivity through enhancing structural complexity across mycorrhizal types",
+ "authors": "Ray T, Delory BM, Beugnon R, Bruelheide H, Cesarz S, Eisenhauer N, Ferlian O, Quosh J, von Oheimb G, Fichtner A",
+ "url": "https://doi.org/10.1126/sciadv.adi2362",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2F5596",
+  "#556BA0",
+  "#97ADE0"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Structural equation model testing the role of shade tolerance in mediating biodiversity-complexity-productivity relationships in young tree communities. For each mixed-species community, we calculated the CWM and FD values of shade tolerance (ST). ΔSSCI represents the net effect of biodiversity on stand structural complexity (see Methods). The NBE on wood productivity was calculated following (8). The blue and red arrows indicate significant (*P < 0.05, **P < 0.01, and ***P < 0.001) positive and negative relationships, respectively. Arrow width is proportional to standardized path coefficients. Dashed gray arrows indicate nonsignificant (P > 0.10) paths. Numbers next to arrows are standardized path coefficients. Percentage values are proportions of variance explained by fixed effects; proportions of variance explained by fixed and random effects are in parentheses.",
+ "w": 1597,
+ "h": 1779
+}

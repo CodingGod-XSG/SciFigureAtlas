@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDHBYZD2O",
+ "title": "Study overview. a Morphometric similarity network (MSN) analysis",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Cortical structural differences in major depressive disorder correlate with cell type-specific transcriptional signatures",
+ "authors": "Li J, Seidlitz J, Suckling J, Fan F, Ji GJ, Meng Y, Yang S, Wang K, Qiu J, Chen H, Liao W",
+ "url": "https://doi.org/10.1038/s41467-021-21943-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EDB497",
+  "#F5D5BA",
+  "#ABD6EA",
+  "#B76057",
+  "#A53135",
+  "#EF906B",
+  "#7AB1C9",
+  "#17466E"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Study overview. a Morphometric similarity network (MSN) analysis. Individual MSNs were constructed across multimodal MRI features (e.g., myelination, gray matter, and curvature) to produce a 308 × 308 matrix (depicted by a subdivision of the Desikan–Killiany atlas, D–K 308). Then, MDD-HC (case-control) differences across regions were computed. b Gene expression profiles. Gene expression profiles from the Allen Human Brain Atlas in 152 regions (left hemisphere only) were averaged across six postmortem brains. Partial least squares (PLS) regression was then used to identify imaging-transcriptomic associations. Finally, enrichment analysis was performed on the gene list associated with the first component of PLS (PLS1).",
+ "w": 1800,
+ "h": 944
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572WXV0QM4J",
+ "title": "Local rainfall coherency",
+ "types": [
+  "0305",
+  "0304"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Decline in seasonal predictability potentially destabilized Classic Maya societies",
+ "authors": "Braun T, Breitenbach SFM, Skiba V, Lechleitner FA, Ray EE, Baldini LM, Polyak VJ, Baldini JUL, Kennett DJ, Prufer KM, Marwan N",
+ "url": "https://doi.org/10.1038/s43247-023-00717-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBF8B5",
+  "#DD9E13",
+  "#539EE3",
+  "#393E8F",
+  "#B4524E",
+  "#E028C5",
+  "#992724",
+  "#98CEDF"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Local rainfall coherency. A Summer SST reconstruction from the Cariaco Basin with above (below) average temperatures indicated in red (blue)71. B Local rainfall coherency index, i.e., multidecadal correlations between detrended carbon and oxygen stable isotope records which exhibit periods of significant positive and insignificant/weakly negative correlation when tested against 1000 AR(1)-realizations with a 90%-confidence level. Periods of negative correlation align well with lower SSTs (yellow shading). Lags in the alignment between summer SST and proxy correlation might be due to chronological uncertainties. C Deviations of seasonal predictability τpred from its long-term mean indicate predictability of local climatic conditions.",
+ "w": 1800,
+ "h": 1289
+}

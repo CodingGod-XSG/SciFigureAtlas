@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7X27B4YS",
+ "title": "N fluxes in a temperate oak forest under aCO2 and eCO2",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Faster-and-tighter nitrogen cycle supports mature forest productivity under elevated CO&lt;sub&gt;2&lt;/sub&gt;",
+ "authors": "Rumeau M, Mayoral C, Sgouridis F, Reay MK, Carrillo Y, Norby RJ, Hamilton L, Hartley IP, Micucci G, Sayer E, Mackenzie AR, Ullah S",
+ "url": "https://doi.org/10.1126/sciadv.aed2732",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B8CA98",
+  "#4E6DAA",
+  "#6E86BE",
+  "#9CB7D1",
+  "#E38570",
+  "#E1AB9B",
+  "#D9DDB4",
+  "#8DC472"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "N fluxes in a temperate oak forest under aCO2 and eCO2.Schematic diagram of the N fluxes for the year 2022 based on measurements of N fluxes in the organic soil horizon (mean depth of 7.5 cm on average). All fluxes are expressed in kg N ha−1 year−1. N mineralization, BNF, and gaseous N losses were converted to kg ha−1 year−1 on the basis of the mean organic layer depth of 7.5 cm and the mean bulk density of 0.45 g cm−3. N atmospheric deposition data at the site were measured by analyzing the concentration in reduced and oxidized N collected monthly in 2022 in dry and wet collectors outside the forest. Note: N2O data are based on the current study, but there is evidence of reduced N2O emissions under eCO2 from in situ measurements (51).",
+ "w": 1800,
+ "h": 940
+}

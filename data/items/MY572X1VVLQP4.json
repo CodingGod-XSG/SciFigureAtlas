@@ -1,0 +1,40 @@
+{
+ "id": "MY572X1VVLQP4",
+ "title": "Major pathways for sea ice to impact atmospheric circulation and weather/climate variability",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Atmosphere & Circulation",
+  "Temperature & Heat",
+  "Ocean"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "Attributing climate and weather extremes to Northern Hemisphere sea ice and terrestrial snow: progress, challenges and ways forward",
+ "authors": "Ye K, Cohen J, Chen HW, Zhang S, Luo D, Hamouda ME",
+ "url": "https://doi.org/10.1038/s41612-025-01012-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6ECBE4",
+  "#685083",
+  "#9BCEEB",
+  "#A3D7C7",
+  "#C33940",
+  "#85639D",
+  "#A67BB4",
+  "#4AC1E7"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Major pathways for sea ice to impact atmospheric circulation and weather/climate variability. Sea ice loss induces warming to weaken the meridional temperature gradient (-∇T), often hypothesized to lead to a meandering jet stream, and also to weaken the potential vorticity (-∇PV) gradient, which is thought to favor atmospheric blocking. Warming induced by sea ice loss modulates vertically propagating Rossby waves to the stratosphere (upward wavy thick arrows), causing the stratospheric polar vortex, for example, to split. Directly excited Rossby wave trains by sea ice loss (curved arrows denoted by ‘H’ and ‘L’.) can propagate to lower latitudes and the Pacific Ocean. Enhanced evaporation from sea ice loss (red thin wavy arrows) is linked to extreme snowfall and extreme precipitation. Arctic warming and sea ice melt weaken the AMOC by increasing freshwater input to the North Atlantic (blue wavy arrows). A weakened/collapsed AMOC results in cooler winters in northern and western Europe. Arctic sea ice loss is also linked to variabiliyt of El Niño–Southern Oscillation.",
+ "w": 1800,
+ "h": 2386
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7X4JWOAO",
+ "title": "Overview of the minimum required soil cover thickness (L) model for biomass burial and geospatial LCA implementation",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Precipitation",
+  "Water Resources"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Near-term, geospatial opportunity for biomass carbon storage to address the wildfire and climate crises",
+ "authors": "Clayton LK, Wyckoff AS, Crotty SM",
+ "url": "https://doi.org/10.1126/sciadv.aee6185",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6B92D4",
+  "#5FAB89",
+  "#4A4580",
+  "#637344",
+  "#2D2768",
+  "#8AA5C4",
+  "#B7BFEB",
+  "#6B6DA0"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Overview of the minimum required soil cover thickness (L) model for biomass burial and geospatial LCA implementation. The (A) applied water model incorporated daily, historical (2000–2020) precipitation, temperature, and shortwave radiation data (78) to calculate daily applied water (the sum of rainfall and snowmelt) at a 1-km resolution. Assuming an unconstrained reservoir, we calculated (B) required water storage (sr) iteratively on a daily time step as the water balance between applied water and AET (79). Using the 95th percentile highest required water storage (sr,95) for each pixel, we modeled minimum soil cover thickness (L) that would prevent the percolation of water to buried biomass by dividing sr,95 by soil available water content (AWC) (34) and applied geospatial masking to remove unsuitable areas (C). Last, we performed a geospatial, gate-to-grave life cycle assessment (LCA) for biomass burial and weighted network analysis to identify the most carbon-efficient outcomes for thinned residues. Carbon efficiency (η) of burial is then compared with counterfactual fates and alternative BiCRS end uses, including in situ biochar and (D) a time series of modeled BECCS scenarios (6).",
+ "w": 1800,
+ "h": 932
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY54H81L10N4N",
+ "title": "Temporal patterns in ER responses with experimental warming duration",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Environmental drivers of increased ecosystem respiration in a warming tundra",
+ "authors": "Maes SL, Dietrich J, Midolo G, Schwieger S, Kummu M, Vandvik V, Aerts R, Althuizen IHJ, Biasi C, Björk RG, Böhner H, Carbognani M, Chiari G, Christiansen CT, Cl, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07274-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0071B1",
+  "#EEE479",
+  "#D67A3A",
+  "#338CBF",
+  "#72B9E4",
+  "#F2E0AF",
+  "#E7B358",
+  "#A6CEE4"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Temporal patterns in ER responses with experimental warming duration. ER responses to warming faltered around the end of the first decade of warming but did not wane in the long term. a, Mean ER response to warming (ER Hedges‘ SMD) across the four experimental duration age classes, showing the kernel density estimation of the underlying distributions in violin plots as well as the single-factor metaregression model estimates and 95% CIs (in black). b, Relation between experimental warming duration and ER response to warming across the four age classes (Extended Data Table 2) with 95% CI (light grey area). Hedges’ SMDs for individual datasets (grey bubbles) are shown in a and b, calculated as (mean of the warmed plots − mean of the control plots)/pooled standard deviation. Bubble size denotes the weight of the observation used in the metaregression model, quantified as the inverse of the square root of within-study variance, with greater bubbles indicating greater weights. Qm values, P values and sample sizes (n) are shown for the regression models, with Qm representing the Q value of importance of duration age class across all data in a and of experimental warming duration per age class in b. Significant regression lines in b are shown in blue. The black dashed horizontal line (SMD = 0) represents no change in ER with warming whereas the areas above and below represent increased (SMD > 0) versus decreased (SMD < 0) ER with warming. Dashed horizontal lines (y = 0.2, 0.5, 0.8 and −0.2, −0.5, −0.8) reflect small, medium and large positive and negative Hedges’ SMD, that is, increasingly greater ER increases and decreases with warming. For detailed model output, see Extended Data Table 2.",
+ "w": 1800,
+ "h": 642
+}

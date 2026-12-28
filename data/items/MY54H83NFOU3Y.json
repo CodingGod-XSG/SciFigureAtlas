@@ -1,0 +1,38 @@
+{
+ "id": "MY54H83NFOU3Y",
+ "title": "Proxy records from sediment core SO130-289KL and comparison with the Greenland ice core",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Water Quality & Sediment",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Contrasting drivers of South Asian summer and winter monsoon evolution during the last deglaciation",
+ "authors": "Obreht I, Lückge A, Mohtadi M, Zahajská P, Schefuß E, Scholz D, Wörmer L, Hällberg P, Budsky A, Adolphi F, Haug GH, Grosjean M, Hinrichs KU",
+ "url": "https://doi.org/10.1038/s41561-026-02023-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C00000",
+  "#6767CD",
+  "#AED2EE",
+  "#C2F2FF",
+  "#0101FF",
+  "#89ADD4",
+  "#EBA9A8",
+  "#EE8B8A"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Proxy records from sediment core SO130-289KL and comparison with the Greenland ice core. a, MSI-derived alkenone-based SST (thick blue line represents a 50-data-point running average); the range of associated calibration uncertainty (±1.4 °C) is shown as error bars. b, MSI-based CCaT time series (thick red line represents a 50-data-point running average). c, Sediment reflectance44. d, Greenland NGRIP δ18O ice-core record19.",
+ "w": 1591,
+ "h": 2041
+}

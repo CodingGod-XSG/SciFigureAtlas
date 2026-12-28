@@ -1,0 +1,38 @@
+{
+ "id": "MY572X8KJ3IAL",
+ "title": "Light (orange boxplots) and dark (gray boxplots) measurements of N2O fluxes in different micro habitats and months.*** D",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Carbon & Emissions",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Light and dark conditions control the nitrous oxide uptake and emission dynamics in a subarctic, nutrient-poor permafrost peatland",
+ "authors": "Triches NY, Bolek A, Rovamo M, Lamprecht RE, Ivanova K, Hashmi W, Yazbeck T, Eves NJ, Paul D, Virkkala AM, Vesala T, Biasi C, Marushchak ME, Göckede M",
+ "url": "https://doi.org/10.1038/s43247-026-03698-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6DFA4",
+  "#4D3910",
+  "#A3691F",
+  "#744D28",
+  "#EAB11B",
+  "#DDC280",
+  "#8D7B42",
+  "#6B6D1A"
+ ],
+ "hues": [
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Light (orange boxplots) and dark (gray boxplots) measurements of N2O fluxes in different micro habitats and months.*** Designates p ≤ 0.001, **p ≤ 0.01, *p ≤ 0.05 and NS not significant results according to a Wilcoxon signed rank test. The red dashed line marks the border between source (positive flux values) and sink (negative flux values).",
+ "w": 1800,
+ "h": 1476
+}

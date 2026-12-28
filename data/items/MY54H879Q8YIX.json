@@ -1,0 +1,36 @@
+{
+ "id": "MY54H879Q8YIX",
+ "title": "Annual permafrost temperature change",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Permafrost is warming at a global scale",
+ "authors": "Biskaborn BK, Smith SL, Noetzli J, Matthes H, Vieira G, Streletskiy DA, Schoeneich P, Romanovsky VE, Lewkowicz AG, Abramov A, Allard M, Boike J, Cable WL, Chris, et al",
+ "url": "https://doi.org/10.1038/s41467-018-08240-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99CCCC",
+  "#E5C6AC",
+  "#6699CC",
+  "#CC6699",
+  "#CC9A67",
+  "#428179"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Annual permafrost temperature change. a–d Permafrost temperature departure ΔT¯y,b calculated from mean annual ground temperatures in boreholes near the depth of zero annual amplitude Z* relative to the 2008–2009 reference period. Mean values calculated as de-clustered, indexed area-weighted averages (Eq. 1). Temperature uncertainties are expressed at 95% confidence. Sample size shown is the number of borehole sites per year and region",
+ "w": 1800,
+ "h": 1429
+}

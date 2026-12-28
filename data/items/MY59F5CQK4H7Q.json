@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5CQK4H7Q",
+ "title": "Non-linear regimes of vegetation influence on downwind soil moisture",
+ "types": [
+  "1001",
+  "0204"
+ ],
+ "topics": [
+  "Soil Moisture",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Upwind terrestrial influences on soil moisture variability across South America",
+ "authors": "Huang F, Jiang S, Shangguan W, Camps-Valls G, Winkler A, Li W, Duveiller G, Reimers C, Zhao W, Reichstein M, Dai Y",
+ "url": "https://doi.org/10.1038/s41467-026-75637-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9ABAE0",
+  "#F09A9F",
+  "#E9B783",
+  "#7DC18C",
+  "#D6EDB8",
+  "#AADAA4",
+  "#50907E",
+  "#C92C2C"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Non-linear regimes of vegetation influence on downwind soil moisture. a Spatial distribution of the four climatic regimes across South America, reflecting the consistency and shape of the downwind soil moisture response to upwind vegetation changes. Regimes are defined by whether the source influence remains predominantly positive ( > 70% of months) and by its post-breakpoint trend (Methods; see Fig. S21 for robustness across thresholds). White areas were excluded from the classification (hyper-arid cells, or cells with no statistically resolved coupling; Methods). The inset shows the fractional composition of the four regimes across five aridity classes (displayed from left to right) defined by the precipitation-to-potential evapotranspiration ratio, P/PET: hyper-arid ( < 0.05), arid (0.05–0.2), semi-arid (0.2–0.5), dry sub-humid (0.5–0.65), and humid ( > 0.65). b–e Relationship between upwind LAI anomalies (m2 m−2) and source influence on downwind soil moisture (m3 m-3) for each regime (R1–R4; color matches panel a). Solid lines show the regime-mean source influence within bins of LAI anomaly, and shaded bands the 95% confidence intervals; gray dashed lines mark zero. Hexagon bins are colored by the evapotranspiration (ET) percentile (calculated from the distribution of ET values within each grid cell) and require at least five grid cells per bin. The geographic base map, including coastlines and country borders, is generated using the public-domain Natural Earth dataset via Python’s Cartopy library.",
+ "w": 1800,
+ "h": 1222
+}

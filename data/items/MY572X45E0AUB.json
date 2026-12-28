@@ -1,0 +1,37 @@
+{
+ "id": "MY572X45E0AUB",
+ "title": "Robust regional circulation impacts of constraining Pacific SST trends through hindcast conditioning and pacemaking resemble ENSO variability",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "Robust impact of tropical Pacific SST trends on global and regional circulation in boreal winter",
+ "authors": "Kang JM, Thomas R, Dunstone N, Shaw TA, Woollings T",
+ "url": "https://doi.org/10.1038/s41612-025-01192-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#98C8E0",
+  "#F3A987",
+  "#FADAC5",
+  "#4494C3",
+  "#A7DBA1",
+  "#114647",
+  "#570523",
+  "#C8614E"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Robust regional circulation impacts of constraining Pacific SST trends through hindcast conditioning and pacemaking resemble ENSO variability. Impact of constraining tropical Pacific SST trends (ΔPac) on the DJF 200-hPa zonal wind trend (1981/82-2018/19) from (a) hindcast conditioning and (b) pacemaking. d, e Similar results to (a, b), but on the SLP trend. c, f Similar to (a, b) and (d, e) but for ENSO response (ΔENSO) in reanalysis (ERA5). Stipples indicate statistically significant impacts at the 5% significance level.",
+ "w": 1800,
+ "h": 1789
+}

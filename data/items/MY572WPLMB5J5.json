@@ -1,0 +1,38 @@
+{
+ "id": "MY572WPLMB5J5",
+ "title": "Climate change threats in large watersheds",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "River & Basin",
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Threats of global warming to the world's freshwater fishes",
+ "authors": "Barbarossa V, Bosmans J, Wanders N, King H, Bierkens MFP, Huijbregts MAJ, Schipper AM",
+ "url": "https://doi.org/10.1038/s41467-021-21655-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7F0026",
+  "#E41B1B",
+  "#FEDB7B",
+  "#FC8F3D",
+  "#D14047",
+  "#942A49",
+  "#C37888"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Climate change threats in large watersheds. Potentially affected fraction of species averaged across 5 arcminutes grid cells within 30 large watersheds, for four warming levels and two dispersal assumptions. For each continent defined according to the World Bank Development Indicators (www.worldbank.org), we selected the six watersheds with the largest numbers of species and covering at least 50% of the known species richness (according to Tedesco et al. 2). A more exhaustive overview of 200 watersheds is available in Supplementary Fig. 4. Numbers in brackets represent the number of species within the watershed. Source data are provided as Supplementary Data 4.",
+ "w": 1800,
+ "h": 1503
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6HWT3WJL",
+ "title": "Schematic representation of two possible settings of the meteorite concentration mechanism, related to a submerged barri",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Machine Learning",
+  "Snow & Ice"
+ ],
+ "venue": "Science Advances",
+ "year": 2022,
+ "paper": "Unexplored Antarctic meteorite collection sites revealed through machine learning",
+ "authors": "Tollenaar V, Zekollari H, Lhermitte S, Tax DMJ, Debaille V, Goderis S, Claeys P, Pattyn F",
+ "url": "https://doi.org/10.1126/sciadv.abj8138",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C49A6B",
+  "#9494C8",
+  "#EC1C23",
+  "#A08261",
+  "#7D5232"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Schematic representation of two possible settings of the meteorite concentration mechanism, related to a submerged barrier (open MSZ) and to an emerged barrier (closed MSZ); not to scale. Bedrock (both subglacial and exposed) is shown in brown. Blue colors represent the ice (the darker, the older), and white represents snow. Accumulating snow is displayed, as well as the direction of katabatic winds, which enhance the ablation. The red arrows indicate the occurrence of ablation (sublimation). Gray arrows display the flow of the ice in which meteorites are embedded. Black dots represent meteorites. The picture of a meteorite and a folding rule for scale was taken during the JARE-54 (Japanese Antarctic Research Expedition)/BELARE (Belgian Antarctic Research Expedition) 2012–2013 expedition to the Nansen blue ice field (60).",
+ "w": 1145,
+ "h": 1476
+}

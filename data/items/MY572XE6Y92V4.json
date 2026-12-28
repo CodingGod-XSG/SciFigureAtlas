@@ -1,0 +1,38 @@
+{
+ "id": "MY572XE6Y92V4",
+ "title": "Global cropland N inputs and its uptake and surplus under the tiered approach towards 2050",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Cost-effective mitigation of nitrogen pollution from global croplands",
+ "authors": "Gu B, Zhang X, Lam SK, Yu Y, van Grinsven HJM, Zhang S, Wang X, Bodirsky BL, Wang S, Duan J, Ren C, Bouwman L, de Vries W, Xu J, Sutton MA, Chen D",
+ "url": "https://doi.org/10.1038/s41586-022-05481-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CCCCFF",
+  "#FFECCC",
+  "#C7D49F",
+  "#9B9BDC",
+  "#10860E",
+  "#0C0CFD",
+  "#FEA402",
+  "#FAB22D"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Global cropland N inputs and its uptake and surplus under the tiered approach towards 2050.a, Cropland N input. b, Fertilizer N use. c, Cropping area. d, Crop yield. e, N surplus. f, Cropland NUE. The shadow behind each line shows the 95% confidence interval. Simulated values based on the CHANS model. More details about the scenario settings can be found in Extended Data Table 1. BAU, business as usual. Source data",
+ "w": 1800,
+ "h": 1995
+}

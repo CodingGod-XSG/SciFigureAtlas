@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8LWGGSWL",
+ "title": "Orbital-scale variability of sea surface temperature in the eastern South Pacific and current strength",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "790,000 years of millennial-scale Cape Horn Current variability and interhemispheric linkages",
+ "authors": "Rigalleau V, Lamy F, Ruggieri N, Sadatzki H, Arz HW, Barker S, Lembke-Jene L, Wegwerth A, Knorr G, Venancio IM, Pinho TML, Tiedemann R, Winckler G",
+ "url": "https://doi.org/10.1038/s41467-025-58458-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EFA007",
+  "#8002BF",
+  "#0280C0",
+  "#013D80",
+  "#8A0344",
+  "#BAB3DC",
+  "#65A7CC",
+  "#A555D2"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Orbital-scale variability of sea surface temperature in the eastern South Pacific and current strength. a Sortable silt record from sediment core PS75/093-2 representing Antarctic Circumpolar Current (ACC) strength changes at the entrance of the Drake Passage37. b Cape Horn Current (CHC) Strength. c Alkenone-derived sea surface temperature (SST) from Site U1542, the yellow dots indicate the modern SST at the core location). d Alkenone-derived SST from core PS75/034-234. e Antarctic ice core EPICA Dome C temperature record17 on the AICC2012 age model73. f Correlation between CHC strength and every alkenones-derived SST measurement from Site U1542. g Respective spectral power of (a) to (f). Timing and nomenclature of Marine Isotope Stages (MIS) follow Lisiecki and Raymo77 and glacial periods are blue shaded. MBT corresponds to the Mid-Brunhes Transition55.",
+ "w": 1800,
+ "h": 1669
+}

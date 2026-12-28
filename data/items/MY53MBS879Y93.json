@@ -1,0 +1,35 @@
+{
+ "id": "MY53MBS879Y93",
+ "title": "Variations in the taxonomic composition of invertebrate megafaunal communities demarking biogeographic provinces within the northeast Pacific abyss",
+ "types": [
+  "0504"
+ ],
+ "topics": [],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2023,
+ "paper": "Carbonate compensation depth drives abyssal biogeography in the northeast Pacific",
+ "authors": "Simon-Lledó E, Amon DJ, Bribiesca-Contreras G, Cuvelier D, Durden JM, Ramalho SP, Uhlenkott K, Arbizu PM, Benoist N, Copley J, Dahlgren TG, Glover AG, Fleming B, et al",
+ "url": "https://doi.org/10.1038/s41559-023-02122-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ECB954",
+  "#7F3C35",
+  "#F6E17D",
+  "#E28451",
+  "#5380B0",
+  "#B64947",
+  "#5C3126",
+  "#F9EFA8"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Variations in the taxonomic composition of invertebrate megafaunal communities demarking biogeographic provinces within the northeast Pacific abyss. a,b, Two-dimensional representation of multidimensional scaling analyses, depicting assemblage Bray–Curtis dissimilarity rates (distance) calculated between 161 independent community samples (containing 200 specimens identified to morphotype level per sample) across 28 geographical locations. a,b, Sample point colour coding: study site of each sample location (a) or mean depth at sample location (b). Arrow depicting the spatial extent of the carbonate compensation depth (CCD) across the northeast Pacific. Isotropic contour lines (fitted using GAMs) represent rough approximates of depth-range bins to aid visualization of patterns. c, Ridgeline plots outlining the geometric distribution of total abundance along depth for the dominant taxonomic groups in the abyssal CCZ megabenthos. On the y axis, frequency distribution relative to all the specimen occurrences sampled per group; colour, depth range (as depicted in b). d, Top four dominant taxonomic groups within the communities of different depth ranges (background seabed illustrating depth variation exaggerated across the region). ACT, Actiniaria; HOL, Holothuroidea; HEX, Hexactinellida; ANT, Antipatharia; ALC, Alcyonacea; OPH, Ophiuroidea; BRY, Bryozoa; and DEM, Demospongia. Note that depth was plotted decreasing from left to right, that is, west to east, to mirror the approximate spatial pattern across the CCZ.",
+ "w": 1800,
+ "h": 1154
+}

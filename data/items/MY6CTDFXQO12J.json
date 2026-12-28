@@ -1,0 +1,37 @@
+{
+ "id": "MY6CTDFXQO12J",
+ "title": "Study design overview",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Methods",
+ "year": 2025,
+ "paper": "DeepMVP: deep learning models trained on high-quality data accurately predict PTM sites and variant-induced alterations",
+ "authors": "Wen B, Wang C, Li K, Han P, Holt MV, Savage SR, Lei JT, Dou Y, Shi Z, Li Y, Zhang B",
+ "url": "https://doi.org/10.1038/s41592-025-02797-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2460A7",
+  "#2EB8BF",
+  "#EE806D",
+  "#53A9D0",
+  "#B21F20",
+  "#55813A",
+  "#83B7D1",
+  "#BCA131"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Study design overview. The study comprised several key steps: (1) collection and analysis of published PTM-enriched MS/MS datasets covering six PTM types (phosphorylation (P), acetylation (Ac), methylation (Me), sumoylation (Su), ubiquitination (Ub) and N-glycosylation (G)) to create a comprehensive, high-quality PTM site database known as PTMAtlas. (2) Development of DeepMVP deep learning models for PTM site prediction using data from PTMAtlas. (3) Quantification of the variant-induced effects on PTMs by applying DeepMVP to predict PTM probabilities for both reference and variant protein sequences, followed by calculating the difference in predicted probabilities. (4) Distribution of DeepMVP and PTMAtlas, available through a web portal and a Python package. P(variant), the probability of PTM occurrence at the specific site in the variant sequence; P(reference), the probability at the specific site in the reference sequence.",
+ "w": 1800,
+ "h": 1122
+}

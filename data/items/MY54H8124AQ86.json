@@ -1,0 +1,37 @@
+{
+ "id": "MY54H8124AQ86",
+ "title": "Interpretation of the statistical-learning results",
+ "types": [
+  "0902",
+  "0901"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2023,
+ "paper": "Response of stratospheric water vapour to warming constrained by satellite observations",
+ "authors": "Nowack P, Ceppi P, Davis SM, Chiodo G, Ball W, Diallo MA, Hassler B, Jia Y, Keeble J, Joshi M",
+ "url": "https://doi.org/10.1038/s41561-023-01183-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBE3BF",
+  "#CD7429",
+  "#FCCA89",
+  "#EFA144",
+  "#914A22",
+  "#897BB1",
+  "#4B2B76"
+ ],
+ "hues": [
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Interpretation of the statistical-learning results. a, Ridge coefficients Θ at 100 hPa and for lag τ = 2 months averaged over all 150 observational functions. b, The same for the multi-model mean of the 27 CMIP models. The predictor temperature data were standard scaled for each grid point (units log(ppmv) σ−1). The Θ magnitudes are therefore also directly comparable, that is, larger positive coefficients imply a greater humidifying effect for a typical local temperature increase. c,d, Zonal mean Θ for observations (c) and for the CMIP multi-model mean (d). The latitude–height cross sections illustrate an upward propagation of the sources of predictive information over time, reflective of the slow ascent of air through the tropical UTLS.",
+ "w": 1800,
+ "h": 1637
+}

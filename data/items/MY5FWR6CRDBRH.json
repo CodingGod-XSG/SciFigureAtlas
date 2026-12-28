@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR6CRDBRH",
+ "title": "Planktonic foraminifera assemblage response to global warming during the past 24 kyr",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2022,
+ "paper": "Plankton response to global warming is characterized by non-uniform shifts in assemblage composition since the last ice age",
+ "authors": "Strack T, Jonkers L, C Rillo M, Hillebrand H, Kucera M",
+ "url": "https://doi.org/10.1038/s41559-022-01888-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E21F24",
+  "#209889",
+  "#365D8D",
+  "#443A82",
+  "#461264",
+  "#E3E31E",
+  "#56C36E",
+  "#7AD150"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Planktonic foraminifera assemblage response to global warming during the past 24 kyr.a, Compositional change within individual time series shown as first principal component (PC1) axes scores (grey lines, interpolated at 0.5 kyr) and overall compositional change shown as a locally fitted polynomial regression line (LOESS fit, black line) and its 95% confidence interval (grey shading). b, Variance explained by individual PC1 axes at each site. c, Development of global mean surface temperature64 (red line). The temperature anomaly is referenced to the past two millennia (0–2 ka). d, Comparison of overall compositional change (LOESS fit) and global warming (temperature anomaly). LGMR, last glacial maximum reanalysis.",
+ "w": 1800,
+ "h": 1028
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY54H87AJKQW5",
+ "title": "Conceptual model relating hydrologic connectivity and metabolite composition",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "River & Basin",
+  "Water Quality & Sediment",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "River channel connectivity shifts metabolite composition and dissolved organic matter chemistry",
+ "authors": "Lynch LM, Sutfin NA, Fegel TS, Boot CM, Covino TP, Wallenstein MD",
+ "url": "https://doi.org/10.1038/s41467-019-08406-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6E8746",
+  "#4AC9F6",
+  "#879C52",
+  "#595B2D",
+  "#02ADEC",
+  "#FBB8B6",
+  "#DBB747",
+  "#AA8557"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Conceptual model relating hydrologic connectivity and metabolite composition. During peak discharge (a), high flows limit geophysical opportunities for microbial metabolism. Landscape fragmentation during summer baseflow (b) increases water residence time and microbial processing of dissolved organic matter (DOM) and available nutrients. With sufficient nutrient availability, microbial anabolism dominates (c), causing DOM chemistry to converge toward a core set of metabolites. As nutrient availability decreases in isolated side-channel and slough features, catabolic pathways activate (d) and metabolite diversity increases. Seasonal changes in flow path, greater autochthonous productivity, and increased exposure to sunlight may also contribute to divergent DOM composition under low flow conditions. Ball and stick models depict carbon dioxide (CO2), nitrate (NO3−), and ammonium (NH4+) molecules, where C atoms are shown in charcoal, O atoms in red, N atoms in blue, and H atoms in light gray",
+ "w": 1800,
+ "h": 925
+}

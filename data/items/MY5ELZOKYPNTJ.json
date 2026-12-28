@@ -1,0 +1,36 @@
+{
+ "id": "MY5ELZOKYPNTJ",
+ "title": "Global patterns of potential structural complexity",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Global patterns and climatic controls of forest structural complexity",
+ "authors": "Ehbrecht M, Seidel D, Annighöfer P, Kreft H, Köhler M, Zemp DC, Puettmann K, Nilus R, Babweteera F, Willim K, Stiers M, Soto D, Boehmer HJ, Fisichelli N, Burnet, et al",
+ "url": "https://doi.org/10.1038/s41467-020-20767-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#51B265",
+  "#74C178",
+  "#339751",
+  "#91CC8F",
+  "#0A6F30",
+  "#03491D",
+  "#B9E3B3",
+  "#EBE27A"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Global patterns of potential structural complexity. a Potential structural complexity (SSCIpot) in forest ecoregions across biomes. SSCIpot depiction was confined to biomes that were sampled within the frame of this study and are classified as forest or woodland ecoregion according to Olson et al. SSCIpot of Mediterranean Forests and Woodlands, Dry Broadleaf Forests, Tropical Conifer Forests and Mangroves is not shown here. Predictions are based on the WorldClim2 dataset for the years 1971–200033 and were made at 30 arcsecond resolution. b 95% confidence interval of SSCIpot model predictions. Regions outside the climatic range studied and regions with different soil conditions than our study sites are marked in light blue and yellow, respectively, because we cannot reliably quantify the uncertainty of model predictions for those areas.",
+ "w": 1800,
+ "h": 1536
+}

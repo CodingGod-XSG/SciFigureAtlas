@@ -1,0 +1,39 @@
+{
+ "id": "MY53MBTNXEFEN",
+ "title": "Enhanced CO concentrations and fire CO2 emissions in 2024",
+ "types": [
+  "1001",
+  "0401"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Unprecedented role of tropical South American fires in the record atmospheric CO&lt;sub&gt;2&lt;/sub&gt; growth in 2024",
+ "authors": "Yun J, Pandey S, W Bowman K, Miyazaki K, Liu J",
+ "url": "https://doi.org/10.1126/sciadv.aei3621",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEEFAD",
+  "#FC7B4F",
+  "#FDD677",
+  "#FDBA43",
+  "#9AD2F2",
+  "#93231E",
+  "#29518E",
+  "#FA9432"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Enhanced CO concentrations and fire CO2 emissions in 2024.(A) Difference in annual mean XCO observed by TROPOMI between 2024 and the 2019-to-2023 mean. (B) Difference in global and regional fire CO2 emissions between 2024 and the 2019-to-2023 mean, estimated from top-down inversions constrained by TROPOMI XCO retrievals. The tropical South America analysis domain is defined as 25°S to 5°N and 70°W to 40°W, as shown by the boxed area in Fig. 3A. (C) Comparison of the 2024 tropical South American fire emission enhancement with the decrease in annual land-use change (LUC) CO2 emissions in South America from the 21st-century maximum to minimum and with fossil fuel CO2 emissions (FFCO2) in 2023 from Russia (the fourth largest emitter globally) and all South American countries on the basis of Global Carbon Budget 2024 (71). Error bars represent 2-SD uncertainty for fire CO2 emissions, combining sensitivity to four inversion setups and three CO2:CO emission ratios with uncertainty from Monte Carlo analysis, and 1 SD across four datasets for land-use-change emissions.",
+ "w": 1800,
+ "h": 1420
+}

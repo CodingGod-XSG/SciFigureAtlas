@@ -1,0 +1,36 @@
+{
+ "id": "MY552EGOCOZY9",
+ "title": "ISOWhybrid strength stack over the past 800,000 years and model variable influences",
+ "types": [
+  "0305",
+  "0905"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Persistent bistability of Nordic Seas overflow waters over 800,000 years",
+ "authors": "Stevenard N, Govin A, Kissel C, Swingedouw D, Toucanne S, Bouttes N",
+ "url": "https://doi.org/10.1126/sciadv.aee7886",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4667DF",
+  "#039F74",
+  "#F9035F",
+  "#D90489",
+  "#E14B0B",
+  "#0381F6",
+  "#A91AA7",
+  "#8045C6"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "ISOWhybrid strength stack over the past 800,000 years and model variable influences. (A) From top to bottom: combined ISOW strength records based on ISOWdata (blue) over the last 380 ka and ISOWmodel (black) extending back to 800 ka, atmospheric CO2 composite record (41), and GMSL (40). Vertical bars indicate transitions from strong to weak modes (light blue) and weak to strong modes (light red). Numbers refer to Marine Isotope Stage numbers. (B) Relative importance of each input variable used in the predictive model. (C) Violin plots of SHAP values (impact on model’s predictions) for each climatic variable at any given time step used in the model. The colors indicate the variable value from low (blue) to high (red) values as they are used in the predictive model. NA, North Atlantic. 1 ka, 1000 years.",
+ "w": 1800,
+ "h": 1498
+}

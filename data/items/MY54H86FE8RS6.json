@@ -1,0 +1,39 @@
+{
+ "id": "MY54H86FE8RS6",
+ "title": "Origins of precipitation over the world’s most important and vulnerable water towers",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Precipitation",
+  "Drought",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Increased moisture recycling over the world's water towers during droughts",
+ "authors": "Keune J, Brunner MI, Koppa A",
+ "url": "https://doi.org/10.1038/s41467-026-78573-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#86B3D4",
+  "#7671B4",
+  "#1E9E77",
+  "#99C586",
+  "#D35E07",
+  "#BCD5A3",
+  "#72A875",
+  "#E5AA04"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Origins of precipitation over the world’s most important and vulnerable water towers. a Illustration of source regions supplying moisture for precipitation via surface evaporation and the subdivision of those source regions into the water tower itself (red), the dependent downstream region (yellow), other land regions (green), and oceans and surface waters (purple). b Climatological source regions of precipitation for the 20 most vulnerable water towers according to1, averaged over 1981--2019. Red lines indicate the water towers, and yellow lines the dependent downstream region. c Relative origins of precipitation over the water towers, subdivided into supply from the water tower itself (red), the dependent downstream region (yellow), other land regions (green) and oceans or surface waters (purple). Water towers in (c) are sorted by decreasing self-supply (here defined as the combined relative moisture contribution from the water tower and the downstream region).",
+ "w": 1800,
+ "h": 2349
+}

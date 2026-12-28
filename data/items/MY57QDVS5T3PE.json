@@ -1,0 +1,37 @@
+{
+ "id": "MY57QDVS5T3PE",
+ "title": "A framework for studying the effects of global change on DOM-microbe associations",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Ecological networks of dissolved organic matter and microorganisms under global change",
+ "authors": "Hu A, Choi M, Tanentzap AJ, Liu J, Jang KS, Lennon JT, Liu Y, Soininen J, Lu X, Zhang Y, Shen J, Wang J",
+ "url": "https://doi.org/10.1038/s41467-022-31251-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ABBA5C",
+  "#6C7732",
+  "#C8D78D",
+  "#EFA80A",
+  "#EAE5B3",
+  "#1E5583",
+  "#4B5119",
+  "#E76320"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "A framework for studying the effects of global change on DOM-microbe associations. a DOM-microbe associations are affected by the three proximal drivers, namely energy supply and both the diversity and traits of DOM and microbes. The relationships among the three drivers and their influences on the associations are shown with single-sided arrows. The DOM-microbe associations, indicated by double-sided arrows, are measured by bipartite interactions between DOM molecules (circles C1–Ci) and microbial taxa (circles M1–Mj). The size of circles indicates the abundance of DOM molecules or microbial species, and the width of arrows is the magnitude of associations. Commonly used indices summarise the specialization of individual molecule i and microbial species j, which describes the levels of “vulnerability” of DOM molecules and “generality” of microbial species. b Conceptual framework for understanding DOM-microbe associations under distal drivers such as global change via the three proximal drivers. For better 3D visualization, the sizes of triangles decrease towards the top-right, and the colour changes towards different corners of the triangles represent variations in the relative importance of different proximal drivers under a global change scenario. The background depicts the primary motivation of this study in examining distal drivers of climate change and eutrophication in Taihu Lake, China. The left and right waters indicate clean and cyanobacteria-dominated lake states, respectively, and are separated by a road having the shapes of western lakeshore and northern Zhushan and Meiliang Bays of Taihu Lake. We established field microcosms on mountainsides by adding sediments collected from the lake centre, and designed nutrient levels and N/P ratio based on nutrient cond",
+ "w": 1800,
+ "h": 1237
+}

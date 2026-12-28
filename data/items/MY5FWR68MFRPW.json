@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR68MFRPW",
+ "title": "Experimental set-up and input data examples from the synthetic database",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Instantaneous tracking of earthquake growth with elastogravity signals",
+ "authors": "Licciardi A, Bletery Q, Rouet-Leduc B, Ampuero JP, Juhel K",
+ "url": "https://doi.org/10.1038/s41586-022-04672-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FF6246",
+  "#018A8A",
+  "#FE0202",
+  "#5190BA",
+  "#91B9D4",
+  "#A73B2D",
+  "#CA5044",
+  "#1975CD"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Experimental set-up and input data examples from the synthetic database. a, Locations of the stations in our network are indicated by light red symbols. Triangles are stations belonging to the F-Net seismic network and squares are stations from various networks obtained through the IRIS data centre. Dark green lines are made of 1,400 discrete locations of the synthetic earthquakes considered in our training database (see text). The orange star indicates the source location for one random synthetic example (Mw = 8.9) extracted from the database whose moment rate (blue) and Mw evolution (grey) are shown in the inset. b, The corresponding vertical waveforms at stations MDJ and YSI, where the red trace is the noise-free synthetic PEGS and the black trace is the same, with empirical noise added. Only the pre-P-wave time window is shown. c, Synthetic vertical waveforms plus noise associated with the selected event for each station in the seismic network. The grey dashed line indicates the P-wave arrival time. Stations are sorted by their longitude. The positions of MDJ and YSI are indicated by black horizontal dashed lines. Source data",
+ "w": 1800,
+ "h": 1169
+}

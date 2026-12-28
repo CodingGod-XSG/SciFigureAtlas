@@ -1,0 +1,37 @@
+{
+ "id": "MY572XDWHAUWF",
+ "title": "Initial gravity wave and Lamb wave propagation at all heights",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Surface-to-space atmospheric waves from Hunga Tonga-Hunga Ha'apai eruption",
+ "authors": "Wright CJ, Hindley NP, Alexander MJ, Barlow M, Hoffmann L, Mitchell CN, Prata F, Bouillon M, Carstens J, Clerbaux C, Osprey SM, Powell N, Randall CE, Yue J",
+ "url": "https://doi.org/10.1038/s41586-022-05012-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1E5571",
+  "#BBD9EE",
+  "#133C53",
+  "#B47F4D",
+  "#CAA985",
+  "#63994D",
+  "#952031",
+  "#61B3D6"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Initial gravity wave and Lamb wave propagation at all heights. a, Combined measurements of the initial wave release as observed by multiple platforms, listed with their approximate altitudes at right and at times as indicated by overlaid text labels. c,d, Pressure (c) and TEC (d) distance/time series are reproduced as Extended Data Figs. 1d and 3, respectively. Note that AIRS, CrIS and IASI all measure the same three stratospheric altitude channels, but only one is used here from each instrument to show all levels while maintaining visual clarity; owing to the long vertical wavelengths of the observed waves, all three levels are near-identical. b, A northward view containing the Lamb wavefront at 09:20 UTC, around 30 min after the wave passed overhead. cp, phase speed; GNSS, global navigation satellite system; JPSS, Joint Polar Satellite System; SNPP, Suomi National Polar-orbiting Partnership. Airglow image: NSF NoirLab.",
+ "w": 1800,
+ "h": 1553
+}

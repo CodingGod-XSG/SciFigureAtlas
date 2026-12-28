@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7Z4FHUJI",
+ "title": "The relationship between cumulative tailpipe CO2 emissions and total CO2eq emissions for different policy combinations",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The effect of sustainable mobility transition policies on cumulative urban transport emissions and energy demand",
+ "authors": "Winkler L, Pearce D, Nelson J, Babacan O",
+ "url": "https://doi.org/10.1038/s41467-023-37728-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#432F7B",
+  "#87525D",
+  "#BF6C43",
+  "#F27D1B",
+  "#DD7C37",
+  "#100877",
+  "#70374D",
+  "#4F2756"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The relationship between cumulative tailpipe CO2 emissions and total CO2eq emissions for different policy combinations. Cumulative tailpipe emissions and total emissions, including use-phase (tailpipe and EV electricity), WTT fuel and embedded emissions, between 2020 and 2050, are plotted for varying magnitudes of car travel activity, scrapping, light-weighting, retrofitting, ICEV phase-out, regulated EV manufacture and electricity decarbonisation policies. Magnitudes of modal shift are distinguished by colour with blue (dark) corresponding to a modal shift of −80% and orange (light) to a modal shift of +20% (baseline case). The results are grouped by number of policy combinations within that emissions range with the largest bubble corresponding to 400 distinct combinations of the policies and the smallest bubble to 2. Five carbon budgets are plotted along the tailpipe emissions axis (y axis) because the carbon budgets are limited to the boundary of cars in London and do not include emissions outside London, such as electricity generation emissions or car manufacturing emissions.",
+ "w": 1448,
+ "h": 1223
+}

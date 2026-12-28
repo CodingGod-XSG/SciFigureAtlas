@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5DTMYUK3",
+ "title": "Location of sites included in the synthesis superimposed on global seagrass bioregions",
+ "types": [
+  "0101"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Seagrass sediment organic carbon burial rates are globally significant",
+ "authors": "Arias-Ortiz A, Lafratta A, Colarusso P, Fourqurean JW, Fu C, Kennedy H, Krause JR, Lavery PS, Leiva-Dueñas C, Marbà N, Mateo MA, Mazarrasa I, Poursanidis D, Sal",
+ "url": "https://doi.org/10.1038/s41467-026-79168-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4C171",
+  "#CBDB8D",
+  "#F4C4D3",
+  "#3CA866",
+  "#6AAF77",
+  "#D2B572",
+  "#A3C390",
+  "#A9A66F"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Location of sites included in the synthesis superimposed on global seagrass bioregions. Black dots represent sediment cores, with point opacity reflecting data density (overlapping or proximate core locations). Dark green coastline indicates the global seagrass distribution79. The inset bar graph shows the percentage of cores by 5° latitudinal bands.",
+ "w": 1800,
+ "h": 870
+}

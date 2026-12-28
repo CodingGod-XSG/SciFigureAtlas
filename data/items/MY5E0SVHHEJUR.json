@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SVHHEJUR",
+ "title": "Counts of tropical cyclones categorized by gale to violent storm and hurricane force events by U",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Tropical Cyclone"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Short-term excess mortality following tropical cyclones in the United States",
+ "authors": "Parks RM, Kontis V, Anderson GB, Baldwin JW, Danaei G, Toumi R, Dominici F, Ezzati M, Kioumourtzoglou MA",
+ "url": "https://doi.org/10.1126/sciadv.adg6633",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8B20D2",
+  "#D18EE4",
+  "#F77F56",
+  "#E2ADE5",
+  "#BC6BE1",
+  "#69239F",
+  "#CE0606",
+  "#401563"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Counts of tropical cyclones categorized by gale to violent storm and hurricane force events by U.S. county, 1988–2019.",
+ "w": 1800,
+ "h": 940
+}

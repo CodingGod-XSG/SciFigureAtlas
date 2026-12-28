@@ -1,0 +1,41 @@
+{
+ "id": "MY572WZTU6N9L",
+ "title": "Ocean warming constrained by land warming and palaeoclimate reconstructions",
+ "types": [
+  "0205",
+  "0201"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat",
+  "Climate Projection",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Early-twentieth-century cold bias in ocean surface temperature observations",
+ "authors": "Sippel S, Kent EC, Meinshausen N, Chan D, Kadow C, Neukom R, Fischer EM, Humphrey V, Rohde R, de Vries I, Knutti R",
+ "url": "https://doi.org/10.1038/s41586-024-08230-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#801D22",
+  "#A4666D",
+  "#E8766D",
+  "#F9BCA9",
+  "#6B258C",
+  "#D04749",
+  "#0707FF",
+  "#CA1C21"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "purple"
+ ],
+ "best": 2,
+ "caption": "Ocean warming constrained by land warming and palaeoclimate reconstructions. a, Land and ocean warming on multidecadal timescales is closely linked across CMIP6 models, supported by physical theory43 (the panel shows original CMIP6 land and ocean warming trends over 40 years for different historical periods). The observed land (CRUTEM5) and ocean (HadSST4) records, and their respective reconstructions, deviate from that relationship owing to the early-twentieth-century ocean cold anomaly. Ellipses show the bivariate 95% range. b, Constraints from land air temperature (CRUTEM5), the coastal record (CoastalHybridSST) and palaeoclimate reconstructions (PAGES 2k and Ocean2k) show reduced ocean cooling in the 1871–1910 period owing to a less pronounced early-twentieth-century cold anomaly, followed by more moderate 1901–1940 warming compared with HadSST4 data. Constraints on ocean temperature trends are derived with the method of emergent constraints44, using the relationships across CMIP6 between the respective temperature trends (GMST from PAGES 2k, T^CRUTEM5GMLSAT and so on) and global mean ocean temperature trends (see Methods for details). All error bars show 95% prediction intervals. GMLSAT, global mean land surface air temperature; GMSST, global mean sea surface temperature.",
+ "w": 1610,
+ "h": 1026
+}

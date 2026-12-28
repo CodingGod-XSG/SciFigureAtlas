@@ -1,0 +1,35 @@
+{
+ "id": "MY57QDUP3L0RC",
+ "title": "Estimated bottleneck effective population sizes",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Demographic histories and genetic diversity across pinnipeds are shaped by human exploitation, ecology and life-history",
+ "authors": "Stoffel MA, Humble E, Paijmans AJ, Acevedo-Whitehouse K, Chilvers BL, Dickerson B, Galimberti F, Gemmell NJ, Goldsworthy SD, Nichols HJ, Krüger O, Negro S, Osbo, et al",
+ "url": "https://doi.org/10.1038/s41467-018-06695-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5B7797",
+  "#406085",
+  "#738BA7",
+  "#0A3363",
+  "#AEA97C",
+  "#717243"
+ ],
+ "hues": [
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Estimated bottleneck effective population sizes. Posterior distributions of Nebot are shown for 11 species for which the bottleneck model was supported in the ABC analysis, ranked according to the modes of their density distributions which reflect the estimated most likely Nebot. Prior distributions are not shown as Nebot was drawn from a uniform distribution with U[1, 500]. For each species, parameter values for 5000 accepted simulations are presented as a sinaplot, which arranges the data points to reflect the estimated posterior distribution. Superimposed are boxplots (centre line = median, bounds of box = 25th and 75th percentiles, upper and lower whiskers = largest and lowest value but no further than 1.5 * inter-quartile range from the hinge) with light grey points representing maximum densities. The pinniped art in this figure was created by Rebecca Carter (www.rebeccacarterart.co.uk) and is reproduced here with her permission. All rights reserved",
+ "w": 1711,
+ "h": 2400
+}

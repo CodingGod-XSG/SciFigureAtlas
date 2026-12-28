@@ -1,0 +1,38 @@
+{
+ "id": "MY552EBMCH7ZZ",
+ "title": "Modeling sensitivity to variation of input values",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Prompt rewetting of drained peatlands reduces climate warming despite methane emissions",
+ "authors": "Günther A, Barthelmes A, Huth V, Joosten H, Jurasinski G, Koebsch F, Couwenberg J",
+ "url": "https://doi.org/10.1038/s41467-020-15499-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0C769",
+  "#6BAED2",
+  "#66C1AC",
+  "#F6EE91",
+  "#9CD1F1",
+  "#048D8D",
+  "#F9F6C5",
+  "#84C57C"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Modeling sensitivity to variation of input values. The influence of modeling choices and uncertainty of emission factors on radiative forcing (RF) and on estimated warming effects is shown for the five global peatland scenarios. Error ranges represent the range (minimum to maximum) of radiative forcing resulting from random variations in ongoing drainage rate (1000–8000 km² per year) and emission factors (10 and 20% uncertainty of emission factor, represented by shading intensity).",
+ "w": 1382,
+ "h": 1288
+}

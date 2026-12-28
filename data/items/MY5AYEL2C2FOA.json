@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYEL2C2FOA",
+ "title": "Non-facility birth and extreme precipitation events in 2015",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Impact of extreme precipitation events on facility-based births in 21 sub-Saharan African countries",
+ "authors": "Ba OA, Hierink F, Taylor C, Macharia PM, Beňová L, Laurent-Lucchetti J, Ray N",
+ "url": "https://doi.org/10.1038/s41467-026-72547-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F69D75",
+  "#E7433F",
+  "#A31B57",
+  "#591B4C",
+  "#C5284A",
+  "#2F1141",
+  "#F6CEBD",
+  "#F0B199"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Non-facility birth and extreme precipitation events in 2015.a Number of non-facility births attributable to extreme precipitation events (EPEs) in 2015 per 20 × 20 km2 cell. b Number of non-facility births per 1000 live births attributable to EPEs in 2015 per 20 × 20 km2 cell. Sub-Saharan Africa is shown in gray and North Africa in white, with study countries outlined in black. Administrative boundaries were derived from the Database of Global Administrative Areas (GADM)69.",
+ "w": 1800,
+ "h": 1073
+}

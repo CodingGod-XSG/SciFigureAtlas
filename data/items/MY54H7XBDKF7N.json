@@ -1,0 +1,39 @@
+{
+ "id": "MY54H7XBDKF7N",
+ "title": "Sampling river basins and non-native fish colonization patterns",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "River & Basin",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Global freshwater fish invasion linked to the presence of closely related species",
+ "authors": "Xu M, Li SP, Liu C, Tedesco PA, Dick JTA, Fang M, Wei H, Yu F, Shu L, Wang X, Gu D, Mu X",
+ "url": "https://doi.org/10.1038/s41467-024-45736-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00468B",
+  "#90CEC0",
+  "#FDB833",
+  "#F3791F",
+  "#E44C35",
+  "#3C5787",
+  "#F19A7F",
+  "#56ACC3"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Sampling river basins and non-native fish colonization patterns. a Geographical distribution of 3119 river basins across seven biogeographical realms and percentage of river basins colonized by non-native fish species in each realm. b Percentage of river basins colonized by exotic and translocated non-native fish species in each realm. The locations of river basins are represented by the median points with point size indicating basin area.",
+ "w": 1800,
+ "h": 635
+}

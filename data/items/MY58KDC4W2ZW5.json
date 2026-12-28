@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDC4W2ZW5",
+ "title": "Heatwave storylines for Greater Chicago and Paris region",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Storylines for unprecedented heatwaves based on ensemble boosting",
+ "authors": "Fischer EM, Beyerle U, Bloin-Wibe L, Gessner C, Humphrey V, Lehner F, Pendergrass AG, Sippel S, Zeder J, Knutti R",
+ "url": "https://doi.org/10.1038/s41467-023-40112-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBDECC",
+  "#F8C0A5",
+  "#F29F7E",
+  "#DE7860",
+  "#CA4E46",
+  "#B72531",
+  "#920F26",
+  "#530E30"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Heatwave storylines for Greater Chicago and Paris region. a, d 5-day running average of daily maximum temperature (Tx5day) anomalies of average temperature over (a) Greater Chicago (84–90°W, 38–42°N) and (d) Greater Paris (1–7°E, 47–51°N) for (black line) the period 1950–2021 in ERA5, (light red) three unperturbed events and (dark red) five maximum boosted members for each event. b, e Tx5day anomaly patterns and (c, f) 500hPa geopotential height anomaly during the hottest 5-day period in the maximum boosted model member shown in (a) and (d), respectively (see other events in Fig. S10).",
+ "w": 1800,
+ "h": 1191
+}

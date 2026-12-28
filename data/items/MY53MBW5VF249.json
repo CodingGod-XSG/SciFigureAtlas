@@ -1,0 +1,34 @@
+{
+ "id": "MY53MBW5VF249",
+ "title": "Effects of effective water table depth (WTDe) and air temperature (TA) on peatland net biome exchange (NBE) derived through explainable machine learning",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Drivers of northern peatland CO&lt;sub&gt;2&lt;/sub&gt; fluxes revisited: interacting water level-temperature dependency",
+ "authors": "Behrens N, Brümmer C, Kasak K, Skeeter J, Strachan IB, van der Velde Y, Evans CD, Morrison R, Helfter C, Bertrand G, Gogo S, Jacotot A, Schaller C, Yeung K, Gha, et al",
+ "url": "https://doi.org/10.1038/s41467-026-77456-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D79090",
+  "#E4AAA4",
+  "#F57C7A",
+  "#F1C8C2",
+  "#B81717",
+  "#7EA3C8"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Effects of effective water table depth (WTDe) and air temperature (TA) on peatland net biome exchange (NBE) derived through explainable machine learning. Effects of WTDe (a) and TA (b) on annual NBE budgets assessed with SHAP values. SHAP values are a measure of driver strengths in machine learning models. Positive/negative SHAP values indicate an increasing/decreasing effect of the driver on NBE, while values near zero indicate a weak effect. The red dashed lines are LOESS functions, representing a smoothed response curve.",
+ "w": 1800,
+ "h": 446
+}

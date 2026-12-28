@@ -1,0 +1,35 @@
+{
+ "id": "MY57QDUF0O0HY",
+ "title": "Correlations among landscape richness, environmental co-variables, and landscape functioning variables for 250 × 250 m and 500 × 500 m landscape plots",
+ "types": [
+  "0206"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Terrestrial land-cover type richness is positively linked to landscape-level functioning",
+ "authors": "Oehri J, Schmid B, Schaepman-Strub G, Niklaus PA",
+ "url": "https://doi.org/10.1038/s41467-019-14002-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E88A6E",
+  "#DA6B56",
+  "#ACD2E5",
+  "#BB2B34",
+  "#337DB7",
+  "#F3AA88",
+  "#7BB6D5",
+  "#FBDCC9"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Correlations among landscape richness, environmental co-variables, and landscape functioning variables for 250 × 250 m and 500 × 500 m landscape plots. Matrices show overall (across block) and block-adjusted (within block) Pearson correlation coefficients (r) for 250 × 250 m landscapes (a) and 500 × 500 m landscapes (b). Adjusting for block reduces correlations of landscape richness and environmental variables (all n.s.). log(LR): log-transformed landscape richness; Temp: mean annual temperature; Precip: annual precipitation; Irrad: mean irradiation; Alt: altitude; Slope: slope; N-aspect: north-south aspect; EVI¯ and EVIGS: mean and integrated growing-season productivity; GSL: growing-season length; αNIR: near-infrared albedo; NE: net diversity effect for these variables; CV−1: temporal stability of these variables; n = 237 and 77 for 250 × 250 m and 500 × 500 m land-cover composition × block combinations, respectively. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 881
+}

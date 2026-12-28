@@ -1,0 +1,33 @@
+{
+ "id": "MY572X260CBQE",
+ "title": "Study site. Subglacial water concentrates beneath KIS before entering the sub-ice-shelf cavity at the study site",
+ "types": [
+  "0106"
+ ],
+ "topics": [],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "A West Antarctic grounding-zone environment shaped by episodic water flow",
+ "authors": "Horgan HJ, Stewart C, Stevens C, Dunbar G, Balfoort L, Schmidt BE, Washam P, Werder MA, Mandeno D, Marschalek J, Hulbe C, Holschuh N, Levy R, Hurwitz B, Jenders, et al",
+ "url": "https://doi.org/10.1038/s41561-025-01687-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9ED5ED",
+  "#C2EBF9",
+  "#70B9E0",
+  "#579CCB",
+  "#7DAAC1",
+  "#4779A1",
+  "#32587F",
+  "#6792AB"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Study site. Subglacial water concentrates beneath KIS before entering the sub-ice-shelf cavity at the study site. Modelled subglacial water routing and flux (plotted in blue on the ice surface). Ice-sheet–ice-shelf transition (the grounding zone) shown by black line35 with black arrow showing general ice-flow direction. Background imagery from ref. 50.Source data",
+ "w": 1601,
+ "h": 1395
+}

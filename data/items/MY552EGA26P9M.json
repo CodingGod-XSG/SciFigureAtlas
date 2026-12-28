@@ -1,0 +1,35 @@
+{
+ "id": "MY552EGA26P9M",
+ "title": "The material flow of the fossil hydrocarbon feedstock in China",
+ "types": [
+  "0801"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Tracing fossil-based plastics, chemicals and fertilizers production in China",
+ "authors": "Jiang M, Cao Y, Liu C, Chen D, Zhou W, Wen Q, Yu H, Jiang J, Ren Y, Hu S, Hertwich E, Zhu B",
+ "url": "https://doi.org/10.1038/s41467-024-47930-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BCB56C",
+  "#3EB171",
+  "#03047F",
+  "#6399E5",
+  "#951C17",
+  "#78B653",
+  "#D178CF",
+  "#4C88AC"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "The material flow of the fossil hydrocarbon feedstock in China. The uncertainty ranges are noted in percentage form.",
+ "w": 1800,
+ "h": 1116
+}

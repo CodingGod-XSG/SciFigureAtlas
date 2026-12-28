@@ -1,0 +1,41 @@
+{
+ "id": "MY5AYEK1TM3MF",
+ "title": "Return period (years) estimates for Cat",
+ "types": [
+  "0107",
+  "0102"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Sea Level & Coast",
+  "Tropical Cyclone",
+  "Climate Projection"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "Global coastal wind hazard maps from the CHAZ tropical cyclone model",
+ "authors": "Meiler S, Lee CY, Camargo SJ, Sobel AH",
+ "url": "https://doi.org/10.1038/s41597-025-06452-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBD8C4",
+  "#380371",
+  "#572E91",
+  "#5E6BAD",
+  "#8294C3",
+  "#F1B295",
+  "#A0CAE0",
+  "#E69477"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Return period (years) estimates for Cat. 1 TC wind intensities in Southeast Asia. The top row shows return period estimates for the present-day baseline from ERA5 reanalysis (a), the GCM baseline (b), and difference between ERA5 and GCM baselines (c). The middle (bottom) row shows difference plots for the middle (end) of the century relative to the present-day baseline for three climate scenarios (SSP2-4.5 (d,g), SSP3-7.0 (e,h), SSP5-8.5 (f,i)). We computed the multi-model median from the six GCMs, using the CRH TCGI.",
+ "w": 1800,
+ "h": 1441
+}

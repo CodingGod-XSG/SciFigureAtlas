@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7XJS8H49",
+ "title": "Sensitivity experiments demonstrating how key algorithms affect KIST-Ocean’s simulation performance",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Data-driven global ocean model resolving atmospherically forced ocean dynamics",
+ "authors": "Kim JH, Kang D, Yang YM, Park JH, Ham YG",
+ "url": "https://doi.org/10.1126/sciadv.aed1225",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DEB886",
+  "#A3CCE2",
+  "#1B64A1",
+  "#FF7F10",
+  "#6DADD4",
+  "#448CC0",
+  "#9E75C1",
+  "#D93D3E"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Sensitivity experiments demonstrating how key algorithms affect KIST-Ocean’s simulation performance. (A) Globally averaged ACC for potential temperature (Theta), zonal current (UO) at a depth of 145 m, and meridional current (VO) at a depth of 145 m, as a function of lead time over 2014–2023. KIST-O_6.6M (blue solid line) is the original model; “w/o PC” (dashed red) excludes partial convolution; “w/o AT” (dashed purple) excludes adversarial training; “w/o TL” (dashed gray) excludes transfer learning (w/o TL); “FCN_25M” (solid orange) is the FourCastNet-based model with 25 million parameters (for details, see the “FourCastNet-Based Model” section in Materials and Methods) (42). The x axis represents lead time (days), and the y axis represents ACC. (B) Relative probability density functions (PDFs) comparing 60-day simulations to ground truth; values closer to zero indicate better alignment with observations. The x axis represents percentiles based on the ground truth, and the y axis represents the relative PDF (%). (C) Global ocean current speed at a depth of 145 m on 4 March 2024, with a 60-day lead time. From left to right: GODAS (ground truth), KIST-O_GT, the model without partial convolution (“w/o PC”), and the model without adversarial training (“w/o AT”). Maps were generated using the Basemap Toolkit (version 1.2.0).",
+ "w": 1800,
+ "h": 1458
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY54H82EUVL9V",
+ "title": "3He/4He vs He/Ne of the Palouse Basin Aquifer samples",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Groundwater",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Passive degassing of lithospheric volatiles recorded in shallow young groundwater",
+ "authors": "Tyne RL, Broadley MW, Bekaert DV, Barry PH, Warr O, Langman JB, Musan I, Jenkins WJ, Seltzer AM",
+ "url": "https://doi.org/10.1038/s41561-025-01702-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1C4A60",
+  "#99AEFB",
+  "#4E1806",
+  "#BA8926",
+  "#3685AD",
+  "#CE926C",
+  "#276583",
+  "#B5685A"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "3He/4He vs He/Ne of the Palouse Basin Aquifer samples. Symbol colours correspond to the Δ40Ar excess (excess readiogenic 40Ar relative to atmospheric air) observed within the samples (n = 17), errors are measured value ±1σ uncertainties and are within the symbol size. The grey line represents mixing between ASW and crust (0.02 to 0.1 RA (refs. 30,31)). The yellow lines represents mixing between ASW and mantle (SCLM 6.1 ± 2.1 RA (ref. 9, where RA is atmospheric ratio), MORB 8 ± 1 RA (ref. 8) and deep mantle plume source 16–22 RA (refs. 10–12)) (dashed lines). Four samples (Moscow 2, Moscow 3, Elk Golf and Parker Farm) are consistent with a purely crustal line; these samples also have no Δ40Ar excess and are referred to as the ‘crustal samples’.Source data",
+ "w": 1591,
+ "h": 1104
+}

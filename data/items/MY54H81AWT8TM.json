@@ -1,0 +1,37 @@
+{
+ "id": "MY54H81AWT8TM",
+ "title": "Comparison of aquifer-scale trends in depth to groundwater during the late twentieth and early twenty-first centuries",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Rapid groundwater decline and some cases of recovery in aquifers globally",
+ "authors": "Jasechko S, Seybold H, Perrone D, Fan Y, Shamsudduha M, Taylor RG, Fallatah O, Kirchner JW",
+ "url": "https://doi.org/10.1038/s41586-023-06879-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6D6B9",
+  "#E6352C",
+  "#EC8529",
+  "#8BBAD5",
+  "#F6D51D",
+  "#B4362D",
+  "#D9B832",
+  "#94703B"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Comparison of aquifer-scale trends in depth to groundwater during the late twentieth and early twenty-first centuries. a, Scatter plot of aquifer-scale trends (median Theil–Sen slopes) during 2000–2022 (x-axis values) and during 1980–2000 (y-axis values). The colour of each point indicates one of the following categories of trends: (1) groundwater levels became shallower during 1980–2000 and continued to become shallower (purple points); (2) groundwater levels became shallower during 1980–2000 but have since become deeper (yellow points); (3) groundwater levels became deeper during 1980–2000 but have since become shallower (blue points); (4) groundwater levels became deeper during 1980–2000 and continued to become deeper but at a slower rate (that is, decelerated deepening; orange points); and (5) groundwater levels became deeper during 1980–2000 and continued to become deeper at a faster rate (that is, accelerated deepening; red points). The intensity of each colour scales with the absolute value (that is, magnitude) of the difference between the late twentieth and early twenty-first century trends in groundwater level (see legend). b, Examples of groundwater-level time series illustrating each of our five categories (see legend). c–i, Maps of aquifer systems categorized by their late twentieth and early twenty-first century trends in groundwater levels (colours correspond to categories in the legend). For an expanded version of this figure, see Supplementary Note 9.Source Data",
+ "w": 1800,
+ "h": 1159
+}

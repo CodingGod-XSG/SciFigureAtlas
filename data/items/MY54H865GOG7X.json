@@ -1,0 +1,40 @@
+{
+ "id": "MY54H865GOG7X",
+ "title": "Multi-model ensemble mean of spatial changes in dryland saline soils and hydrothermal meteorological conditions in 2031–2050 and 2081–2100 under SSP5-8.5",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Drought",
+  "Precipitation",
+  "Evapotranspiration",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Projected intensification of soil salinization in global drylands under future aridity increase",
+ "authors": "Yu D, Wang N, Hassani A, Perri S, Peng Y, Chen S, Peng J, Shangguan Y, Zhang C, Dong J, Zhang G, Shi Z",
+ "url": "https://doi.org/10.1038/s41467-026-78622-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C50000",
+  "#8B540A",
+  "#3A79AA",
+  "#7DA1B8",
+  "#34988E",
+  "#FCC702",
+  "#628EA5",
+  "#806433"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Multi-model ensemble mean of spatial changes in dryland saline soils and hydrothermal meteorological conditions in 2031–2050 and 2081–2100 under SSP5-8.5.The maps show the average of multiple CMIP6-GCMs integrated outputs. The relative change for each grid cell (pixel) is calculated using (predicted period mean - baseline period mean) / baseline period mean. a, b Drylands with rising aridity, new salinization areas (red) and existing salinization intensification areas (pink). 2dS/m is considered the threshold for soil salinization. c, d Percentage changes in increased salinity of dryland soils with rising aridity. e, f Changes in precipitation and evapotranspiration (ET) in drylands. DPIE (decrease in precipitation, increase in evapotranspiration), IPIE (increase in both precipitation and evapotranspiration), DPDE (decrease in both precipitation and evapotranspiration), IPDE (increase in precipitation, decrease in evapotranspiration). Black represents drylands; all non-drylands, tundra, and ice fields are masked in grey.",
+ "w": 1800,
+ "h": 1619
+}

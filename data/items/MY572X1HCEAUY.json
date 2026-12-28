@@ -1,0 +1,34 @@
+{
+ "id": "MY572X1HCEAUY",
+ "title": "Comparison of flood volumes and depths for lake margin breach-related floods documented around the globe and in laborato",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Monsoonal imprint on late Quaternary landscapes of the Rub' al Khali Desert",
+ "authors": "Zaki AS, Delaunay A, Baby G, Haghipour N, Blanchet C, Dallmeyer A, Sternai P, Woor S, Wani O, Khalil H, Schuster M, Petraglia M, Sylvestre F, Peyrotty G, Ali M,, et al",
+ "url": "https://doi.org/10.1038/s43247-025-02224-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8B785",
+  "#B3CEED",
+  "#A3CF99",
+  "#E8624F",
+  "#FAD8C1"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Comparison of flood volumes and depths for lake margin breach-related floods documented around the globe and in laboratory experiments29, with the Rub’ al Khali palaeolake breach. The plot highlights the relationship between breached depth and drained volume, which are the primary determinants of the energy released by lake breach floods. The Rub’ al Khali lake breach event is highlighted as one of the most energetic events compared to other terrestrial examples27.",
+ "w": 1800,
+ "h": 1330
+}

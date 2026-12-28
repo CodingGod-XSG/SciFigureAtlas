@@ -1,0 +1,28 @@
+{
+ "id": "MY6HY8X1YZ2MB",
+ "title": "(a) Diagram of Reflexion",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "NeurIPS",
+ "year": 2023,
+ "paper": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+ "authors": "Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao",
+ "url": "https://arxiv.org/abs/2303.11366",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF2CC"
+ ],
+ "hues": [
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Figure 2: (a) Diagram of Reflexion. (b) Reflexion reinforcement algorithm",
+ "w": 1232,
+ "h": 1070
+}

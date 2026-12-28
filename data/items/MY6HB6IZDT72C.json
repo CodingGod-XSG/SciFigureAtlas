@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6IZDT72C",
+ "title": "Overall architecture of trRosettaRNA",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "trRosettaRNA: automated prediction of RNA 3D structure with transformer network",
+ "authors": "Wang W, Feng C, Han R, Wang Z, Ye L, Du Z, Wei H, Zhang F, Peng Z, Yang J",
+ "url": "https://doi.org/10.1038/s41467-023-42528-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3442B3",
+  "#2D3091",
+  "#F39311",
+  "#606CBC",
+  "#9FC0E3",
+  "#C8A25E",
+  "#878ECA",
+  "#C6241D"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Overall architecture of trRosettaRNA.a flowchart of trRosettaRNA. b structure of each RNAformer block. n, L, and c are the number of sequences in the MSA, the length of the query sequence, and the number of channels, respectively.",
+ "w": 1800,
+ "h": 1118
+}

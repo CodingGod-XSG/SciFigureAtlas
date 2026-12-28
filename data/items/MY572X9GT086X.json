@@ -1,0 +1,36 @@
+{
+ "id": "MY572X9GT086X",
+ "title": "Cyclone Apollo approaching the eastern coast of Sicily, Italy, during its peak intensity on 29 October 2021, at 15Z",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "New horizons in statistical downscaling and AI approaches for sustainable km-scale climate simulations",
+ "authors": "Chun KP, Aragão L, Olmo ME, Nguyen VD, Risanto CB, Bettolli ML, Ezber Y, Toker E, Varotsos KV",
+ "url": "https://doi.org/10.1038/s41612-026-01424-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#71226E",
+  "#382067",
+  "#16749E",
+  "#4D8FAB",
+  "#709FB4",
+  "#434B87",
+  "#866096",
+  "#92BBCD"
+ ],
+ "hues": [
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Cyclone Apollo approaching the eastern coast of Sicily, Italy, during its peak intensity on 29 October 2021, at 15Z.A comparison between ERA5 Reanalysis at approximately 28 km resolution (top panels) and km-scale statistical downscaling (bottom panels) utilising the Latent Diffusion Model4 by the 2 m temperature (left), 10 m wind speed (centre), and 10 m wind vectors (right) fields.",
+ "w": 1800,
+ "h": 1349
+}

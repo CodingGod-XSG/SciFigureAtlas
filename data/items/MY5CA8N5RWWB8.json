@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8N5RWWB8",
+ "title": "Protected areas and human pressure in biodiversity hotspots (BHs)",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Drought",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Limiting future warming reduces drought exposure for terrestrial vertebrates",
+ "authors": "He Y, Sun J, Wei Y, Liu Y, Meadows ME, Peñuelas J",
+ "url": "https://doi.org/10.1038/s41467-026-73229-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#512789",
+  "#C1D99D",
+  "#89B03F",
+  "#9CBADC",
+  "#B4D4EC",
+  "#7AAACE",
+  "#5993BE",
+  "#3275AD"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Protected areas and human pressure in biodiversity hotspots (BHs).a Distribution of protected areas in BHs. The left panel shows the current protection status of regions that will face future drought exposure: light green, 0–15% range protected; green, > 15% range protected. The percentage of protected area coverage is the average across the three SSPs. The inner circle shows the number of BHs with greater drought exposure, and the outer circle shows the number of BHs with less drought exposure. b Distribution of human footprints across BHs in 2020. The left graph shows the frequency distribution of human footprints in BHs with different future drought exposure levels: light purple, BHs with less drought exposure; purple, BHs with greater drought exposure. It also shows the percentage of area under intense human pressure (i.e., human footprint score > 4). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1478
+}

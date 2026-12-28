@@ -1,0 +1,38 @@
+{
+ "id": "MY572XB6AQY1F",
+ "title": "Historical changes in malaria prevalence attributable to anthropogenic climate change from 1901 to 2014",
+ "types": [
+  "1001",
+  "0105"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "The past and future impact of climate change on childhood malaria in Africa",
+ "authors": "Carlson CJ, Carleton T, Odoulami RC, Molitor CD, Trisos CH",
+ "url": "https://doi.org/10.1038/s41586-026-10840-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#603D8F",
+  "#910C5E",
+  "#2A78A9",
+  "#945B7F",
+  "#A61D3E",
+  "#73177F",
+  "#CE818A",
+  "#5E96B9"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Historical changes in malaria prevalence attributable to anthropogenic climate change from 1901 to 2014.a, Estimated change in prevalence attributable to anthropogenic climate change in each administrative unit, based on the difference between the historical climate in 2010–2014 and a counterfactual scenario for the same period simulated without anthropogenic warming. Sign uncertainty is the percentage of the 10,000 simulations that estimate an increase (for positive point estimates) or decrease (for negative point estimates) in prevalence due to anthropogenic climate change. An uncertainty of 0% implies that all simulations predict a positive or negative trend, whereas an uncertainty close to 100% indicates a near-even split of simulations showing an increase or decrease in prevalence. b, Estimated change in prevalence attributable to anthropogenic climate change (difference between factual and counterfactual scenario in 2010–2014) in each administrative polygon, compared with the baseline mean temperature at the start of the twentieth century (averaged over 1901–1930); the error bars indicate both 90% (thicker lines) and 95% (thinner lines) CIs. Points and lines are coloured based on the 90% CI: blue for negative effects, red for positive effects and grey for non-significant effects. c, Estimated change in prevalence attributable to anthropogenic climate change in 2010–2014 in each administrative polygon, compared with average elevation; the error bars indicate both 90% and 95% CIs, coloured as in panel b. d, Predicted historical changes in prevalence by year, broken down by region. As in Fig. 2, predictions based on true historical climate (blue) are compared with counterfactual predictions without anthropogenic warming (grey), relative to a 1901–1930 baseline. The t",
+ "w": 1800,
+ "h": 1394
+}

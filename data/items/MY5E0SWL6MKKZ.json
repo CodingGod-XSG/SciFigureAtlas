@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SWL6MKKZ",
+ "title": "Change in above ground carbon stocks between 2007 and 2010",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Urban & Population",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Carbon losses from deforestation and widespread degradation offset by extensive growth in African woodlands",
+ "authors": "McNicol IM, Ryan CM, Mitchard ETA",
+ "url": "https://doi.org/10.1038/s41467-018-05386-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1B784C",
+  "#2E9A48",
+  "#AE2752",
+  "#66A34E",
+  "#E7A7C9",
+  "#9EC367",
+  "#334A7B",
+  "#C0DA9B"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Change in above ground carbon stocks between 2007 and 2010. a The human population density and centres across the study region58. b The mean percentage change in aboveground woody carbon stocks (AGC) at 1 km resolution. Areas masked from the study due to soil moisture differences between years are masked by the white stripes, whilst irrigation or urban land covers are masked in grey. The sub figures c–e are at 25 m resolution and illustrate three important syndromes of land cover change: c the deforestation (red) of small areas of woodland in an already largely deforested area of Tanzania (mopping up), d the progression of the agricultural frontier and associated deforestation and degradation (blue) to the north of Lichinga city in Mozambique, and e the extensive degradation in frontier regions of Mozambique near to the demand centres of southern Malawi, suggestive of cross border flows of biomass energy",
+ "w": 1800,
+ "h": 1336
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY54H81NNBVIS",
+ "title": "GDE area density and regional groundwater storage trends",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Groundwater",
+  "Water Resources"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Groundwater-dependent ecosystem map exposes global dryland protection needs",
+ "authors": "Rohde MM, Albano CM, Huggins X, Klausmeyer KR, Morton C, Sharman A, Zaveri E, Saito L, Freed Z, Howard JK, Job N, Richter H, Toderich K, Rodella AS, Gleeson T,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07702-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CDC370",
+  "#B2A968",
+  "#E6DA79",
+  "#855D49",
+  "#6D9DBB",
+  "#998458",
+  "#96C0E0",
+  "#45809B"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "GDE area density and regional groundwater storage trends. Global relationship between GDE area density and groundwater storage trends at 30 arcminute resolution (roughly 50 km grids). Annotated numbers inside the legend correspond to the area-weighted average values per freshwater ecoregion (Methods) highlighted in the map.",
+ "w": 1800,
+ "h": 904
+}

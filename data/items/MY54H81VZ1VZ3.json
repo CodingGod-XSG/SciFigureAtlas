@@ -1,0 +1,38 @@
+{
+ "id": "MY54H81VZ1VZ3",
+ "title": "Distributions of constrained and unconstrained GSAT changes",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Accounting for Pacific climate variability increases projected global warming",
+ "authors": "Liang Y, Gillett NP, Monahan AH",
+ "url": "https://doi.org/10.1038/s41558-024-02017-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C8C8FF",
+  "#FF0101",
+  "#0000FF",
+  "#FEA504",
+  "#6965F9",
+  "#F7838A",
+  "#F9B1B5",
+  "#2824F8"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Distributions of constrained and unconstrained GSAT changes. a,b, GSAT changes are in 2081–2100 (SSP5-8.5 in a and SSP1-2.6 in b) relative to 1850–1900. The black curves show unconstrained projections, while the blue curves show projections constrained using the raw GSAT trend as a predictor. The red curves show projections constrained using the GSAT trend with ETP internal variability removed as a predictor (the scatter plot illustrating the PDF can be found in Extended Data Fig. 8). The corresponding 5–95% uncertainty ranges are shown by the horizonal lines with means shown as vertical tick marks. The orange lines show IPCC-assessed projections33,34. The grey lines show constrained projections from multivariate linear regression models, based on a set of climatological metrics derived from tropical and subtropical low-level cloud. Following Liang et al.6, the first of these two cloud metrics is derived from the regression coefficient of monthly marine boundary layer cloud fraction against SST changes across the seasonal cycle averaged over the subtropics. The second cloud metric characterizes cloud shallowness defined by Brient et al.10 based on the ratio of cloud fraction at levels below 900 hPa to that below 800 hPa over weakly subsiding tropics based on a climatology over the 1980–2005 period. The faint grey vertical line in b marks the 2 °C global warming threshold of the Paris Agreement. Similar results relative to the base period 1995–2014 are shown in Extended Data Fig. 7.",
+ "w": 1800,
+ "h": 1151
+}

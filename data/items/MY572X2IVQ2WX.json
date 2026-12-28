@@ -1,0 +1,40 @@
+{
+ "id": "MY572X2IVQ2WX",
+ "title": "Tectonic settings and catchment maps for lakes Paringa and Mapourika",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "River & Basin",
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Geology & Tectonics"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Long term carbon export from mountain forests driven by hydroclimate and extreme event driven landsliding",
+ "authors": "Howarth JD, Fitzsimons SJ, Moody A, Wang J, Garnett MH, Croissant T, Densmore AL, Howell A, Hilton RG",
+ "url": "https://doi.org/10.1038/s43247-025-02382-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B4C0E9",
+  "#56678E",
+  "#315182",
+  "#498F6F",
+  "#79A9AB",
+  "#4BA928",
+  "#EBE790",
+  "#CFDC64"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Tectonic settings and catchment maps for lakes Paringa and Mapourika. a The tectonic setting and topography of the Southern Alps. b, c The rangefront catchments of lakes Paringa and Mapourika. Coloured areas show lake catchments, and colour range shows hillslope angle thresholded to >15° to depict slopes from which most sediment is sourced26. The red line is the surface trace of the range-bounding Alpine Fault, blue polygons in the lakes represent 10 m isobaths, and red circles show the location of core sites used to reconstruct sedimentary fill volumes.",
+ "w": 1800,
+ "h": 718
+}

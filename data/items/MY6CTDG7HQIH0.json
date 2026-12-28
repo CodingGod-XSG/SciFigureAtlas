@@ -1,0 +1,32 @@
+{
+ "id": "MY6CTDG7HQIH0",
+ "title": "Hardware and software architecture",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Hand-like autonomous flying robot for airborne grasping and interaction",
+ "authors": "Wu Y, Yang F, Jin R, Zhong Y, Wang J, Wu X, Gao F",
+ "url": "https://doi.org/10.1038/s41467-026-68967-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BDD7EE",
+  "#F8CBAC",
+  "#F2B283",
+  "#172C51",
+  "#9D692D",
+  "#AF8664"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Hardware and software architecture. a Hardware overview. b Software architecture, including a task planner, motion planning, adaptive control, estimation, and actuation. c Morphing and flying models: (i) morphing state at Normal Size, (ii) morphing state during object grasping, (iii) coordinate system representation, (iv) External interference during aerial operation.",
+ "w": 1800,
+ "h": 2196
+}

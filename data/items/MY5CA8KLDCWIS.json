@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8KLDCWIS",
+ "title": "Spatial correlation between forest pest functional groups and ecosystem services across main exposure regions",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Potential exposure risk of global timber production, carbon stocking, and biodiversity to forest pests",
+ "authors": "Qiao Y, Liu J, Edwards DP",
+ "url": "https://doi.org/10.1038/s41467-026-78728-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AD2D33",
+  "#CF6554",
+  "#FCD2A5",
+  "#82B0D1",
+  "#6290B7",
+  "#E0866B",
+  "#6F1622",
+  "#E8A386"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Spatial correlation between forest pest functional groups and ecosystem services across main exposure regions. a The most spatially correlated forest pest functional groups with ecosystem services across the main exposure regions. Circular diagrams indicate the pest-service combinations with the highest global bivariate Moran’s I values. The legend with gray color (light gray, pest within host native range; dark gray, pest outside host native range) indicates the three ecosystem services. b Heatmaps of global bivariate Moran’s I values for all combinations of pest functional groups and ecosystem services. A warmer color represents a clustered pattern for forest pests and ecosystem services, and a cooler color represents a dispersed pattern. A value tending to 0 represents a random pattern. Asterisks denote significance levels (p < 0.05*, p < 0.01**) based on two-sided permutation tests with 499 permutations. Full statistical results, including 95% confidence intervals and exact P values, are provided in Supplementary Table 1.",
+ "w": 1800,
+ "h": 1550
+}

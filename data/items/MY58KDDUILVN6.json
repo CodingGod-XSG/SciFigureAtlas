@@ -1,0 +1,41 @@
+{
+ "id": "MY58KDDUILVN6",
+ "title": "Schematic diagram of the physical mechanisms for the increase in rain rate of landfalling Tropical cyclone (TC)",
+ "types": [
+  "0702",
+  "0705"
+ ],
+ "topics": [
+  "Precipitation",
+  "Tropical Cyclone",
+  "Atmosphere & Circulation",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global increase in rain rate of tropical cyclones prior to landfall",
+ "authors": "Zhong Q, Gan J, Tu S, Toumi R, Chan JCL",
+ "url": "https://doi.org/10.1038/s41467-025-68070-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6ACAFB",
+  "#86631E",
+  "#8BD6FC",
+  "#EED48C",
+  "#CAEAFE",
+  "#8CB572",
+  "#E2784B",
+  "#2FA6E6"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Schematic diagram of the physical mechanisms for the increase in rain rate of landfalling Tropical cyclone (TC).The white spiral and yellow circle represent the simplified structure of the landfalling TC in North Hemisphere and TC’s vortex circulation, respectively. The orange vector (solid arrow) in front of the TC center indicates the moving direction (MVD) of the TC. Red curved arrows represent the vortex circulation of the TC (wind vector). Black upward arrows represent the vertical velocity of the TC. The cloud represents the asymmetric convection on the offshore side of the vortex circulation that contributes to the precipitation (white dashed lines). Blue and orange vectors represent the offshore (from land towards ocean) and onshore (from ocean towards land) flow respectively. The rainbow-colored bar, green bar, and yellow bar represent the differences in relative humidity, thermal differences, and frictional differences between the ocean and land, respectively.",
+ "w": 1800,
+ "h": 1569
+}

@@ -1,0 +1,32 @@
+{
+ "id": "MY5AYENZGA8II",
+ "title": "Interactions with spatiotemporal factors",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Experimental warming differentially affects vegetative and reproductive phenology of tundra plants",
+ "authors": "Collins CG, Elmendorf SC, Hollister RD, Henry GHR, Clark K, Bjorkman AD, Myers-Smith IH, Prevéy JS, Ashton IW, Assmann JJ, Alatalo JM, Carbognani M, Chisholm C,, et al",
+ "url": "https://doi.org/10.1038/s41467-021-23841-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#96C7E3",
+  "#398EC5",
+  "#1A7BBA",
+  "#216897",
+  "#2B5877"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Interactions with spatiotemporal factors. There was a stronger response of flowering to experimental warming in dry versus moist sites and in sites with year-round OTCs versus summer only. Box plots of raw data indicate median (middle line), 25th, 75th percentile (box), and 5th and 95th percentile (whiskers) as well as outliers (single points). Biological replicates (n) for each subsite can be found in Supplementary Table 6c. The y axis of box and whisker plots and the x axis of density plots show the difference (in days) in the timing of flowering for plants growing in OTC versus CTL plots. Box and whiskers plots are plotted by subsite (all species and years). Colors represent either the soil moisture (wet, moist, dry), or the period of OTC deployment (year-round, summer only) for each subsite. Gray dotted lines denote zero difference (no change) in the timing of phenology between OTC and CTL plots, while points above or below these lines denote a delay, or advancement, respectively. Corresponding density plots of modeled estimates for interactive effects of treatment on the timing of plant phenology are shown above box and whisker plots. Created using the ggplot2 package (v 3.3.2)106 in R.",
+ "w": 1800,
+ "h": 1154
+}

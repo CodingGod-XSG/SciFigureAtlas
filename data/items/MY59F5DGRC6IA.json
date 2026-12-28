@@ -1,0 +1,40 @@
+{
+ "id": "MY59F5DGRC6IA",
+ "title": "Soil carbon stock changes and sequestration potential across Brazilian biomes",
+ "types": [
+  "1001",
+  "0403"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Soil carbon debt from land use change in Brazil",
+ "authors": "Villela JM, Damian JM, Gonçalves DRP, Barioni LG, Cherubin MR, Cerri CEP",
+ "url": "https://doi.org/10.1038/s41467-026-68340-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2A9B8E",
+  "#67B69C",
+  "#E84D9C",
+  "#D8C787",
+  "#5556C8",
+  "#88C7EE",
+  "#D38F4E",
+  "#A5B981"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Soil carbon stock changes and sequestration potential across Brazilian biomes. a Location of studies of SOCstocks under agriculture (AGR) and native vegetation (NV) and gaps in soil C stocks (Mg ha−1) of the biomes at the depths 0–10, 0–20 and 0–30 cm, obtained from the effect size (mean difference) of land use change (NV to AGR); b Overall gaps in SOCstocks (Mg ha−1); c Distribution of soil C sequestration potential (Pg C) across the Brazilian biomes. The bars represent the confidence interval (CI: 95%) of the gap values of soil C stocks and the values next to each mean point () represent the size of the sample evaluated (as presented in Table S1 in supporting information S1). The values for each depth layer are independent and should not be interpreted cumulatively. In Fig. 2a, the free biome boundary data were obtained from IBGE, the data on native vegetation and agricultural areas were obtained from MapBiomas – Coleção 7 of the Annual Land Use and Land Cover Mapping Series (https://brasil.mapbiomas.org/downloads/), and the hydrographic network data were obtained from the ANA metadata catalog (https://metadados.snirh.gov.br/). The data used to map the distribution of the study sites are available in Supplementary Data 1.",
+ "w": 1800,
+ "h": 1642
+}

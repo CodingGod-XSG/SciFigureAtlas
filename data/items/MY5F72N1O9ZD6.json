@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72N1O9ZD6",
+ "title": "Emergence of no-analog lake ice conditions",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Emerging unprecedented lake ice loss in climate change projections",
+ "authors": "Huang L, Timmermann A, Lee SS, Rodgers KB, Yamaguchi R, Chung ES",
+ "url": "https://doi.org/10.1038/s41467-022-33495-3",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#80B4D5",
+  "#6B9ABC",
+  "#F9C45C",
+  "#9CA4E4",
+  "#798BE2",
+  "#5774E2",
+  "#F26D93",
+  "#C7C9EF"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Emergence of no-analog lake ice conditions. a Timeseries of ice duration at a specific lake point (47.6°N, 86.2°W). Each blue dot represents the ice duration of individual ensemble members. The red solid line indicates the ensemble mean of ice duration. The orange histogram shows the probability distribution of the ice duration during 1850–1950. The two green horizontal lines represent two standard deviations around the mean. The difference between the two lines is interpreted as the natural habitat variability range. The left boundary of gray box represents the emergence year (t0) of the anthropogenic signal when ice duration starts to deviate from the range of natural variability (defined as the first year when μ − 2σ (the ensemble mean minus two standard deviations) crossing the lower limit of the natural variability range, i.e., the lower green line, with at least five consecutive years). The right boundary of the gray box is the year (t1) when ice duration completely deviates from the natural variability range (defined as the first year when μ + 2σ crossing the lower limit of the natural variability range). The width of the gray box represents the maximum adaptation time (t1–t0) for species to adapt to no-analog lake ice conditions in terms of ice duration. b Spatial distribution of the year when ice duration starts to deviate from the range of natural variability. Values in the brackets of the color scale are the global mean surface air temperature anomalies of the corresponding years relative to the climatological mean of 1850–1950. The relationship between time and global mean temperature anomaly is illustrated in Supplementary Fig. S6. c Spatial distribution of the year when ice duration completely deviates from the range of natural variability, that is, the eme",
+ "w": 1800,
+ "h": 1388
+}

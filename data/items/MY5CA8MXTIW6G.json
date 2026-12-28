@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8MXTIW6G",
+ "title": "Five key concepts to integrate soil fauna into multitrophic biogeochemistry",
+ "types": [
+  "0702",
+  "1004"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "A soil food web approach to integrate soil fauna into multitrophic biogeochemistry",
+ "authors": "Lejoly JDM, Mason-Jones K, Veen GFC",
+ "url": "https://doi.org/10.1038/s43247-026-03322-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#998054",
+  "#CEA283",
+  "#7A6B45",
+  "#6A4C2E",
+  "#311D49",
+  "#4E2F15",
+  "#567FB0",
+  "#CC914F"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Five key concepts to integrate soil fauna into multitrophic biogeochemistry. This figure illustrates pathways by which soil fauna can influence soil carbon (C) cycling and contribute to particulate organic matter (POM) and mineral-associated organic matter (MAOM) pools: (1) The abiotic constraints for soil fauna and SOM formation pathways are represented in the ‘Climate’ and ‘Soil type’ panes; (2) the importance to consider quality and quantity of C inputs is showed in the ‘Litter quality’ and ‘Ecosystem size hypothesis’ panes, as well as in the different soil compartments associated with contrasting plant inputs (the rhizosphere primarily associated with root exudates, the detritusphere with litter fragments, and the bulk soil with sporadic inputs from litter leachates (orange drops) and bioturbation; (3) the role of soil fauna feeding preferences and how C flows through the soil food web and into SOM pools is illustrated in different soil compartments, of which (4) soil fauna increases the connectivity; and (5) soil fauna pools beyond living biomass are presented in the ‘Carcasses’ and ‘Consumption and excretion’ panes. The latter also links to important feeding traits: a detritivore such as an isopod ingests a great amount of litter, most of which is excreted as feces, because of lower food quality and assimilation rates, while a predator such as a centipede comparatively ingests much smaller amounts of prey, as a result of higher food quality and assimilation rates. Purple arrows indicate C flows through living organisms and black arrows after-life transfers of C and nutrients into SOM pools. The figure was entirely designed by CPiG (Carolina Levicek), including all individual elements.",
+ "w": 1800,
+ "h": 1692
+}

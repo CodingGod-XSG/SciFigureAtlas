@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72OEMZF52",
+ "title": "Examining the individual dimensions of uncertainty affecting local risk estimates",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Quantifying uncertainty in aggregated climate change risk assessments",
+ "authors": "Harrington LJ, Schleussner CF, Otto FEL",
+ "url": "https://doi.org/10.1038/s41467-021-27491-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDB1B2",
+  "#FEFEAA",
+  "#4E8356",
+  "#519A7B",
+  "#284E9E",
+  "#2A3F7A",
+  "#4B6AAA",
+  "#2479AA"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Examining the individual dimensions of uncertainty affecting local risk estimates. As with Fig. 2, the background colours represent the four risk categories (grey is negligible; yellow is moderate; red is high; purple is very high) associated with different thresholds of extreme heat hazards, and governance index thresholds. Panels in the middle column (b, e, h) represent the same scenario as for Fig. 2: the median CMIP5 estimate of the number of people exposed to each of the four risk categories in the year 2050 under SSP2, when global temperatures are 2 °C above early industrial levels. a and c explore variations in these results due to climate model uncertainty; d, f explore variations due to alternative SSP scenarios; and g and i consider differences arising from uncertainty in the vulnerability threshold (as designated with variations of local risk thresholds in the background). The four coloured numbers above each panel denote billions of people within each of the four risk categories.",
+ "w": 1800,
+ "h": 1505
+}

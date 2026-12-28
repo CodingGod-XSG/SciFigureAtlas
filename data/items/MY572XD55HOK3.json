@@ -1,0 +1,35 @@
+{
+ "id": "MY572XD55HOK3",
+ "title": "Total number of cooking (A) or heating (B) devices owned as a function of total household energy devices reported",
+ "types": [
+  "0203"
+ ],
+ "topics": [],
+ "venue": "Nature Sustainability",
+ "year": 2019,
+ "paper": "Household Transitions to Clean Energy in a Multi-Provincial Cohort Study in China",
+ "authors": "Carter E, Yan L, Fu Y, Robinson B, Kelly F, Elliott P, Wu Y, Zhao L, Ezzati M, Yang X, Chan Q, Baumgartner J",
+ "url": "https://doi.org/10.1038/s41893-019-0432-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C2C08C",
+  "#E5B7B7",
+  "#99DEF8",
+  "#D3EBB9",
+  "#9DCC75",
+  "#76C1A2",
+  "#D08381",
+  "#4FC6F1"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Total number of cooking (A) or heating (B) devices owned as a function of total household energy devices reported. Marker size is proportional to the number of participants.",
+ "w": 1800,
+ "h": 683
+}

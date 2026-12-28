@@ -1,0 +1,35 @@
+{
+ "id": "MY5F72NKHEQKD",
+ "title": "Variable importance scores for predicting regenerating TMF age",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Machine Learning"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2025,
+ "paper": "The pan-tropical age distribution of regenerating tropical moist forest",
+ "authors": "Bousfield CG, Edwards DP",
+ "url": "https://doi.org/10.1038/s41559-025-02721-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6EBE6D",
+  "#6197C5",
+  "#AC71B5",
+  "#F4964C",
+  "#95CF92"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Variable importance scores for predicting regenerating TMF age.The variable importance scores from the random forest models for each region, with variables ordered by their total predictive power across all three regional models and coloured by type: environmental variables (purple), variables concerning the surrounding forest landscape (green), variables relating to levels of human pressure (orange) and variables relating to the location of the regenerating forest (blue). Insets: random forest model error (RMSE) and variance explained (R2) for each region. GDP, gross domestic product; HDI, human development; SOC, soil organic carbon.",
+ "w": 1800,
+ "h": 1334
+}

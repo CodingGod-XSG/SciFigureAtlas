@@ -1,0 +1,39 @@
+{
+ "id": "MY53MBUJPP07K",
+ "title": "Nonlinear effect of ENSO on global economic production",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Urban & Population",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Nonlinear El Niño impacts on the global economy under climate change",
+ "authors": "Liu Y, Cai W, Lin X, Li Z, Zhang Y",
+ "url": "https://doi.org/10.1038/s41467-023-41551-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0404FF",
+  "#00CC00",
+  "#FF0000",
+  "#026502",
+  "#8C4715",
+  "#FFA603",
+  "#E6CDAD",
+  "#79CF79"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Nonlinear effect of ENSO on global economic production. a Global nonlinear relationship between D(0)JF(1) Niño3.4 index (normalized) and 3-year cumulative (from year 0 to year 3) change in log GDP per capita for all countries during 1960–2019, with shading indicating the 95% confidence level based on a Bootstrap method (see ‘Statistical significance test’ in Methods). Model includes country-fixed effects, country-specific linear and quadratic trends, mean temperature and precipitation controls. Histograms below show the distribution of country-specific ENSO teleconnection strength. b Same as a, but with countries divided into teleconnected group (brown curve) and weakly-teleconnected group (yellow curve). Histograms below show the distribution of country-specific ENSO teleconnection strength for teleconnected (brown bars) and weakly-teleconnected (yellow bars) countries, respectively. c, d Same as b, but for c agriculture-dependent country group (green curve) and agriculture-independent country group (blue curve), and d high-income country group (green curve) and lower-income country group (red curve).",
+ "w": 1800,
+ "h": 1949
+}

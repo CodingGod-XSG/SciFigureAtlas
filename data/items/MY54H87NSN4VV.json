@@ -1,0 +1,38 @@
+{
+ "id": "MY54H87NSN4VV",
+ "title": "The decadal greenhouse gas (GHG) fluxes of global grassland during the period 1750–2009",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Climate warming from managed grasslands cancels the cooling effect of carbon sinks in sparsely grazed and natural grasslands",
+ "authors": "Chang J, Ciais P, Gasser T, Smith P, Herrero M, Havlík P, Obersteiner M, Guenet B, Goll DS, Li W, Naipal V, Peng S, Qiu C, Tian H, Viovy N, Yue C, Zhu D",
+ "url": "https://doi.org/10.1038/s41467-020-20406-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE7E00",
+  "#56B3E9",
+  "#FA9999",
+  "#009D72",
+  "#DC114F",
+  "#D9E57B",
+  "#2278B0",
+  "#73330D"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The decadal greenhouse gas (GHG) fluxes of global grassland during the period 1750–2009.Light and dark blue bars represent CO2 fluxes from managed and sparsely grazed grassland, respectively; orange and yellow represent CH4 fluxes from managed (domestic livestock) and sparsely grazed (wild grazers) grassland, respectively; light green and dark green represent N2O fluxes from managed and sparsely grazed grassland, respectively; and pink and purple represents land-use change emissions related to grassland from deforestation to pasture and from conversion of grassland to cropland, respectively. Black dots and their error bars indicate net total GHG balance and its 1-sigma uncertainty. Red squares and their error bars indicate the anthropogenic GHG balance after subtracting pre-industrial GHG fluxes. Negative values indicate GHG sinks and positive values indicate GHG sources.",
+ "w": 1126,
+ "h": 842
+}

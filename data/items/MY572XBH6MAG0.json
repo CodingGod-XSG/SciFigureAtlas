@@ -1,0 +1,38 @@
+{
+ "id": "MY572XBH6MAG0",
+ "title": "Schematic deep and surface ocean circulation in the Atlantic Ocean and Agulhas",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Disconnection of the late Pliocene Agulhas Leakage from Atlantic Meridional Overturning Circulation",
+ "authors": "Hou S, Cartagena-Sierra A, Tan N, van der Weijst CMH, Stockhausen M, Liu F, Berke MA, Castañeda IS, Starr A, Peterse F, Sangiorgi F, von der Heydt AS, Sluijs A,, et al",
+ "url": "https://doi.org/10.1038/s41561-026-02055-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7DCCB9",
+  "#32A6C1",
+  "#C5E8B3",
+  "#215EA7",
+  "#EBF7AF",
+  "#22378B",
+  "#E96023",
+  "#D38E67"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Schematic deep and surface ocean circulation in the Atlantic Ocean and Agulhas. a, Conceptual representation of the AMOC and Southern Ocean circulation72. The orange arrows indicate surface currents. The blue arrows indicate intermediate and deep ocean water masses. Crosses indicate locations of deep and intermediate water formation. Dots indicate sites with relevant Pliocene data. Stars indicate sites studied. b, Agulhas system overlaying modern annual mean SST73. The orange lines indicate the Agulhas-associated currents. Circles denote filaments and eddies. The dashed black line denotes the outline of the Agulhas Plateau. Approximate positions of oceanic fronts are marked by SST contours (12 °C, 8 °C and 4 °C isotherms indicate STF, SAF and PF, respectively). AAIW, Antarctic Intermediate Water; AC, Agulhas Current; GS, Gulf Stream; SAF, subantarctic front; PF, polar front. Basemap in a created with tmap74. Basemap in b generated with Giovanni (https://giovanni.gsfc.nasa.gov/giovanni)75.",
+ "w": 1800,
+ "h": 750
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6I41HJUK",
+ "title": "The nexus of interactions in small island systems",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "npj Biodiversity",
+ "year": 2023,
+ "paper": "The land and sea routes to 2030: a call for greater attention on all small islands in global environmental policy",
+ "authors": "Ortiz AMD, Jamero ML, Crespin SJ, Smith Ramirez C, Matias DMS, Reyes JJ, Pauchard A, La Viña AGM",
+ "url": "https://doi.org/10.1038/s44185-023-00023-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EB8C21",
+  "#4157A0",
+  "#C11B2B",
+  "#961657",
+  "#C99D76",
+  "#A0C9D1",
+  "#025D2F",
+  "#B1836C"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The nexus of interactions in small island systems. Anthropogenic activities (orange arrows) such as land use change contribute to climate change, which itself exacerbates these impacts (red arrows). Climate change, invasive species (magenta arrows) and extreme events such as tropical cyclones (blue arrows) also have significant impacts on biodiversity. Feedbacks between these factors will affect the provision of ecosystem services toward human communities (green arrows), as well as threaten unique island species and ecosystems (brown arrows). There are many other important factors in this nexus, such as population growth, affluence, and policy agreements, which all have impacts on biodiversity in an intricate and dynamic system11, reflecting the complexity of island development and conservation. Here, we focus on a simplified representation of this complex system to illustrate the connectedness within island social-ecological systems. Background image was obtained from Pixabay on a CC0 license.",
+ "w": 1800,
+ "h": 1015
+}

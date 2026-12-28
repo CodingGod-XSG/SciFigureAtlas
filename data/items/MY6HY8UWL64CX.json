@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8UWL64CX",
+ "title": "(Left) Our CROMA framework jointly leverages radar↔optical contrastive learning and masked autoencoding to learn rich, self-supervised representations",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "NeurIPS",
+ "year": 2023,
+ "paper": "CROMA: Remote Sensing Representations with Contrastive Radar-Optical Masked Autoencoders",
+ "authors": "Anthony Fuller, Koreen Millard, James R. Green",
+ "url": "https://arxiv.org/abs/2311.00566",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AE58BA",
+  "#019ADE",
+  "#258FD7",
+  "#6176C9",
+  "#414269",
+  "#124A13",
+  "#82A16D",
+  "#9DD5EC"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Figure 1: (Left) Our CROMA framework jointly leverages radar↔optical contrastive learning and masked autoencoding to learn rich, self-supervised representations. (Right) Leverage representations on: unimodal or multimodal data, larger images at test-time, and diverse tasks and methods.",
+ "w": 1800,
+ "h": 802
+}

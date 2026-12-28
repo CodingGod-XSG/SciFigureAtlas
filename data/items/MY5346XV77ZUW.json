@@ -1,0 +1,38 @@
+{
+ "id": "MY5346XV77ZUW",
+ "title": "Proxy evidence for surface freshening along the Pacific-Indian-Atlantic freshwater transport pathway during S1",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "North Pacific meltwater weakens the Atlantic Meridional Overturning Circulation and preconditions Heinrich Stadial 1",
+ "authors": "Sun C, Zhu J, Otto-Bliesner BL, Brady EC, Macarewich SI",
+ "url": "https://doi.org/10.1038/s41467-026-75199-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A2C0D9",
+  "#718EA8",
+  "#FCD6A0",
+  "#4680B2",
+  "#E91F24",
+  "#F69321",
+  "#2B3682",
+  "#7A1214"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Proxy evidence for surface freshening along the Pacific-Indian-Atlantic freshwater transport pathway during S1.a IRD record from U1419 in the Northeast Pacific32. b North Atlantic IRD stack73. c Average of the δ18Osw-ivc records from the Northeast (NE) Pacific synthesized by Praetorius et al.33. d Average of the δ18Osw-ivc records from the Northwest (NW) Pacific. e Average of the δ18Osw-ivc records from the Indo-Pacific Warm Pool region. f Average of the δ18Osw-ivc records from the Agulhas Leakage region. To calculate the averages in (d–f), each individual record is linearly interpolated to a 20-year resolution and the mean deglacial values (20–10 ka) is removed prior to averaging. The color shadings denote ± σ, with the color corresponding to highlighted regions in panels (g–k). The vertical blue bar across the panels on the left highlights S1; the orange hatched bars highlight H1 and Younger Dryas. g Map showing the locations of all δ18Osw-ivc records included. Colored boxes denote individual subregions. The orange arrow indicates the freshwater transport pathway. h–k Zoomed-in maps showing the locations of δ18Osw-ivc records from (h) the Northeast Pacific; (i) the Northwest Pacific; (j) the Indo-Pacific Warm Pool; and (k) the Agulhas Leakage regions. Numbers adjacent to each site correspond to the site information listed in Supplementary Table S2. Maps were generated using the m_map mapping package for MATLAB70.",
+ "w": 1800,
+ "h": 1630
+}

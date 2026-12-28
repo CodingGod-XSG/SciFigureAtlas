@@ -1,0 +1,34 @@
+{
+ "id": "MY572X0SR81J0",
+ "title": "Morphological similarities between the stratigraphy in the mounds and the Mawrth Vallis plateau region",
+ "types": [
+  "0108"
+ ],
+ "topics": [],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Dichotomy retreat and aqueous alteration on Noachian Mars recorded in highland remnants",
+ "authors": "McNeil JD, Fawdon P, Balme MR, Coe AL, Cuadros J, Turner SMR",
+ "url": "https://doi.org/10.1038/s41561-024-01634-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#66739C",
+  "#8797BD",
+  "#A99B6F",
+  "#BFB183",
+  "#94865D",
+  "#D5C89A",
+  "#7D6F48",
+  "#434E75"
+ ],
+ "hues": [
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Morphological similarities between the stratigraphy in the mounds and the Mawrth Vallis plateau region. a, CTX P21_009102_2063 draped over CTX64 DTM (MarsSI65) showing three kilometre-scale mounds with bright-toned materials in their upper sections. b, HiRISE66 RED image ESP_026811_2045 of Tarrafal crater in the highland plateau surrounding Mawrth Vallis. c, HiRISE IRB (infrared-red-blue) ESP_063905_2065 showing dark and light-toned horizontal layering in a mound from a. d, Morphologically similar layering in the northern wall of Tarrafal crater (ESP_026811_2045). Locations of a and b are shown in Fig. 2a. Illumination angles are shown in the bottom left of c and d.",
+ "w": 1800,
+ "h": 1304
+}

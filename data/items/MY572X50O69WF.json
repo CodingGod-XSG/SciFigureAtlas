@@ -1,0 +1,38 @@
+{
+ "id": "MY572X50O69WF",
+ "title": "CO2 emissions and unit production cost of global steel plants by region and ownership",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Technological pathways for cost-effective steel decarbonization",
+ "authors": "Wu X, Meng J, Liang X, Sun L, Coffman D, Kontoleon A, Guan D",
+ "url": "https://doi.org/10.1038/s41586-025-09658-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4EBAD4",
+  "#1866A1",
+  "#F8D898",
+  "#92CFC0",
+  "#FAA3A9",
+  "#7F5F48",
+  "#EFA680",
+  "#ADC7E7"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "CO2 emissions and unit production cost of global steel plants by region and ownership. a–d, BF–BOF (a), BF–OHF (b), DRI–EAF (c) and Scrap–EAF (d) plants, coloured by region. e–h, BF–BOF (e), BF–OHF (f), DRI–EAF (g) and Scrap–EAF (h) plants re-coloured by ownership, grouped into 14 categories: 8 of the top-10 companies and smaller companies with carbon-neutrality targets, the remaining 2 of the top-10 companies, companies ranked 11–30 and 31–50, and those ranked beyond 50 without neutrality commitments. Each panel presents all global steel plants using the specified processing route, ordered by unit production cost.",
+ "w": 1800,
+ "h": 1795
+}

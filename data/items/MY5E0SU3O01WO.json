@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0SU3O01WO",
+ "title": "Application of WHiLD-HM to investigate extreme pluvial and drought events",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Flood",
+  "Drought",
+  "Streamflow"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A 4-km long-term (1952-2025) daily hydrometeorological dataset for the western United States",
+ "authors": "Madakumbura GD, Abolafia-Rosenzweig R, He C, Jones J, He Q, Revel M, Wang B, Williams AP",
+ "url": "https://doi.org/10.1038/s41597-026-07642-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#97BDD9",
+  "#B5D4EB",
+  "#76A3C7",
+  "#E4BAA1",
+  "#1960A7",
+  "#3E88C3",
+  "#0C3971",
+  "#657D9F"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Application of WHiLD-HM to investigate extreme pluvial and drought events. (a–c) Anomaly of water year maximum floodplain depth during the 1964/65 extreme flood in northern California/Pacific Northwest. (d–f) Water year maximum streamflow during the 1976/77 extreme drought in California. The black boxes in panels (b) and (f) indicate example regions where the observed and modeled streamflow values shown in the insets are estimated.",
+ "w": 1800,
+ "h": 1537
+}

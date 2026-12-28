@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6HCH1NRU",
+ "title": "Example procedure flow for a solar suitability analysis",
+ "types": [
+  "0701",
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "npj Biodiversity",
+ "year": 2026,
+ "paper": "Practitioner perceptions of biodiversity criteria for solar suitability analyses in the United States",
+ "authors": "Condon D, Levin MO, Smith AB, Morelli TL, Krasner NZ, Forester E, Holmes C, Narwold BP, Kalies EL, Wu GC, Gade MR, Kays R, Robinson F, Hernandez RR",
+ "url": "https://doi.org/10.1038/s44185-026-00133-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C6B796",
+  "#BAD7A6",
+  "#8CB76E",
+  "#6B8C49",
+  "#A69464",
+  "#D7EEBC"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Example procedure flow for a solar suitability analysis. The process begins with selecting binary and assessment criteria, including biodiversity-relevant factors such as slope, restricted land uses, taxa of interest, critical species habitat, irradiance, and proximity to notable land uses. Criteria are then weighed to generate spatially explicit suitability and exclusion layers, which are combined to identify potential sites for large-scale solar facilities. Icons from NounProject.com™.",
+ "w": 1800,
+ "h": 1003
+}

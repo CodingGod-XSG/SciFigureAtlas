@@ -1,0 +1,31 @@
+{
+ "id": "MY6HY8WD4M74Y",
+ "title": "The Diffusion Transformer (DiT) architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICCV",
+ "year": 2023,
+ "paper": "Scalable Diffusion Models with Transformers",
+ "authors": "William Peebles, Saining Xie",
+ "url": "https://arxiv.org/abs/2212.09748",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C6DAFD",
+  "#FCE9CE",
+  "#F9CC8B"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Figure 3. The Diffusion Transformer (DiT) architecture. Left: We train conditional latent DiT models. The input latent is decomposed into patches and processed by several DiT blocks. Right: Details of our DiT blocks. We experiment with variants of standard transformer blocks that incorporate conditioning via adaptive layer norm, cross-attention and extra input tokens. Adaptive layer norm works best.",
+ "w": 1800,
+ "h": 756
+}

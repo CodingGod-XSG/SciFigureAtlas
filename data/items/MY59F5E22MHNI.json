@@ -1,0 +1,41 @@
+{
+ "id": "MY59F5E22MHNI",
+ "title": "Climate, geomorphic activity, and eolian sediment transport in SW North America",
+ "types": [
+  "0702",
+  "0705"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Paleoclimate",
+  "Carbon & Emissions",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Higher interglacial dust fluxes relative to glacial periods in southwestern North American deserts",
+ "authors": "Staley SE, Fawcett PJ, Anderson RS, Kirby ME",
+ "url": "https://doi.org/10.1038/s41467-025-65744-6",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2EA647",
+  "#AB8C72",
+  "#88BF43",
+  "#10783F",
+  "#929D60",
+  "#3B8A65",
+  "#EACAA7",
+  "#273986"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Climate, geomorphic activity, and eolian sediment transport in SW North America. a Hillslopes are generally stable during glacial periods, limiting fine sediment delivery to and exposure on alluvial systems. Pluvial lakes limit playa emissions. High baseflow conditions erode fluvial tributaries and deliver sediment to mainstem floodplains, where they contribute to dust emission. (MIS = Marine Isotope Stage). b Glacial-to-interglacial transitions lead to widespread geomorphic instability on hillslopes. Hillslope sediments are transported downstream into alluvial systems and terminal basins, where they become exposed, promoting dust emission. c Following this initial pulse of sediment, interglacial periods are marked by more supply-limited conditions on alluvial and playa dust sources. Low baseflow conditions confine products of hillslope erosion to tributaries, limiting fluvial dust source emissions.",
+ "w": 1800,
+ "h": 1533
+}

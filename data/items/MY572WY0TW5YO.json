@@ -1,0 +1,33 @@
+{
+ "id": "MY572WY0TW5YO",
+ "title": "Monthly percentage of good days for Type 1 and Type 2 users for select decades under a high and a low emission scenario",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Carbon & Emissions"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Projected decrease in trail access in the Arctic",
+ "authors": "Ford JD, Clark DG, Copland L, Pearce T, IHACC Research Team, Harper SL",
+ "url": "https://doi.org/10.1038/s43247-023-00685-w",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDCFAE",
+  "#425B8D",
+  "#6983B2",
+  "#9EB8DA"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Monthly percentage of good days for Type 1 and Type 2 users for select decades under a high and a low emission scenario. There is potential for adaptation to improve trail access under high and low emissions scenarios by giving Type 2 users (low-risk tolerance) the competence and confidence of Type 1 users (average).",
+ "w": 1800,
+ "h": 1676
+}

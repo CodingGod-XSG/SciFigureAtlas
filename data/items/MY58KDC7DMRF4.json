@@ -1,0 +1,35 @@
+{
+ "id": "MY58KDC7DMRF4",
+ "title": "Record-breaking surge of upstream-downstream zonal consistency (UDZC) in the Eurasian jet",
+ "types": [
+  "0304"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Record-breaking emergence of upstream-downstream zonal-consistent variation in the Eurasian jet axis",
+ "authors": "Lin L, Hu C, Chen D, Wu R, Lian T, Chen Q, Wu Z, Yang S",
+ "url": "https://doi.org/10.1038/s41467-026-68772-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#368137",
+  "#FF0000",
+  "#0A78E5",
+  "#0C6685",
+  "#F9764F",
+  "#8ABC86",
+  "#9373DC",
+  "#ADB8E6"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Record-breaking surge of upstream-downstream zonal consistency (UDZC) in the Eurasian jet.a Climatology of the Eurasian jet by the 200-hPa zonal wind (U200; green shading; units: m s−1) and the standard deviation of U200 (contours; units: m s−1). Blue and red line represent the climatological western jet axis (WJA) and eastern jet axis (EJA). b Year-to-year variability of WJA and EJA indices, with R1 and R2 representing the correlation coefficient between the two indices during the first period (1958–1998) and the second period (1999–2022). c The evolution of the UDZC measured by the 21-year sliding correlation between WJA and EJA indices in the Eurasian jet axis in multi-source data.",
+ "w": 1800,
+ "h": 1842
+}

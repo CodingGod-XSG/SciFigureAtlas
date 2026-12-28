@@ -1,0 +1,36 @@
+{
+ "id": "MY5346YCKTIX0",
+ "title": "Comparison of CO2 emissions from Chinese inland waters in the 1980s and 2010s",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Substantial decrease in CO<sub>2</sub> emissions from Chinese inland waters due to global change",
+ "authors": "Ran L, Butman DE, Battin TJ, Yang X, Tian M, Duvert C, Hartmann J, Geeraert N, Liu S",
+ "url": "https://doi.org/10.1038/s41467-021-21926-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BDC6FF",
+  "#FF9C73",
+  "#4B68FF",
+  "#9CADFF",
+  "#7B8CFF",
+  "#1031F9",
+  "#EE4A01",
+  "#9C3101"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Comparison of CO2 emissions from Chinese inland waters in the 1980s and 2010s.Upper: relative importance of different Strahler order streams in riverine CO2 evasion. Lower: relative contributions of rivers, lakes, and reservoirs in total CO2 efflux. The sizes of the pie charts are proportional to the riverine CO2 evasion flux. Percentage contributions are given for headwater (first–second orders), intermediate (third–fifth orders), and large (sixth–eighth orders) streams.",
+ "w": 1800,
+ "h": 1205
+}

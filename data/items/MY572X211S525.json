@@ -1,0 +1,39 @@
+{
+ "id": "MY572X211S525",
+ "title": "Ice-cavity overturning circulation",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Atmosphere & Circulation",
+  "Ocean"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2025,
+ "paper": "Regional conditions determine thresholds of accelerated Antarctic basal melt in climate projection",
+ "authors": "Song P, Scholz P, Knorr G, Sidorenko D, Timmermann R, Lohmann G",
+ "url": "https://doi.org/10.1038/s41558-025-02306-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C53F3D",
+  "#FAD5C2",
+  "#CECEFF",
+  "#991728",
+  "#ACD2E5",
+  "#F3AD8B",
+  "#DA715C",
+  "#FF983F"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Ice-cavity overturning circulation. a, Time series of net heat flux into FRIS and RIS cavities from HIST, SSP245 and SSP585 runs. b–d, Overturning stream functions in FRIS (top) and RIS (bottom) cavities for ICE-HIST 1860s (b), ICE-SSP245 2160s (c) and ICE-SSP585 2160s (d), indicated in light blue in a. Red with solid contour lines indicates clockwise circulation, and blue with dashed contour lines indicates counterclockwise circulation. The contours and the colour bar are not uniformly spaced. TW, terawatt.",
+ "w": 1800,
+ "h": 1246
+}

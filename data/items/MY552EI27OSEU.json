@@ -1,0 +1,34 @@
+{
+ "id": "MY552EI27OSEU",
+ "title": "Heatwave impacts on streamflow",
+ "types": [
+  "0903",
+  "0302"
+ ],
+ "topics": [
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The unprecedented Pacific Northwest heatwave of June 2021",
+ "authors": "White RH, Anderson S, Booth JF, Braich G, Draeger C, Fei C, Harley CDG, Henderson SB, Jakob M, Lau CA, Mareshet Admasu L, Narinesingh V, Rodell C, Roocroft E, W, et al",
+ "url": "https://doi.org/10.1038/s41467-023-36289-3",
+ "fig": "Fig. 9",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2077B3",
+  "#A2B2D1",
+  "#B8D4E7",
+  "#5E9BC6",
+  "#7EB0D2",
+  "#134262"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Heatwave impacts on streamflow. Streamflow observations at nine stream gauge stations in 2021 (black line) relative to the 1979–2020 median (blue line) and 1 standard deviation range (shaded). Gauges are organized from top to bottom by basin glacier coverage: highly glaciated basins (a–c), lightly glaciated basins (d–f), and minimally or non-glaciated basins (g–i). See Supplementary Fig. S6 for locations of these gauges.",
+ "w": 1800,
+ "h": 1188
+}

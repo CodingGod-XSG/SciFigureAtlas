@@ -1,0 +1,33 @@
+{
+ "id": "MY52STIRCG3AG",
+ "title": "Time evolution towards 2100 of the four climate variables identified as key in our statistical models",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Causes and implications of the unforeseen 2016 extreme yield loss in the breadbasket of France",
+ "authors": "Ben-Ari T, Boé J, Ciais P, Lecerf R, Van der Velde M, Makowski D",
+ "url": "https://doi.org/10.1038/s41467-018-04087-x",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5EBAEA",
+  "#AFD7EF",
+  "#0E0A9E",
+  "#F33C13"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Time evolution towards 2100 of the four climate variables identified as key in our statistical models. a Precipitation in spring (mm per day), b Precipitation in November (mm per day), c Number of days with Tmax between 0 and 10 °C and d Minimum temperature in June (°C). The anomalies relative to the 1959–1988 reference period are shown in Supplementary Fig. 8. The blue lines show the multi-model signal derived from an ensemble of 13 CMIP5 models and estimated by locally weighted scatterplot smoothing (loess) (solid line: RCP2.6 scenario. Dashed line: RCP8.5 scenario). SAFRAN reanalysis data are shown with dark grey lines (thick dashed line: loess results, thin line: yearly values). The light (dark) blue shaded areas show the 20–80% (5–95%) range of the model outputs distribution assuming the independence of models, for the historical and RCP26 simulations. The associated delimiting quantiles are estimated with a local polynomial quantile regression. The grey points show the yearly model outputs",
+ "w": 1800,
+ "h": 1415
+}

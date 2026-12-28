@@ -1,0 +1,38 @@
+{
+ "id": "MY572X7BCPFTM",
+ "title": "Frequency of socio-economic drivers discussed together with food systems transformations",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Urban & Population"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "A systematic review of sustainable food systems identifies socio-economic pathways driving food systems transformations",
+ "authors": "Chrisendo D, Heikonen S, Piipponen J, Banafa T, Deryng D, El Wali M, Heino M, Irz X, Jalava M, Láng-Ritter J, Mazac R, Niva V, Pihlajamäki M, Roitto M, Tuomisto, et al",
+ "url": "https://doi.org/10.1038/s43016-026-01317-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#44AA99",
+  "#AA4499",
+  "#332187",
+  "#87CCED",
+  "#6C6003",
+  "#872154",
+  "#D7A7CF",
+  "#BAB589"
+ ],
+ "hues": [
+  "purple",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Frequency of socio-economic drivers discussed together with food systems transformations. The numbers and the background colour in the heat map grid show the number of papers that analysed each socio-economic driver together with each food systems transformation.",
+ "w": 1800,
+ "h": 1547
+}

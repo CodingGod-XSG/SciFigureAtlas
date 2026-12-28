@@ -1,0 +1,36 @@
+{
+ "id": "MY6K1R3LMECGH",
+ "title": "The face pop-out paradigm—illustrative set-up and primary looking measures data plots",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Human Behaviour",
+ "year": 2024,
+ "paper": "Infants' looking preferences for social versus non-social objects reflect genetic variation",
+ "authors": "Portugal AM, Viktorsson C, Taylor MJ, Mason L, Tammimies K, Ronald A, Falck-Ytter T",
+ "url": "https://doi.org/10.1038/s41562-023-01764-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E65B48",
+  "#93CAC5",
+  "#C7A48A",
+  "#55371F",
+  "#A2814E",
+  "#EA8C7F",
+  "#BA856A",
+  "#518287"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "The face pop-out paradigm—illustrative set-up and primary looking measures data plots. a, An infant viewing one trial of the face pop-out task. Illustration by author A. M. P. b, Raincloud plots54 (centre lines represent the median, box limits represent upper and lower quartile, whiskers represent 1.5× interquartile range, and outliers are not presented) of the three primary looking measures derived from the task, across 536 5-month-old infants: face orienting (mean was significantly above chance level, highlighted as a dashed vertical line; one-sample two-tailed VTwin 1(273) = 25,558, P < 0.001, d = 0.54, 95% CI 0.25 to 0.33; VTwin 2(261) = 23,159, P < 0.001, d = 0.49, 95% CI 0.25 to 0.33), face preference (mean was significantly above chance level, highlighted as a dashed vertical line, tTwin 1(273) = 28.29, P < 0.001, d = 1.71, 95% CI 0.42 to 0.46; tTwin 2(261) = 26.31, P < 0.001, d = 1.63, 95% CI 0.41 to 0.45), and efficiency of visual exploration (number of objects explored during the first 10 s of trial).",
+ "w": 1800,
+ "h": 1319
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6K6SHQS9",
+ "title": "ProteinMPNN architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Science",
+ "year": 2022,
+ "paper": "Robust deep learning-based protein sequence design using ProteinMPNN",
+ "authors": "Dauparas J, Anishchenko I, Bennett N, Bai H, Ragotte RJ, Milles LF, Wicky BIM, Courbet A, de Haas RJ, Bethel N, Leung PJY, Huddy TF, Pellock S, Tischer D, Chan, et al",
+ "url": "https://doi.org/10.1126/science.add2187",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E79797",
+  "#B6D7A8",
+  "#FBE4CC",
+  "#A1C5EA",
+  "#EEB8B9",
+  "#B3A6D6",
+  "#FEE59A",
+  "#7C6777"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "ProteinMPNN architecture. (A) Distances between N, Ca, C, O, and virtual Cb are encoded and processed using a message passing neural network (Encoder) to obtain graph node and edge features. The encoded features together with a partial sequence are used to generate amino acids iteratively in a random decoding order. (B) A fixed left to right decoding cannot use sequence context (green) for preceding positions (yellow) whereas a model trained with random decoding orders can be used with arbitrary decoding order during the inference. The decoding order can be chosen such that the fixed context is decoded first. (C) Residue positions within and between chains can be tied together, enabling symmetric, repeat protein, and multistate design. In this example, a homo-trimer is designed with coupling of positions in different chains. Predicted logits for tied positions are averaged to get a single probability distribution from which amino acids are sampled.",
+ "w": 1800,
+ "h": 1081
+}

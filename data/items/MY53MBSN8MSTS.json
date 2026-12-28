@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBSN8MSTS",
+ "title": "Flood return period curves for the historical period of 1980–2005 (black) and future period of 2070–2095 (blue: only eff",
+ "types": [
+  "0505"
+ ],
+ "topics": [
+  "Flood",
+  "Sea Level & Coast",
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Climate change exacerbates hurricane flood hazards along US Atlantic and Gulf Coasts in spatially varying patterns",
+ "authors": "Marsooli R, Lin N, Emanuel K, Feng K",
+ "url": "https://doi.org/10.1038/s41467-019-11755-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0304FB",
+  "#FE0303",
+  "#BCDDF5",
+  "#F5BABB",
+  "#FA1E1F",
+  "#262BFA",
+  "#EC8E92",
+  "#9FB3EC"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Flood return period curves for the historical period of 1980–2005 (black) and future period of 2070–2095 (blue: only effects of TC changes, red: compound effects of SLR and TCs) at selected coastal counties. a–c Representative counties in New England; d–f representative counties in mid Atlantic; g–i representative counties in southeast Atlantic; j–l representative counties in Gulf of Mexico. Empirical data points for the historical period are shown as black circles. Solid lines represent the best estimates of flood return periods. Shaded areas cover the very likely range estimates (i.e., 90% statistical confidence interval). Future projections are weighted average over the six climate models. Flood levels are relative to mean higher high water (MHHW, obtained from https://vdatum.noaa.gov). Source data are provided as a Source data file",
+ "w": 1800,
+ "h": 1355
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SUT1KLGI",
+ "title": "The decadal hindcast skill for terrestrial water storage with varying skill of initial conditions and climate forecasts",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Water Resources"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Benchmark decadal forecast skill for terrestrial water storage estimated by an elasticity framework",
+ "authors": "Zhu E, Yuan X, Wood AW",
+ "url": "https://doi.org/10.1038/s41467-019-09245-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FED498",
+  "#FEAB73",
+  "#FE7754",
+  "#98E9FE",
+  "#F62633",
+  "#54AFFE",
+  "#264AF8",
+  "#A40020"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The decadal hindcast skill for terrestrial water storage with varying skill of initial conditions and climate forecasts. The results are for 4-year mean basin-averaged terrestrial water storage over three selected basins (a–d Amazon; e–h Yangtze; i–l Yenisei) at different lead times. x- and y-axes represent skill for initial hydrological conditions (IHCs) and decadal climate forecasts (DCFs). The skill used here is the Nash-Sutcliffe efficiency (NSE), with a value of one representing a perfect forecast, and a value less than zero representing a forecast poorer than a climatological forecast",
+ "w": 1800,
+ "h": 2321
+}

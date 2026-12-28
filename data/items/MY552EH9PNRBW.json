@@ -1,0 +1,38 @@
+{
+ "id": "MY552EH9PNRBW",
+ "title": "Clustered heatmap illustrating the percentage of grid cells characterized by different permafrost landforms within Level IV ecoregions",
+ "types": [
+  "0601",
+  "0804"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Permafrost landsystems define regional variability in climate change effects on northern environments",
+ "authors": "Kokelj SV, Wolfe SA, Weiss N, Froese D, Baltzer JL, Lantz TC, O'Neill HB, Morse PD, Sniderhan A, Speetjens NJ, Van der Sluijs J, Alvarez A, Tank SE, Gruber S, et al",
+ "url": "https://doi.org/10.1038/s41467-026-71216-2",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#440153",
+  "#F5E0C1",
+  "#444887",
+  "#297B8D",
+  "#33B17C",
+  "#4B2874",
+  "#C4F0EF",
+  "#EFE422"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Clustered heatmap illustrating the percentage of grid cells characterized by different permafrost landforms within Level IV ecoregions. The heatmap illustrates how permafrost landforms (horizontal axis) cluster as assemblages for the 14 a priori Level IV ecoregions (vertical axis). The Ecoregion labels indicate Level IV ecoregions and the Level II & III ecoregions they nest within are in italics. The landform dendrograms hierarchically cluster variation, expressing common permafrost landform assemblages. The Level IV ecoregion dendrogram displays their similarity and hierarchical clustering based on landform assemblages, and the first-order split divides the Tundra and Taiga biomes. In the landform assemblage dendrogram, the first-order split separates (a) lowland polygonal peatland assemblages from the remainder of landforms. The second-order split separates (b) ramparted thermokarst lake and pond, and peatland collapse scar assemblages, predominantly in the Taiga, from (c) the remainder of the landforms. Supplementary Table 1 provides information on permafrost landforms. Supplementary Table 2 provides information on the Northwest Territories Ecological Land Classification framework.",
+ "w": 1800,
+ "h": 1251
+}

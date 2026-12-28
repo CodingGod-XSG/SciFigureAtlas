@@ -1,0 +1,39 @@
+{
+ "id": "MY5346YRWOPLF",
+ "title": "The percentage of rural versus urban deltas that meet the strategy-specific thresholds following an SSP2-4.5 scenario",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "River & Basin",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Physical limits of sea-level rise adaptation in global river deltas",
+ "authors": "Lasch KG, Nienhuis JH, Winter G, Haasnoot M",
+ "url": "https://doi.org/10.1038/s41467-026-69517-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D7E5A3",
+  "#ECB8AA",
+  "#A5D7C8",
+  "#9ABCDD",
+  "#1F3F7E",
+  "#C34C27",
+  "#E2BF3B",
+  "#1F957B"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The percentage of rural versus urban deltas that meet the strategy-specific thresholds following an SSP2-4.5 scenario. The physically feasible adaptation strategies for a rural deltas with low population densities and b urban deltas with densely populated areas. The outline of each circle implies 100% of deltas and the white space within the radar plot represents deltas that cannot adopt a certain strategy.",
+ "w": 1800,
+ "h": 756
+}

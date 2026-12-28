@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDFK8F24Q",
+ "title": "Overview of CGMega framework",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "CGMega: explainable graph neural network framework with attention mechanisms for cancer gene module dissection",
+ "authors": "Li H, Han Z, Sun Y, Wang F, Hu P, Gao Y, Bai X, Peng S, Ren C, Xu X, Liu Z, Chen H, Yang Y, Bo X",
+ "url": "https://doi.org/10.1038/s41467-024-50426-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5D97F",
+  "#63A4D7",
+  "#BE0708",
+  "#132882",
+  "#D3504B",
+  "#E39191",
+  "#81BEFE",
+  "#E3B2FE"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Overview of CGMega framework. a CGMega pipeline. First, condensed Hi-C features were obtained by removing SV effects, ICE normalization, and SVD on raw Hi-C contact map step-by-step. Simultaneously, we calculated omics features, including SNVs and CNVs frequencies for each gene as well as epigenetic densities within each gene promoter. To combine multi-omics information, we created a graph, where nodes represent genes and edges are derived from CPDB PPIs. Node features were the concatenations of condensed Hi-C features and omics features. Next, a cancer gene prediction model consisting of two Graph Transformer layers, two Layer-Norm layers, one max-pooling layer, and two fully connected linear layers was constructed. Finally, the model-agnostic approach GNNExplainer was employed to detect cancer gene modules. b GNNExplainer interpretation. Given a gene (represented as a node in a graph), GNNExplainer identified a subgraph G that contains the relevant features crucial for the prediction. G is a connected subgraph where the gene nodes cover at most a two-hop region with no more than 20 edges.",
+ "w": 1800,
+ "h": 1098
+}

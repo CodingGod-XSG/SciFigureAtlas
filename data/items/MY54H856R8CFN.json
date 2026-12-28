@@ -1,0 +1,40 @@
+{
+ "id": "MY54H856R8CFN",
+ "title": "A conceptual diagram illustrating the impact of warming on SOC formation and accrual and the underlying microbial mechan",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Microbially mediated mechanisms underlie soil carbon accrual by conservation agriculture under decade-long warming",
+ "authors": "Tian J, Dungait JAJ, Hou R, Deng Y, Hartley IP, Yang Y, Kuzyakov Y, Zhang F, Cotrufo MF, Zhou J",
+ "url": "https://doi.org/10.1038/s41467-023-44647-4",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CFB899",
+  "#8C7558",
+  "#B89E6D",
+  "#729234",
+  "#57711B",
+  "#AFE386",
+  "#B65216",
+  "#0CA4D5"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "A conceptual diagram illustrating the impact of warming on SOC formation and accrual and the underlying microbial mechanisms through plant C inputs, community succession, physiology adjustment and necromass production under conservation agriculture over decadal timescales. The main processes include (1) substrate availability increased due to plant C input (e.g., crop residues from aboveground biomass, root biomass and root exudates) with warming; (2–3) the above processes worked as ‘trigger’ for driving microbial community succession (observed by high temporal scaling rates and increasingly divergent succession for fungal community) and microbial physiological adjustments (e.g., high CUE and growth efficiency). In parallel, the altered microbial metabolism-associated functional genes were observed indicated by an increased relative abundance of genes involved in microbial growth potentials and labile C degradation, but decreased genes encoding recalcitrant C degradation; (4) gradually strengthened microbial carbon pump observed as microbial necromass (especially fungal necromass) enters the carbon pools and drive new carbon formation and accrual.",
+ "w": 1800,
+ "h": 1967
+}

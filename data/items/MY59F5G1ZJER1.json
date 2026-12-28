@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5G1ZJER1",
+ "title": "Geographic patterns of crop-yield benefits from sowing and cultivar adaptation",
+ "types": [
+  "0101",
+  "0107"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global crop yields can be lifted by timely adaptation of growing periods to climate change",
+ "authors": "Minoli S, Jägermeyr J, Asseng S, Urfels A, Müller C",
+ "url": "https://doi.org/10.1038/s41467-022-34411-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#988CC4",
+  "#99709E",
+  "#88A4DA",
+  "#8FCBE5",
+  "#F99677",
+  "#B6D7EB",
+  "#C6806E",
+  "#8F5D5A"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Geographic patterns of crop-yield benefits from sowing and cultivar adaptation. Yield benefits are computed as the relative difference (%) between the timely adaptation and no adaptation scenarios in the same climate period (2080–2099, RCP6.0). No adaptation indicates a scenario in which crop sowing dates and cultivars remain unchanged compared to the reference period (1986–2005). Yield benefits are reported for (a) all five crops aggregated (area-weighted mean of yields per grid cell) and for (b–f) each individual crop (maize, rice, sorghum, soybean and wheat). Adaptation benefits are shown as the mean across four GCMs. Maps for individual GCMs are reported in the Supplementary Information. In grid cells where adaptation lead to either no benefit or maladaptation (negative yield change), adaptation is not considered.",
+ "w": 1800,
+ "h": 1153
+}

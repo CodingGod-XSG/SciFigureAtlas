@@ -1,0 +1,37 @@
+{
+ "id": "MY572WWPQLFQM",
+ "title": "Sampled sites: spatial distribution and climatological variation",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Basin-wide variation in tree hydraulic safety margins predicts the carbon balance of Amazon forests",
+ "authors": "Tavares JV, Oliveira RS, Mencuccini M, Signori-Müller C, Pereira L, Diniz FC, Gilpin M, Marca Zevallos MJ, Salas Yupayccana CA, Acosta M, Pérez Mullisaca FM, Ba, et al",
+ "url": "https://doi.org/10.1038/s41586-023-05971-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAE71C",
+  "#B4D681",
+  "#441C57",
+  "#20938A",
+  "#306B8D",
+  "#433A7F",
+  "#ABD9F4",
+  "#31B27B"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Sampled sites: spatial distribution and climatological variation. The map depicts long-term climatical water deficit (CWD) obtained from ref. 63 (2.5 arcsec resolution). Bar graphs show mean precipitation per month (1998–2016) per site. The red lines at 100 mm represent the definition of dry season, where the monthly precipitation is below 100 mm. Precipitation data were obtained from TRMM (the Tropical Rainfall Measuring Mission—TMPA/3B43 v.7) at 0.25° spatial resolution64. Aseasonal ever-wet sites (blue bars): Sucusari (SUC) and Allpahuayo (ALP-1 and ALP-2). Intermediate DSL sites (green bars): Acre (FEC), Caxiuanã (CAX), Manaus (MAN), Tambopata (TAM) and Tapajós (TAP). Ecotonal long DSL sites (brown bars): Kenia (KEN-1 and KEN-2) and Nova Xavantina (NVX).",
+ "w": 1800,
+ "h": 1137
+}

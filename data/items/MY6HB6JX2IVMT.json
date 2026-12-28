@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6JX2IVMT",
+ "title": "Interpretable biologically informed deep learning",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2021,
+ "paper": "Biologically informed deep neural network for prostate cancer discovery",
+ "authors": "Elmarakeby HA, Hwang J, Arafeh R, Crowdis J, Gang S, Liu D, AlDubayan SH, Salari K, Kregel S, Richter C, Arnoff TE, Park J, Hahn WC, Van Allen EM",
+ "url": "https://doi.org/10.1038/s41586-021-03922-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF1CC",
+  "#FFD967",
+  "#EC7C30",
+  "#2F5596",
+  "#F3AD85",
+  "#4572C3",
+  "#A9D08E",
+  "#C00101"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Interpretable biologically informed deep learning. P-NET is a neural network architecture that encodes different biological entities into a neural network language with customized connections between consecutive layers (that is, features from patient profile, genes, pathways, biological processes and outcome). In this study, we focus primarily on processing mutations and copy-number alterations. The trained P-NET provides a relative ranking of nodes in each layer to inform generation of biological hypotheses. Solid lines show the flow of information from the inputs to generate the outcome and dashed lines show the direction of calculating the importance score of different nodes. Candidate genes are validated to understand their function and mechanism of action.",
+ "w": 1607,
+ "h": 651
+}

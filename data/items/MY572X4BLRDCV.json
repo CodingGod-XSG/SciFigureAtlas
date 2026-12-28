@@ -1,0 +1,37 @@
+{
+ "id": "MY572X4BLRDCV",
+ "title": "Comparison of FMC seasonal trends across fuel types",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Unprecedented UK heatwave harmonised drivers of fuel moisture creating extreme temperate wildfire risk",
+ "authors": "Ivison K, Little K, Orpin A, Belcher CM, Clay GD, Doerr SH, Smith TEL, Andersen R, Graham LJ, Kettridge N",
+ "url": "https://doi.org/10.1038/s43247-025-02746-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CD9A63",
+  "#C58E14",
+  "#EFBF72",
+  "#8DC661",
+  "#7B4D27",
+  "#EABD29",
+  "#966B34",
+  "#B6E6A0"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Comparison of FMC seasonal trends across fuel types. Seasonal variation of fuel moisture content (FMC) of live Calluna, dead Calluna and the organic soil layer. Live FMC is lowest in spring and increases in summer as green leaves emerge. Dead FMC is driven by short-term weather, increasing in wet conditions and decreasing in warm, dry conditions. Organic FMC is influenced by water retention and soil drainage so is at least partly driven by weather conditions, but this effect may be delayed. These drivers may shift under extreme weather conditions.",
+ "w": 1800,
+ "h": 998
+}

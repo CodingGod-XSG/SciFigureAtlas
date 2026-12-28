@@ -1,0 +1,35 @@
+{
+ "id": "MY5E0SV8I37TP",
+ "title": "Changes in the fraction of events per season",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Climate Projection"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Rethinking future flood hazard: Hourly data challenge daily flood projections in Alpine catchments",
+ "authors": "Astagneau PC, Wood RR, Brunner MI",
+ "url": "https://doi.org/10.1126/sciadv.aed6012",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2E8B57",
+  "#F1C40F",
+  "#1B4F72",
+  "#A04000"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Changes in the fraction of events per season. Fraction of events for the historical period (1991–2020) (A and C) and the future period (2070–2099) (B and D) across time resolutions (daily versus hourly) and groups of catchments with different snow fractions.",
+ "w": 1800,
+ "h": 1342
+}

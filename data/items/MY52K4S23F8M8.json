@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4S23F8M8",
+ "title": "The nonlinear sensitivity of snowpack to warming augers accelerating water security risks for highly populous snow-dependent basins",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Evidence of human influence on Northern Hemisphere snow loss",
+ "authors": "Gottlieb AR, Mankin JS",
+ "url": "https://doi.org/10.1038/s41586-023-06794-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9CCB5",
+  "#059E74",
+  "#A5CDE2",
+  "#D35F03",
+  "#4E75AC",
+  "#DC715C",
+  "#E49F04",
+  "#2464A2"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Fig. 4 | The nonlinear sensitivity of snowpack to warming augers accelerating water security risks for highly populous snow-dependent basins. a, Temperature sensitivity of March SWE across a range of climatological winter temperatures in in situ observations (green), gridded data products (blue), climate models (red) and our basin-scale statistical reconstructions (orange). The solid line (shading) indicates the average sensitivity (±1 s.d.) in a rolling 5 °C temperature window across all in situ locations, grid cells or river basins. The red vertical line indicates the change point at which the temperature sensitivity of snowpack becomes nonlinear (based on a change-point analysis using the basin-scale reconstructions). The bottom histograms show the distribution of climatological Northern Hemisphere March SWE and human 100 10,000 1 million 100 million Population",
+ "w": 1800,
+ "h": 618
+}

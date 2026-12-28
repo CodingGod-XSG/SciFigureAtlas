@@ -1,0 +1,32 @@
+{
+ "id": "MY6K1R20YB7V6",
+ "title": "Threat intensity across conservation priority levels for bat species complexes",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Substantial Neotropical bat diversity likely remains undescribed and vulnerable to extinction",
+ "authors": "Esquivel DA, Penagos A, Feijó A, Ramos Pereira MJ",
+ "url": "https://doi.org/10.1038/s41467-026-78393-0",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9DBFF",
+  "#6B9BC2",
+  "#334D70",
+  "#60819C"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Threat intensity across conservation priority levels for bat species complexes. Boxplots representing three vulnerability metrics across five priority levels: Very low (n = 9), Low (n = 2), Medium (n = 16), High (n = 11), and Very high (n = 7), for a total of 45 species complexes. Area Loss SSP245 and SSP585 show the projected percentage of suitable habitat lost by 2070 under moderate and severe climate change scenarios, respectively. Human-induced landscape modification represents the percentage of each species complex’s range currently affected by anthropogenic habitat transformation. Boxes represent the first and third quartiles, the centre line the mean, and whiskers the minimum and maximum values. Each point represents one species complex and constitutes an independent observational unit; no technical replicates were used. Higher priority levels generally correspond to greater threats across all metrics.",
+ "w": 1800,
+ "h": 1361
+}

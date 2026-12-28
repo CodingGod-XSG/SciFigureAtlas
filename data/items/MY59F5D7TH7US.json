@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5D7TH7US",
+ "title": "Detailed partitioning of oceanic carbon anomalies in response to glacial perturbations",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Ocean",
+  "Carbon & Emissions",
+  "Snow & Ice",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Ocean carbon sequestration during glacial climates due to combined Antarctic sea ice expansion and ocean circulation change",
+ "authors": "Grégorio S, Lauderdale JM, Nadeau LP, Ferrari R",
+ "url": "https://doi.org/10.1126/sciadv.ady6777",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#000097",
+  "#000071",
+  "#4343FF",
+  "#FEADAD",
+  "#BD0202",
+  "#02024B",
+  "#0404DF",
+  "#9393FC"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Detailed partitioning of oceanic carbon anomalies in response to glacial perturbations. Detailed oceanic carbon pool anomalies (μatm) for (A) Glacial(reference), (B) Glacial(sea ice + circulation), and (C to E) individual driver experiments relative to Interglacial(reference). Gray hexagons denote zero anomalies, with colored areas outside the gray perimeter indicating ocean carbon uptake and those inside indicating ocean carbon loss. Dashed circles are 20-μatm intervals. All anomaly values used to construct the figure are taken from the individual components reported in table S2. Color shows ΔPco2atm (in μatm) relative to Interglacial(reference).",
+ "w": 1800,
+ "h": 1419
+}

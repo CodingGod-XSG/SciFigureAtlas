@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBS23Y1XO",
+ "title": "Observed trends in rapid intensification ratio vs",
+ "types": [
+  "0503",
+  "0501"
+ ],
+ "topics": [
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "A potential explanation for the global increase in tropical cyclone rapid intensification",
+ "authors": "Bhatia K, Baker A, Yang W, Vecchi G, Knutson T, Murakami H, Kossin J, Hodges K, Dixon K, Bronselaer B, Whitlock C",
+ "url": "https://doi.org/10.1038/s41467-022-34321-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F40505",
+  "#0605F8",
+  "#F2AAAA",
+  "#3A38E6",
+  "#C5292B",
+  "#A9565A",
+  "#F52B2D",
+  "#EB6B6B"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Observed trends in rapid intensification ratio vs. HiFLOR natural variability. Raincloud plots represent the distribution of rapid intensification (RI) ratio slopes in the Quantile Delta Mapping-corrected 1860 HiFLOR control simulation using a half-violin plot (top) and raw jittered data and box-and-whisker plots (bottom) for four basins (a) Global (b) Atlantic (c) Australian (d) West Pacific. Each of the HiFLOR slopes is calculated by applying least squares regression analysis to annual RI ratio values in 1,414 (number of available years reduced by 36) overlapping 36-year periods. The center line of the box represents the median and is bounded by the 25th and 75th percentiles of the data, and the whiskers bracket approximately 95% of the data. IBTrACS and ADT-HURSAT trends in annual mean RI ratio between 1982–2017 are respectively represented in bottom (top) subplot by a blue diamond (blue dotted line) and red circle (red dotted line).",
+ "w": 1800,
+ "h": 1613
+}

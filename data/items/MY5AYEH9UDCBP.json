@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEH9UDCBP",
+ "title": "Cumulative erosion for four dam scenarios simulated for Rivers 1 and 5",
+ "types": [
+  "0301",
+  "0503"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Reservoir & Dam",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Dams trigger long-term river-floodplain decoupling in dynamic Andean foreland rivers",
+ "authors": "Brückner MZM, Nicholas AP, Aalto R, Ashworth PJ, Best J, Dunne T, de Almeida RP",
+ "url": "https://doi.org/10.1126/sciadv.aec8647",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEA502",
+  "#629EA0",
+  "#FEE9BE",
+  "#FAB634",
+  "#FCCD74",
+  "#FCDA98",
+  "#81B2B2"
+ ],
+ "hues": [
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Cumulative erosion for four dam scenarios simulated for Rivers 1 and 5.(A and B) Cumulative erosion in Rivers 1 (class 1) and 5 (class 2) over time at 9-year intervals for increasing total sediment supply rates at the dam (A to D; percentages are total sediment supply compared to reference simulation). Although net erosion decreases with reduced trapping rates at the dam, substantial erosion occurs within the first 50 to 100 years in all scenarios, especially in River 5. Note that the percentages are variable between rivers as their calibrated sediment supply coefficients vary (Eq. 1). (C and D) Area of floodplain inundation plotted as a function of flood frequency averaged over years 180 to 360 for dam scenario D and the two rivers. Gray bars indicate inundation in the no-dam scenario. Dotted line represents total floodplain inundation in dam scenarios, which is the sum of the inundation of the original (black bars) and secondary (colored bars) floodplains. Kolmogorov-Smirnoff tests showed significant differences (P < < 0.001) between total post-dam and reference inundation distributions. ΔA represents the difference in total flooded area between post-dam and reference scenarios, W is Wasserstein distance and difference in mean flood frequency, and Δμ shows a shift between total post-dam and reference inundation toward reduced flood frequencies.",
+ "w": 1800,
+ "h": 1322
+}

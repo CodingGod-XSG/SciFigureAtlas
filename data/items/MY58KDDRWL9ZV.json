@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDDRWL9ZV",
+ "title": "AMOC collapse. (A) The AMOC strength at 1000 m and 26°N, where the yellow shading indicates observed ranges (60, 61)",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Physics-based early warning signal shows that AMOC is on tipping course",
+ "authors": "van Westen RM, Kliphuis M, Dijkstra HA",
+ "url": "https://doi.org/10.1126/sciadv.adk1189",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5BB5AA",
+  "#FDF1B8",
+  "#7DCAA4",
+  "#3D92B7",
+  "#E2EE9E",
+  "#F0BF7A",
+  "#A4DAAC",
+  "#EC563F"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "AMOC collapse. (A) The AMOC strength at 1000 m and 26°N, where the yellow shading indicates observed ranges (60, 61). The cyan-colored lines indicate the magnitude of FH. The red arrow indicates the AMOC tipping point (model year 1758; fig. S1, A and B), and the blue sections indicate the 50-year periods used in (B) to (D). Inset: The hosing experiment where fresh water is added to the ocean surface between 20°N and 50°N in the Atlantic Ocean (+FH) and is compensated over the remaining ocean surface (−FH). The black sections indicate the 26°N and 34°S latitudes over which the AMOC strength and freshwater transport (FovS) are determined, respectively. (B to D) AMOC streamfunction (Ψ) and Atlantic meridional heat transport (MHT; see also fig. S2) for model years 1 to 50, 1701 to 1750, and 2151 to 2200. The contours indicate the isolines of Ψ for different values.",
+ "w": 1800,
+ "h": 1293
+}

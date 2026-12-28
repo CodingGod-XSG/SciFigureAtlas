@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4QGZFIFZ",
+ "title": "Present and future US flood risk by county",
+ "types": [
+  "0104",
+  "0107"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2022,
+ "paper": "Inequitable patterns of US flood risk in the Anthropocene",
+ "authors": "Wing, Lehman, Bates, Sampson, Quinn, Smith",
+ "url": "https://doi.org/10.1038/s41558-021-01265-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDD2A6",
+  "#6A140A",
+  "#79C57A",
+  "#FA8447",
+  "#72B2D5",
+  "#07354D",
+  "#2A79B6",
+  "#2F8E49"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Fig. 1 | Present and future US flood risk by county. a, Absolute AAL in 2020. b, Relative AAL in 2020. c, Relative AAL increase by 2050. d, Absolute AAL increase by 2050. In each panel, (i) represents the median county-level statistic, while (ii) and (iii) illustrate the bounds of the 95% confidence interval.",
+ "w": 1747,
+ "h": 2400
+}

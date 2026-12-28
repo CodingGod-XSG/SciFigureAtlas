@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R2OO6JR7",
+ "title": "Relative aboveground carbon (AGC) stocks and gains after disturbance in degraded and secondary forest across the tropics",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "A meta-analysis of carbon losses and gains from tropical moist forest degradation and regeneration",
+ "authors": "Heinrich V, Holcomb A, Besnard S, Requena Suarez D, Cook-Patton S, Bourgoin C, Chazdon R, Gibbs DA, Souza Mendes F, McNicol I, Wheeler C, Silva-Junior CHL, Aman, et al",
+ "url": "https://doi.org/10.1126/sciadv.adz1923",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#94D4C1",
+  "#FAAF90",
+  "#189670",
+  "#D15B0C",
+  "#706BAC",
+  "#69C2A8",
+  "#39977C",
+  "#E28852"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Relative aboveground carbon (AGC) stocks and gains after disturbance in degraded and secondary forest across the tropics. (A) Boxplots of the relative aboveground carbon stock after 20 years after disturbance ceased. Points represent individual inputs from different studies according to the data source (shapes), with n = indicating the total number of inputs for each region and forest type. (B) The relative carbon losses (x axis) and associated annual gains (y axis) based on studies that captured both disturbance and regeneration in recovering degraded and secondary regrowth forest. Pink dashed horizontal lines are the mean and 1 SD of annual C increase (as %); the black line is the linear regression (and associated equation shown) assuming an x ~ y relationship. In both (A) and (B), values are relative to prior standing forest or nearby undisturbed forest state. Note that for secondary forest, the loss may not be 100% but is displayed as such here for presentation purposes only.",
+ "w": 1800,
+ "h": 2187
+}

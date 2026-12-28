@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7XL5HTIL",
+ "title": "Schematics of the DifferLand framework",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Differentiable land model reveals global environmental controls on latent ecological functions",
+ "authors": "Fang J, Bowman K, Zhao W, Lian X, Gentine P",
+ "url": "https://doi.org/10.1038/s41467-026-73395-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B17360",
+  "#F3E5AA",
+  "#87A8C8",
+  "#A1BFE0",
+  "#7D534B",
+  "#DC6F2D",
+  "#87A761",
+  "#2B5184"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Schematics of the DifferLand framework. a DifferLand integrates spatial information from four groups of environmental predictors: plant functional types (PFTs), climatology and elevation (CLIM), forest age and maximum canopy height (AGE), and soil texture properties (SOIL). b During a forward pass (black arrows), a spatialization neural network learns environment–parameter relationships, mapping these predictors to c global fields of ecological model parameters, which act as model representations of plant functional traits and regulate vegetation processes such as photosynthesis, carbon allocation, carbon turnover in different carbon pools, and sensitivities to drought and fire. d A terrestrial biosphere model uses these parameters together with meteorological forcing to simulate ecosystem state variables and fluxes, including leaf area index, biomass pools, photosynthesis, respiration, and carbon and water exchange. e DifferLand then evaluates the simulated states and fluxes against multiple streams of satellite and in situ observations. Its differentiable structure (orange arrows) provides gradients of the model–data mismatch with respect to the ecological parameters. These gradients update the spatialization network through iterative optimization of the inferred environment–parameter relationships. “Schematics of the DifferLand framework” created in BioRender. Fang, J. (https://BioRender.com/ne0dr93) is licensed under CC BY 4.0.",
+ "w": 1800,
+ "h": 1006
+}

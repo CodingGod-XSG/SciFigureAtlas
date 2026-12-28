@@ -1,0 +1,34 @@
+{
+ "id": "MY572X8Y1NS1P",
+ "title": "Conceptual diagram illustrating changes in tidal dynamics due to human interventions in an estuary",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Human footprint on estuarine tidal hydrodynamics",
+ "authors": "Beemster JGW, Talke SA, Van Maren DS, Giloy N, Wünsche A, Zhang W, Grasso F, Hoitink AJF",
+ "url": "https://doi.org/10.1038/s41561-026-01969-4",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF1C4",
+  "#47A8B2",
+  "#9BC28A",
+  "#92CBD2",
+  "#3C727C"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Conceptual diagram illustrating changes in tidal dynamics due to human interventions in an estuary. a, The historical state, where the tide dampens upstream due to various frictional losses, including bed friction, intertidal and wetland friction, turbulent flow through a complex geometry, tidal choking at the estuary mouth and interaction with upstream river discharge. b, The modern state, where human interventions, such as modifications to inlet geometry, channel network reconfiguration, channel straightening and deepening, land reclamation, barrier construction and an altered flow regime, have substantially reduced frictional losses. As a result, tides now typically amplify as they propagate upstream. The inset panel shows a time series of water levels at a tide gauge, highlighting that tides in the modern state have amplified, accelerated and become more asymmetric compared to the historical situation.",
+ "w": 1800,
+ "h": 1429
+}

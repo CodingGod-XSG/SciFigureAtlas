@@ -1,0 +1,38 @@
+{
+ "id": "MY6HB6I2PMFFZ",
+ "title": "The conceptual model for divergent rainfall responses to contrasting urban development patterns",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Urban development pattern's influence on extreme rainfall occurrences",
+ "authors": "Yang L, Yang Y, Shen Y, Yang J, Zheng G, Smith J, Niyogi D",
+ "url": "https://doi.org/10.1038/s41467-024-48533-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#82C9C4",
+  "#A8C678",
+  "#68B1A3",
+  "#85A353",
+  "#A0C0D9",
+  "#D1C976",
+  "#97C99A",
+  "#65A1CB"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "The conceptual model for divergent rainfall responses to contrasting urban development patterns. a Compact city scenario, (b) dispersed city scenario. The shade on the ground represents the urban-rural thermal contrast, with warm (cold) colors indicating high (low) surface temperatures. The vectors represent both the magnitude and direction of synoptic flows.",
+ "w": 1507,
+ "h": 2016
+}

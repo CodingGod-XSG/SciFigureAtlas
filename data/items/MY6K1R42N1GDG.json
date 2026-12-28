@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R42N1GDG",
+ "title": "Causal diagram of assumed associations among anthropogenic pressures and the functional outcomes of interest",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2025,
+ "paper": "Winner-loser plant trait replacements in human-modified tropical forests",
+ "authors": "Pinho BX, Melo FPL, Ter Braak CJF, Bauman D, Maréchaux I, Tabarelli M, Benchimol M, Arroyo-Rodriguez V, Santos BA, Hawes JE, Berenguer E, Ferreira J, Silveira J, et al",
+ "url": "https://doi.org/10.1038/s41559-024-02592-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A8D28D",
+  "#FEE799",
+  "#8DC3BA",
+  "#176A40",
+  "#4CA07A",
+  "#B4C6E7",
+  "#478D23",
+  "#8F774C"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Causal diagram of assumed associations among anthropogenic pressures and the functional outcomes of interest. The directed acyclic graph (DAG) shows the anthropogenic drivers (green shaded circle) and the outcomes of interest, that is, species-level or community-level functional variables (yellow shaded circle), and the work questions (Q1, Q2 and Q3). Arrows represent the direction of causality between pairs of variables (red and blue arrows for predictor–predictor and predictor–outcome causal associations, respectively). Forest fragmentation (that is, number of patches) typically increases with forest loss, while edge density increases with forest loss and fragmentation level but also with the irregularity of patch shapes. Local forest degradation (for example, timber extraction, hunting, fires) is measured here as the inverse of forest basal area as proxy, and we estimated its independent effects by controlling for the effects of all three landscape-scale disturbance variables. All four disturbance variables are expected to have independent causal effects on the functional profiles of tree communities (in yellow shaded circle, Q2 blue arrow synthetizes three independent arrows from fragmentation, edge density and degradation to the outcome in (1)), driving them toward increased dominance of opportunistic tree strategies characterized by fast growth and high dispersal ability (for example, low-density tissues, small seeds and low-statured trees) and limiting extreme opposite strategies (for example, big trees, large seeds). Also, we expect dominant loser species (red circles) to have contrasting functional profiles from dominant winners (blue circles) ((2) in yellow shaded circle) but that there would be weak overall effects on species distribution (grey line) due to th",
+ "w": 1800,
+ "h": 1050
+}

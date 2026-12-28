@@ -1,0 +1,38 @@
+{
+ "id": "MY572X6UUZ8XA",
+ "title": "Quality of commodity-driven deforestation estimates (2001–2022)",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Global patterns of commodity-driven deforestation and associated carbon emissions",
+ "authors": "Singh C, Persson UM",
+ "url": "https://doi.org/10.1038/s43016-026-01305-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D86056",
+  "#E8B57B",
+  "#D17C1F",
+  "#748EAF",
+  "#782508",
+  "#BED7F0",
+  "#DE9A4F",
+  "#9E4C1F"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Quality of commodity-driven deforestation estimates (2001–2022).a, The ranked line plot visualizes the IQI of all deforestation estimates for different country–commodity pairs, arranged from the lowest IQI score (on the left) to the highest (on the right) between 2001 and 2022. The labels provide insights into the dominant data types and their level of explicitness, which contribute to the respective IQI rankings. Inset: temporal IQI subplot in which the 95% confidence interval represents the 2.5th and 97.5th percentiles of the IQI values. b, To highlight the quality of data currently used for deforestation attribution (2001–2022), we present the top-50 deforestation-risk country–commodity pairs along with their respective weighted average IQI. These top-50 country–commodity pairs account for approximately 70% of global deforestation. Source data",
+ "w": 1800,
+ "h": 2031
+}

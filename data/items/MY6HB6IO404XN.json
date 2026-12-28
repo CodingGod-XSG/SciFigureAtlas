@@ -1,0 +1,34 @@
+{
+ "id": "MY6HB6IO404XN",
+ "title": "Technical workflow for deriving a high-resolution, high-accuracy global hydrography dataset with variable drainage density",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2021,
+ "paper": "A new vector-based global river network dataset accounting for variable drainage density",
+ "authors": "Lin P, Pan M, Wood EF, Yamazaki D, Allen GH",
+ "url": "https://doi.org/10.1038/s41597-021-00819-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9E191",
+  "#AACBE4",
+  "#20A1D6",
+  "#EFC0A3",
+  "#026CB0"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Technical workflow for deriving a high-resolution, high-accuracy global hydrography dataset with variable drainage density. Dd denotes drainage density in the unit of km−1. The MERIT DEM and MERIT Hydro are obtained from Yamazaki et al.16 and Yamazaki et al.19. NHDPlusV2 data are from https://nhdplus.com/NHDPlus/. TauDEM software are from https://github.com/dtarb/TauDEM. < >encloses the Python functions developed for efficient global processing, which are shared at https://github.com/peironglinlin/Variable_drainage_density.",
+ "w": 1800,
+ "h": 1229
+}

@@ -1,0 +1,30 @@
+{
+ "id": "MY552EFECGA9B",
+ "title": "Relative N2O fluxes versus volumetric water content (VWC) in 11 published annual time series",
+ "types": [
+  "0204"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Nitrogen-rich organic soils under warm well-drained conditions are global nitrous oxide emission hotspots",
+ "authors": "Pärn J, Verhoeven JTA, Butterbach-Bahl K, Dise NB, Ullah S, Aasa A, Egorov S, Espenberg M, Järveoja J, Jauhiainen J, Kasak K, Klemedtsson L, Kull A, Laggoun-Déf, et al",
+ "url": "https://doi.org/10.1038/s41467-018-03540-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#243EFF",
+  "#C3DCFB",
+  "#5C76FD",
+  "#7790FD",
+  "#96ACFD"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Relative N2O fluxes versus volumetric water content (VWC) in 11 published annual time series. The N2O fluxes are scaled to the maximum value measured at each respective site. The dots and whiskers are average ± s.e.m. within the respective soil-moisture class. The curve is the GAM regression (k = 3) between average relative N2O fluxes and VWC. The light blue area marks the 95% confidence limits of the regression line",
+ "w": 1526,
+ "h": 911
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY52K4PB5OZ9T",
+ "title": "Outsized role of small lakes",
+ "types": [
+  "1001"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Mapping global lake dynamics reveals the emerging roles of small lakes",
+ "authors": "Pi X, Luo Q, Feng L, Xu Y, Tang J, Liang X, Ma E, Cheng R, Fensholt R, Brandt M, Cai X, Gibson L, Liu J, Zheng C, Li W, Bryan BA",
+ "url": "https://doi.org/10.1038/s41467-022-33239-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7E6A9",
+  "#7AD2B4",
+  "#EE734C",
+  "#F49562",
+  "#F5B47A",
+  "#D0EBA9",
+  "#ABE5BC",
+  "#C59673"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Fig. 3 | Outsized role of small lakes. a Histograms of relative areal changes derived for global lakes partitioned into different size groups between given time periods. b Absolute areal changes in lakes within different size groups between time peri- ods, including both positive and negative changes. c Relative contributions of small",
+ "w": 1800,
+ "h": 849
+}

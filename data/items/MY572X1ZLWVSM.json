@@ -1,0 +1,35 @@
+{
+ "id": "MY572X1ZLWVSM",
+ "title": "Impacts of human pressures on local diversity",
+ "types": [
+  "0403"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "The global human impact on biodiversity",
+ "authors": "Keck F, Peller T, Alther R, Barouillet C, Blackman R, Capo E, Chonova T, Couton M, Fehlinger L, Kirschner D, Knüsel M, Muneret L, Oester R, Tapolczai K, Zhang H, et al",
+ "url": "https://doi.org/10.1038/s41586-025-08752-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E57816",
+  "#C3B0E5",
+  "#F57792",
+  "#6037AA",
+  "#E41541",
+  "#9F0928",
+  "#7FE4AF",
+  "#9979D3"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Impacts of human pressures on local diversity.log-response ratio of local diversity (logarithm-transformed ratio of impacted to reference values, LRR local diversity). The global response (all data) shown on the first row is separated by factors in the following rows. The numbers in parentheses indicate the number of comparisons. For each category the dot represents the marginal mean computed from the model; dot size is proportional to the number of studies included. The larger bar shows the 95% confidence interval and the thinner bar represents the 99% confidence interval.",
+ "w": 1601,
+ "h": 1757
+}

@@ -1,0 +1,31 @@
+{
+ "id": "MY5E0SVYEB568",
+ "title": "Usage example: Climatology of annual drought events over Catalonia, Spain",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "ERA5-Drought: Global drought indices based on ECMWF reanalysis",
+ "authors": "Keune J, Di Giuseppe F, Barnard C, Damasio da Costa E, Wetterhall F",
+ "url": "https://doi.org/10.1038/s41597-025-04896-y",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8B6640",
+  "#663300",
+  "#B19980",
+  "#764B1F"
+ ],
+ "hues": [
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Usage example: Climatology of annual drought events over Catalonia, Spain. (a) Time series of the area of Catalonia in moderate/severe/extreme drought (in %, indicated in light/medium/dark brown colors) based on the SPEI-12 for each calendar year between 1940–2023 using the ERA5–Drought dataset. (b–e) Maps of four of the most extensive annual drought events over Catalonia, i.e., 1945, 1950, 2017, 2023. Near-normal values are masked white (analogous to Fig. 2).",
+ "w": 1800,
+ "h": 898
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7XNX76SQ",
+ "title": "Overview of methodology for learning unknown physics in depositional ice growth models",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Discovering how ice crystals grow using neural ODEs and symbolic regression",
+ "authors": "Lamb KD, Harrington JY, Moyle AM, Pokrifka GF, Clouser BW, Ebert V, Möhler O, Saathoff H",
+ "url": "https://doi.org/10.1126/sciadv.aee6174",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1B2D56",
+  "#B7CCE5",
+  "#6FA646",
+  "#98CC64",
+  "#4B77CB",
+  "#FDFD05",
+  "#92ADD5",
+  "#84AD64"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Overview of methodology for learning unknown physics in depositional ice growth models. Depositional ice growth is an important process for ice formation in atmospheric clouds. Ice crystals grow via direct deposition of water molecules from the vapor phase onto the ice surface. (A) We replace partially unknown physics in the depositional ice growth model with a neural network, considering both a strong and weak constraint. (B) We integrate the ice growth rate partially parameterized by a neural network and optimize to reduce the distance between the model and experimentally measured time series of ice mass ratios. (C) We use symbolic regression to determine a functional form for the unknown physics learned by the neural network.",
+ "w": 1800,
+ "h": 509
+}

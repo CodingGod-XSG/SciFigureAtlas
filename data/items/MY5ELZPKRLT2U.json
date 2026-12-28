@@ -1,0 +1,35 @@
+{
+ "id": "MY5ELZPKRLT2U",
+ "title": "Geographical distribution of sampling sites",
+ "types": [
+  "0104"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Land use driven change in soil pH affects microbial carbon cycling processes",
+ "authors": "Malik AA, Puissant J, Buckeridge KM, Goodall T, Jehmlich N, Chowdhury S, Gweon HS, Peyton JM, Mason KE, van Agtmaal M, Blaud A, Clark IM, Whitaker J, Pywell RF,, et al",
+ "url": "https://doi.org/10.1038/s41467-018-05980-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#91C3DD",
+  "#B31A2D",
+  "#FCD9C6",
+  "#4592C2",
+  "#D15D53",
+  "#EFA286",
+  "#2267AC",
+  "#BE3945"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Geographical distribution of sampling sites. Soil sampling locations across Britain are displayed over a soil pH map of Britain created using maptools [https://CRAN.R-project.org/package=maptools] and gstat [https://CRAN.R-project.org/package=gstat] packages under the R environment software; pH data was derived from the UK Soils portal (ukso.org). Soils were sampled from 56 sites, and 21 local land use contrasts were available to study the effects of land use intensification. Symbols of sites in close proximity overlap in the map",
+ "w": 1217,
+ "h": 1601
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8NFDMI8K",
+ "title": "Explanatory figure detailing the contents of the LTS-SP dataset",
+ "types": [
+  "0804",
+  "0401"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "A dataset of emissions and removals from scenarios and pathways within long-term national climate strategies - the LTS-SP dataset",
+ "authors": "Smith HB, Vaughan NE, Forster J",
+ "url": "https://doi.org/10.1038/s41597-025-04804-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6A803",
+  "#5290CD",
+  "#FAD182",
+  "#4977A2",
+  "#6E460C",
+  "#153A5F",
+  "#A17018",
+  "#2F587F"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Explanatory figure detailing the contents of the LTS-SP dataset. (A) Plot series depicting the number of strategies that contain a long-term target (blue), or scenarios and pathways (yellow). Each block represents a long-term strategy covered by the dataset (grey). (B) Bar chart of long-term targets, by year to be achieved, for example, net zero GHGs by 2050. (C) Bar chart detailing the number of scenarios or pathways, shown by end year. End year refers to the last available year within the strategy for which data is available.",
+ "w": 1800,
+ "h": 1426
+}

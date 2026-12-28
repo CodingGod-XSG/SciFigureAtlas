@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72LPMJL17",
+ "title": "Sediment flux to the oceans and diversity of marine animal families during the Phanerozoic",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Ocean",
+  "Water Quality & Sediment",
+  "Paleoclimate"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Landscape dynamics and the Phanerozoic diversification of the biosphere",
+ "authors": "Salles T, Husson L, Lorcery M, Hadler Boggiani B",
+ "url": "https://doi.org/10.1038/s41586-023-06777-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#84BCDD",
+  "#CE4788",
+  "#ABAA52",
+  "#36B4BB",
+  "#F5C174",
+  "#43A18D",
+  "#5CC8F9",
+  "#EC9EC4"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 2,
+ "caption": "Sediment flux to the oceans and diversity of marine animal families during the Phanerozoic. Predicted trend in net sediment flux to the ocean (purple curve) and diversity of Cambrian, Palaeozoic and modern marine families (black line indicates total marine families, and Cambrian, Palaeozoic and modern faunas are delimited by white lines, all derived from Sepkoski’s compendium2; http://strata.geology.wisc.edu/jack/). The Pearson coefficient of 0.88 indicates a strong positive correlation between the two variables. The Cambrian explosion and Great Ordovician Biodiversification Event (GOBE), as well as the big five mass extinction events9, are indicated.",
+ "w": 1800,
+ "h": 736
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R3UE8VWT",
+ "title": "Theory accurately predicts species-specific VAA distributions from forest tree census data",
+ "types": [
+  "1002",
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2026,
+ "paper": "Dispersal diversity buffers species vulnerability to local extinction",
+ "authors": "Bernardi D, Nicoletti G, Padmanabha P, Suweis S, Azaele S, Levin SA, Rinaldo A, Maritan A",
+ "url": "https://doi.org/10.1038/s41559-026-03195-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D9B69F",
+  "#F8DC9D",
+  "#796F43",
+  "#506784",
+  "#B99B81",
+  "#98825D",
+  "#6E5320",
+  "#F4CC70"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Theory accurately predicts species-specific VAA distributions from forest tree census data. VAA parameters reflect species dispersal and life-history strategies. a, Metacommunity model fits: empirical VAA distributions (histograms) with theory (lines) and for representative species from the BCI, Pasoh and Michigan forest plots (full report in Supplementary Information). b, Out-of-sample theoretical prediction for mean fraction of space-use by species α, 〈pα〉, versus observed 〈pα〉. Points closely follow the identity line across all three datasets (for BCI, Pasoh and Michigan: R2 = 0.97, 0.93, 0.95; n = 100, 100, 12 number of species, respectively). c,d, Comparison with non-interacting overdispersed null models based on negative binomial fitting of species counts (Methods and Supplementary Information, section 6). Two negative-binomial (NB) null model variants are considered: a neutral variant (NB neut.) with the same fit parameters for all species, and a variant with species-specific fit parameters (NB sp.). Our model not only strongly outperforms the neutral model, but also performs better than a species-specific model where the number of parameters are matched. The absolute fit error (c) is based on a Cramér–von Mises (CvM) proxy (dashed line indicates expectation for a correctly specified model) and the relative fit error (d) measures the log-ratio of the Kolmogorov–Smirnov statistic (positive ratio means that the null model is worse; Methods and Supplementary Information, section 6). In c and d, each box summarizes the per-species distribution of the fit-error metric over the n = 100, 100 and 12 most-abundant analysed species (BCI, Pasoh and Michigan, respectively; the same species shown in b), coloured by dataset (colour key in panel). e,f, Effective dispersal streng",
+ "w": 1800,
+ "h": 997
+}

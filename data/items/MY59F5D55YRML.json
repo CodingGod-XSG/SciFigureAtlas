@@ -1,0 +1,40 @@
+{
+ "id": "MY59F5D55YRML",
+ "title": "Relationship between atmospheric rivers (ARs) and marine heatwaves (MHWs)",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat",
+  "River & Basin",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Detected impacts of atmospheric rivers on marine heatwaves",
+ "authors": "Hu S, Hu S",
+ "url": "https://doi.org/10.1038/s41467-026-74249-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AADAE5",
+  "#FAB8A8",
+  "#599CC9",
+  "#1A68A7",
+  "#B71B1D",
+  "#FB732D",
+  "#038F04",
+  "#441119"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Relationship between atmospheric rivers (ARs) and marine heatwaves (MHWs).a, b Composite anomalies of daily AR frequency (%) on MHW peak days during boreal summer (June–August) and winter (December–February). c, d Composite anomalies of zonal-mean daily AR frequency (%) from 15 days before ( − 15) to 15 days after ( + 15) MHW peak days in summer and winter. Hatched regions indicate areas where composite anomalies are statistically significant at the 90% confidence level. e, f Composite of sea surface temperature (SST) anomalies (°C; red line) and the tendency of SST anomalies (°C/day; orange line) for all MHW events within the 30°N–65°N band, from 15 days before ( − 15) to 15 days after ( + 15) MHW peak days in boreal summer and winter. The pink shading indicates the spread ( ± 1 standard deviation) among the MHW events. The analysis period is 1982–2023 for all the panels.",
+ "w": 1800,
+ "h": 1450
+}

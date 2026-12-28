@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEH3URG4M",
+ "title": "Trans-Eurasian heatwave-drought train (TEHD) simulated by climate models and future projections",
+ "types": [
+  "1001",
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection",
+  "Drought"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Emerging trans-Eurasian heatwave-drought train in a warming climate",
+ "authors": "Jeong JH, Kim MS, Yoon JH, Kim H, Wang SS, Woo SH, Linderholm HW",
+ "url": "https://doi.org/10.1126/sciadv.adr7320",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4B79B",
+  "#C1708F",
+  "#FBD2BC",
+  "#E99A7C",
+  "#E07F65",
+  "#CF614F",
+  "#AF4640",
+  "#C4ADEB"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Trans-Eurasian heatwave-drought train (TEHD) simulated by climate models and future projections. (A and B) Multimodel ensemble mean (MME) regression coefficients of JA mean GPH250 (A) and total HWD and mean SPEI6 (B) anomalies with respect to z score standardized TEHD index in 1979–2014 from the 21 CMIP6 models. Dotted areas represent regions where 17 or more models (about 80% of the total number of models) show the same sign with the MME response. (C) MME TEHD index from CMIP6 historical simulations in 1850–2014 and future projections based on four SSP scenarios in 2015–2100. Shaded areas indicate the ensemble spread of the models. The figure attached to the right represents the probability distribution function of the TEHD index in 1979–2014 (historical simulations) and 2065–2100 (future projections with the four scenarios) from the model ensembles with their mean value (filled circles).",
+ "w": 1800,
+ "h": 992
+}

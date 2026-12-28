@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7VKASF8R",
+ "title": "Average locations in climate space of Cenozoic tree genera from Western and Central Europe",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Cenozoic losses of tree diversity constrain climatic adaptation of Western and Central European forests",
+ "authors": "Wilkens V, Walentowitz A, Teichert S, Hülsmann L, Nürk N, Vetaas OR, Beierkuhnlein C",
+ "url": "https://doi.org/10.1038/s41467-026-77806-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#699EC8",
+  "#FFD479",
+  "#FEF0B4",
+  "#F89744",
+  "#FFEB3D",
+  "#F8AC77",
+  "#EC1A19",
+  "#F16257"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Average locations in climate space of Cenozoic tree genera from Western and Central Europe. a Estimated climatic centers of 200 tree genera, comparing (i) regionally extinct genera (blue), (ii) extant genera (yellow), and (iii) the current option-space for forest reorganization, referred to as the Holocene regional tree flora (green). Climatic centers of regionally extinct and extant genera were estimated using all available tree species within each genus globally, whereas climatic centers of the Holocene regional tree flora were estimated for each extant genus using only the native species pools of Western and Central Europe (e.g., Abiesnat. represents Abies alba Mill.). The Gelman-Rubin criterion (R^) was used to assess Bayesian model convergence, with values closer to 1.0 indicating successful convergence. Altogether, of the 232 models fitted, five were excluded from the plot because of convergence problems (R^ > 1.05 or number of divergent transitions > 40), including Salix, Eucalyptus, Prunus, Zanthoxylum, and Betulanat. Density clouds of current and future climate scenarios have been underlaid71,72. Current climate: 1981–2010. Moderate warming: SSP1-2.6 ( + 1.3 °C–2.4 °C by 2100). Severe warming: SSP5-8.5 ( + 3.3 °C–5.7 °C by 2100). b Estimated climatic centers of 200 tree genera (same as in a), with colors corresponding to the timing of the last known fossil occurrence of each genus in Western and Central Europe. a,b Point size scales with the number of accepted tree species within each genus.",
+ "w": 1687,
+ "h": 2400
+}

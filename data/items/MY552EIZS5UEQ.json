@@ -1,0 +1,37 @@
+{
+ "id": "MY552EIZS5UEQ",
+ "title": "Illustration of aqueous habitat fragmentation and carrying capacity in relation to climatic water contents",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Soil bacterial diversity mediated by microscale aqueous-phase processes across biomes",
+ "authors": "Bickel S, Or D",
+ "url": "https://doi.org/10.1038/s41467-019-13966-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A4C3E0",
+  "#1966AC",
+  "#32A857",
+  "#63C57F",
+  "#810909",
+  "#D6DCAF",
+  "#5E8FBC",
+  "#497EA6"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Illustration of aqueous habitat fragmentation and carrying capacity in relation to climatic water contents. In regions where rainfall is frequent, the soil aqueous phase is largely connected and provides a common habitat for cells of different bacterial species. In soils of drier regions, the aqueous phase is increasingly fragmented and offers a large number of distinct habitats. When the soil becomes sufficiently dry, almost all aqueous habitats are physically isolated and might contain only a few species. Additionally, the total number of cells that can be maintained (potential carrying capacity) is reduced and smaller patches become uninhabited. The specific carrying capacity in a biome is based on carbon input flux and temperature that establish an upper bound on bacterial cell density (rarely realized in any particular location due to other limiting factors). The numbers below each panel indicate the number of cells per number of habitats. Diversity is expected to drop in dry regions with low cell abundance and in wet regions with high habitat connectivity.",
+ "w": 1517,
+ "h": 1913
+}

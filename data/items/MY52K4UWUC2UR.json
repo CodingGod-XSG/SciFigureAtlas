@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4UWUC2UR",
+ "title": "Changes in human population density and species richness by 2070",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Urban & Population",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Global expansion of human-wildlife overlap in the 21st century",
+ "authors": "Ma D, Abrahms B, Allgeier J, Newbold T, Weeks BC, Carter NH",
+ "url": "https://doi.org/10.1126/sciadv.adp7706",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EF7405",
+  "#5E4EA1",
+  "#EB7C27",
+  "#038737",
+  "#F0018C",
+  "#EE8D4D",
+  "#E6AF9E",
+  "#EA9E74"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Changes in human population density and species richness by 2070.(A) Bivariate map for relative changes in species richness versus relative changes in human population density in areas with projected increases in human-wildlife overlap by 2070 under SSP2-RCP4.5 scenario. (B) Bivariate map for relative changes in species richness with relative changes in human population density across the lands with projected decreases in human-wildlife overlap by 2070 under SSP2-RCP4.5 scenario. Changes in species richness and human population density were the relative changes under RCP-4.5 scenario and the human population density under SSP2 in 2070 relative to 2015. We chose to visualize the SSP2-RCP4.5 scenario, as it is the moderate scenario for human population growth and climate change.",
+ "w": 1585,
+ "h": 1445
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY58KDB0UZACM",
+ "title": "A summary of the eddy-oriented high-resolution observation project in the Kuroshio Extension region during September 7–21, 2024",
+ "types": [
+  "0108"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "Three-Dimensional Observations of a Mesoscale Eddy in the Kuroshio Extension Based on Multiple Platforms",
+ "authors": "Du T, Zhang Y, Su W, Jing Z, Chen Z, Qiu Y, Zhang H, Yang S, Ma W",
+ "url": "https://doi.org/10.1038/s41597-025-06267-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1A180",
+  "#FCDDCA",
+  "#F8C5AA",
+  "#E48166",
+  "#D25A4F",
+  "#96C5DE",
+  "#B28277",
+  "#4D91BE"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "A summary of the eddy-oriented high-resolution observation project in the Kuroshio Extension region during September 7–21, 2024. (a) Snapshots of sea level anomaly (SLA, colors) and surface geostrophic current anomaly (vectors) derived from Data Unification and Altimeter Combination System (DUACS) near-real-time products on September 14, 2024. The black dashed line delineates the targeted cyclonic eddy that is shown in (b–e). (b) High-resolution SLA and associated surface geostrophic current anomaly from the Surface Water and Ocean Topography (SWOT) during two overpasses at 02:18 and 13:27 UTC on September 11, 2024. (c) Locations of shipboard CTD sites along three sections (E, X, Y). The start and end dates of each section are labeled in MMDD format, (d) Trajectories of 7 autonomous underwater gliders during September 13–21. (e) Trajectories of 20 surface drifters during September 8–21.",
+ "w": 1800,
+ "h": 2001
+}

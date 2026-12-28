@@ -1,0 +1,38 @@
+{
+ "id": "MY54H84DKT8D7",
+ "title": "Contrasting aerosol–cloud feedbacks across the three Arctic aerosol regimes and their estimated changes",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection",
+  "Aerosol & Air Quality"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Contrasting aerosol-cloud feedbacks across a warming Arctic",
+ "authors": "Chua SX, Hartl HG, Boyer M, Pernov JB, Krejci R, Tunved P, Zieger P, Kojoj J, Massling A, Skov H, Russell LM, Saha S, Chan T, Asmi E, Vakkari V, Backman J, Hyvä, et al",
+ "url": "https://doi.org/10.1038/s41561-026-02114-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3E86A4",
+  "#599ABC",
+  "#0A3653",
+  "#92C1D7",
+  "#B7DEED",
+  "#165C82",
+  "#7CAAC8",
+  "#F96D48"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Contrasting aerosol–cloud feedbacks across the three Arctic aerosol regimes and their estimated changes. a, Conceptual figure of the NPF–CCN relationships in the three Arctic regimes: High Arctic, Maritime Arctic and Continental Arctic, and their future estimates. b–d, Scatter plots of NCCN against PotentialNPF in the High Arctic (b), Maritime Arctic (c), Continental Arctic (d). Each point represents a yearly area-weighted median of March–August NCCN and PotentialNPF values. To guide the eye towards the trend of the weighted scatters, blue lines were drawn in b–d. Red solid arrows indicate the estimated temperature-sensitivity trend of PotentialNPF by 2090–2100 following the temperature projections under the SSP2–4.5 scenario. Red dashed arrows indicate the speculated temperature-sensitivity trend of NCCN by 2090–2100 under the SSP2–4.5 scenario.",
+ "w": 1800,
+ "h": 1993
+}

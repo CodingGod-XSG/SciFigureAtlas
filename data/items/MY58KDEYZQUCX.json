@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDEYZQUCX",
+ "title": "Distribution of 16 global cities by per capita total carbon inflow (TCI) and per capita GDP-PPP",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Physical and virtual carbon metabolism of global cities",
+ "authors": "Chen S, Chen B, Feng K, Liu Z, Fromer N, Tan X, Alsaedi A, Hayat T, Weisz H, Schellnhuber HJ, Hubacek K",
+ "url": "https://doi.org/10.1038/s41467-019-13757-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1C06B",
+  "#8C18F6",
+  "#AA47C6",
+  "#D89585",
+  "#E0A451",
+  "#BE6597",
+  "#FFC932"
+ ],
+ "hues": [
+  "purple",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Distribution of 16 global cities by per capita total carbon inflow (TCI) and per capita GDP-PPP.TCI encapsulates both the physical carbon inflow of a city as well as the fossil fuel combustion-related virtual carbon emissions associated with a city’s upstream supply chains. Note that the modeling of virtual carbon of Beijing, Hong Kong, Singapore, London, Sydney, New York, and Los Angeles is based on city-level input–output tables, while those of the remaining cities use downscaled tables of the national economy adjusted by location quotients, as described in Methods. We use per capita GDP-PPP (purchase power parity) as an index of urban income. The intersection of the x-axis and y-axis represents the average per capita carbon inflow and per capita GDP-PPP of the cities. The impacts of the share of services sector (size scale) and population density (color scale) are also shown in the figure.",
+ "w": 1800,
+ "h": 1351
+}

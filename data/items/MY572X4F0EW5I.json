@@ -1,0 +1,38 @@
+{
+ "id": "MY572X4F0EW5I",
+ "title": "Global LSP mapping reveals intercontinental convergence and complex regional gradients",
+ "types": [
+  "1001",
+  "0105"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Global phenology maps reveal the drivers and effects of seasonal asynchrony",
+ "authors": "Terasaki Hart DE, Bùi TN, Di Maggio L, Wang IJ",
+ "url": "https://doi.org/10.1038/s41586-025-09410-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1AA88",
+  "#F28A6D",
+  "#F27A93",
+  "#3B32BB",
+  "#DB4682",
+  "#6B18B5",
+  "#CAD396",
+  "#EDB3B6"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Global LSP mapping reveals intercontinental convergence and complex regional gradients. The map was coloured by plotting the top three modes of the EOF analysis as an RGB composite. These modes, which explain more than 90% of the phenocycle variation in our global NIRV time series, were transformed across the intertropical convergence zone (ITCZ; dotted line straddling the equator) before composition, to facilitate interhemispheric comparison. The line plots (top right) depict annual phenocycles (January–January north of the ITCZ; July–July to the south) for nine clusters derived from the global set of fitted phenocycles, coloured by each cluster’s median value in the colour composite. Regional maps (a–d) are paired with phenocycle plots coloured by regionally constrained clustering. Complex gradients appear to reflect patterns of topoclimate, ecohydrology and vegetation structure. a, In California and Arizona, USA, and Sonora and the Baja California peninsula, Mexico, a strong gradient aligns with the orographically driven division between Mediterranean winter-monsoon regions (colours 1 and 2) and summer-monsoon regions (3 and 4)41. b, In the Great Basin, USA, we recover a significant signal of the accelerated spring growth of cheatgrass (1)42 relative to sagebrush (2) and montane (3) vegetation (one-way analysis of variance (ANOVA), P < 5 × 10−324, with clusters of n = 4,629, 904 and 4,891 pixels; two-tailed Tukey’s honest significant difference, P = 5.71 × 10−12 in both cases). c, In South Florida, USA, we observe starkly contrasting phenologies between Everglades sawgrass marsh (1), wooded wetland (2) and upland, drained and mangrove ecosystems (3). d, In the Amazon Delta region, Brazil, we observe unimodal phenologies in non-forest areas (1) that are closely juxtapo",
+ "w": 1800,
+ "h": 1194
+}

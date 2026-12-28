@@ -1,0 +1,36 @@
+{
+ "id": "MY6CTDHLO94G0",
+ "title": "Modeling and optimizing dynamic behaviors",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Noise-aware training of neuromorphic dynamic device networks",
+ "authors": "Manneschi L, Vidamour IT, Stenning KD, Swindells C, Venkat G, Griffin D, Gui L, Sonawala D, Donskikh D, Hariga D, Donati E, Stepney S, Branford WR, Gartside JC,, et al",
+ "url": "https://doi.org/10.1038/s41467-025-64232-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D67777",
+  "#014F57",
+  "#611F0A",
+  "#EEBAB0",
+  "#7F381E",
+  "#AF7463",
+  "#CF9E91",
+  "#8F5543"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Modeling and optimizing dynamic behaviors. a Schematic analogy of temporal dependencies. Altering an action in the past has consequences for all future actions. Similarly, for backpropagation through time (visualized by orange arrows), changes to the final output caused by all past inputs and states must be taken into consideration. In the framework, digital twins (shaded circles) are used to estimate dependencies between output and input. b Schematic showing samples from distributions of initial conditions, which subsequently affect the predicted trajectory. Gray clouds show the distribution of all gathered data for a given random input sequence, while red lines highlight specific trajectories. c Schematic diagram of the Neural-SDE architecture. Inputs of device states (activities), external driving stimuli, and auxiliary variables feed into a pair of distinct neural networks that handle the deterministic (upper network) and stochastic (lower network) behaviors. The output of these networks feeds into a numerical ODE solver, generating predictions of both activities and auxiliary variables for the next timestep. The results are recursively fed back as inputs to the next timestep prediction, generating predicted trajectories from initial conditions and external driving signals. Black arrows show forward propagation of activities; orange arrows show backward propagation of gradients. d Comparison between predictions generated via neural-ODE and neural-SDE models. The neural-ODE produces a single deterministic outcome for a given set of initial conditions and input stimuli, shown by the yellow line. The neural-SDE instead generates sampled trajectories from a distribution based on the learned noise characteristics. The black lines show 100 generations of a signal via the n",
+ "w": 1800,
+ "h": 1256
+}

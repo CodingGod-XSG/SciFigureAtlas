@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEL7CH92H",
+ "title": "Sequential conceptual framework and hypotheses testing the drivers of accelerated global coastal algal blooms (CABs)",
+ "types": [
+  "0705",
+  "0702"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Sea Level & Coast",
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Coastal groundwater phosphorus drives global acceleration of algal blooms",
+ "authors": "Cheng KH, Lee JHW, Jiao JJ, Paytan A, Anderson DM, Cai W, Michael HA, Charette MA, Kao SJ, Wu J, Luo X",
+ "url": "https://doi.org/10.1038/s41467-026-75420-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#455DA5",
+  "#8BB15F",
+  "#E3CA9C",
+  "#589547",
+  "#AC6C82",
+  "#90954B",
+  "#776031",
+  "#A0C1DD"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Sequential conceptual framework and hypotheses testing the drivers of accelerated global coastal algal blooms (CABs).The central block diagram illustrates a multi-scale analytical framework designed to evaluate the physical and chemical forcing mechanisms driving the global acceleration of CABs (indicated by the upward arrow in CAB). Testing physical vs. chemical drivers (H1A vs. H1B): H1A (physical drivers) tests whether climate change acts as the dominant driver by increasing water-column stability (e.g., through enhanced thermal stratification), which creates a physical environment favoring bloom development. H1B (chemical drivers) tests whether chemical shifts in nutrient stoichiometry, specifically an increase in seawater (SW) dissolved inorganic phosphorus (DIP), acts as the primary forcing mechanism sustaining and accelerating blooms. Identifying nutrient pathways and sources (Pathways 1–5 and H2): Circled numbers indicate five potential pathways delivering nutrient fluxes to the coastal ocean: (1) atmospheric deposition, (2) sewage effluent, (3) riverine discharge, (4) agricultural runoff, and (5) coastal groundwater (GW) discharge. H2 (groundwater source) proposes that GW serves as the predominant ubiquitous pathway delivering excess DIP directly to coastal waters (SW). Spatiotemporal modulations of groundwater impact (H3A and H3B): H3A (spatial) evaluates how spatial heterogeneity in global CAB trends is regulated by the pre-existing redox states of local coastal aquifers. H3B (temporal) explains how the catalytic influence of groundwater-derived DIP varies temporally based on coastal nutrient limitation regimes.",
+ "w": 1800,
+ "h": 1008
+}

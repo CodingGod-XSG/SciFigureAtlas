@@ -1,0 +1,35 @@
+{
+ "id": "MY5CA8M89SE4Q",
+ "title": "Shade-tree and landscape drivers of agroforest multifunctionality",
+ "types": [
+  "0602"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Integrating local and landscape management promotes biodiversity, multifunctionality and yields in tropical agroforests",
+ "authors": "Aycart-Lazo P, Ivañez-Ballesteros B, Alvino-Rosas A, Ochterbeck D, Opolka M, Cabezas Huayllas O, Dullinger S, Thomas E, Tscharntke T, Steffan-Dewenter I, Ocampo, et al",
+ "url": "https://doi.org/10.1038/s43247-026-04141-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#87CDFD",
+  "#EE807F",
+  "#22781C",
+  "#EDCA82",
+  "#F4BBB4",
+  "#C2E6FC",
+  "#8F4D4E",
+  "#3D7C54"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Shade-tree and landscape drivers of agroforest multifunctionality. Circles represent the effects of local shade-tree or landscape predictors named at the bottom of the plot on the response variables named on the left side. Only significant effects or interactions are shown. Circles’ color represents the direction of the effect (positive: blue; negative: red), while their size represents the predicted relative (%, log-scale) or absolute change (in units of %C or °C) in the response variable along the shade-tree or landscape gradient. For quadratic effects, the diameter of the bubble represents the difference between the lowest and highest predicted values of the response variable. For significant interactions between shade-tree predictors and landscape tree cover, evaluated in the biodiversity models only, we represent shade-tree effects at 40% (mean [60%] − one sd [20%]; yellow outline) and 80% (mean + one sd, green outline) landscape tree cover. For significant interaction between temperature (T) variables and season, we represent shade-tree and landscape effects in the wet (solid black outline) and dry (dashed black outline) seasons. Landscape effects on agroforest soil fertility and microclimate were not assessed (NA) to avoid correlations between landscape predictors and agroforest elevation. Letters indicate the exact p-values of the interactions (int.; generated using two-sided Wald χ2 tests) or the main linear or quadratic (qua.) effects (generated using two-sided Wald z-tests), adjusted for multiple testing using the Bonferroni correction when necessary (see “Methods” section). P-values: a(int.) = 0.03; b(int.) = 0.031; c(int.) = 0.002; d(int.) = 0.013; e(int.) = 0.025; f = 0.067; g(qua.) = 0.001; h < 0.001; i = 0.001; j < 0.001; k = 0.025; l < 0.001; m = 0.001;",
+ "w": 1800,
+ "h": 1747
+}

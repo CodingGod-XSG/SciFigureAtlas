@@ -1,0 +1,36 @@
+{
+ "id": "MY572X2SUZK2X",
+ "title": "Map of the Western Antarctic Peninsula showing satellite-derived sea surface glacial meltwater (sGMW) fraction averaged between September 2021 and February 2022",
+ "types": [
+  "0102",
+  "0108"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Impact of glacial meltwater on phytoplankton biomass along the Western Antarctic Peninsula",
+ "authors": "Jack Pan B, Gierach MM, Stammerjohn S, Schofield O, Meredith MP, Reynolds RA, Vernet M, Haumann FA, Orona AJ, Miller CE",
+ "url": "https://doi.org/10.1038/s43247-025-02435-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AACDE0",
+  "#EA9B7E",
+  "#E6CBAD",
+  "#205668",
+  "#5C90AB",
+  "#A04C45"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Map of the Western Antarctic Peninsula showing satellite-derived sea surface glacial meltwater (sGMW) fraction averaged between September 2021 and February 2022.Gray points represent the Palmer Long-Term Ecological Research Program’s sampling grid. The green point identifies Andvord Bay, adjacent to Anvers Island. The locations of major ocean currents and fronts illustrate the co-location of the outer extent of sGMW with the southern boundary of the Antarctic Circumpolar Current and the shelf break in this region.",
+ "w": 1800,
+ "h": 1060
+}

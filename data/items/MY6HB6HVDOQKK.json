@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6HVDOQKK",
+ "title": "Illustration of the investment effect",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Investment incentive reduced by climate damages can be restored by optimal policy",
+ "authors": "Willner SN, Glanemann N, Levermann A",
+ "url": "https://doi.org/10.1038/s41467-021-23547-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2BDBD",
+  "#BBD6E9",
+  "#16BECF",
+  "#2078B3",
+  "#D72C2D",
+  "#74B0C7"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Illustration of the investment effect. Climate change reduces productivity, which translates into direct income losses (blue boxes). The prospect of reduced investment returns in the future renders investment less attractive. Accordingly, economically optimal investment is reduced and less production enhancing capital is accumulated. As a result, economic growth slows down and yields a future of persistently lowered income. This effect arising through reduced investment incentives is here referred to as the additional investment effect (depicted by red boxes).",
+ "w": 1451,
+ "h": 1279
+}

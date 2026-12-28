@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6HX3M0CI",
+ "title": "Sampling sites and experimental design of this study",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Contrasting geochemical and fungal controls on decomposition of lignin and soil carbon at continental scale",
+ "authors": "Huang W, Yu W, Yi B, Raman E, Yang J, Hammel KE, Timokhin VI, Lu C, Howe A, Weintraub-Leff SR, Hall SJ",
+ "url": "https://doi.org/10.1038/s41467-023-37862-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#795942",
+  "#9DB9DA",
+  "#6CAC67",
+  "#A48369",
+  "#C47877",
+  "#AB7A45",
+  "#F2EFB8"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Sampling sites and experimental design of this study. a The 20 NEON sampling sites; b soil sampling points around a 40 × 40-m plot at each site; c experimental design to partition sources of C decomposition; and d biogeochemical predictors, which included climate, N-related, geochemical, and microbial variables (Supplementary Table 2). For lab incubation, four mineral soils at 0–15 and 15–30 cm (e.g., points in red, b) were incubated with three substrate treatments (soil alone, soil + C4 litter + unlabeled lignin, and soil + C4 litter + 13Cβ-labeled lignin) to partition C decomposition among lignin (orange), litter (green), and SOC (brown) using C stable isotope measurements of CO2. For field incubation, mesh bags with litter + unlabeled lignin or litter + 13Cβ-labeled lignin were buried and retrieved after ~1 y to quantify cumulative lignin decomposition.",
+ "w": 1800,
+ "h": 1299
+}

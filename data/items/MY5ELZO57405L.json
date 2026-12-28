@@ -1,0 +1,40 @@
+{
+ "id": "MY5ELZO57405L",
+ "title": "Conceptual model illustrating shifts of soil health, microbial diversity, and crop yield under conservation agriculture response to warming",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Temperature & Heat",
+  "Carbon & Emissions",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Conservation agriculture improves soil health and sustains crop yields after long-term warming",
+ "authors": "Teng J, Hou R, Dungait JAJ, Zhou G, Kuzyakov Y, Zhang J, Tian J, Cui Z, Zhang F, Delgado-Baquerizo M",
+ "url": "https://doi.org/10.1038/s41467-024-53169-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C8B195",
+  "#E6AD26",
+  "#BE8D34",
+  "#D98F1A",
+  "#8B6C3E",
+  "#D7A761",
+  "#A78B5C",
+  "#CE8B8D"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Conceptual model illustrating shifts of soil health, microbial diversity, and crop yield under conservation agriculture response to warming. Experimental warming triggered shifts in soil fungal richness and community composition and resulted in an improved soil health under conservation agriculture, including increased water infiltration and storage, carbon and nutrient cycling, and microbial activity. The improvement in soil health and shifts in soil fungal diversity contributed to higher crop yields under conservation agriculture. The up or down arrows showed increased or decreased soil health indicators response to warming under conservation agriculture. The linear trends indicated warming effects on crop yields and soil health indicators over time under conservation agriculture. MWD, mean weight diameter; R0.25, aggregate content with particle size larger than 0.25 mm; DOC dissolved organic carbon, SOC soil organic carbon, NO3− nitrate, AK available potassium, MBC microbial biomass carbon, MBN microbial biomass nitrogen. The soil microbiome drawing elements were produced using figdraw.com.",
+ "w": 1523,
+ "h": 1445
+}

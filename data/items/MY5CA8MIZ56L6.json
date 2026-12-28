@@ -1,0 +1,40 @@
+{
+ "id": "MY5CA8MIZ56L6",
+ "title": "Dispersal of river discharge under different climate conditions",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "River & Basin",
+  "Ocean",
+  "Temperature & Heat",
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Warming transforms the western Arctic Ocean into a hub of drifting matter",
+ "authors": "Wang K, Liu C, Shu Q, Wekerle C, Wang C, Wang Q",
+ "url": "https://doi.org/10.1038/s41467-026-74439-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0DAA0",
+  "#F3A06E",
+  "#F2EDC0",
+  "#F07D67",
+  "#E4546D",
+  "#C82C7E",
+  "#093BB0",
+  "#921C94"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Dispersal of river discharge under different climate conditions. a–d Spatial distribution of vertically integrated river runoff content after entering the ocean for five years in the historical period: (a) Ob–Yenisey rivers, (b) Lena River, (c) Kolyma River, and (d) Mackenzie River. e–h The same as (a–d), but for the future period. i–p The same as (a–h), but after entering the ocean for 20 years. Temporal mean values averaged over the last month of the respective years are shown. The river mouths of the major rivers in different shelf seas are denoted by blue bars.",
+ "w": 1800,
+ "h": 1534
+}

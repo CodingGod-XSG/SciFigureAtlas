@@ -1,0 +1,34 @@
+{
+ "id": "MY57QDWJBED6Z",
+ "title": "Range-average % forest stability index (FSI) of the eight most abundant tree species in the western US over the period 2001–2018",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Over half of western United States' most abundant tree species in decline",
+ "authors": "Stanke H, Finley AO, Domke GM, Weed AS, MacFarlane DW",
+ "url": "https://doi.org/10.1038/s41467-020-20678-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CC2626",
+  "#0000CC",
+  "#D13F3F",
+  "#DF7A7A",
+  "#E69797"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Range-average % forest stability index (FSI) of the eight most abundant tree species in the western US over the period 2001–2018.Population decline (red) occurs when the FSI is negative and the associated 95% confidence interval does not include zero. Conversely, population expansion (blue) occurs when the FSI is positive and the associated confidence interval does not include zero. Here, the %FSI is a direct measure of average annual percent change in the relative density of each species across their ranges in the western US. Thus, total % change in relative density can be estimated by multiplying the %FSI by the length of the study period (18 years). For reference, complete loss of a species over the study period would be indicated by a %FSI value of −5.56%. Source data are provided as a Source Data file.",
+ "w": 1142,
+ "h": 1163
+}

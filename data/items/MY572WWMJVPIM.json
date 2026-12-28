@@ -1,0 +1,41 @@
+{
+ "id": "MY572WWMJVPIM",
+ "title": "Empirical orthogonal function analysis of ocean temperature",
+ "types": [
+  "1001",
+  "0305"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation",
+  "Paleoclimate",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2023,
+ "paper": "Multi-proxy constraints on Atlantic circulation dynamics since the last ice age",
+ "authors": "Pöppelmeier F, Jeltsch-Thömmes A, Lippold J, Joos F, Stocker TF",
+ "url": "https://doi.org/10.1038/s41561-023-01140-3",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BD563A",
+  "#5498B8",
+  "#829EBE",
+  "#B93326",
+  "#8D162A",
+  "#CC846D",
+  "#D5A18D",
+  "#DDB6A9"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Empirical orthogonal function analysis of ocean temperature. a,b, Primary (a) and secondary (b) empirical orthogonal function analyses of the four-dimensional ocean temperature field here as illustration shown for a water depth of 2 km. c, Comparisons between the principal components in normalized units and the time-series evolution of ocean and climate variables. From top: PC1 (black) set side by side with the atmospheric CO2 concentration52 (gold) and a global benthic oxygen isotope stack53 (green) that is used in the model to describe ice albedo and aerosol forcing; AMOC (red) and total global sea-ice area (blue); and the PC2 (black) versus combined AMOC and sea-ice variations in arbitrary units (purple; average of the normalized time series of both, with AMOC weighted twice as strong as sea ice). Blue, pink, blue vertical shadings highlight time periods of HS1, B/A and YD, respectively. VarFraction, fraction of total variance.",
+ "w": 1800,
+ "h": 1137
+}

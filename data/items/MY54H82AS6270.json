@@ -1,0 +1,38 @@
+{
+ "id": "MY54H82AS6270",
+ "title": "Subsurface evolution of lake heatwaves",
+ "types": [
+  "0603",
+  "0902"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2025,
+ "paper": "Subsurface heatwaves in lakes",
+ "authors": "Woolway RI, Kayastha MB, Tong Y, Feng L, Shi H, Xue P",
+ "url": "https://doi.org/10.1038/s41558-025-02314-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#407297",
+  "#453E8F",
+  "#E59259",
+  "#7FADE2",
+  "#5DABA6",
+  "#734395",
+  "#112E62",
+  "#641125"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Subsurface evolution of lake heatwaves. a–d, The vertical variability of each lake heatwave metric from 1980 to 2022, with the central line representing the median and the shaded region representing the median absolute deviation (MAD). Shown as the vertical profiles of total heatwave days (a), average heatwave duration (b), average heatwave intensity (c) and heatwave cumulative intensity (d). e–h, The interannual variability in each lake heatwave metric at different depths (negative depths are below the lake surface), showing the changes with depth in total heatwave days (e), average heatwave duration (f), average heatwave intensity (g) and heatwave cumulative intensity (h). Here we compare only the vertical profiles of each heatwave metric across lakes that are shallower or equal to 10 m.",
+ "w": 1800,
+ "h": 1473
+}

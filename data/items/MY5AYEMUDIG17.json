@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEMUDIG17",
+ "title": "High impact of extreme precipitation on the global land monsoon region",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Precipitation",
+  "Atmosphere & Circulation",
+  "Temperature & Heat",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Reduced exposure to extreme precipitation from 0.5 °C less warming in global land monsoon regions",
+ "authors": "Zhang W, Zhou T, Zou L, Zhang L, Chen X",
+ "url": "https://doi.org/10.1038/s41467-018-05633-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#44AF9B",
+  "#F2EDC1",
+  "#08378F",
+  "#F48A40",
+  "#98EBB1",
+  "#FACEAE",
+  "#CBFDCC",
+  "#F8A667"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "High impact of extreme precipitation on the global land monsoon region. a Global population in 2000 from the Gridded Population of the World35 (GPW2000; thousand per 1° × 1° grid). b Climatological maximum accumulated 5-day precipitation (RX5day) from GPCC12 in 1988–2013. Magenta lines denote the GM region (see Methods)",
+ "w": 1526,
+ "h": 2092
+}

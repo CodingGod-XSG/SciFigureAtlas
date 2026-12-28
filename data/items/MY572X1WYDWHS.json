@@ -1,0 +1,39 @@
+{
+ "id": "MY572X1WYDWHS",
+ "title": "Major pathways for seasonal snow to impact atmospheric circulation and weather/climate variability",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Atmosphere & Circulation",
+  "Soil Moisture"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "Attributing climate and weather extremes to Northern Hemisphere sea ice and terrestrial snow: progress, challenges and ways forward",
+ "authors": "Ye K, Cohen J, Chen HW, Zhang S, Luo D, Hamouda ME",
+ "url": "https://doi.org/10.1038/s41612-025-01012-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#63CEE6",
+  "#073B74",
+  "#B5E3DB",
+  "#64AFC4",
+  "#9BD0F0",
+  "#89BCB7",
+  "#753420",
+  "#085B8C"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Major pathways for seasonal snow to impact atmospheric circulation and weather/climate variability. A stronger Siberian High is usually observed in response to an increase in autumn snow cover, which is accompanied by anomalous vertical wave activity to the stratosphere, (upward thick red wavy arrows) causing polar vortex disruptions, for example by inducing stretching of the stratospheric polar vortex. The land-sea thermal contrast is usually enhanced by earlier snowmelt or less snowmelt, causing, for example, stronger Asian monsoon flow. The land-surface pathway involves snowmelt in spring/early summer, which affects surface albedo, surface runoff and soil moisture, and induces subsequent soil moisture–atmosphere interactions. This effect strongly depends on soil moisture memory, which is still an active topic of research.",
+ "w": 1800,
+ "h": 2159
+}

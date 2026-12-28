@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6KU5XE9E",
+ "title": "Surrogate- and invariance-boosted contrastive learning (SIB-CL) framework",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Surrogate- and invariance-boosted contrastive learning for data-scarce applications in science",
+ "authors": "Loh C, Christensen T, Dangovski R, Kim S, Soljačić M",
+ "url": "https://doi.org/10.1038/s41467-022-31915-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8CF8D",
+  "#96CFCA",
+  "#01A4CE",
+  "#E770AC",
+  "#F2EAA2",
+  "#EF7503",
+  "#692BA7",
+  "#039B5B"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Surrogate- and invariance-boosted contrastive learning (SIB-CL) framework. Network training proceeds via a pre-training stage (a, b) followed by a fine-tuning stage (c). The pre-training stage alternates a contrastive learning step a using unlabeled data DCL with a supervised learning step b using surrogate data Ds. Contrastive learning encourages representations that respect the underlying invariances of the problem and supervised learning on the surrogate dataset attunes both representations and a predictor network to the desired prediction task. c After 100–400 epochs of pre-training, the encoder, and predictor weights are copied and subsequently fine-tuned by supervised learning on the target dataset Dt.",
+ "w": 1800,
+ "h": 1437
+}

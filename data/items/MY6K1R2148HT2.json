@@ -1,0 +1,39 @@
+{
+ "id": "MY6K1R2148HT2",
+ "title": "Food security, climate change, and biodiversity scores by taxonomic group",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food",
+  "Ocean"
+ ],
+ "venue": "npj Ocean Sustainability",
+ "year": 2024,
+ "paper": "A traits-based approach to assess aquaculture's contributions to food, climate change, and biodiversity goals",
+ "authors": "Wong A, Frommel AY, Sumaila UR, Cheung WWL",
+ "url": "https://doi.org/10.1038/s44183-024-00065-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#805D38",
+  "#DE712D",
+  "#CF4818",
+  "#D490B6",
+  "#EAD3B1",
+  "#94754A",
+  "#DABC8F",
+  "#6ABCEB"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Food security, climate change, and biodiversity scores by taxonomic group. The bottom and top of the boxplots show the 25th and 75th quartiles of the FCB scores, respectively. The lower and upper end of each vertical line represent the minimum and maximum values, while the dots are outliers. The line in the center of each boxplot represents the median FCB score for each taxonomic group.",
+ "w": 1148,
+ "h": 848
+}

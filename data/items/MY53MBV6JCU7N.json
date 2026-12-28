@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBV6JCU7N",
+ "title": "Response of air-sea CO2 flux to the climate mitigation scenarios",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Ocean"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Enhanced carbon loss in the Southern Ocean under mitigation scenarios",
+ "authors": "Lee H, Kug JS, Shin Y, Lee DG, Goris N, Fröb F, Tjiputra JF, Bourgeois T, Schwinger J",
+ "url": "https://doi.org/10.1126/sciadv.aee9228",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BAE4F8",
+  "#8FD0F0",
+  "#FA962F",
+  "#FCD16D",
+  "#FCEEB6",
+  "#2B5A9B",
+  "#5EAADA",
+  "#0BA050"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Response of air-sea CO2 flux to the climate mitigation scenarios. (A) Time series of prescribed annual anthropogenic CO2 emissions (red lines) and annual mean atmospheric CO2 concentration (black lines). Solid lines represent the NEG experiment, and dashed lines represent the ZEC experiment. y, year. (B) Regional time series of the annual mean air-sea CO2 flux for global mean (black/gray lines), tropics (pink lines, 15°S to 15°N), and SO (green lines, 63°S to 47°S). Again, the solid lines represent the NEG experiment, and dashed lines represent the ZEC experiment. The lines show the ensemble mean values for each simulation, and the shading indicates the uncertainty of the projections calculated by the interensemble spread (±1 std). The thin green lines indicate the evolution of the SO CO2 flux from years 2001 to 2020 on the basis of observed air-sea CO2 flux data products, namely MPI-SOMFFN, CMEMS-FFNN, and OceanSODA-ETHZ. (C and D) Time-latitude diagrams of annual mean air-sea CO2 fluxes in the NEG and ZEC experiments, respectively. Negative fluxes represent CO2 uptake by the ocean. The pink horizontal lines show the boundaries of the tropics (15°S to 15°N) and the green horizontal lines the boundaries of the SO (63°S to 47°S).",
+ "w": 1800,
+ "h": 1106
+}

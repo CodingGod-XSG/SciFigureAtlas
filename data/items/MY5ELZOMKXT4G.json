@@ -1,0 +1,33 @@
+{
+ "id": "MY5ELZOMKXT4G",
+ "title": "Heatwave impacts on crop health",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The unprecedented Pacific Northwest heatwave of June 2021",
+ "authors": "White RH, Anderson S, Booth JF, Braich G, Draeger C, Fei C, Harley CDG, Henderson SB, Jakob M, Lau CA, Mareshet Admasu L, Narinesingh V, Rodell C, Roocroft E, W, et al",
+ "url": "https://doi.org/10.1038/s41467-023-36289-3",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#055D93",
+  "#A1BBD1",
+  "#5F95B7",
+  "#397EA8"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Heatwave impacts on crop health. Weekly Normalized Difference Vegetation Index (NDVI) from the Crop Condition Assessment Program (see Methods), spatially averaged over agricultural divisions in British Columbia, organized alphabetically. 2021 values are shown in the black line, with the 2000–2020 climatology in blue and shading showing interannual variability for this 2000–2020 period (±1 and 2 standard deviations). The gray highlighted region shows the heatwave period, 20 June—3 July; data are reported as weekly averages and so the heatwave is split between weeks 20–26 June and 27 June—3 July. The locations of the 8 agricultural divisions are shown in Fig. 1a in gray contours.",
+ "w": 1800,
+ "h": 1365
+}

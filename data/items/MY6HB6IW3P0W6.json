@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6IW3P0W6",
+ "title": "Network training and inference strategies",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Accurate medium-range global weather forecasting with 3D neural networks",
+ "authors": "Bi K, Xie L, Zhang H, Chen X, Gu X, Tian Q",
+ "url": "https://doi.org/10.1038/s41586-023-06185-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BCD6ED",
+  "#23888C",
+  "#41709C",
+  "#5690A4",
+  "#37B673",
+  "#7BA0BE",
+  "#3A427D",
+  "#1F6C6E"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Network training and inference strategies. a, 3DEST architecture. Based on the standard encoder–decoder design of vision transformers, we adjusted the shifted-window mechanism19 and applied an Earth-specific positional bias. b, Hierarchical temporal aggregation. Once given a lead time, we used a greedy algorithm to perform forecasting with as few steps as possible. We use FM1, FM3, FM6 and FM24 to indicate the forecast models with lead times being 1 h, 3 h, 6 h or 24 h, respectively. A0 is the input weather state and Aˆt denotes the predicted weather state at time t (in hours).",
+ "w": 1800,
+ "h": 1033
+}

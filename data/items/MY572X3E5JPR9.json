@@ -1,0 +1,33 @@
+{
+ "id": "MY572X3E5JPR9",
+ "title": "Subjective attribution of extreme weather events to climate change (mean index) over the past decades",
+ "types": [
+  "0101"
+ ],
+ "topics": [],
+ "venue": "Nature Climate Change",
+ "year": 2025,
+ "paper": "Extreme weather event attribution predicts climate policy support across the world",
+ "authors": "Cologna V, Meiler S, Kropf CM, Lüthi S, Mede NG, Bresch DN, Lecuona O, Berger S, Besley J, Brick C, Joubert M, Maibach EW, Mihelj S, Oreskes N, Schäfer MS, Lind, et al",
+ "url": "https://doi.org/10.1038/s41558-025-02372-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A868BC",
+  "#C288D4",
+  "#542167",
+  "#793291",
+  "#8E4AA5",
+  "#097030",
+  "#79C383"
+ ],
+ "hues": [
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Subjective attribution of extreme weather events to climate change (mean index) over the past decades. Data from 67 countries. Subjective attribution was not assessed in Albania. No data were available for countries shaded in light grey.",
+ "w": 1800,
+ "h": 850
+}

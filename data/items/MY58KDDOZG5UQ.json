@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDDOZG5UQ",
+ "title": "Future changes in tropical and mid-latitude ISO activity",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Precipitation",
+  "Temperature & Heat",
+  "Climate Projection",
+  "Flood"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Rising flood risks in semiarid South Asia driven by changing intraseasonal oscillations under global warming",
+ "authors": "Xie J, Hsu PC, Lee JY, Wang L, Ray P, Zhou L, Li B",
+ "url": "https://doi.org/10.1126/sciadv.aea0082",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4C93CD",
+  "#224D97",
+  "#FA9C31",
+  "#FBD67C",
+  "#AFC4DE",
+  "#89C9ED",
+  "#D22127",
+  "#C1E7F8"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Future changes in tropical and mid-latitude ISO activity. (A) Latitude-time evolution of tropical ISO-related rainfall (units: mm day−1) during 1980 to 1999 on the basis of the historical run, represented by 10- to 90-day precipitation fields regressed onto the standardized time series of 10- to 90-day precipitation over the equatorial Indian Ocean (65°E to 80°E, 5°S to 5°N). Hatched areas indicate regions where at least 66% of the models agree on the sign of the changes. Green vertical lines mark the southern boundary of NWSA. The black dashed box highlights ISO-related rainfall over NWSA, with its area-averaged value displayed in the corner. (B and C) Same as (A) but for tropical ISO-related rainfall during 2080 to 2099 on the basis of the SSP5-8.5 warming scenario projection and the difference between 2080 to 2099 and 1980 to 1999, respectively. (D) Same as Fig. 6A but for the westerly jet index. (E and F) Same as Fig. 3I but for the composite results of mid-latitude ISO events in CMIP6 simulations during 1980 to 1999 (historical run) and 2080 to 2099 (SSP5-8.5 warming scenario projection), respectively.",
+ "w": 1800,
+ "h": 1944
+}

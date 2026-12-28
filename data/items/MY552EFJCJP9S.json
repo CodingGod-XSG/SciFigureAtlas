@@ -1,0 +1,39 @@
+{
+ "id": "MY552EFJCJP9S",
+ "title": "An overview of post-Archean atmospheric evolution in the context of biological evolution and constraints on mean global",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Atmosphere & Circulation",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2020,
+ "paper": "The Archean atmosphere",
+ "authors": "Catling DC, Zahnle KJ",
+ "url": "https://doi.org/10.1126/sciadv.aax1420",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEFEB6",
+  "#1180F1",
+  "#FECA98",
+  "#A3DCF3",
+  "#FBB772",
+  "#B9DF7C",
+  "#72AC7B",
+  "#177C20"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "An overview of post-Archean atmospheric evolution in the context of biological evolution and constraints on mean global temperature in the Archean (see text) in the context of the glacial record. (A) Uncertainties on gas concentrations are a factor of a few or more as detailed in Table 1, the text, and the other figures. Dinitrogen may have tracked O2 levels due to an oxidative weathering and denitrification source of N2, but pN2 changes are debated. Methane was oxidized as O2 rose but could have been protected subsequently under an ozone layer, depending on post-Archean CH4 source fluxes. The secular decline of CO2 is a feedback effect in the geological carbon cycle induced by decreasing solar luminosity. (B) Constraints on Archean mean global temperature. Vertical blue bars denote that glacial rocks exist, noting that the durations of glaciations in the early Proterozoic and earlier are poorly known. Neoproterozoic and Phanerozoic glaciation ages are from (266, 267). A proposed Mesoproterozoic glaciation (268) is not plotted because its age is disputed and possibly Sturtian (269). Cenozoic glaciations only occur at a global mean temperature below ~20°C. Red arrows on the Archean glaciations are a more conservative 25°C upper limit, taking into account of the possible effects of different land configurations and lack of vegetation. Low CO2 during the Phanerozoic (A) correlates with glaciations (B), such as Carboniferous-Permian ones, 335 to 256 Ma ago. Precambrian greenhouse gases must also have fluctuated, but the amount is unknown and so not reflected in (A).",
+ "w": 1597,
+ "h": 2129
+}

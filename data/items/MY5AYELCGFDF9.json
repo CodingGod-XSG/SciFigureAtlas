@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYELCGFDF9",
+ "title": "PAN mode and its links to JJA European mean surface temperature (EMST) and NAO over 1000–2000 CE",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Drought",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Scandinavian pattern and temperature changes shape European summer droughts over the past millennium",
+ "authors": "Xue H, Goosse H, Dalaiden Q, Seftigen K, Gennaretti F, Shi F",
+ "url": "https://doi.org/10.1038/s41467-026-72385-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#573309",
+  "#8E5817",
+  "#C5964E",
+  "#B2792E",
+  "#EBC797",
+  "#F4DDB7",
+  "#D9B774",
+  "#60021C"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "PAN mode and its links to JJA European mean surface temperature (EMST) and NAO over 1000–2000 CE.a, b Regression of PDSI (a) and near-surface temperature (T2M; K; b) anomalies onto the PAN-mode principal component. c, d Regression of PDSI (c) and precipitation (Precip; mm d-1; d) anomalies onto EMST. e Partial regression of PDSI onto EMST after removing the linear influence of NAO (i.e., the EMST residual). f Partial regression of PDSI onto the NAO after removing the linear influence of EMST (i.e., the NAO residual). Hatched areas indicate statistical significance (p < 0.05). All regressions are computed using unfiltered annual JJA anomalies.",
+ "w": 1800,
+ "h": 1129
+}

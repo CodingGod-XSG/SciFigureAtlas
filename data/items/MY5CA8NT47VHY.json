@@ -1,0 +1,36 @@
+{
+ "id": "MY5CA8NT47VHY",
+ "title": "Temporal deployment patterns by technology and respective emissions trajectories",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Decarbonizing the EU cement industry under technology and policy uncertainty",
+ "authors": "Tautorat P, Sultani D, Ljubic N, Pahle M, Steffen B, Schmidt TS",
+ "url": "https://doi.org/10.1038/s41467-026-76611-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00B2A8",
+  "#1169B0",
+  "#C61F81",
+  "#EA8A3F",
+  "#6D41BD",
+  "#55CBC5",
+  "#A4E0E0"
+ ],
+ "hues": [
+  "teal",
+  "purple",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Temporal deployment patterns by technology and respective emissions trajectories. Temporal development of technology stocks in the European cement industry for NZ2050 (a) and delayed (b) scenario. The indicated clinker production capacities are the sum of probability-weighted nameplate capacities for all 216 conceivable developments of the investment environment. Displayed 0%-labels are rounded. Yearly (c) and cumulative (d) emissions from the European cement industry for the NZ2050 and Delayed scenarios compared to emissions following business as usual (BAU). For 2050 in (c), the minimum estimate for required Carbon Dioxide Removal (CDR), including bioenergy with carbon capture and storage (BECCS) and direct air carbon capture and storage (DACCS), from the European Scientific Advisory Board on Climate Change (ESABCC) is indicated, exceeding net-negative emissions in the NZ2050 and Delayed scenarios by factors of 4 and 10, respectively34. In (d), emissions for NZ2050 are further broken down into emissions from 2025 to 2030 and CDR from 2030 to 2050, allowing for a better comparison with literature estimates of CDR. The indicated CO2 emissions are the sum of probability-weighted emissions for all 216 conceivable developments of the investment environment. Additionally, emissions were normalized using the average of allowances surrendered by the cement plants in the sample between 2020 and 2023, to account for plant utilization.",
+ "w": 1800,
+ "h": 1759
+}

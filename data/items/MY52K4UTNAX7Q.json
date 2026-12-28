@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4UTNAX7Q",
+ "title": "Discharge trends and definition of regions",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "River & Basin",
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Climate signals in river flood damages emerge under sound regional disaggregation",
+ "authors": "Sauer IJ, Reese R, Otto C, Geiger T, Willner SN, Guillod BP, Bresch DN, Frieler K",
+ "url": "https://doi.org/10.1038/s41467-021-22153-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9C9EDE",
+  "#6B3C1F",
+  "#DE9ED6",
+  "#2E4369",
+  "#D7DAA2",
+  "#916D3B",
+  "#E6959B",
+  "#B19369"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Discharge trends and definition of regions. a Absolute trends in annual maximum daily discharge in the time period 1971–2010 (significance levels are shown in Supplementary Fig. 3). b Map of the nine geographical world regions: North America (NAM), Eastern Asia (EAS), Europe (EUR), Latin America (LAM), Central Asia & Russia (CAS), South & Sub-Saharan Africa (SSA), South & South-East Asia (SEA), North Africa & Middle East (NAF), Oceania (OCE) chosen according to geographical proximity and similarity of socio-economic structure. These regions are then further divided into subregions assembled of river basins with positive (R+, dark colors) and negative discharge trends (R–, light colors) (Supplementary Fig. 4).",
+ "w": 1800,
+ "h": 1552
+}

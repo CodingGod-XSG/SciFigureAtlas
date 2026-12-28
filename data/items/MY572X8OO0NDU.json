@@ -1,0 +1,39 @@
+{
+ "id": "MY572X8OO0NDU",
+ "title": "Storyline attribution of 2024 East Antarctic heatwave",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation",
+  "Climate Projection"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "Unprecedented 2024 East Antarctic winter heatwave driven by polar vortex weakening and amplified by anthropogenic warming",
+ "authors": "Tang H, Li S, Jones JM, González-Herrero S, Orr A, Otto FEL, Screen JA, Clem KR, Bozkurt D, Catto JL, Suitters CC, Maclennan ML, Sun Y",
+ "url": "https://doi.org/10.1038/s41612-026-01392-x",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDB265",
+  "#FECF7F",
+  "#F7E4A6",
+  "#D1302B",
+  "#F79053",
+  "#F16B42",
+  "#D29D6C",
+  "#8DC0DB"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Storyline attribution of 2024 East Antarctic heatwave. a Difference of T2m anomalies (shadings; unit: °C) simulated during July 24 to August 9, 2024, between Hist-WRF and Past-WRF simulations. b Same as a, but between SSP2-4.5-WRF and Past-WRF simulations. c Same as a, but between SSP5-8.5-WRF and Past-WRF simulations. d Same as a, but between SSP5-8.5-WRF and Hist-WRF simulations. Hatchings indicate grid points where the difference between the two fields is statistically significant at the 90% confidence level.",
+ "w": 1800,
+ "h": 1447
+}

@@ -1,0 +1,33 @@
+{
+ "id": "MY552EC5VGDW2",
+ "title": "Percent of the total forest canopy mortality attributable to drought-related excess forest canopy mortality between 1987 and 2016 across Europe",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Excess forest mortality is consistently linked to drought across Europe",
+ "authors": "Senf C, Buras A, Zang CS, Rammig A, Seidl R",
+ "url": "https://doi.org/10.1038/s41467-020-19924-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E7A19B",
+  "#F3C7C3",
+  "#D77772",
+  "#B01B2C",
+  "#C04244"
+ ],
+ "hues": [
+  "red"
+ ],
+ "best": 0,
+ "caption": "Percent of the total forest canopy mortality attributable to drought-related excess forest canopy mortality between 1987 and 2016 across Europe. A value of 30 means that 30% of the total forest canopy mortality in this particular grid cell and over the whole period was drought-related excess forest canopy mortality given the definitions used in Fig. 2. See Supplementary Figs. 10 and 11 for maps using lower and upper bound thresholds. Background maps are from https://naturalearthdata.com. The map was created by C. Senf.",
+ "w": 1144,
+ "h": 1326
+}

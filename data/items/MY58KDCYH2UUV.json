@@ -1,0 +1,35 @@
+{
+ "id": "MY58KDCYH2UUV",
+ "title": "Probability density distributions of coral bleaching",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "A global analysis of coral bleaching over the past two decades",
+ "authors": "Sully S, Burkepile DE, Donovan MK, Hodgson G, van Woesik R",
+ "url": "https://doi.org/10.1038/s41467-019-09238-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D7928C",
+  "#FAA59B",
+  "#74B3C2",
+  "#F11A04",
+  "#8B5853",
+  "#B3746E",
+  "#EC3D2B"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Probability density distributions of coral bleaching. Probability density distributions of coral bleaching from 1998 to 2006 (blue shade) and from 2007 to 2017 (peach shade), the mauve shade is where the distributions overlap; the blue and red lines show the best-fit Weibull probability density distributions (for the 1998 to 2006 data, the Weibull shape is 18.895 and the scale is 28.622, whereas for the 2007 to 2017 data the Weibull shape is 19.346, and the shape is 29.413). The change in coral-bleaching-sea-surface temperature is significantly different (Likelihood ratio test, Pr(>χ2) = 0.001) between decades",
+ "w": 1498,
+ "h": 1257
+}

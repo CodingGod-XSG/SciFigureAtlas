@@ -1,0 +1,33 @@
+{
+ "id": "MY572X3WOZDDV",
+ "title": "Relationship between the temperature gradient from edge to interior and macroclimatic Tsurf;",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Forest edges are globally warmer than interiors and exceed optimal temperatures for vegetation productivity",
+ "authors": "Reek JE, Crowther TW, Lauber T, Schemm S, Parastatidis D, Chrysoulakis N, Huang M, Piao S, Zohner CM, Smith GR",
+ "url": "https://doi.org/10.1038/s43247-025-02626-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D7BE7B",
+  "#B0AA75",
+  "#E3D1A2",
+  "#317061"
+ ],
+ "hues": [
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Relationship between the temperature gradient from edge to interior and macroclimatic Tsurf;.a Full dataset including all sampled locations (n = 39,455). b Subset of locations inside the forest and where cooling increased towards the forest interior (n = 28,141). Each point represents the strength of the temperature edge effect in one satellite scene, calculated as the change in Tsurf (∆T) with log-transformed distance to forest edge (Methods). Points are colour-coded by density (blue = high density, brown = low density), with larger points indicating greater weight in the inverse variance-weighted quadratic regression. The black curve represents the fitted regression line, with shaded areas denoting confidence intervals. In both panels, the positive quadratic trend indicates a stronger cooling effect from edge to interior under higher macroclimatic temperatures. R² values indicate that macroclimatic temperature explains 19.7% of the variation in (a) and 16.3% in (b). All regression coefficients (intercept, Tsurf, and quadratic term) are statistically significant (p < 0.001).For seasonal analyses, see Supplementary Fig. 3; for analyses using MODIS-derived Tsurf and annual mean temperature, see Supplementary Figs. 4 and 5.",
+ "w": 1800,
+ "h": 1053
+}

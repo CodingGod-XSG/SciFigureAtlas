@@ -1,0 +1,41 @@
+{
+ "id": "MY5AYENK5R1RQ",
+ "title": "Sediment-starved deltas contain more area and people in the 100-year floodplain",
+ "types": [
+  "0201",
+  "0203"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Water Quality & Sediment",
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Coastal flooding will disproportionately impact people on river deltas",
+ "authors": "Edmonds DA, Caldwell RL, Brondizio ES, Siani SMO",
+ "url": "https://doi.org/10.1038/s41467-020-18531-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#50309F",
+  "#5FD2BD",
+  "#F6D427",
+  "#51ACD3",
+  "#78D26B",
+  "#5860B3",
+  "#B8CC0E",
+  "#D8BA0F"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Sediment-starved deltas contain more area and people in the 100-year floodplain. Sediment volume is the depositional volume created by 100 years of river sediment supply52 with a porosity fraction of 0.4 and assuming 35% of incoming sediment is retained on the delta (ref. 35). Sediment needed is the volume of space between the 100-year storm surge elevation and the land surface elevation. Deltas with a value greater than one have a sediment surplus and may be able to aggrade their floodplain to the elevation of the 100-year storm surge, and those with value less than one are sediment starved. Each dot represents a delta that has a sediment discharge value (n = 287).",
+ "w": 1501,
+ "h": 1229
+}

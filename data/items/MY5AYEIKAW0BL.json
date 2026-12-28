@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEIKAW0BL",
+ "title": "Examples of “zonal” ARs detected by tARget version 4 but undetected by the previous version",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "River & Basin",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "A regionally refined quarter-degree global atmospheric rivers database based on ERA5",
+ "authors": "Guan B, Waliser DE",
+ "url": "https://doi.org/10.1038/s41597-024-03258-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDDF90",
+  "#FCAD60",
+  "#F36D44",
+  "#D63028",
+  "#02DC01",
+  "#A40126",
+  "#DACE99",
+  "#FCE7B5"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Examples of “zonal” ARs detected by tARget version 4 but undetected by the previous version. In each panel, the green contour shows the AR shape, the white/blue line shows the AR axis – blue if IVT at the given pixel has a poleward component greater than 25% of the total IVT there, and white otherwise. Shading shows IVT magnitude (kg m−1 s−1), and arrows show vector IVT where the magnitude exceeds 200 kg m−1 s−1. The mean meridional IVT within the whole AR is indicated in the bottom-right of each panel.",
+ "w": 1800,
+ "h": 1356
+}

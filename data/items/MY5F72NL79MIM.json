@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72NL79MIM",
+ "title": "Comparison of normalized storage (NS) in terms of reservoir function at global and basin scales",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Reservoir & Dam"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Diminishing storage returns of reservoir construction",
+ "authors": "Li Y, Zhao G, Allen GH, Gao H",
+ "url": "https://doi.org/10.1038/s41467-023-38843-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D58385",
+  "#8BC194",
+  "#829DC7",
+  "#E0CD9C",
+  "#8CC8DA",
+  "#F7AF67",
+  "#C7B184",
+  "#B65C5B"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Comparison of normalized storage (NS) in terms of reservoir function at global and basin scales. a Reservoir storage capacity proportion corresponding to primary function for pre-1999 (outer ring) and post-1999 (inner ring) reservoirs globally. b–d Comparison of the NS values of global pre- and post-1999 reservoirs (excluding regulated natural lakes) with primary functions of hydropower, irrigation, and flood control, along with the accumulative storage capacity of the post-1999 reservoirs. e Comparison of the NS values of pre- and post-1999 reservoirs (excluding regulated natural lakes) for ten basins that have more than five post-1999 reservoirs with the same primary function. Box ranges represent the upper and lower quartiles, whiskers extend to 1.5 times the interquartile range, and outliers are denoted as dots. The statistical results are summarized in Supplementary Table 1.",
+ "w": 1800,
+ "h": 1270
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDE2SLFXB",
+ "title": "Overview of the BERTH pipeline and framework",
+ "types": [
+  "0701",
+  "0702"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Transforming global water cycle observations via synergistic AI and remote sensing",
+ "authors": "Yao Z, Cui Y, Jin Z, Wu S, Guo Q, Xu Y, Guo Z, Jiang C, Qu Y, Zhai D, Fan W",
+ "url": "https://doi.org/10.1126/sciadv.aef3610",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8B5424",
+  "#C18549",
+  "#FBEEC9",
+  "#9CA82D",
+  "#AEBA4A",
+  "#F1C8A8",
+  "#0C542C",
+  "#99CFD1"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Overview of the BERTH pipeline and framework. (A) Mechanisms of hydrological remote sensing. (B) BERTH is considered as an efficient model in quantifying water cycle using remote sensing. (C) Detailed architecture of the BERTH model. MHA, multihead self-attention; MSA, masked self-attention; FFN, feed-forward network; RS-Hydro translator, remote sensing hydrological translator.",
+ "w": 1800,
+ "h": 1945
+}

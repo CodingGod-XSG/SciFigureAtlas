@@ -1,0 +1,34 @@
+{
+ "id": "MY5E0SWGVSTT3",
+ "title": "Water extent changes in 25 mega river basins",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Satellites reveal hotspots of global river extent change",
+ "authors": "Wu Q, Ke L, Wang J, Pavelsky TM, Allen GH, Sheng Y, Duan X, Zhu Y, Wu J, Wang L, Liu K, Chen T, Zhang W, Fan C, Yong B, Song C",
+ "url": "https://doi.org/10.1038/s41467-023-37061-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#338A57",
+  "#052F60",
+  "#F3A582",
+  "#A50E15",
+  "#579C73"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Water extent changes in 25 mega river basins. a the percentage of increase (PI). b the percentage of decrease (PD). c the percentage of general stable river areas (PGS).",
+ "w": 1800,
+ "h": 637
+}

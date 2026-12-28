@@ -1,0 +1,33 @@
+{
+ "id": "MY552EIAOKI8T",
+ "title": "Adaptation-relevant timescales and overshoot",
+ "types": [
+  "1003"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Overconfidence in climate overshoot",
+ "authors": "Schleussner CF, Ganti G, Lejeune Q, Zhu B, Pfleiderer P, Prütz R, Ciais P, Frölicher TL, Fuss S, Gasser T, Gidden MJ, Kropf CM, Lacroix F, Lamboll R, Martyr R,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08020-9",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#98B3D5",
+  "#B83C37",
+  "#DE8988",
+  "#E6AAAB",
+  "#CC6361",
+  "#6792C8",
+  "#AB1F18"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Adaptation-relevant timescales and overshoot. a, Stylized temporal evolution of a reversible climate impact driver under a peak and decline scenario. Dashed lines indicate a low and high overshoot outcome with median timescales of GMST reversibility typically in line with those from the IPCC AR6 database. b, A stylized illustration of adaptation-relevant timescales starting in 2030, including different planning horizons for adaptation planning and lifetimes of individual adaptation measures (horizontal bars, illustrative from years to decades50, actual time frames vary strongly by context), and the effect of applying discounting (reflecting societal preferences towards intergenerational equity) to future damages and adaptation benefits. We show the effect of discounting for three illustrative discount rates.",
+ "w": 1800,
+ "h": 1289
+}

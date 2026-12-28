@@ -1,0 +1,71 @@
+name: Add a figure
+description: Share a figure worth learning from. It appears on the site after an automatic licence check.
+title: "Add: "
+labels: ["add-figure"]
+body:
+  - type: textarea
+    id: image
+    attributes:
+      label: "Figure image"
+      description: "Drag the image here and wait for the upload to finish. Up to 6 images from the same paper."
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: "Where is it from?"
+      multiple: false
+      options: ["A published paper (CC BY)", "My own work, which I release under CC BY 4.0"]
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: "Paper link"
+      description: "DOI or arXiv address. Title, authors, journal and licence are looked up from it."
+      placeholder: "https://doi.org/10.1038/..."
+  - type: input
+    id: number
+    attributes:
+      label: "Figure number"
+      placeholder: "2"
+  - type: dropdown
+    id: type
+    attributes:
+      label: "Chart type"
+      multiple: true
+      options: ["0101 Global Map", "0102 Change Map", "0103 Station Map", "0104 Basin & Region Map", "0105 Bivariate Map", "0106 River Network & Vector Map", "0107 Small-Multiple Maps", "0108 Satellite & Terrain", "0201 Scatter & Regression", "0202 Density Scatter & Hexbin", "0203 Bubble Chart", "0204 Response Curve", "0205 Emergent Constraint", "0206 Correlation Matrix", "0301 Line Chart", "0302 Line with Uncertainty Band", "0303 Stacked Area", "0304 Anomaly Bars & Stripes", "0305 Paleoclimate Records", "0401 Bar Chart", "0402 Stacked Bar", "0403 Dot-Whisker & Forest Plot", "0404 Radar & Polar", "0405 Pie & Donut", "0501 Box Plot", "0502 Violin & Raincloud", "0503 Density & Histogram", "0504 Ridgeline", "0505 Return Period & Exceedance", "0601 Heatmap", "0602 Assessment Matrix", "0603 Calendar Heatmap", "0701 Flowchart", "0702 Concept Diagram", "0703 Water Cycle & Budget", "0704 Model Architecture", "0705 Cross-Section & 3D Block", "0801 Sankey", "0802 Chord & Network", "0803 Causal Path & SEM", "0804 Treemap & Sunburst", "0901 Hovmöller", "0902 Zonal & Depth Section", "0903 Hydrograph", "0904 Budyko & Phase Space", "0905 SHAP & Importance", "0906 Taylor & Model Skill", "1001 Map + Statistics", "1002 Multi-Panel Story", "1003 Burning Embers & Scenarios", "1004 Infographic"]
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "Topic"
+      multiple: true
+      options: ["Flood", "Drought", "Precipitation", "Streamflow", "River & Basin", "Groundwater", "Soil Moisture", "Evapotranspiration", "Reservoir & Dam", "Snow & Ice", "Sea Level & Coast", "Ocean", "Temperature & Heat", "Tropical Cyclone", "Carbon & Emissions", "Vegetation & Ecosystem", "Agriculture & Food", "Water Resources", "Water Quality & Sediment", "Atmosphere & Circulation", "Aerosol & Air Quality", "Paleoclimate", "Geology & Tectonics", "Urban & Population", "Machine Learning", "Climate Projection"]
+  - type: input
+    id: title
+    attributes:
+      label: "Figure title"
+      description: "A short description of what the figure shows."
+  - type: input
+    id: author
+    attributes:
+      label: "Your name as author"
+      description: "Only for your own work."
+  - type: textarea
+    id: why
+    attributes:
+      label: "Why it is worth copying"
+      description: "Layout, colours, how it handles uncertainty: whatever caught your eye."
+  - type: textarea
+    id: caption
+    attributes:
+      label: "Original caption"
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: "Check before sending"
+      options:
+        - label: "The figure is CC BY or CC0, and its caption does not credit photos, maps or artwork to someone else."
+          required: true

@@ -1,0 +1,37 @@
+{
+ "id": "MY552EH1ZEK0N",
+ "title": "Congruence in the relative contribution of insect families to specimen abundance and species richness",
+ "types": [
+  "0405",
+  "0103"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2023,
+ "paper": "Convergence of dominance and neglect in flying insect diversity",
+ "authors": "Srivathsan A, Ang Y, Heraty JM, Hwang WS, Jusoh WFA, Kutty SN, Puniamoorthy J, Yeo D, Roslin T, Meier R",
+ "url": "https://doi.org/10.1038/s41559-023-02066-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2CB76C",
+  "#4EBD81",
+  "#568CB8",
+  "#2E79B3",
+  "#86C893",
+  "#95ACD4",
+  "#A3DAAE",
+  "#184F2B"
+ ],
+ "hues": [
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Congruence in the relative contribution of insect families to specimen abundance and species richness. a,b, Each chart shows the taxonomic composition of a sample obtained by an individual Malaise trap at a specific site. The inner circle represents the proportion of biodiversity in the top 10 (green), next 10 (blue) and remaining families (grey). The outer ring shows what proportion of biodiversity belongs to the top 10, next 10 and the remaining families. Black is used to illustrate the extraordinary diversity of Cecidomyiidae (Diptera). All charts are scaled relative to number of specimens (a) and species (b) at each site. Map made with Natural Earth. Supplementary Fig. 2 provides precise geolocations for each site.",
+ "w": 1800,
+ "h": 1830
+}

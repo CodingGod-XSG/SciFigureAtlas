@@ -1,0 +1,41 @@
+{
+ "id": "MY5CA8NERGJAA",
+ "title": "Evolution of the climate system and permafrost area in idealized net-zero and negative emissions scenarios",
+ "types": [
+  "1003",
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Snow & Ice",
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Continued permafrost ecosystem carbon loss under net-zero and negative emissions",
+ "authors": "Park SW, Mun JH, Lee H, Steinert NJ, An SI, Shin J, Kug JS",
+ "url": "https://doi.org/10.1126/sciadv.adn8819",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0908C1",
+  "#F5B9CA",
+  "#F46FAE",
+  "#F6A610",
+  "#238AF3",
+  "#BCD4F9",
+  "#DB193C",
+  "#A7B4F1"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "purple"
+ ],
+ "best": 2,
+ "caption": "Evolution of the climate system and permafrost area in idealized net-zero and negative emissions scenarios. (A) Time series of annual anthropogenic CO2 emissions, cumulative CO2 emissions, and annual mean atmospheric CO2 concentration. (B) Time series of the 11-year running mean of AMOC strength, permafrost area, and annual mean SAT. The AMOC strength is defined as the average of the annual mean Atlantic meridional ocean stream function from 35° to 45°N at a depth of 1000 m. The SAT is averaged over the initial permafrost domain. The solid and dashed lines show the ensemble mean values for Exp_neg and Exp_zero, respectively. The shading indicates the 95% confidence interval based on the bootstrap method. The peak of anthropogenic emissions and the onset of negative emissions are indicated by the gray dashed vertical line. The point of maximum CO2 levels is indicated by the red dashed vertical line.",
+ "w": 1800,
+ "h": 1528
+}

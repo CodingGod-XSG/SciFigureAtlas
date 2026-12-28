@@ -1,0 +1,38 @@
+{
+ "id": "MY552EHF933MA",
+ "title": "The albedo-induced shrinkage of glacier volume in the Tibetan Plateau (TP) and its surrounding ranges",
+ "types": [
+  "0203",
+  "0405"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Regional and tele-connected impacts of the Tibetan Plateau surface darkening",
+ "authors": "Tang S, Vlug A, Piao S, Li F, Wang T, Krinner G, Li LZX, Wang X, Wu G, Li Y, Zhang Y, Lian X, Yao T",
+ "url": "https://doi.org/10.1038/s41467-022-35672-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#92C5DE",
+  "#F7A281",
+  "#FA7555",
+  "#F24934",
+  "#FBBDA5",
+  "#FDD6C3",
+  "#AB1218",
+  "#B2D3E7"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "The albedo-induced shrinkage of glacier volume in the Tibetan Plateau (TP) and its surrounding ranges. a The proportion of albedo-induced shrinkage of glacier volume and the remaining one on the centennial scale (outer ring, from the transient simulations) and at the equilibrium state (inner ring, from the equilibrium simulations). b The spatial pattern of equilibrium-state glacier volume in CTL_e and its loss proportion of SCE_e relative to CTL_e. The loss proportion is computed as the difference between the final 1000-year glacier volume of SCE_e and CTL_e divided by that of CTL_e. The black line indicates the boundary of TP. The gray lines indicate the boundaries of the 13 second-order regions defined by the RGI v657,58. More details about these regions are shown in Supplementary Table 1. The size of each circle represents the equilibrium-state glacier volume at a spatial resolution of 1° in CTL_e, while the color of each circle represents the mean loss proportion of glacier volume in SCE_e relative to CTL_e under the equilibrium state. The glacier volume has been upscaled based on the ratio of the first-year simulations in OGGM and the estimated values from ref. 71 (see Methods).",
+ "w": 1800,
+ "h": 822
+}

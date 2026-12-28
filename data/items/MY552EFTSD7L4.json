@@ -1,0 +1,39 @@
+{
+ "id": "MY552EFTSD7L4",
+ "title": "Architecture of the ORCA-DL model",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Ocean",
+  "Machine Learning",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Data-driven global ocean modeling for seasonal to decadal prediction",
+ "authors": "Guo Z, Lyu P, Ling F, Bai L, Luo JJ, Boers N, Yamagata T, Izumo T, Cravatte S, Capotondi A, Ouyang W",
+ "url": "https://doi.org/10.1126/sciadv.adu2488",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1676AE",
+  "#FBFDBA",
+  "#4D89A0",
+  "#C0E1A4",
+  "#BA254E",
+  "#E55D50",
+  "#7C9D1F",
+  "#F4A25A"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Architecture of the ORCA-DL model. (A) ORCA-DL consists of several ocean encoders, an atmosphere encoder, a fusion module, and several ocean decoders (skipping connections between each encoder module and decoder module are not shown for brevity). The inputs include present ocean and atmosphere variables Ot and At , ocean-land mask M , and lead time Δt . For a single-step forecast ( Δt≤K ), ORCA-DL outputs future ocean states O^t+Δt∈O^t+1,O^t+2,…,O^t+K . K is the maximum interval that ORCA-DL can directly make a forecast (set to 6 in this study). (B) ORCA-DL performs a multistep forecast (ocean-land mask is not shown for brevity). Let Δt=nK+r(0≤r<K) , ORCA-DL rolls out n+1 steps ( n steps if r=0 ) to get the final prediction O^t+Δt . The first n steps use the interval of K and the last step uses r (if r>0 ). Δτ denotes the lead time of the intermediate prediction, i.e., the interval between output at each step and the initial field.",
+ "w": 1800,
+ "h": 1068
+}

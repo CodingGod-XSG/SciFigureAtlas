@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SciFigure Atlas</title>
+<meta name="description" content="Openly licensed figures from Nature and Science family journals and top AI conferences, sorted by how they are drawn.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23143642'/><path d='M7 23l6-9 5 5 7-11' fill='none' stroke='%23f2c14e' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="icon menu" id="menu" aria-label="Filters" aria-expanded="false"><svg viewBox="0 0 20 20"><path d="M3 5h14M5 10h10M8 15h4"/></svg></button>
+  <a class="brand" href="#">SciFigure Atlas</a>
+  <label class="search"><svg viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2 17 17"/></svg>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"></label>
+  <button class="ghost" id="lang">中文</button>
+  <a class="solid" id="add" target="_blank" rel="noopener"></a>
+</header>
+<div class="shell">
+  <aside id="side" aria-label="Filters"></aside>
+  <main>
+    <div class="bar"><p id="count" aria-live="polite"></p><div id="chips"></div>
+      <label class="sort"><span id="sortl"></span><select id="sort"></select></label></div>
+    <div id="grid"></div>
+    <div id="more"></div>
+    <footer id="foot"></footer>
+  </main>
+</div>
+<dialog id="view" aria-label="Figure"></dialog>
+<script src="config.js"></script>
+<script src="app.js" type="module"></script>
+</body>
+</html>

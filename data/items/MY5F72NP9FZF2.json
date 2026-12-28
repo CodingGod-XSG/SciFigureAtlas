@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72NP9FZF2",
+ "title": "Country-specific water gaps",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Global water gaps under future warming levels",
+ "authors": "Rosa L, Sangiorgio M",
+ "url": "https://doi.org/10.1038/s41467-025-56517-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FECF20",
+  "#20A185",
+  "#FEFDA5",
+  "#AB061F",
+  "#F0C9B2",
+  "#AED2F2",
+  "#443780",
+  "#E88A71"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Country-specific water gaps. a Water gaps for the baseline period (2001–2010), and b, c variations in water gaps in a 1.5 °C and 3 °C warmer climate. The maps show the multi-model average among the five climate models considered in this study. Agreement among climate models regarding trends in water gap variations in a 1.5 °C (d) and 3 °C (e) warmer climate. Exacerbation of water gaps is shown in yellow, with no change in green and a decrease in water gaps in blue. Gray basins indicate a lack of agreement among climate models.",
+ "w": 1800,
+ "h": 1318
+}

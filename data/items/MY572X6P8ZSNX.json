@@ -1,0 +1,37 @@
+{
+ "id": "MY572X6P8ZSNX",
+ "title": "εHf compared with age",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Contemporaneous mobile- and stagnant-lid tectonics on the Hadean Earth",
+ "authors": "Valley JW, Blum TB, Kitajima K, Shimizu K, Spicuzza MJ, Gonzalez JP, Kita NT, Bauer AM, Sobolev SV, Jain C, Cavosie AJ, Sobolev AV",
+ "url": "https://doi.org/10.1038/s41586-025-10066-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00589F",
+  "#F8D495",
+  "#F1A82B",
+  "#E61C84",
+  "#74BDC9",
+  "#6262A1",
+  "#6483BB",
+  "#E3C181"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "εHf compared with age.a, Detrital zircons from JH2. Data from refs. 11,24,46,47. b, Detrital zircons from BGSB13. Starting in the Hadean, zircons from both regions fall on coherent trends corresponding to the reworking of Hadean protocrust with 176Lu/177Hf = 0.01–0.02. In BGSB, unradiogenic εHf values persisted until about 3.8 Ga, indicating intra-crust reworking. Vertical trends and near-chondritic εHf values (CHUR) after 3.8 Ga show input of juvenile material (grey band), consistent with the onset of subduction. The zircon εHf trajectories from the JH are similar, but with two periods of juvenile input indicating subduction at about 4.0 Ga and 3.6 Ga.",
+ "w": 1579,
+ "h": 2035
+}

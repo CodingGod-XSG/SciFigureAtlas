@@ -1,0 +1,39 @@
+{
+ "id": "MY54H83WDLCHH",
+ "title": "Third MCA mode linking Antarctic precipitation and Southern Hemisphere Z300",
+ "types": [
+  "1001",
+  "0304"
+ ],
+ "topics": [
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Multiyear tropical warm pool warming drives slowdown in Antarctic mass loss",
+ "authors": "Wang Y, Ding Q, Li X, Ballinger TJ, Nakayama Y, Topál D, Steig EJ",
+ "url": "https://doi.org/10.1038/s41586-026-10912-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F94C4A",
+  "#A8DCF0",
+  "#02780C",
+  "#F5D08B",
+  "#FC1B1B",
+  "#ED8C63",
+  "#61A1B9",
+  "#9ED6CE"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Third MCA mode linking Antarctic precipitation and Southern Hemisphere Z300.MCA is applied to deseasonalized and detrended ERA5 monthly fields (south of 23° N for Z300) for 1979–2024; the third mode explains 8% of the total squared covariance. a,b, Spatial patterns of MCA3 for Z300 (a) and Antarctic precipitation (b). Black vectors in a denote the associated WAF. c,d, Standardized time series of the MCA3 Z300 (c) and precipitation (d). e, Comparison between the cumulative standardized MCA3 precipitation time series (green) and the QW mass change time series (black), highlighting their generally coherent variability. In d, the green and black solid lines denote the 12-month running means of the standardized MCA3 precipitation time series and the standardized QW precipitation anomalies, respectively; the two time series show a high correlation (r = 0.79, P < 0.01 based on effective degrees of freedom). Note that the MCA results are insensitive to whether the long-term trend is removed.",
+ "w": 1800,
+ "h": 1487
+}

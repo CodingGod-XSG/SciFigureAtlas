@@ -1,0 +1,36 @@
+{
+ "id": "MY572X1L1NHS3",
+ "title": "A new global view of ocean submesoscale variability from SWOT",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Wide-swath satellite altimetry unveils global submesoscale ocean dynamics",
+ "authors": "Archer M, Wang J, Klein P, Dibarboure G, Fu LL",
+ "url": "https://doi.org/10.1038/s41586-025-08722-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3D6093",
+  "#41427D",
+  "#509EA0",
+  "#A6D69C",
+  "#6CC0A3",
+  "#F3A616",
+  "#E6F4C0"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "A new global view of ocean submesoscale variability from SWOT.Submesoscale variability as defined here includes currents and waves less than about 100 km. a, RMS of the difference between SWOT and DUACS SSHA over the global ocean. b, RMS of the 50-km high-passed SWOT SSHA over the global ocean. Orange boxes denote regions of internal tidal wave activity, yellow boxes denote western boundary current regions and the green box denotes the Antarctic Circumpolar Current, all of which are regions of elevated submesoscale SSHA variability, shown for the first time from global observations by SWOT.",
+ "w": 1607,
+ "h": 2094
+}

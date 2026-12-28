@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7WOIKJRG",
+ "title": "Seasonal timing of pCO2′ evolves gradually in three stages and the annual high and low eventually cross",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Arctic Ocean annual high in p C O 2 could shift from winter to summer",
+ "authors": "Orr JC, Kwiatkowski L, Pörtner HO",
+ "url": "https://doi.org/10.1038/s41586-022-05205-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E69F02",
+  "#019E73",
+  "#59B5E8",
+  "#4AAE9D",
+  "#352487",
+  "#A1D6E4",
+  "#F7E0AF",
+  "#F1C977"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Seasonal timing of pCO2′ evolves gradually in three stages and the annual high and low eventually cross. a–d, Evolution of CMIP means averaged over the Arctic domain for annual highs and lows (a,b), where the angle is the month and the radius is the atmospheric CO2 level, and the full seasonal cycle (c,d). a, CMIP5 results (historical + RCP8.5) for pCO2′ (black), sea surface temperature (light blue) and NPP (green). b, CMIP6 pCO2′ in four SSP scenarios. Shown are annual highs (solid) and lows (dashed) and pCO2′ crossover points (large open circles). The low for NPP is indistinct (Fig. 2) and not shown. Encircled points are the pCO2 data product (Methods). Small circles mark the end of decades (2100, 2090, 2080 and so on) but end in 2090 for SSP5-8.5. c,d, Evolution of the full seasonal cycle (decadal averages) of pCO2′ in CMIP5 (c) and CMIP6 (d) means occurs in three stages: (1) no maximum in summer (black), (2) positive secondary maximum in summer (light blue) and (3) annual maximum in summer (orange). The thick orange line indicates the first decade reaching stage 3; line patterns distinguish different decades. This evolution pathway is the rule among models but some do not make the full journey (Supplementary Figs. 4 and 5).",
+ "w": 1800,
+ "h": 1192
+}

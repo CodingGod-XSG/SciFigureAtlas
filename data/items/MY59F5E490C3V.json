@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5E490C3V",
+ "title": "Decarbonization potential of transportation modes, commodities, and regions through trade optimization",
+ "types": [
+  "0801",
+  "0802"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Global mapping of disaggregated international trade-linked transportation CO&lt;sub&gt;2&lt;/sub&gt; emissions",
+ "authors": "Luo Z, Soo Y, Lv Z, Cong W, Wang X, Qu S, He T, Yi W, Deng C, Xie Y, Liu H, He K",
+ "url": "https://doi.org/10.1126/sciadv.adz1670",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#482778",
+  "#F18663",
+  "#7FBAD8",
+  "#EEBEAD",
+  "#B298CB",
+  "#ECE5C5",
+  "#7FD193",
+  "#D499A1"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Decarbonization potential of transportation modes, commodities, and regions through trade optimization. The alluvial diagram depicts the net reduction of each mode-commodity-exporter-importer flow. Only the harmonized system (HS) two-digit codes of the top 15 commodities are presented, with the remaining commodities grouped into “other.” The pie charts on the left display the proportion and total net reduction of each transportation mode. The bubbles on the right illustrate the cumulative reduction of each region as an exporter and importer.",
+ "w": 1800,
+ "h": 984
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY572XA2K8IOB",
+ "title": "Climate change threatens cultural heritage",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "The forest of knowledge under global change",
+ "authors": "Cámara-Leret R, Roehrdanz PR, Bascompte J",
+ "url": "https://doi.org/10.1038/s41586-026-10741-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C6D4A4",
+  "#1E8C44",
+  "#6C4519",
+  "#F5E8C7",
+  "#73C278",
+  "#B3813F",
+  "#DBC287"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Climate change threatens cultural heritage. a, Sand clocks show the predicted local extinction of plant services owing to the local extinction of plant species from climate change. Three examples are shown to illustrate that local extinction of plant species and services varies across cultures. b,c, Proportion of plant species (b) or plant services (c) that are predicted to be lost within 82 Amazonian language polygons (sensu Ethnologue22) owing to climate change by 2060–2080. Illustration in (a) created by Inés Cámara Leret.",
+ "w": 1800,
+ "h": 1387
+}

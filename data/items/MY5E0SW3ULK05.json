@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SW3ULK05",
+ "title": "Socio-environmental change and climatic variability in Vietnam from 1998 to 2020",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Interactions between climate change, urban infrastructure and mobility are driving dengue emergence in Vietnam",
+ "authors": "Gibb R, Colón-González FJ, Lan PT, Huong PT, Nam VS, Duoc VT, Hung DT, Dong NT, Chien VC, Trang LTT, Kien Quoc D, Hoa TM, Tai NH, Hang TT, Tsarouchi G, Ainscoe, et al",
+ "url": "https://doi.org/10.1038/s41467-023-43954-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#684577",
+  "#CD6D5D",
+  "#91A6DD",
+  "#E88E2E",
+  "#D18E8C",
+  "#F7D04B",
+  "#B97580",
+  "#F8D771"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Socio-environmental change and climatic variability in Vietnam from 1998 to 2020.Sub-plots show annual socio-environmental and climatic covariate data (Table 1), aggregated from district- to region-level for the visualisation (region denoted by line and map fill colour; population density, gravity flux, temperature and precipitation are summarised as the mean across all districts). For census-based metrics (population, infrastructure, and gravity models) annual estimates were obtained via district-level interpolation or back/forward projection from observed years, which are shown as dotted lines (Methods, Supp. Text 1). For all other metrics, data were available for all years. Urbanisation, population density and mobility are highest in the subregions with the two largest municipalities: Ha Noi (Red River Delta) and Ho Chi Minh City (Southeast).",
+ "w": 1800,
+ "h": 1176
+}

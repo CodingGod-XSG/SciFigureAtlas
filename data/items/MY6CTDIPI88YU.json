@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDIPI88YU",
+ "title": "Saturn generative framework using the Mamba architecture",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Machine Intelligence",
+ "year": 2026,
+ "paper": "Sample-efficient generative molecular design using memory manipulation",
+ "authors": "Guo J, Chen J, Gx-Chen A, Schwaller P",
+ "url": "https://doi.org/10.1038/s42256-026-01200-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#162C51",
+  "#CD8249",
+  "#DEAA72",
+  "#EBCAA8",
+  "#8EDEDC",
+  "#3051ED",
+  "#F10E0F",
+  "#6293BC"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Saturn generative framework using the Mamba architecture. All generated SMILES and their rewards are stored in the oracle cache after canonicalization. A GA can be optionally applied using the replay buffer as the parent population. Augmented Memory is used to update the agent numerous times.",
+ "w": 1800,
+ "h": 1330
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5FWR5PWBIB6",
+ "title": "Partial relationships between mean ST during the growing season, community weighted height, ecosystem C fluxes and their",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Plants",
+ "year": 2024,
+ "paper": "Plant height as an indicator for alpine carbon sequestration and ecosystem response to warming",
+ "authors": "Quan Q, He N, Zhang R, Wang J, Luo Y, Ma F, Pan J, Wang R, Liu C, Zhang J, Wang Y, Song B, Li Z, Zhou Q, Yu G, Niu S",
+ "url": "https://doi.org/10.1038/s41477-024-01705-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#95BA1C",
+  "#F3A999",
+  "#F5C5BB",
+  "#8BABD9",
+  "#B2C3E3",
+  "#EC7D68",
+  "#E25D19",
+  "#548DCA"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Partial relationships between mean ST during the growing season, community weighted height, ecosystem C fluxes and their temperature sensitivities in the warming experiment. a–c, Surface plots showing the partial relationships between mean ST during the growing season, community weighted height and NEP (a) (n = 60), GEP (b) (n = 60) and ER (c) (n = 60) in the warming experiment. d–f, Temperature sensitivities of NEP (d) (n = 60), GEP (e) (n = 60) and ER (f) (n = 60) change with community weighted height. The temperature sensitivities are the slopes of rolling regressions between ST and ecosystem C fluxes along the community weighted height gradient with rolling width of 30. In d–f, data are presented as mean ± s.e.m., with point size indicating CCI. Linear regression with two-sided test was used for the statistical analysis. The fit statistics (slopes, R2 and exact P values) are provided. The error bands are 95% CIs (±1.96 s.e.m.) around the fitted regression lines. Different letters next to the slopes indicate significant differences among slopes.",
+ "w": 1800,
+ "h": 2249
+}

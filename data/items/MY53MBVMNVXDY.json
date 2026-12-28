@@ -1,0 +1,39 @@
+{
+ "id": "MY53MBVMNVXDY",
+ "title": "Winter wind speed change associated with AMOC",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation",
+  "Machine Learning",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Future climate change shaped by inter-model differences in Atlantic meridional overturning circulation response",
+ "authors": "Bellomo K, Angeloni M, Corti S, von Hardenberg J",
+ "url": "https://doi.org/10.1038/s41467-021-24015-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBDCAA",
+  "#E6740B",
+  "#CA5D1A",
+  "#ED9948",
+  "#FDE9CF",
+  "#4F0F0A",
+  "#EFB67F",
+  "#A10806"
+ ],
+ "hues": [
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Winter wind speed change associated with AMOC.Panels a, b show the normalized zonal mean wind speed change in DJF in the abrupt-4xCO2 with respect to the preindustrial control for a the average of the large AMOC decline group and b the average of the small AMOC decline group. Panel c is their difference (a minus b). For each model, the zonal mean wind speed change is divided by the respective ΔGSAT, hence units are of m/s per degree of global warming. In panels a–c, superimposed contours show the climatological zonal mean wind speed in DJF computed from all models. Panel d shows the change in the latitude of the maximum westerly wind speed at 250 hPa in the northern hemisphere (ΔLAT) divided by ΔGSAT, against AMOC change (ΔAMOC). Circles represent CMIP5 models, while diamonds represent CMIP6 models. The dashed black line is the linear regression including all models (y=−0.42x−2.84 with R2: 0.33), while the dashed magenta line is the linear regression excluding the models GISS-E2-1-G and SAM0-UNICON (y=−0.68x−4.54 with R2: 0.48). The blue and red vertical lines represent the lower and upper terciles of the ΔAMOC distribution. Models to the left of the blue line belong to the large AMOC decline group, while models to the right of the red line belong to the small AMOC decline group.",
+ "w": 1800,
+ "h": 1066
+}

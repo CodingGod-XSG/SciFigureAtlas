@@ -1,0 +1,32 @@
+{
+ "id": "MY572X82A60TB",
+ "title": "Ordination analysis of prokaryotic and eukaryotic community composition",
+ "types": [
+  "0201"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Arctic sea-ice ridges are biomass hotspots harboring diverse microbial communities",
+ "authors": "Müller O, Gardner J, Olsen LM, Salganik E, Assmy P, Gradinger R, Bratbak G, Hoppe CJM, Lange BA, Muilwijk M, Divine DV, Aberle N, Krause JW, Reigstad M, Leu E,, et al",
+ "url": "https://doi.org/10.1038/s43247-026-03364-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE8081",
+  "#55A0FB",
+  "#9A605D",
+  "#CF6D6D",
+  "#466A9A",
+  "#4884CF"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Ordination analysis of prokaryotic and eukaryotic community composition. Non-metric multidimensional scaling analysis of a the prokaryotic (16S rRNA gene) and b the eukaryotic (18S rRNA gene) community composition (stress value = 0.11). The sequence data were square-root transformed and sample similarity calculated using the Bray–Curtis dissimilarity index. Samples are visualized based on season (color) and sample location (shape). Four prokaryotic (a) and eukaryotic (b) clusters are highlighted with a green, yellow, turquoise, and purple background. The sequences that contributed most to the observed grouping based on a SIMPER analysis are visualized with genus names.",
+ "w": 1800,
+ "h": 759
+}

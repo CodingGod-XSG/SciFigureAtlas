@@ -1,0 +1,38 @@
+{
+ "id": "MY5346XLFJAZ0",
+ "title": "2023 fire season weather anomalies and rankings.2023 fire season (May–October) anomalies relative to baseline period (19",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+ "authors": "Jain P, Barber QE, Taylor SW, Whitman E, Castellanos Acuna D, Boulanger Y, Chavardès RD, Chen J, Englefield P, Flannigan M, Girardin MP, Hanes CC, Little J, Mor, et al",
+ "url": "https://doi.org/10.1038/s41467-024-51154-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#97B6E2",
+  "#7E0324",
+  "#FCF8C6",
+  "#F3C79B",
+  "#EDA26F",
+  "#BE0D25",
+  "#E2744E",
+  "#DA4033"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "2023 fire season weather anomalies and rankings.2023 fire season (May–October) anomalies relative to baseline period (1991–2020) for: a 2-m temperature c total precipitation; e vapor pressure deficit (VPD); 2023 fire season (May–October) mean value ranking during period 1940–2023 for b 2-m temperature; d, total precipitation; and f VPD. Data derived from the ERA5 reanalysis.",
+ "w": 1800,
+ "h": 1681
+}

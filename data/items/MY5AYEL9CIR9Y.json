@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEL9CIR9Y",
+ "title": "SHAP analysis of drivers of flood losses, the role of compound hazard complexity, and the estimated average treatment effects obtained from Causal Forests",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Flood",
+  "Machine Learning",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Compounding hazards increase flood economic losses across Europe",
+ "authors": "Ronco M, Tilloy A, Corbane C, Delforge D, Feyen L, Jäger WS, Matanó A, Paprotny D, Sibilia A, Tiggeloven T, Ward PJ",
+ "url": "https://doi.org/10.1038/s41467-026-73248-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C35254",
+  "#DD8654",
+  "#F5BBB9",
+  "#98CCEC",
+  "#7CA8C9",
+  "#4E7BB2",
+  "#FCB346",
+  "#FD7F7E"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "SHAP analysis of drivers of flood losses, the role of compound hazard complexity, and the estimated average treatment effects obtained from Causal Forests. a Relationship between SHAP values and normalized feature values for key predictors: return period, complexity, exposure defined by built-up area, and RDH vulnerability index. b SHAP-feature relationship for complexity with overlaid country-level means, illustrating national contexts within the compoundness-impact space. c Distribution of SHAP values for complexity stratified by low (< 4.5) and high (> 4.5) vulnerability, indicating stronger effects under high vulnerability conditions. d Directed acyclic graph illustrating the decomposition of the effect of compound hazard complexity on flood losses into direct and mediated pathways through return period and vulnerability. Edge labels indicate estimated effect sizes. Node colors represent the components of the causal structure: complexity (orange), flood magnitude/return period (light blue), RDH vulnerability (red), and log-losses (purple).",
+ "w": 1800,
+ "h": 1525
+}

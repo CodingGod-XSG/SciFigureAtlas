@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDFKBF0I9",
+ "title": "Floodplain significance through river basins applied to the National Hydrography Database Plus stream network",
+ "types": [
+  "1001",
+  "0106"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Floodplain inundation spectrum across the United States",
+ "authors": "Scott DT, Gomez-Velez JD, Jones CN, Harvey JW",
+ "url": "https://doi.org/10.1038/s41467-019-13184-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5C081",
+  "#E79562",
+  "#F8D5AD",
+  "#DD7B4B",
+  "#C69571",
+  "#355E74",
+  "#B17152",
+  "#7B4D35"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Floodplain significance through river basins applied to the National Hydrography Database Plus stream network. a Event floodplain inundation volume [log m3], with inset highlighting approach to estimate river-floodplain exchange per reach. b River-floodplain exchange during events [log10 m3 m−1] within all streams of order n across major river basin. The uncertainty bounds represent 95th confidence derived from the uncertainty analysis. c Cumulative annual river-floodplain exchange [log10 m3] within each stream order across major river basin",
+ "w": 1800,
+ "h": 1770
+}

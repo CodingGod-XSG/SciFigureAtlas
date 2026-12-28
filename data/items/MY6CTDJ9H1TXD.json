@@ -1,0 +1,33 @@
+{
+ "id": "MY6CTDJ9H1TXD",
+ "title": "SARS-CoV-2 introductions to Europe and the United States",
+ "types": [
+  "0106"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2020,
+ "paper": "The emergence of SARS-CoV-2 in Europe and North America",
+ "authors": "Worobey M, Pekar J, Larsen BB, Nelson MI, Hill V, Joy JB, Rambaut A, Suchard MA, Wertheim JO, Lemey P",
+ "url": "https://doi.org/10.1126/science.abc8169",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7E292C",
+  "#DAA75D",
+  "#AF837A",
+  "#9C5F5B",
+  "#DFCDA7",
+  "#DCB981"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "SARS-CoV-2 introductions to Europe and the United States. Pierce projection mapping of early and apparently “dead-end” introductions of SARS-CoV-2 to Europe and the United States. Successful dispersals between late January and mid-February are shown with solid arrows: from Hubei Province, China, to Northern Italy; from China to Washington state; and later from Europe (as the Italian outbreak spread more widely) to NYC and from China to California. Dashed arrows indicate dead-end introductions.",
+ "w": 1595,
+ "h": 1594
+}

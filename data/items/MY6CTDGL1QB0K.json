@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDGL1QB0K",
+ "title": "Overview of AutoCD pipeline",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Automated design of synthetic microbial communities",
+ "authors": "Karkaria BD, Fedorec AJH, Barnes CP",
+ "url": "https://doi.org/10.1038/s41467-020-20756-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#369CC6",
+  "#EF5434",
+  "#9CE49C",
+  "#98D2E9",
+  "#FD9E7E",
+  "#D8A3C4",
+  "#527BBC",
+  "#DE556D"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Overview of AutoCD pipeline. Model selection workflow begins with definition of available parts and prior parameter distributions used to generate system models from all the possible interactions. We use ABC SMC to perform model selection for the desired population behaviour. The outputs of ABC SMC provide us with community designs, insight into underlying motifs, parameter requirements and information on composition tunability.",
+ "w": 1520,
+ "h": 1357
+}

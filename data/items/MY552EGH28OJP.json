@@ -1,0 +1,37 @@
+{
+ "id": "MY552EGH28OJP",
+ "title": "Examples of “active” and “probably active” fault traces in the landscape",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "AFG - Active Faults Greece: a comprehensive geomorphology-based 1:25,000 fault database",
+ "authors": "Begg JG, Mouslopoulou V, Heron D, Nicol A",
+ "url": "https://doi.org/10.1038/s41597-025-06283-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B89882",
+  "#B4BE90",
+  "#8AB9AE",
+  "#9D7A65",
+  "#75563F",
+  "#6F949E",
+  "#51331A",
+  "#507A7E"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Examples of “active” and “probably active” fault traces in the landscape. (a) Multiple sharp active traces of the Serres Fault crossing a Quaternary fan in the Serres area (2.5 km NE from Chryso). Note that fault traces displace fans, that retain their depositional morphology. (b) The West Parnon Fault displaces youthful alluvial deposits where it crosses two small streams 4 km NE of Geraki in the central Peloponnese. Active faults in (a) and (b) are marked close to the edge of the figure with heavy red arrows; traces are indicated using lighter arrows at right angles along their length. (c) The Kavala-Xanthi-Komotini Fault System in Thrace (northeast Greece), includes active and probably active fault traces. The western trace in this image, about 14 km northeast of Komotini, has a sharp geomorphic expression and is clearly active; its northeast extension lacks this character, nevertheless, facetted spurs, an abrupt change in land elevation and river entrenchment strongly indicate the presence of a fault. Another trace of similar strike about 1.8 km to the north, is also attributed as probably active. (d) Traces of the Sfakia-Sella Fault System in southwest Crete (Sfakia region) features prominent triangular facets and a clear topographic signature without, however, a clear continuous active trace with identifiable postglacial scarps. The coordinate system used is WGS 84, EPSG: 4326.",
+ "w": 1164,
+ "h": 2400
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY572XB3HPIOS",
+ "title": "Paleoclimate, paleoceanography and marine community records from GS9 to GI8",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Ocean",
+  "Snow & Ice",
+  "Vegetation & Ecosystem",
+  "Paleoclimate"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Changing sea ice cover led to marine biodiversity shifts in the Late Quaternary",
+ "authors": "De Schepper S, Cordier T, Skaar KS, Ray JL, Sadatzki H, Risebrobakken B",
+ "url": "https://doi.org/10.1038/s43247-026-03696-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DBAB31",
+  "#A8BFE4",
+  "#0D4B8B",
+  "#94C120",
+  "#B77337",
+  "#2A9238",
+  "#B1AA2F",
+  "#4B59A3"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Paleoclimate, paleoceanography and marine community records from GS9 to GI8.a NGRIP oxygen isotope of water record30. b Planktic foraminifer Neogloboquadrina pachyderma oxygen isotopes of 22CC-A9 indicating fresher water around 38.5–39 ka. c Relative abundance of N. pachyderma in 22CC-A9. Values ≥ 98% indicate environments north of the Polar Front; values < 94% indicate environments south of the Arctic Front. d Ice rafted debris (IRD) records of 22CC-A9 (light grey) and 22CC-B (dark grey, this study). e Brassicasterol biomarker from GS16-204-23CC indicating overall marine productivity13. f Sea ice biomarker from GS16-204-23CC13. g Normalised ASV richness, with 5-point running average. h Differentiation index of community composition, which shows statistically significant changes in composition as red dots. i Relative abundance of dominant high-rank taxonomic groups in 22CC-B as determined by metabarcoding. j Open ocean and sea ice indicator ASVs. Background grey shading shows stadial-interstadial stratigraphy55. All plots show thousand years before 2000 AD (ka b2k).",
+ "w": 1395,
+ "h": 2400
+}

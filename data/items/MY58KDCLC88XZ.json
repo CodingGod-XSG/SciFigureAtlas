@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDCLC88XZ",
+ "title": "Daily relative change in number of vessels equipped with Automatic Identification System (AIS) transponders between 2020 and 2019 in the Western Mediterranean",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Tracking the global reduction of marine traffic during the COVID-19 pandemic",
+ "authors": "March D, Metcalfe K, Tintoré J, Godley BJ",
+ "url": "https://doi.org/10.1038/s41467-021-22423-6",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E34A33",
+  "#9FCADF",
+  "#5AB4E6",
+  "#069F74",
+  "#EAB3A0",
+  "#E69F05",
+  "#578EA7",
+  "#CCAA72"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Daily relative change in number of vessels equipped with Automatic Identification System (AIS) transponders between 2020 and 2019 in the Western Mediterranean. a Daily changes in the Stringency Index (100 = strictest response) as an indicator of confinement measures for EU countries present in the study area (i.e., Spain, France, Italy). b–h Relative change of daily number of vessels underway within the coastal zone (24 nautical miles) present in the study area per vessel category: b All vessel types, c cargo, d tanker, e passenger, f fishing, g recreational and h others. Increases and decreases in number of vessels are coloured in blue and red, respectively. Daily estimates using 7-day moving average (from 1st January to 30th November). The shaded area in grey highlights the period between the World Health Organization pandemic declaration on 11 March 2020 and 22 June 2020, when EU countries relaxed their confinement measures after the first wave. Values within the shaded area represent the median relative change during that period. Circles indicate maximal changes. Blue area in the map inset on part (a) represents the spatial extent of the regional AIS dataset.",
+ "w": 1800,
+ "h": 2036
+}

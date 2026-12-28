@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72LDCUDOI",
+ "title": "Effects of fire suppression on fire severity",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Drought",
+  "Soil Moisture"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Fire suppression makes wildfires more severe and accentuates impacts of climate change and fuel accumulation",
+ "authors": "Kreider MR, Higuera PE, Parks SA, Rice WL, White N, Larson AJ",
+ "url": "https://doi.org/10.1038/s41467-024-46702-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CC0000",
+  "#ED9901",
+  "#EDC901",
+  "#1973CC",
+  "#FBEAC9",
+  "#D94545",
+  "#ECA5A4",
+  "#F7DE9B"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Effects of fire suppression on fire severity. Panels a and b show the proportion of high-severity fire (CBI > 2.25) across ranges of fuel aridity and fuel loading. Panels c and d show mean fire severity across ranges of fuel aridity and fuel loading. Insets show the average number of years of modeled climate change (vapor pressure deficit increase of 0.008 kPa yr−1) or fuel accumulation (100-h fuel accumulation rate of 0.036 Mg ha−1 yr−1) to yield the difference in fire severity between suppressed and unsuppressed fires. Variability across the 40 simulation replications is shown with 95% confidence intervals (too small to see for some) or error bars (insets on c and d). Fuel loading in panel b and d depicts 100-h surface fuel loading values. Simulations across the fuel aridity range were run at a constant 100-h surface fuel loading of 11.23 Mg ha−1; simulations across the fuel loading range were run at constant mean fire season vapor pressure deficit of 1.17 kPa.",
+ "w": 1800,
+ "h": 1480
+}

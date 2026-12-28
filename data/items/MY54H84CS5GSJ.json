@@ -1,0 +1,37 @@
+{
+ "id": "MY54H84CS5GSJ",
+ "title": "NPF potential, historical trends and future estimates across the Arctic",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Contrasting aerosol-cloud feedbacks across a warming Arctic",
+ "authors": "Chua SX, Hartl HG, Boyer M, Pernov JB, Krejci R, Tunved P, Zieger P, Kojoj J, Massling A, Skov H, Russell LM, Saha S, Chan T, Asmi E, Vakkari V, Backman J, Hyvä, et al",
+ "url": "https://doi.org/10.1038/s41561-026-02114-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#14087E",
+  "#4E049F",
+  "#F1C7AE",
+  "#E87759",
+  "#ADC7F8",
+  "#D1565E",
+  "#F59A3D",
+  "#F9C92B"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "NPF potential, historical trends and future estimates across the Arctic. a,d, Medians of PotentialNPF averaged over 2006–2021 as estimated from satellite-based proxies during March–May (a) and June–August (d). PotentialNPF ranged (0,100) with 0 and 100 representing infinitely low and high potential of NPF events occurring, respectively. b,e, Yearly change in PotentialNPF over 2006–2021 during months of March–May (b) and June–August (e) expressed as percentage change per year. Pixels where trend is statistically significant (p < 0.1) are marked by yellow dots. c,f, The temperature-sensitivity estimates of change in PotentialNPF by 2050–2060 (c) and 2090–2100 (f) relative to the 2006–2021 baseline period, considering only the projected temperature change under the Shared Socioeconomic Pathway (SSP)2–4.5 scenario. White pixels indicate areas where data was unavailable. Basemap data from Natural Earth (https://www.naturalearthdata.com).",
+ "w": 1800,
+ "h": 1381
+}

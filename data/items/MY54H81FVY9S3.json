@@ -1,0 +1,40 @@
+{
+ "id": "MY54H81FVY9S3",
+ "title": "Fuji catchment. Top left: Fuji’s location on the trench–trench–trench triple junction between the Amur, Okhotsk, and Philippine Sea plates in central Japan",
+ "types": [
+  "0705",
+  "0108"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Groundwater",
+  "River & Basin"
+ ],
+ "venue": "Nature Water",
+ "year": 2023,
+ "paper": "Revisiting Mt Fuji's groundwater origins with helium, vanadium and environmental DNA tracers",
+ "authors": "Schilling OS, Nagaosa K, Schilling TU, Brennwald MS, Sohrin R, Tomonaga Y, Brunner P, Kipfer R, Kato K",
+ "url": "https://doi.org/10.1038/s44221-022-00001-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AE7B73",
+  "#CFA098",
+  "#915444",
+  "#E1B5AD",
+  "#763928",
+  "#BB6957",
+  "#6992AC",
+  "#366486"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Fuji catchment. Top left: Fuji’s location on the trench–trench–trench triple junction between the Amur, Okhotsk, and Philippine Sea plates in central Japan. Top right: map of Fuji catchment, its four sub-basins (with the southwestern sub-basin highlighted in yellow), the general groundwater flow directions of the southwestern and southeastern sub-basins, the major fault zones, the currently active tectonic faults, the sampled sites and all data points obtained in this study or gathered from literature and the national groundwater database of Japan. Black dots in the symbols for sampled sites indicate the locations of eDNA analyses. Bottom: 3D map of Mt Fuji oriented towards the southeast. Fuji catchment is highlighted, and the sampling sites and general flow directions of the southwestern and southeastern sub-basins are indicated. KMFZ = Kotsu-Matsuda Fault Zone. Coordinate reference system: WGS 84/Pseudo-Mercator. Composite map sources: satellite imagery161; digital elevation model162; red 3D hillshade map163,164; active tectonic fault locations165; plate boundaries and major tectonic faults43,166,167.",
+ "w": 1800,
+ "h": 1780
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY572XAXZ9U5G",
+ "title": "Topographic out-of-plane stress (Syy) models and cone volume distributions for the Lakagígar and Eldgjá fissures",
+ "types": [
+  "0902"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Topographic stress controls fissure segmentation and eruptive cone formation during the Laki and Eldgjá eruptions",
+ "authors": "Hurley M, Maccaferri F, Walter TR",
+ "url": "https://doi.org/10.1038/s43247-026-03980-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAD2BE",
+  "#B5D7E8",
+  "#5F92C0",
+  "#F2B8A0",
+  "#89BCD9",
+  "#D9E11E",
+  "#96D23B",
+  "#43729D"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Topographic out-of-plane stress (Syy) models and cone volume distributions for the Lakagígar and Eldgjá fissures. Stress field models for A Lakagígar and B Eldgjá after ref. 74 apply the reconstructed pre-eruptive topography as 50-m-wide vertical strip loads to an elastic half-space (shown in grey, see the section “Topographic stress models” for more details). Vertical scale is exaggerated 4× for visualisation purposes. The models indicate stress magnitudes with colour contours; red indicates high compression. Black arrows show maximum stress gradient vectors, indicating favoured magma migration paths toward lower stress regions. For comparison purposes, we plotted the along-fissure cones above the models, size- and colour-coded consistently with Fig. 2. Colour scales are 0–3 MPa for Lakagígar (A) and 0–4.5 MPa for Eldgjá (B), reflecting the greater stress magnitudes and gradients in the latter.",
+ "w": 1800,
+ "h": 1149
+}

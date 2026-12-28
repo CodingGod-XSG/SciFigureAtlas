@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5DQ0HJQ4",
+ "title": "Lake food web foundation and structure",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Water Quality & Sediment",
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Glacier retreat shapes organic nutrient availability across lake succession",
+ "authors": "Saboret G, Lewis E, Larsen NK, Samourdani A, Schubert CJ, Brodersen J",
+ "url": "https://doi.org/10.1126/sciadv.aef3201",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DF896F",
+  "#78BE78",
+  "#A3DAF8",
+  "#D4A8FE",
+  "#A436F5",
+  "#C75A41",
+  "#26982C",
+  "#D8C79F"
+ ],
+ "hues": [
+  "green",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Lake food web foundation and structure. The plot shows lakes without marine subsidy reliance. (A) Principal components (PC) analysis of EAA δ13C fingerprints. Arrows indicate the loadings of the five EAAs. Each dot represents an individual char, with symbols indicating fjord connectivity (squares, access; circles, no access), inner color denotes the bacterial contribution estimated from mixing models, and outer color indicates site identity. Ellipses represent the 50% confidence distribution for each lake stage. (B) Relative abundance of bacterial FAs (C15:0 + C17:0; % FA). (C) Trophic position (TP) of small char (<20 cm). Error bars indicate 95% confidence intervals. Different letters denote significant differences among lake stages. Dot colors show lake origins.",
+ "w": 1595,
+ "h": 2061
+}

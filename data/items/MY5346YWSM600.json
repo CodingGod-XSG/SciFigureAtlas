@@ -1,0 +1,38 @@
+{
+ "id": "MY5346YWSM600",
+ "title": "Sources of uncertainty in forest carbon potential for the GS and SD models",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Integrated global assessment of the natural forest carbon potential",
+ "authors": "Mo L, Zohner CM, Reich PB, Liang J, de Miguel S, Nabuurs GJ, Renner SS, van den Hoogen J, Araza A, Herold M, Mirzagholi L, Ma H, Averill C, Phillips OL, Gamarra, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06723-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#414585",
+  "#79D052",
+  "#2B788E",
+  "#FAE625",
+  "#22A884",
+  "#440253",
+  "#72AF6D",
+  "#CED146"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Sources of uncertainty in forest carbon potential for the GS and SD models. a,b, Relative contribution of individual uncertainty sources to the overall uncertainty in carbon potential for the GS (a) and SD (b) models: (1) model approach (type 1 versus type 2 models); (2) input data (current aboveground tree carbon input, that is, upper and lower canopy cover boundaries for GS models and ESA-CCI, Walker et al.2 and harmonized for SD models); (3) aboveground biomass potential estimates (bootstrapping); (4) belowground biomass (accounting for uncertainties in both root mass fraction and aboveground biomass); (5) dead wood and litter (accounting for uncertainties in both dead wood and litter-to-tree biomass ratios and tree biomass); and (6) soil organic carbon potential23. The maps show the top uncertainty source within each pixel. The pie charts show the relative contribution of uncertainties worldwide.",
+ "w": 1579,
+ "h": 1266
+}

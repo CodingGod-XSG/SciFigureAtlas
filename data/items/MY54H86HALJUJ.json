@@ -1,0 +1,38 @@
+{
+ "id": "MY54H86HALJUJ",
+ "title": "Vertical settling and rising velocities of the most persistent River-OSPAR litter categories in river environments",
+ "types": [
+  "0403",
+  "0501"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Settling and rising dynamics of river litter",
+ "authors": "Lofty J, Valero D, Franca MJ",
+ "url": "https://doi.org/10.1126/sciadv.aej1815",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#80CBAF",
+  "#9DD2F3",
+  "#ACD666",
+  "#E0C795",
+  "#90A6CC",
+  "#F7946B",
+  "#EFA2BB",
+  "#FDDA3E"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Vertical settling and rising velocities of the most persistent River-OSPAR litter categories in river environments. (A) Log-scale boxplots of the vertical velocities (w). Box colors denote the material composition of the litter items. Background shading indicates broader density (ρp) classes. (B) Absolute vertical velocities plotted against lateral velocities (v), and dashed lines indicate the drift gradient ε=v/∣w∣ delineating vertical (ε < 0.1) and oblique (ε > 0.1) trajectories.",
+ "w": 1800,
+ "h": 1445
+}

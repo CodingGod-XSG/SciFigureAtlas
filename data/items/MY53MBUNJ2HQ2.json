@@ -1,0 +1,35 @@
+{
+ "id": "MY53MBUNJ2HQ2",
+ "title": "Network diagram illustrating similarity of the eukaryotic community composition across ridge, first- and second-year ice",
+ "types": [
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Arctic sea-ice ridges are biomass hotspots harboring diverse microbial communities",
+ "authors": "Müller O, Gardner J, Olsen LM, Salganik E, Assmy P, Gradinger R, Bratbak G, Hoppe CJM, Lange BA, Muilwijk M, Divine DV, Aberle N, Krause JW, Reigstad M, Leu E,, et al",
+ "url": "https://doi.org/10.1038/s43247-026-03364-8",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D68CEF",
+  "#2EC3CE",
+  "#F78C8D",
+  "#35C984",
+  "#A2B32B",
+  "#F8B5B6",
+  "#97DFD2",
+  "#D48D91"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Network diagram illustrating similarity of the eukaryotic community composition across ridge, first- and second-year ice.Undirected network based on sequence data of the eukaryotic (18S rRNA gene) community composition in ridge, first-year ice (FYI) and second-year ice (SYI) showing the similarity in community composition between different samples and environments (Bray–Curtis similarity threshold >0.4). Community similarities within groups are visualized using red lines and between groups using gray lines. The size of the node indicates the overall numbers of samples with shared similarity. Winter samples formed an outgroup, highly separated from the spring/summer cluster, and were therefore excluded from the analysis.",
+ "w": 1448,
+ "h": 898
+}

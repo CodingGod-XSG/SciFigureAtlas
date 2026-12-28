@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBSD3KB4J",
+ "title": "Changes in return periods of a 1-in-100-year season in the 748 locations",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Rapid increase in the risk of heat-related mortality",
+ "authors": "Lüthi S, Fairless C, Fischer EM, Scovronick N, Ben Armstrong, Coelho MSZS, Guo YL, Guo Y, Honda Y, Huber V, Kyselý J, Lavigne E, Royé D, Ryti N, Silva S, Urban, et al",
+ "url": "https://doi.org/10.1038/s41467-023-40599-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F26C5E",
+  "#F7926A",
+  "#C43E74",
+  "#882D81",
+  "#E04F67",
+  "#C8EAF8",
+  "#F7B783",
+  "#491376"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Changes in return periods of a 1-in-100-year season in the 748 locations. Changes in return periods for the climate of 2020 (warming level of 1.2 °C, a), at 1.5 °C warming (b) and at 2.0 °C warming (c) compared to the risk in the climate of 2000 (0.7 °C warming). The figure displays the new return period of the location-specific 1-in-100-year heat-mortality level of 2000. The colour-scale is logarithmic. The grey dots denote locations with inconclusive results due to their spread in uncertainty.",
+ "w": 1520,
+ "h": 2400
+}

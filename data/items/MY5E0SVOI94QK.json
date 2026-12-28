@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0SVOI94QK",
+ "title": "Schematic of the processes governing coastal overtopping and the different levels of potential flooding depending on coastal topography",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Atmosphere & Circulation",
+  "Snow & Ice",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "A global analysis of extreme coastal water levels with implications for potential coastal overtopping",
+ "authors": "Almar R, Ranasinghe R, Bergsma EWJ, Diaz H, Melet A, Papa F, Vousdoukas M, Athanasiou P, Dada O, Almeida LP, Kestenare E",
+ "url": "https://doi.org/10.1038/s41467-021-24008-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00638F",
+  "#F8C98B",
+  "#3185AA",
+  "#A07645",
+  "#785535",
+  "#3C7648",
+  "#136637",
+  "#598296"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Schematic of the processes governing coastal overtopping and the different levels of potential flooding depending on coastal topography. The extreme coastal water level (ECWL) results from the combination of regional sea level anomaly (SLA) due to the steric effect, ocean circulation and transfer of mass from the continents (ice sheets, glaciers, land water) to the ocean, astronomical tide (T), storm surge due to atmospheric pressure and winds (DAC), and wave runup (R), decomposed into a time-averaged component (setup) and an oscillatory component (swash).",
+ "w": 1800,
+ "h": 854
+}

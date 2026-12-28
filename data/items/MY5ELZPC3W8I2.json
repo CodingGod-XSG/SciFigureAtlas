@@ -1,0 +1,38 @@
+{
+ "id": "MY5ELZPC3W8I2",
+ "title": "Histograms of safe activity in six global cities comparing young and older adults as well as present and future climates",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "A physiological approach for assessing human survivability and liveability to heat in a changing climate",
+ "authors": "Vanos J, Guzman-Echavarria G, Baldwin JW, Bongers C, Ebi KL, Jay O",
+ "url": "https://doi.org/10.1038/s41467-023-43121-5",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2F9898",
+  "#E5516C",
+  "#C5C284",
+  "#DE8C44",
+  "#DB143B",
+  "#017F7F",
+  "#F5DAC6",
+  "#DD3F40"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Histograms of safe activity in six global cities comparing young and older adults as well as present and future climates. Maximum safe metabolic rate (Mmax) histograms for six selected locations (a) Roma, Italy; (b) Riyadh, Saudi Arabia; (c) Cartagena, Colombia; (d) Kumasi, Ghana; (e) New Delhi, India; (f) Dakha, Bangladesh using data from the present (2016–2026) and end-of-century (2090–2100) for young adults (teal and red) and over 65 years old (gold and yellow). 3-hourly CMIP6 data from GFDL ESM4 following SSP2-4.5 (left column) and SSP5-8.5 (right column) is used selecting the grid point closest to the city location. Note: the Mmax range truncates around a minimum value of 1.5 METs as the lower limit of activity intensity to survive but not live. Based on distinct moisture regimes, the six locations were chosen within areas that will experience the top 5% Mmax decline for young adults and overlap with the main cities in those regions. CMIP6: Coupled Model Intercomparison Project phase 6; GFDL ESM4: Geophysical Fluid Dynamics Laboratory Earth Systems Model 4. SSP: Shared socioeconomic pathway. Source data are provided as a Source Data file.",
+ "w": 976,
+ "h": 2400
+}

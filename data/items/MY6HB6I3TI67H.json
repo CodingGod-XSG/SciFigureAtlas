@@ -1,0 +1,31 @@
+{
+ "id": "MY6HB6I3TI67H",
+ "title": "Roadmap followed for the definition of the optimal mission concept (blue) and for the proof of concept (green)",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Proof of concept for a new sensor to monitor marine litter from space",
+ "authors": "Cózar A, Arias M, Suaria G, Viejo J, Aliani S, Koutroulis A, Delaney J, Bonnery G, Macías D, de Vries R, Sumerot R, Morales-Caselles C, Turiel A, González-Ferná, et al",
+ "url": "https://doi.org/10.1038/s41467-024-48674-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2D581A",
+  "#193867",
+  "#557746",
+  "#4A6287",
+  "#697D9C"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Roadmap followed for the definition of the optimal mission concept (blue) and for the proof of concept (green).Min. coverage refers to the minimum fraction of plastic surface coverage required to identify a pixel with a true positive, estimated for both optimal mission and the proof of concept. An extended version of the workflow can be found in Fig. S1.",
+ "w": 1800,
+ "h": 963
+}

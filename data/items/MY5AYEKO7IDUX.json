@@ -1,0 +1,41 @@
+{
+ "id": "MY5AYEKO7IDUX",
+ "title": "Anomalies in wind speed and ecosystem water use efficiency (WUEeco) over global grasslands",
+ "types": [
+  "1001",
+  "0302"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Water Resources",
+  "Soil Moisture",
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Wind stilling shapes grassland water use efficiency by enhancing soil moisture retention",
+ "authors": "Wu H, Fu C, Ciais P, Mekonnen ZA, Zhang L, Zhu Q, Mao J, Chen J, Wang D, Yang G",
+ "url": "https://doi.org/10.1126/sciadv.aee4995",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#893C28",
+  "#CAB592",
+  "#F1D5AE",
+  "#D79616",
+  "#6E94B6",
+  "#354E92",
+  "#2B70A5",
+  "#A69068"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Anomalies in wind speed and ecosystem water use efficiency (WUEeco) over global grasslands. (A) Spatially averaged wind speed anomalies (thick lines) derived from 991 meteorological stations, reanalysis datasets (CRU, ERA5, and MERRA2), and historical (1983–2014) and future (2015–2100) CMIP6 model simulations under four emission scenarios. (B) Spatially averaged WUEeco anomalies (thick lines), derived from reanalysis data–based WUEeco and from historical and future CMIP6 model simulations under four emission scenarios. Shaded areas represent ±1 SD. (C and D) Spatial distributions of observed wind speed trends during 1983–2010 (C) and 2011–2023 (D) across 991 grassland meteorological stations. Insets show the corresponding probability density distributions of wind speed trends (x axis, wind speed trend; y axis, probability density).",
+ "w": 1800,
+ "h": 1202
+}

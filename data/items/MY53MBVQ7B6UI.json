@@ -1,0 +1,41 @@
+{
+ "id": "MY53MBVQ7B6UI",
+ "title": "The rainfall-runoff model results",
+ "types": [
+  "1002",
+  "0903"
+ ],
+ "topics": [
+  "Streamflow",
+  "Flood",
+  "Reservoir & Dam",
+  "Precipitation"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Anatomy of a foreseeable disaster: Lessons from the 2023 dam-breaching flood in Derna, Libya",
+ "authors": "Armon M, Shmilovitz Y, Dente E",
+ "url": "https://doi.org/10.1126/sciadv.adu2865",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#75B1BB",
+  "#F4FAC3",
+  "#368E9B",
+  "#1177AF",
+  "#96D1B0",
+  "#0F418E",
+  "#F8C190",
+  "#DA2C2D"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "The rainfall-runoff model results. (A) Storm Daniel’s total rainfall over the Wadi Derna watershed. Black polygons denote the hillslope units used for runoff modeling (Materials and Methods). (B) Hillslope runoff ratio (runoff at the hillslope outlet divided by precipitation on the polygon area). (C) Hillslope peak runoff rate. (D) Basin-average rain intensity (left axis) and calibrated flood volume at the upstream dam (Fig. 1B) during storm Daniel (right axis) are denoted by black lines. Rain intensities and flood volumes corresponding to various return periods are denoted by colored lines. (E) Simulated Derna flood hydrograph. The uncertainty range is based on simulated hydrographs with relative bias scores up to 5% higher (worse) than the best score (see the Materials and Methods). Vertical and horizontal purple dashed lines mark the modeled dam breach time and the dam capacity (23:30 UTC, 21.35 × 106 m3), respectively.",
+ "w": 1800,
+ "h": 1055
+}

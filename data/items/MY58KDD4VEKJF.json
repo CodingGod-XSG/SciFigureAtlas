@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDD4VEKJF",
+ "title": "Emergence of flood change signal difference between hourly and daily projections",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Flood",
+  "Climate Projection",
+  "River & Basin",
+  "Snow & Ice"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Rethinking future flood hazard: Hourly data challenge daily flood projections in Alpine catchments",
+ "authors": "Astagneau PC, Wood RR, Brunner MI",
+ "url": "https://doi.org/10.1126/sciadv.aed6012",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9FDA3A",
+  "#277F8E",
+  "#440154",
+  "#EA8261",
+  "#627C36",
+  "#813C5D",
+  "#632255",
+  "#EA9E89"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Emergence of flood change signal difference between hourly and daily projections. (A) Time of signal divergence (TSD) between daily and hourly flood projections across return periods and snow fractions for 384 catchments. (B) Three examples of transient 100-year daily and hourly flood magnitude projections: Muerz, Stuhlfeldner, and Forstau Rivers (see fig. S1A for location). The time at which a significant difference emerges between the daily and hourly projections is indicated by a dark dashed vertical line. The solid lines represent the median magnitude change signals for daily and hourly projections. The confidence interval around the median is the 66% interval. The sample size for the different snow fraction (SF) classes is reported in fig. S1B.",
+ "w": 1800,
+ "h": 1370
+}

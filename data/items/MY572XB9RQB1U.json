@@ -1,0 +1,35 @@
+{
+ "id": "MY572XB9RQB1U",
+ "title": "Structural differences between plots across forest strata",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Amazonian trees under long-term drought exposure are more resilient to El Niño extreme",
+ "authors": "Martius LR, Sanchez-Martinez P, Negrão-Rodrigues V, Bittencourt P, Cherlet W, van den Broeck W, Cooper Z, Terryn L, Buranelli C, Torres-Amaral C, Deans R, Binks, et al",
+ "url": "https://doi.org/10.1038/s43247-026-03887-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0E0BC",
+  "#CC9A1D",
+  "#3F4687",
+  "#D4B360",
+  "#5D6195",
+  "#E4C883",
+  "#8085B2"
+ ],
+ "hues": [
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Structural differences between plots across forest strata. Plant Area Volume Density [m2 m−3] (PAVD) analysis across forest strata in long-term throughfall-exclusion experiment (TFE; goldenrod) versus control plot (deep blue), collected in October 2023. Vertical distribution of plant material density measured using terrestrial laser scanning (TLS) across 50 m height profiles. Data represent mean PAVD values (m² m⁻³) with 95% confidence intervals calculated from 36 measurement locations per plot. Forest structure was stratified into four vertical zones: Understorey (0–10 m), Subcanopy (10–20 m), Main Canopy (20–30 m), and Emergent Layer (>30 m), indicated by horizontal dashed lines and labelled regions. Statistical comparisons between treatments were conducted using two-sided Wilcoxon rank-sum tests for each stratum separately. The vertical profile illustrates the distribution of photosynthetic and structural plant material from forest floor to canopy top, enabling quantification of biomass redistribution patterns between drought-exposed and control forest conditions.",
+ "w": 1800,
+ "h": 2338
+}

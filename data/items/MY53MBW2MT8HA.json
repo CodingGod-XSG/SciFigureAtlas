@@ -1,0 +1,33 @@
+{
+ "id": "MY53MBW2MT8HA",
+ "title": "Native diversity is the most important driver of invasion severity",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Native diversity buffers against severity of non-native tree invasions",
+ "authors": "Delavaux CS, Crowther TW, Zohner CM, Robmann NM, Lauber T, van den Hoogen J, Kuebbing S, Liang J, de-Miguel S, Nabuurs GJ, Reich PB, Abegg M, Adou Yao YC, Alber, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06440-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#440153",
+  "#875D92",
+  "#744480",
+  "#5C236A",
+  "#A27BAC"
+ ],
+ "hues": [
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Native diversity is the most important driver of invasion severity. a,b, Importance (Shapley additive explanations (SHAP) values) of all variables included in random forest models ordered from greatest to least important, alongside influence of distance to ports, native richness and native redundancy on invasion severity for global models of phylogenetic (a) and functional (b) diversity (phylogenetic diversity, n = 3,498 plots; functional diversity, n = 3,368 plots). Plots are shown for the severity of invasion measured as non-native species abundance (proportion of basal area with non-native plant species); plots for non-native species richness (proportion of non-native plant species) are shown in Extended Data Fig. 4. All results shown are from random forest models. Note that the y-axis ranges differ among panels, with the variable importance plots representing the corresponding magnitude. Error bands represent 95% confidence intervals.",
+ "w": 1800,
+ "h": 790
+}

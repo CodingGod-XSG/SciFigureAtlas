@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR74PHU53",
+ "title": "Net cost of potential seaweed climate benefits",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Urban & Population",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Plants",
+ "year": 2023,
+ "paper": "Economic and biophysical limits to seaweed farming for climate change mitigation",
+ "authors": "DeAngelo J, Saenz BT, Arzeno-Soltero IB, Frieder CA, Long MC, Hamman J, Davis KA, Davis SJ",
+ "url": "https://doi.org/10.1038/s41477-022-01305-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4E6F9E",
+  "#E5E06E",
+  "#AFE182",
+  "#80D1A5",
+  "#4A97A8",
+  "#9DA868"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Net cost of potential seaweed climate benefits. a–d, Costs of using farmed seaweed to sequester carbon or avoid GHG emissions vary in space according to estimated production costs as well as spatially explicit differences in the costs and net emissions of transportation, sinking or conversion, and replacement of conventional market alternatives with seaweed products. Differentiation between seaweed product groups (b–d) is based on emissions avoided by seaweed products and market value for each product type. Maps show costs when propagating the most optimistic assumptions (5th percentile costs) from ambient-nutrient simulations. Average cost in the 1% of global ocean areas with lowest cost ranges from $20 per tCO2-eq avoided when seaweed is used for food (b) to $540 per tCO2 sequestered by sinking seaweed (a). Supplementary Figs. 6 and 7 show maps for limited-nutrient simulations and median costs, respectively.",
+ "w": 1800,
+ "h": 1416
+}

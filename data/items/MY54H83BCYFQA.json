@@ -1,0 +1,37 @@
+{
+ "id": "MY54H83BCYFQA",
+ "title": "Global river tide classification atlas with detailed inset maps of select coastal areas",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "River & Basin",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Observing the tidal pulse of rivers from wide-swath satellite altimetry",
+ "authors": "Hart-Davis MG, Scherer D, Schwatke C, Sawyer AH, Pavelsky TM, Ray RD, Matte P, Dettmering D, Seitz F",
+ "url": "https://doi.org/10.1038/s41586-026-10287-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9E1FF",
+  "#A0CAF5",
+  "#0C215E",
+  "#2797BF",
+  "#CDAB6E",
+  "#2D5685",
+  "#5E98B3",
+  "#86B4CD"
+ ],
+ "hues": [
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Global river tide classification atlas with detailed inset maps of select coastal areas. a–e, Rivers were divided into four classes (tidal, likely tidal, likely not tidal and not tidal), as described in Methods. Only the first three classes are plotted. An interactive map version is available at https://dahiti.dgfi.tum.de/en/products/river-tides/map/. Open-ocean tidal ranges were extracted from the EOT20 empirical tide model6. Red dots mark principal cities. Regional zooms are presented in the east coast of the USA (a), the northeast Brazilian coast (b), the northern coastline of Europe (c), part of south east Asia (d), and part of eastern China (e). Base map from Natural Earth.",
+ "w": 1800,
+ "h": 1003
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY6K1R3QKBLDL",
+ "title": "Violin and box plots illustrating the rapport score distributions by chain type and role",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Human Behaviour",
+ "year": 2025,
+ "paper": "Information transfer within and between autistic and non-autistic people",
+ "authors": "Crompton CJ, Foster SJ, Wilks CEH, Dodd M, Efthimiou TN, Ropar D, Sasson NJ, Lages M, Fletcher-Watson S",
+ "url": "https://doi.org/10.1038/s41562-025-02163-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5D99A",
+  "#AC986B",
+  "#7F704C",
+  "#E8B43E",
+  "#E59F01",
+  "#A7863B",
+  "#675121",
+  "#F9E9C6"
+ ],
+ "hues": [
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Violin and box plots illustrating the rapport score distributions by chain type and role. The violin plots (shaded transparently) show the distribution of rapport scores across chain types and roles (learner in grey and teacher in orange) (n = 311). The box plots (outlined in black) display the median (centre line), interquartile range (25th to 75th percentiles), and whiskers extending to 1.5 times the interquartile range. The jittered grey points represent individual data values, and diamonds indicate mean scores for each group.",
+ "w": 1139,
+ "h": 1417
+}

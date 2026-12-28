@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7X5AUPND",
+ "title": "Summary of the altitudinally resolved specific mass balance (SMB) results of this study",
+ "types": [
+  "1001",
+  "0108"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Health and sustainability of glaciers in High Mountain Asia",
+ "authors": "Miles E, McCarthy M, Dehecq A, Kneib M, Fugger S, Pellicciotti F",
+ "url": "https://doi.org/10.1038/s41467-021-23073-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0302F5",
+  "#F9EFB6",
+  "#FADE8A",
+  "#9DA5DB",
+  "#F8BD63",
+  "#F99243",
+  "#3D4BBB",
+  "#BF131D"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Summary of the altitudinally resolved specific mass balance (SMB) results of this study. a Mass balance of glaciers in High Mountain Asia based on our specific mass balance results and compared to that derived from elevation change data (dH/dt)15. b Regional area-weighted mean SMB and dH/dt for the 2000–2016 period, also indicating mean rates of accumulation and ablation, all shown with elevation normalized to each glacier’s elevation range. c The spatial pattern of glaciers analyzed and our results for glacier and subregional mass balances (SMB), also compared to the dH/dt results for each subregion and the glacier subset that we process. Uncertainty and subregional profiles are shown in Supplementary Figs. 8, 9. Glaciers we did not process are shown in white, and the background is hillshade of the GTOPO30 dataset sourced from the USGS (10.5066/F7DF6PQS). d Geographic position of the HMA domain.",
+ "w": 1800,
+ "h": 1360
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY552EBV2DM1N",
+ "title": "GWS anomalies, precipitation, and GW use for 2006‒2014",
+ "types": [
+  "0903"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "South-to-North Water Diversion stabilizing Beijing's groundwater levels",
+ "authors": "Long D, Yang W, Scanlon BR, Zhao J, Liu D, Burek P, Pan Y, You L, Wada Y",
+ "url": "https://doi.org/10.1038/s41467-020-17428-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0060C4",
+  "#5B7DDE",
+  "#8A9DD1",
+  "#BFE5FE",
+  "#013EAA",
+  "#236FC2",
+  "#9CB6E3"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 1,
+ "caption": "GWS anomalies, precipitation, and GW use for 2006‒2014.Uncertainty in simulated monthly GWS was estimated based on varying aquifer thicknesses from 100 to 250 m derived from aquifer properties. Uncertainty in observed GWS was approximated by the standard deviation of specific yield values (0.042) from 25 recorded wells across the Beijing Plain. The model calibration period spans from 2006 to 2010 and the validation period spans from 2010 to 2014. R2 between the simulated (trend: 13.1 mm year−1) and observed (trend: 14.4 mm year−1) GWS changes for the validation period is 0.85.",
+ "w": 1800,
+ "h": 1005
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6CTDHOKXLP9",
+ "title": "Workflow for integrating the land system scenarios in a regional Earth System Model",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Climate response to Nature Future scenarios in a regional Earth System Model",
+ "authors": "Sieber P, Karger DN, Zimmermann NE, Si-Moussi S, Thuiller W, Midolo G, Chytrý M, Axmanová I, Schwaab J, Davin EL, Leclair M, Kambach S, Bruelheide H, Hickler T,, et al",
+ "url": "https://doi.org/10.1038/s41467-026-70284-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3B183",
+  "#41822E",
+  "#A7D2A1",
+  "#6BAB3E",
+  "#B5B138",
+  "#78BE79",
+  "#CAD544",
+  "#FADD62"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Workflow for integrating the land system scenarios in a regional Earth System Model. a Land system maps for the scenarios Nature for Nature (NfN), Nature for Society (NfS), and Nature as Culture (NaC) and for the reference (SSP1) are translated into habitat types of the European Nature Information System (EUNIS) at level 3, using vegetation plot data of the European Vegetation Archive (EVA) and environmental covariates. Habitat types are disaggregated into plant functional types (PFTs), using species composition in EVA plots across Europe. The resulting PFT maps are used as input to the COSMO-CLM2 regional Earth System Model. b Each 1 km grid cell contains one land system consisting of a land use type and intensity. Each land system is translated into one EUNIS level 3 habitat type, depending on the suitability of the grid cell. Habitat types are disaggregated into PFT fractions according to the mean species composition in EVA plots belonging to that habitat type. The resulting maps of PFT fractions are aggregated to 12.5 km resolution and used to modify the land cover composition of CLM5, the land component of COSMO-CLM2 (i.e., the soil and vegetation-covered parts of grid cells, accounting for 95% of the area in the EU+ region). Other surfaces including urban areas, lakes, wetlands, and glaciers are not modified.",
+ "w": 1800,
+ "h": 1379
+}

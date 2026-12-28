@@ -1,0 +1,34 @@
+{
+ "id": "MY52STHLTM6KG",
+ "title": "Emergent Constraint without intercept",
+ "types": [
+  "0205"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Solar cycle as a distinct line of evidence constraining Earth's transient climate response",
+ "authors": "Li KF, Tung KK",
+ "url": "https://doi.org/10.1038/s41467-023-43583-7",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF6C1",
+  "#BDDFAD",
+  "#95F3C5",
+  "#B5F7D6",
+  "#C38C85",
+  "#6DA2ED",
+  "#A3DADD"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Emergent Constraint without intercept. Same as Fig. 6 except that the model points are fitted to a linear line without intercept. CMIP6 model’s normalized TCR (defined as TCR/F2×CO2) vs 11-year global-mean solar-cycle response μSOLAR in 2-m temperature regressed against the radiative forcing; both in units of °C/W m–2. The shaded blue region indicates the spread of the observations. The regressed lines are drawn in green (only 50 are shown). The solid maroon line indicates the mean of the fit. The dashed maroon curves bound the 5–95% interval of the fit and should be interpreted as the prediction limits of the mean normalized TCR given an observed value of the solar response. The box and whisker represent the 17–83% and 5–95% “likely” and “very likely” intervals, respectively, obtained using 10,000 bootstrap samples of the 200 HadCRUT ensembles (each sample has 200 points with replacement), plus a Gaussian noise of b, which is the “error in variable”. The super and subscripts indicate “very likely” interval of the estimated parameter.",
+ "w": 1800,
+ "h": 1065
+}

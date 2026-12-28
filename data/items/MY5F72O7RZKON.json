@@ -1,0 +1,36 @@
+{
+ "id": "MY5F72O7RZKON",
+ "title": "Costs and benefits of mitigation",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Aerosol & Air Quality"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "The impact of human health co-benefits on evaluations of global climate policy",
+ "authors": "Scovronick N, Budolfson M, Dennig F, Errickson F, Fleurbaey M, Peng W, Socolow RH, Spears D, Wagner F",
+ "url": "https://doi.org/10.1038/s41467-019-09499-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00C7C7",
+  "#CCAA7D",
+  "#F08C7F",
+  "#00A2A2",
+  "#C3594E",
+  "#A5601A",
+  "#4BD3D3"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Costs and benefits of mitigation. Decomposition of the change in global consumption relative to the business-as-usual (BAU) scenario under a the full RICE + AIR optimal policy, and b the reference case optimal policy. Health co-benefits and benefits from avoided CO2 damages are positive, while mitigation costs and aerosol co-harms (climate damage from the co-reduction of cooling aerosols) are negative. The black solid line displays the global net effect. a shows that the net effect on global consumption is immediately positive when health co-benefits are taken into account, in contrast to the reference case (b), which is representative of standard cost-benefit models that do not include health co-benefits and thus imply that optimal climate policy has net costs for much of this century. If health co-benefits are added to the reference policy in b—by adding the light-red bars displayed in a—the global net effect becomes immediately positive, and if health co-benefits were removed from a, the net effect would be negative for most of this century",
+ "w": 1800,
+ "h": 887
+}

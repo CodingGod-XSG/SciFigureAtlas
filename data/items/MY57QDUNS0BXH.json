@@ -1,0 +1,35 @@
+{
+ "id": "MY57QDUNS0BXH",
+ "title": "Posterior distributions of the estimated effects of forest disturbances on the relative density of live tree populations",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Over half of western United States' most abundant tree species in decline",
+ "authors": "Stanke H, Finley AO, Domke GM, Weed AS, MacFarlane DW",
+ "url": "https://doi.org/10.1038/s41467-020-20678-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#40587A",
+  "#FFEF74",
+  "#E1D15E",
+  "#BBAD39",
+  "#898039",
+  "#5C5624",
+  "#01204D"
+ ],
+ "hues": [
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Posterior distributions of the estimated effects of forest disturbances on the relative density of live tree populations for the eight most abundant species in the western US over the period 2001–2018.Change in relative tree density resulting from each disturbance type is estimated as the product of average disturbance severity and probability (annual), where disturbance severity is defined as the average difference in relative density shifts between undisturbed and disturbed sites. Posterior probability distributions of parameters are estimated via Markov chain Monte Carlo (5000 samples). Posterior medians of each parameter are plotted as black vertical lines. Asterisks indicate the 95% credible interval of the mean effect excludes zero, and hence are considered statistically significant. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1198
+}

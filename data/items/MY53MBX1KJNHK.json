@@ -1,0 +1,35 @@
+{
+ "id": "MY53MBX1KJNHK",
+ "title": "Changes in vascular plant biogeographic regions under current and future climate scenarios in geographic space and in no",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Climate change alters the future of natural floristic regions of deep evolutionary origins",
+ "authors": "Minev-Benzecry S, Daru BH",
+ "url": "https://doi.org/10.1038/s41467-024-53860-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D09F98",
+  "#B3AC6A",
+  "#76B69E",
+  "#A3A6D5",
+  "#D199BF"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Changes in vascular plant biogeographic regions under current and future climate scenarios in geographic space and in non-metric multidimensional scaling (NMDS) ordination space. Top, global floristic regions in the present-day delineated by clustering modeled range maps for 189,269 vascular plant species with phylogenetic information and applying pairwise Simpson’s β-diversity between 100 km × 100 km grid cells. Bottom, future floristic regions. Future species distributions were predicted by first modeling current plant species distributions as a function of current environmental variables and then using this model to predict future plant distributions at new values of climate under different future scenarios and then using that to generate floristic regions for T1: 2021-2040 based on the mean of pairwise distance matrices of phylogenetic β-diversity for the four shared socioeconomic pathways (SSP126, SSP245, SSP370, and SSP585). See supplementary information for other time periods T2: 2041-2060, T3: 2061-2080, and T4: 2081-2100. The colors in the map and NMDS plots are identical and indicate levels of differentiation of the flora in different floristic regions such that floristic regions with similar colors have similar clades and those with different colors differ in the plant clades they enclose. Black lines separate floristic realms, while white lines separate floristic regions. The numbers in the map and NMDS plots are arbitrary and meant for visual reference to identify clusters for each time period and do not represent a one-to-one match across time periods. The maps are in the equal-area World Mollweide projection. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1606
+}

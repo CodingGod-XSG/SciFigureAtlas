@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5FCHD82M",
+ "title": "K-means clustering results for synoptic circulation and atmospheric river (AR) shape",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Machine Learning",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Föhn-induced melting over Larsen C modulated by atmospheric river shape, direction and landfall location",
+ "authors": "Zou X, Rowe PM, Gorodetskaya IV, Orr A, Bromwich DH, Lubin D, Lazzara MA, Zhang Z, Brian K, Wille JD, Cordeira JM, Hansen N, Li J, Gan P, Ralph FM",
+ "url": "https://doi.org/10.1038/s41467-026-71359-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBEFBB",
+  "#FA9630",
+  "#FBDB7F",
+  "#8FD0CA",
+  "#7E4110",
+  "#E6D09A",
+  "#FCC253",
+  "#D3B171"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "K-means clustering results for synoptic circulation and atmospheric river (AR) shape. a–d 500 hPa geopotential height (m) and e–h Integrated vapor transport (IVT; kg m−1 s−1) based on output from the PWRF simulations (D02: 6 km) of the 23 AR-föhn events that produced identifiable föhn-induced warming over the LCIS (1165 h of simulations). The four AR shapes identified by the cluster analysis are zonal-perpendicular (a, e), zonal-like (b, f), concave (c, g) and convex (d, h), which are illustrated by the blue arrows and white dashed lines. The red “L” marks low-pressure systems, and the blue “H” marks high-pressure systems. The percentage differences arise because the 500 hPa geopotential height and IVT cluster analyses were conducted independently.",
+ "w": 1800,
+ "h": 885
+}

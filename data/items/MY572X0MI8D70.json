@@ -1,0 +1,37 @@
+{
+ "id": "MY572X0MI8D70",
+ "title": "Simulated March and September SIA with dynamic and thermodynamic SIA loss",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Revisiting the Last Ice Area projections from a high-resolution Global Earth System Model",
+ "authors": "Fol M, Tremblay B, Pfirman S, Newton R, Howell S, Lemieux JF",
+ "url": "https://doi.org/10.1038/s43247-025-02034-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7EBABA",
+  "#F7DB9E",
+  "#DB8A90",
+  "#F3C571",
+  "#EFA32B",
+  "#26828F",
+  "#5C7BA4",
+  "#B55955"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Simulated March and September SIA with dynamic and thermodynamic SIA loss. Simulated ensemble mean March and September SIA (black) together with dynamic (advection and ridging) and thermodynamic SIA loss integrated spatially and temporally over the melt season for the LIA-N (a), QEI (b), and CAA-S (c). Note that the difference between the integrated dynamic and thermodynamic area loss (orange + yellow + blue) and the two solid black lines is a measure of the error in the area budget (see Online “Methods” section). Pan-Arctic simulated and observed mean and range mean September SIA (d) from CESM1.3-HR (dark blue), CESM1.3-LR (light blue), CESM2-LE (red), and CRD (black). Note that the vertical scale of each panel is different.",
+ "w": 1646,
+ "h": 2400
+}

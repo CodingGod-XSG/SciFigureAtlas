@@ -1,0 +1,39 @@
+{
+ "id": "MY54H85ZM47OB",
+ "title": "Global patterns of threshold-activated Z500-SM-T interactions and intensification of the most extreme heats",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Soil Moisture",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Three-way circulation-soil moisture-temperature feedbacks amplify the most extreme mid-latitudinal heat waves",
+ "authors": "Tian Y, Liu J, Huang Y, Gentine P, Kornhuber K",
+ "url": "https://doi.org/10.1126/sciadv.aeh9111",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3BDBD",
+  "#C51D1F",
+  "#F2AA92",
+  "#780564",
+  "#083B4B",
+  "#E27F6B",
+  "#38837D",
+  "#7E3696"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Global patterns of threshold-activated Z500-SM-T interactions and intensification of the most extreme heats. (A) Spatial distribution of the nonlinearity of the Z500-SM-T interaction, quantified by ∆AICinteract, during summer heat-wave periods over 1979–2023. Black dots indicate grid points exhibiting robust nonlinear behavior, defined by ∆AICinteract<−2 and confirmed in ≥99% of annual-replacement bootstrap realizations (see Materials and Methods). Gray shading denotes regions where the ML model explains less than 60% of local temperature variance (RML2<0.6; see Materials and Methods). (B) Spatially composited relationship between the interactive contribution (CInteract) and local temperature (Tx) anomaly at grid points exhibiting robust nonlinear behavior [black dots in (A); details in fig. S16]. Solid lines show the spatial median response, and shaded envelopes indicate the 10th- to 90th-percentile range across locations. Temperature anomalies are expressed relative to the local summer mean. 3d-mean, 3-day mean. (C) Change in the 99.5th-percentile summer temperature (Tx,99.5th) between 2003–2023 and 1979–1999. (D) Latitudinal distribution of the prevalence of the threshold-activated Z500-SM-T interaction (purple) and the magnitude of the changes in Tx,99.5th (red); shaded envelopes indicate the 50th- to 95th-percentile spatial range. In (A) to (D), gray horizontal lines mark the mid-latitude band (40°N/S to 60°N/S).",
+ "w": 1800,
+ "h": 1453
+}

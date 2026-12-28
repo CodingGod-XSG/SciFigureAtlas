@@ -1,0 +1,39 @@
+{
+ "id": "MY572X77THQI9",
+ "title": "Overview and layout of the Jizan CO2 mineralization demonstration project",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Carbon & Emissions",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "CO&lt;sub&gt;2&lt;/sub&gt; subsurface mineral storage by its co-injection with recirculating water",
+ "authors": "Oelkers EH, Arkadakskiy S, Ahmed Z, Kunnummal N, Fedorik J, Marchesi M, Addassi M, Omar A, Menegoni N, Gislason SR, Bjornsson G, Berno D, Finkbeiner T, Afifi A,, et al",
+ "url": "https://doi.org/10.1038/s41586-026-10130-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DAD199",
+  "#A0A76D",
+  "#8EADC4",
+  "#BABF83",
+  "#7B98AF",
+  "#879154",
+  "#B3D1E5",
+  "#65829A"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Overview and layout of the Jizan CO2 mineralization demonstration project. a, Schematic representation depicting both the surface and the subsurface configurations of the pilot project featuring a water recirculation system (not to scale). Fluids collected from the DW-1 production well were reinjected into the DW-3 injection well, along with further CO2 and chemical tracers, as detailed in the text. b, The depth intervals of the injection and production wells, as well as other wells drilled for the project. The relative location of these wells is shown in Extended Data Fig. 1, c, Map of the Red Sea showing the location of Jizan on the Saudi Arabian coast. Scale bar, 400 km. d, A schematic east–west geologic cross-section of the Jizan Group from our study area to the Red Sea. The Jizan Group consists of seaward-tilted half-grabens filled with layered volcanics, which show growth against antithetic northeast-dipping normal faults18. The Oligocene Jizan Group dips at an approximately 30° angle towards the west, covered by a Pliocene sedimentary cover at the study site. The sedimentary cover increases in thickness to the west. Scale bar, 4 km.",
+ "w": 1800,
+ "h": 1401
+}

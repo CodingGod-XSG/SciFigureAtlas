@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SW5AZE7V",
+ "title": "Trends of coastal suspended sediment concentration (SSC) and river plume area (RPA) between 2000 and 2020",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "River & Basin",
+  "Sea Level & Coast",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Sustained increase in suspended sediments near global river deltas over the past two decades",
+ "authors": "Hou X, Xie D, Feng L, Shen F, Nienhuis JH",
+ "url": "https://doi.org/10.1038/s41467-024-47598-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F79A4E",
+  "#FABBA9",
+  "#8BB4E1",
+  "#C4E1FF",
+  "#C92E29",
+  "#F66F33",
+  "#528ECC",
+  "#F78C73"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Trends of coastal suspended sediment concentration (SSC) and river plume area (RPA) between 2000 and 2020.a Spatial patterns of the SSC trends (Mann–Kendall test) in 349 deltas. The latitudinal profiles exhibit the percentages of deltas with significant (p < 0.05) and insignificant SSC change trends (increase or decrease). b Variations in monthly mean SSC and RPA, along with their long-term change trends at global scales. The orange and blue dash lines represent the long-term trends of SSC and RPA, respectively. These trends were derived based on long-term monthly anomaly SSC and RPA, which were estimated as the difference between the monthly mean SSC and RPA and their long-term average for that month (see Methods). The Sen’s slope and p value obtained from the Mann–Kendall test are annotated.",
+ "w": 1800,
+ "h": 1183
+}

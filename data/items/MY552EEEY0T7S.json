@@ -1,0 +1,38 @@
+{
+ "id": "MY552EEEY0T7S",
+ "title": "Impact duration curves and uncertainty of extreme impacts",
+ "types": [
+  "0503",
+  "0505"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Drought and climate change impacts on cooling water shortages and electricity prices in Great Britain",
+ "authors": "Byers EA, Coxon G, Freer J, Hall JW",
+ "url": "https://doi.org/10.1038/s41467-020-16012-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99CD9A",
+  "#5D7DC2",
+  "#FED89D",
+  "#F1B78D",
+  "#9EBDE8",
+  "#D49B7B",
+  "#6FAAC5",
+  "#FBDDC1"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Impact duration curves and uncertainty of extreme impacts. a Probability distribution of cumulative capacity impacted during an extreme 99th percentile day (i.e. impacts are exceeded only 1% of the time). b Uncertainty across model samples on a 99th percentile day. c Duration of impact with shaded uncertainty ranges (5th–95th percentiles) across the three climate scenarios compared reveal that accumulated capacity unavailability, through time, can be substantial. d Gaussian kernel density combining data from b and c showing the bi-variate distribution for extreme impact days (x-axis) and cumulative impact duration (y-axis), clearly increasing in severity on both axes.",
+ "w": 1800,
+ "h": 1335
+}

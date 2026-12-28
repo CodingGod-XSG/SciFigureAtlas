@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6J5RIYXW",
+ "title": "The overall architecture of ViSNet",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Enhancing geometric representations for molecules with equivariant vector-scalar interactive message passing",
+ "authors": "Wang Y, Wang T, Li S, He X, Li M, Wang Z, Zheng N, Shao B, Liu TY",
+ "url": "https://doi.org/10.1038/s41467-023-43720-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B1D59C",
+  "#FEC08F",
+  "#FEFAB1",
+  "#BBD5EB",
+  "#285A88",
+  "#C29D51",
+  "#E43713",
+  "#F3DF9D"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "The overall architecture of ViSNet.a Model sketch of ViSNet. ViSNet embeds the 3D structures of molecules and extracts the geometric information through a series of ViSNet blocks and outputs the molecule properties such as energy, forces, and HOMO–LUMO gap through an output block. b Flowchart of one ViSNet Block. One ViSNet block consists of two modules: (i) Scalar2Vec, responsible for attaching scalar embeddings to vectors.; (ii) Vec2Scalar, renovates scalar embeddings built on RGC strategy. The inputs of Scalar2Vec are the node embedding hi, edge embedding fij, direction unit v→i and the relative positions between two atoms. The edge-fusion graph attention module (serves as ϕms) takes as input hi and the output of the dense layer following fij, and outputs scalar messages. Before aggregation, each scalar message is transformed through a dense layer, and then fused with the unit of the relative position u→ij and its own direction unit v→j. We further compute the vector messages and aggregate them all among the neighborhood. Through a gated residual connection, the final residual Δv→i is produced. In Vec2Scalar module, by Hadamard production of aggregated scalar messages and the output of RGC-Angle calculation and adding a gated residual connection, the final Δhi is figured out. Likewise, combining the projected fij and the output of RGC-Dihedral calculation, the final Δfij is determined.",
+ "w": 1800,
+ "h": 1048
+}

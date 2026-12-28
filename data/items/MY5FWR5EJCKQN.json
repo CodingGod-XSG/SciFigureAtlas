@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR5EJCKQN",
+ "title": "River and ocean responses to enhanced weathering",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "River & Basin",
+  "Ocean",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Transforming US agriculture for carbon removal with enhanced weathering",
+ "authors": "Beerling DJ, Kantzas EP, Lomas MR, Taylor LL, Zhang S, Kanzaki Y, Eufrasio RM, Renforth P, Mecure JF, Pollitt H, Holden PB, Edwards NR, Koh L, Epihov DZ, Wolf A, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08429-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3DDBD",
+  "#E8B2A0",
+  "#C16160",
+  "#6289C2",
+  "#A7BBDD",
+  "#CD827E",
+  "#8BADC9"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 2,
+ "caption": "River and ocean responses to enhanced weathering. a, Locations of river and stream sites from the aqueous geochemical database used to estimate river calcium carbonate saturation states (Ωcalcite). The filled circles show individual monitoring sites and the grey shading indicates the US states in which EW was applied. b, Watersheds over which river cation and dissolved inorganic carbon data were interpolated for use in our Earth system model. The shaded polygons show the watershed extent and the filled circles show the outflow locations. The six large watersheds considered are the Mississippi, Colorado, Columbia, Sacramento, Lawrence and Nelson. c,d, Ridgeline plots of Ω (log10) for US river systems in the background state (grey) and for each decade between 2020 and 2070 for the 1 Gt yr−1 (c) and 2 Gt yr−1 (d) rock extraction scenarios by 2070. e,f, Carbon leakage from the ocean during EW for the 1 Gt yr−1 rock extraction scenario (e) and 2 Gt yr−1 rock extraction scenario (f) by 2070. The solid lines and shaded regions show the median and percentile values, respectively, for our 984-member model ensemble. Base leakage refers to CO2 outgassing from the ocean; EW is the residual re-release of CO2 captured through EW.",
+ "w": 1800,
+ "h": 1621
+}

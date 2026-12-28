@@ -1,0 +1,35 @@
+{
+ "id": "MY5ELZPOH4XUX",
+ "title": "Spatial extent of global land use/cover change",
+ "types": [
+  "0101"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Global land use changes are four times greater than previously estimated",
+ "authors": "Winkler K, Fuchs R, Rounsevell M, Herold M",
+ "url": "https://doi.org/10.1038/s41467-021-22702-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFEDA0",
+  "#D3426E",
+  "#806B4E",
+  "#794144",
+  "#AB946A",
+  "#AE6C67",
+  "#C4AC7B",
+  "#5F2733"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Spatial extent of global land use/cover change. Share of the total land surface without (net change) and with consideration of multiple changes (gross change) between six major land use/cover categories (urban area, cropland, pasture/rangeland, forest, unmanaged grass/shrubland, non-/sparsely vegetated land) in 1960–2019. The spatial extent of land use/cover change is displayed in yellow (areas with single change events) and red (areas with multiple change events).",
+ "w": 1800,
+ "h": 823
+}

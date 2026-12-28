@@ -1,0 +1,36 @@
+{
+ "id": "MY58KDFPP7T7M",
+ "title": "Leading principal components (PCs) of five reconstructed streamflow series and the dendrogram based on each 50-year low",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Reconstructed eight-century streamflow in the Tibetan Plateau reveals contrasting regional variability and strong nonstationarity",
+ "authors": "Wu Y, Long D, Lall U, Scanlon BR, Tian F, Fu X, Zhao J, Zhang J, Wang H, Hu C",
+ "url": "https://doi.org/10.1038/s41467-022-34221-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C2C2FF",
+  "#A2A4FD",
+  "#FFC2C0",
+  "#FF8D8D",
+  "#7C7CFD",
+  "#3840FA",
+  "#FC5F5F",
+  "#F1302B"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Leading principal components (PCs) of five reconstructed streamflow series and the dendrogram based on each 50-year low pass reconstructed streamflow series during 1200−2012.a, b are the first leading PCs and associated spatial patterns, respectively. c, d are the second PCs and associated spatial patterns, respectively. Grey lines represent the PC time series. Black lines represent the 10-year moving average of the PC values. e Dendrograms and cluster spatializations in two clusters based on the scaled 50-year low pass reconstructed streamflow for the five gauging stations.",
+ "w": 1800,
+ "h": 1234
+}

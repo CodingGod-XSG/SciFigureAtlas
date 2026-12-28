@@ -1,0 +1,38 @@
+{
+ "id": "MY6HB6IGT1V5R",
+ "title": "Workflow to estimate country-level time series of wind capacity factor, solar capacity factor, hydropower inflow, heating demand, and cooling demand",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Reservoir & Dam"
+ ],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "Weather- and climate-driven power supply and demand time series for power and energy system analyses",
+ "authors": "Antonini EGA, Di Bella A, Savelli I, Drouet L, Tavoni M",
+ "url": "https://doi.org/10.1038/s41597-024-04129-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4FA72F",
+  "#0F9ED5",
+  "#E97436",
+  "#145F81",
+  "#54B2D7",
+  "#F3B899",
+  "#9FD7ED",
+  "#97CB85"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Workflow to estimate country-level time series of wind capacity factor, solar capacity factor, hydropower inflow, heating demand, and cooling demand. Meteorological variables such as wind speed, solar radiation, temperature, and runoff are retrieved from ERA5 reanalysis and EURO-CORDEX projections. Together with other geospatial data such as population density, terrain roughness and elevation, protected areas, and land use, we perform a conversion from meteorological to power variables using Atlite and methods from established literature. Lastly, we perform an aggregation to obtain country-level time series of offshore and onshore wind capacity factors, solar photovoltaic capacity factors, hydropower inflows, and heating and cooling demands.",
+ "w": 1800,
+ "h": 1367
+}

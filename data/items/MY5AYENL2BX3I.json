@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYENL2BX3I",
+ "title": "Comparison of the wind speed return periods based on fitting five different extreme value distributions to 1,000 random",
+ "types": [
+  "0505"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Tropical Cyclone"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Estimation of global tropical cyclone wind speed probabilities using the STORM dataset",
+ "authors": "Bloemendaal N, de Moel H, Muis S, Haigh ID, Aerts JCJH",
+ "url": "https://doi.org/10.1038/s41597-020-00720-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#609E9F",
+  "#FE6347",
+  "#E99479",
+  "#D1B38B",
+  "#9270DB",
+  "#F7C7BA",
+  "#7CAEAF",
+  "#A88EDE"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Comparison of the wind speed return periods based on fitting five different extreme value distributions to 1,000 random realizations of 38 years and applying an empirical distribution (the Weibull plotting formula) to the full 10,000 years of data. Data is aggregated at basin level for each of the 6 ocean basins (a–f). The extreme value distributions are the generalized extreme value distribution (purple), the exponential distribution (blue), the Gumbel distribution (also known as the Generalized Extreme Value Distribution Type-I; yellow), the Weibull distribution (also known as the Generalized Extreme Value Distribution Type-II; green), and the Pareto distribution (red). Shaded areas indicate the 95%-confidence interval based on the bootstrap with 1,000 realizations. Empirically derived return periods from observations (IBTrACS) are given as red scatter points. See Methods for a full description of the basin domains.",
+ "w": 1800,
+ "h": 1459
+}

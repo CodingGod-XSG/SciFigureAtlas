@@ -1,0 +1,30 @@
+{
+ "id": "MY5FWR51CP8MQ",
+ "title": "Changes in the annual timing of ice-dam failures between 1900 and 2021",
+ "types": [
+  "0201"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Less extreme and earlier outbursts of ice-dammed lakes since 1900",
+ "authors": "Veh G, Lützow N, Tamm J, Luna LV, Hugonnet R, Vogel K, Geertsema M, Clague JJ, Korup O",
+ "url": "https://doi.org/10.1038/s41586-022-05642-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ACD7E6",
+  "#9999F8",
+  "#5B5BF3",
+  "#2B2BEC",
+  "#C3C3FA"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Changes in the annual timing of ice-dam failures between 1900 and 2021.a, Regional trends in the annual date of GLOFs. Thick black lines and light blue shades show, respectively, the median and 95% HDI of changes in the doy when glacier lakes burst out. Numbers in lower left corners are sample sizes. b, Posterior differences in GLOF timing (doy) between 1900 and 2021. Black bubbles are medians and horizontal lines are 95% posterior HDIs. Probability masses of negative trends are dark.",
+ "w": 1800,
+ "h": 873
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572X67KF0HT",
+ "title": "Illustration of major timesteps in Miocene Arabian Sea oxygenation history",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Ocean",
+  "Paleoclimate"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Contrasting evolution of the Arabian Sea and Pacific Ocean oxygen minimum zones during the Miocene",
+ "authors": "Hess AV, Auderset A, Rosenthal Y, Sigman DM, Martínez-García A",
+ "url": "https://doi.org/10.1038/s43247-025-03112-4",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2C9F9A",
+  "#E4A04A",
+  "#E57F36",
+  "#D8B473",
+  "#DD512B",
+  "#60ADA0",
+  "#D8CD9E",
+  "#0C8FA0"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Illustration of major timesteps in Miocene Arabian Sea oxygenation history. a Prior to 14.6 Ma, low-O2 Tethys outflow and/or proto-monsoonal upwelling leads to [O2] of 5–90 µmol/kg. b 14.0–13.5 Ma, decreasing influx of low-O2 Tethys outflow is compensated by increasing upwelling and increased convective mixing (circular arrows) due to colder surface temperatures, leading to higher productivity (stars). c Beginning at 12.1 Ma, low-O2 Tethys outflow is decreased or eliminated, and strong upwelling becomes the dominant force, decreasing [O2] to <5 µmol/kg, leading to persistent denitrification. Increased convective mixing (circular arrows) and increased nutrient input from the Southern Ocean may also have played a role.",
+ "w": 1494,
+ "h": 2139
+}

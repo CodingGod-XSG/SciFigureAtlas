@@ -1,0 +1,37 @@
+{
+ "id": "MY54H810WBNVX",
+ "title": "Maximum mineral-associated carbon as a function of clay and silt content for high- and low-activity mineral soils estimated from a global observational synthesis",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global stocks and capacity of mineral-associated soil organic carbon",
+ "authors": "Georgiou K, Jackson RB, Vindušková O, Abramoff RZ, Ahlström A, Feng W, Harden JW, Pellegrini AFA, Polley HW, Soong JL, Riley WJ, Torn MS",
+ "url": "https://doi.org/10.1038/s41467-022-31540-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7FC57B",
+  "#4EAE49",
+  "#3B7FB8",
+  "#F5EB39",
+  "#98509E",
+  "#F27F22",
+  "#A4582A",
+  "#A5D1B1"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Maximum mineral-associated carbon as a function of clay and silt content for high- and low-activity mineral soils estimated from a global observational synthesis. a Mineral-associated organic carbon (MOC; g C kg−1 soil) as a function of clay and silt content (CS; %) across sites. The maximum slope (fit as the 95th quantile) for each soil type represents the intrinsic capacity of minerals to store carbon and depends on mineral composition. High-activity minerals (HM) include soils dominated by illite, smectite, vermiculite, and chlorite (n = 1303) and low-activity minerals (LM) include soils dominated by kaolinite and gibbsite (n = 93). Shading depicts 90% confidence intervals on the slope. Soils near the upper quantiles are closer to MOC saturation. Within HM and LM soils, filled markers and crosses denote natural and managed ecosystems, respectively. b, c Distribution of soil texture (b) and climate (c) across sites. Black polygons depict Whittaker’s biomes119 according to mean annual temperature (MAT; °C) and mean annual precipitation (MAP; mm yr−1) values, following: (1) tropical rainforest; (2) tropical seasonal rainforest/savanna; (3) subtropical desert; (4) temperate rainforest; (5) temperate seasonal forest; (6) woodland/shrubland; (7) temperate grassland/desert; (8) boreal forest; and (9) tundra.",
+ "w": 1800,
+ "h": 798
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HY7FM3O",
+ "title": "Conceptual overview of hypothesised biome distribution changes",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Northern expansion is not compensating for southern declines in North American boreal forests",
+ "authors": "Rotbarth R, Van Nes EH, Scheffer M, Jepsen JU, Vindstad OPL, Xu C, Holmgren M",
+ "url": "https://doi.org/10.1038/s41467-023-39092-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4C16B",
+  "#879EC8",
+  "#548035",
+  "#FFBF00",
+  "#70319F",
+  "#03B1F0",
+  "#EED599",
+  "#8C8D64"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Conceptual overview of hypothesised biome distribution changes. Each panel represents the latitudinal distribution of the temperate, boreal, and tundra biomes from south (bottom) to north (top). A Representation of the current distributions of biomes. B The boreal biome is expected to move northward with climate change (purple arrows). In the south, the boreal distribution boundary moves northward through tree mortality and reduced recruitment, owing to deteriorating growing conditions. The northern boundary is expected to migrate through dispersal and colonisation into the warming Arctic shrubland and tundra. C Observed shift through changes in tree cover: Tree cover loss in the south is amplified by timber harvests and wildfires. In the north, tree cover within the boreal biome increases by infilling of open areas. However, tree cover expansion into the Arctic is slow. D Over time, the fast tree cover losses in the south and the slow expansion in the north lead to a transient contraction of the boreal biome.",
+ "w": 1800,
+ "h": 1154
+}

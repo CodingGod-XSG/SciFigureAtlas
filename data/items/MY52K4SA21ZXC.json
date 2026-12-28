@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4SA21ZXC",
+ "title": "Postfire surface radiometric warming in summer and its amplification by fire size",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Forest fire size amplifies postfire land surface warming",
+ "authors": "Zhao J, Yue C, Wang J, Hantson S, Wang X, He B, Li G, Wang L, Zhao H, Luyssaert S",
+ "url": "https://doi.org/10.1038/s41586-024-07918-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFFCC7",
+  "#FCDE8F",
+  "#F99E52",
+  "#F8BF70",
+  "#D3191F",
+  "#F47446",
+  "#86093E",
+  "#E94832"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Fig. 1 | Postfire surface radiometric warming in summer and its amplification by fire size. a, Annual burnt area over 2003–2016. b, Surface radiometric temperature change (ΔΤ) in summer (June–August) one year after fire. c,d, Slope βΔΤ and R2 derived by fitting a linear regression model (ΔΤ = α + βΔΤ × log10[fire size]) in the grid cells with a minimum of 10 fires. The solid dots indicate pixels with locally significant regressions (P < 0.05, the two-tailed t-test), all of which have passed a more rigorous field significance test corrected for the false-discovery rate (FDR; αFDR = 0.10; Methods). e, Spatial distribution of forest type composition. The colour opacity indicates the Time (postfire years)",
+ "w": 1800,
+ "h": 2175
+}

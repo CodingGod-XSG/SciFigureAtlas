@@ -1,0 +1,38 @@
+{
+ "id": "MY5ELZONI03GN",
+ "title": "Warming patterns of temperature, humidity, and sWBGT in CMIP6 models",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Increased labor losses and decreased adaptation potential in a warmer world",
+ "authors": "Parsons LA, Shindell D, Tigchelaar M, Zhang Y, Spector JT",
+ "url": "https://doi.org/10.1038/s41467-021-27328-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BE0922",
+  "#6DC4BD",
+  "#CD4870",
+  "#A2327D",
+  "#731F7E",
+  "#F78142",
+  "#EF3624",
+  "#309FBE"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Warming patterns of temperature, humidity, and sWBGT in CMIP6 models. Local warming patterns (local change per degree of global warming) for the annual 75th percentile of a daily mean 2-m surface air temperature, b daily near-surface specific humidity, and c daily simplified Wet Bulb Globe Temperatures (sWBGT) in Coupled Modeling Intercomparison Project, Phase 6 (CMIP6) 1%CO2 simulations (n = 21). Maps show multi-model median values for each grid point, with stippling on maps where there is disagreement in the magnitude of local change (coefficient of variation >0.35; “Methods”).",
+ "w": 1800,
+ "h": 452
+}

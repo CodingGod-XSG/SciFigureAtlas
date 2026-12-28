@@ -1,0 +1,31 @@
+{
+ "id": "MY57QDVYUHFS6",
+ "title": "Performance of regression models for each ICOS site using eddy covariance measurements from May to September as target v",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Soil Moisture",
+  "Drought",
+  "Evapotranspiration"
+ ],
+ "venue": "Scientific Data",
+ "year": 2023,
+ "paper": "Long-term daily hydrometeorological drought indices, soil moisture, and evapotranspiration for ICOS sites",
+ "authors": "Pohl F, Rakovec O, Rebmann C, Hildebrandt A, Boeing F, Hermanns F, Attinger S, Samaniego L, Kumar R",
+ "url": "https://doi.org/10.1038/s41597-023-02192-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9EC8DF",
+  "#2E82BC"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Performance of regression models for each ICOS site using eddy covariance measurements from May to September as target variable and shortwave incoming radiation as predictor, with different soil moisture products as a covariate. Panel A shows the R2 for each target variable and Panel B shows the corresponding feature importance based on χ2 for each soil moisture product. For mHM soil moisture, “top” refers to 0–30 cm and “full” refers to 0–200 cm.",
+ "w": 1800,
+ "h": 970
+}

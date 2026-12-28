@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8KVAQFAM",
+ "title": "Illustration of the observational constraint procedure",
+ "types": [
+  "0302",
+  "0205"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Towards annual updating of forced warming to date and constrained climate projections",
+ "authors": "Ribes A, Tessiot O, Forster PM, Gillett NP, Masson-Delmotte V, Rogelj J, Vautard R, Walsh T",
+ "url": "https://doi.org/10.1038/s41467-025-63026-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#97C7CF",
+  "#5AADB0",
+  "#7592D6",
+  "#C06E19",
+  "#090AFE",
+  "#9B0709",
+  "#013467",
+  "#CE986C"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Illustration of the observational constraint procedure. This illustration is based on global mean surface temperature (GST) pseudo-observations taken from the CNRM-CM6-1, r4i1p1f2 historical and SSP2-4.5 simulations. Pseudo-observations are assumed to be available over the period 1850–2030, as an illustration to help distinguish between “2023” and “current year”, which in this case means 2030. These pseudo-observations are shown as orange dots. The prior on the forced warming illustrates the spread of CMIP6 models (light blue line and light blue shading stand respectively for the prior mean and 5–95% confidence range). The posterior illustrates the estimated warming range given available pseudo-observations (light green line and light green shading stand respectively for the posterior mean and 5–95% confidence range). Key variables of interest in this study involve: the estimated or projected warming in 2023, 2050 and 2100, and the forced warming to date, i.e., at the end of the pseudo-observed period—here in 2030 (respectively the dark blue, blue, orange and dark red vertical bars).",
+ "w": 1800,
+ "h": 1033
+}

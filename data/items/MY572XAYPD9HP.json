@@ -1,0 +1,37 @@
+{
+ "id": "MY572XAYPD9HP",
+ "title": "Tectonic map of the EHS and surrounding area",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Eastern Himalayan syntaxis formation controlled by slab flattening and crustal shear localization",
+ "authors": "van Agtmaal L, Balázs A, Willett S, May D, Gerya T",
+ "url": "https://doi.org/10.1038/s41561-026-02045-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E9A234",
+  "#E5E074",
+  "#285A26",
+  "#467432",
+  "#95B553",
+  "#BDCF65",
+  "#6E963F",
+  "#B67A21"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Tectonic map of the EHS and surrounding area. a,b, Topography map of the Himalayan–Tibetan orogenic system (a) with a close-up on the eastern corner (b). The syntaxis is located in the eastern tip of the Himalayas. It consists of a plunging antiform with a pop-up structure in its core, as depicted in the two simplified geological cross sections in Extended Data Fig. 6. Map generated with QGIS with SRTM90 topographic data, rivers and regional structures from ref. 39 and fault zone traces around the EHS from ref. 8. IND: Indian Plate; EUR: Eurasian Plate; TB: Tarim Basin; SB: Sichuan Basin; CSSZ: Chongshan shear zone; GSZ: Gaoligong shear zone.",
+ "w": 1800,
+ "h": 1313
+}

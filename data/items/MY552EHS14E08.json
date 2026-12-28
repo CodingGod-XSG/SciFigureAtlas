@@ -1,0 +1,38 @@
+{
+ "id": "MY552EHS14E08",
+ "title": "Temporal distribution of water quality observations in Caravan-Qual from 1980-2025",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Streamflow"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "Caravan-Qual: A global scale integration of stream water quality observations into a large-sample hydrology dataset",
+ "authors": "Jones ER, Kratzert F, van Vliet MTH",
+ "url": "https://doi.org/10.1038/s41597-026-07352-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7EBAD",
+  "#A7A4DE",
+  "#E9C615",
+  "#0101A1",
+  "#8D46AD",
+  "#E6B3B7",
+  "#AE7DC0",
+  "#B62B2A"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Temporal distribution of water quality observations in Caravan-Qual from 1980-2025. Stacked bars (left axis) display the number of water quality observations across five constituent groupings (see Table 1) aggregated per month, with shading distinguishing observations that have (or lack) an associated streamflow observation (with a 10 km distance threshold). The black line (right axis) shows the total number of streamflow observations in Caravan-Qual, aggregated per month.",
+ "w": 1800,
+ "h": 1386
+}

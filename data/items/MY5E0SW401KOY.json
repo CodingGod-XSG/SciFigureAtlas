@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SW401KOY",
+ "title": "Global pattern of coastal suspended sediment concentration (SSC) between 2000 and 2020",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Water Quality & Sediment",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Sustained increase in suspended sediments near global river deltas over the past two decades",
+ "authors": "Hou X, Xie D, Feng L, Shen F, Nienhuis JH",
+ "url": "https://doi.org/10.1038/s41467-024-47598-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B4C851",
+  "#EE9849",
+  "#808134",
+  "#98CBE5",
+  "#CCD795",
+  "#E8AA6D",
+  "#EADBB5",
+  "#EABF95"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Global pattern of coastal suspended sediment concentration (SSC) between 2000 and 2020.a The long-term mean SSC (unit: mg/L) for 349 deltas. The different circle sizes represent varying magnitudes of water discharge, while the different circle colors indicate different levels of SSC. b–d Box plots of long-term mean SSC in different continents (AF:Africa, AS:Asia, EU:Europe, NA:North America, OC:Oceania, SA:South America) (b), various delta morphologies (c), and the Arctic (with latitude >50°N) and non-Arctic deltas (d). The box plots in b–d show the distributions (10, 25, 50, 75, and 90% values) of SSC.",
+ "w": 1800,
+ "h": 1387
+}

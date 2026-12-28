@@ -1,0 +1,37 @@
+{
+ "id": "MY54H7YOJXKC1",
+ "title": "All analysis unit age estimates from the radiocarbon chronologies calculated in this project (event chronology only)",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Paleoclimate"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "Updated chronologies for North American small mammal fossil localities in the Neotoma Paleoecology Database",
+ "authors": "Syverson VJP, Goring SJ, Cullen N, Jarzyna MA, Bellvé AM, Martindale A, Blois JL",
+ "url": "https://doi.org/10.1038/s41597-025-06491-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#608F98",
+  "#AFBE80",
+  "#685185",
+  "#407788",
+  "#522F71",
+  "#76B770",
+  "#4E9F7C",
+  "#98C258"
+ ],
+ "hues": [
+  "green",
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "All analysis unit age estimates from the radiocarbon chronologies calculated in this project (event chronology only). Each circle corresponds to one analysis unit; multiple concentric circles indicate several analysis units from the same site. Color indicates median age of the analysis unit, as shown in legend; roughly, yellow dots are Late Holocene, green are Early Holocene to Deglacial, and blue/purple are Pleistocene. Circle size indicates age precision, with larger circles indicating analysis units with wider estimated age boundaries; the largest circles shown correspond to ~1 kyr age ranges.",
+ "w": 1800,
+ "h": 2147
+}

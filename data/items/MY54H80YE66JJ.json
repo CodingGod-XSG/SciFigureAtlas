@@ -1,0 +1,38 @@
+{
+ "id": "MY54H80YE66JJ",
+ "title": "Temporal and spatial trend of the latitudinal pattern over 2015–2100",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Vegetation-based climate mitigation in a warmer and greener World",
+ "authors": "Alkama R, Forzieri G, Duveiller G, Grassi G, Liang S, Cescatti A",
+ "url": "https://doi.org/10.1038/s41467-022-28305-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CECEFF",
+  "#B4B4FF",
+  "#9A9AFF",
+  "#7777FF",
+  "#5C5CFE",
+  "#0404E6",
+  "#3535FD",
+  "#FFE3CB"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Temporal and spatial trend of the latitudinal pattern over 2015–2100.Temporal and spatial trend of the latitudinal pattern of the land temperature variations (°C) induced by the biophysical effect of LAI change under the four future Shared Socioeconomic Pathways (SSP126, SSP245, SSP370, and SSP585) scenarios: (aceg) time series of annual zonal means, (bdfh) seasonal (December-January-February DJF and June-July-August JJA) and annual latitudinal mean of temperature trends.",
+ "w": 1800,
+ "h": 1509
+}

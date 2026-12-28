@@ -1,0 +1,38 @@
+{
+ "id": "MY572WYD1WNK5",
+ "title": "Overview of the sampling locations and the geologic and geodynamic setting",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "River & Basin",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2024,
+ "paper": "Deep CO<sub>2</sub> release and the carbon budget of the central Apennines modulated by geodynamics",
+ "authors": "Erlanger E, Bufe A, Paris G, D'Angeli I, Pisani L, Kemeny PC, Stammeier J, Haghipour N, Hovius N",
+ "url": "https://doi.org/10.1038/s41561-024-01396-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8EC269",
+  "#D9B95E",
+  "#F3C877",
+  "#839A55",
+  "#257001",
+  "#70AA8F",
+  "#A8A478",
+  "#C7C395"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Overview of the sampling locations and the geologic and geodynamic setting. a, Location of studied catchments (pink outlines) and location of the cross-section shown in e. b, Sample distribution (black circles) and river networks. Networks for the studied rivers are shown in blue, and adjacent river networks are shown in black. c, Simplified geologic map. d, Geodynamic setting for the central Apennines. Moho depth is illustrated as a colour gradient. Heat-flow isotherms are illustrated as contour lines for a 10 mW m–2 contour interval (dashed lines) or a 50 mW m–2 contour interval (solid line) unless otherwise noted. e, Geologic cross-section through the Italian peninsula. The cross-section illustrates the ages, lithologies and major tectonic structures in the upper 20 km of the crust. Layers in b–d are overlain on a Shuttle Radar Topography Mission (SRTM) 90 m hillshade and digital elevation model. All individual sample points are shown in Extended Data Fig. 1. Panels adapted with permission from: c, refs. 22,23 under a Creative Commons license CC BY 3.0; d, ref. 46, Oxford University Press; ref. 17, Springer; ref. 8, Elsevier; e, ref. 15, The Virtual Explorer Pty Ltd.",
+ "w": 1800,
+ "h": 916
+}

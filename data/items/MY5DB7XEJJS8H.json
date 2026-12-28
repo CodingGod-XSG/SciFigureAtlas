@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7XEJJS8H",
+ "title": "P-wave velocity and fault-stratigraphic architecture of IL 135 in the NZ3D demonstrates the effect on fluid flow along the décollement and PFSs in the accretionary wedge",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Effects of incoming polygonal fault systems on subduction zone and slow slip behavior",
+ "authors": "Wang M, Barnes PM, Saffer D, Moore GF, Ma H, Wang M, Su J",
+ "url": "https://doi.org/10.1126/sciadv.adu4227",
+ "fig": "Fig. 9",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#092357",
+  "#059C98",
+  "#085169",
+  "#24AD7B",
+  "#057C84",
+  "#6B0C41",
+  "#49BF57",
+  "#75D52F"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "green"
+ ],
+ "best": 2,
+ "caption": "P-wave velocity and fault-stratigraphic architecture of IL 135 in the NZ3D demonstrates the effect on fluid flow along the décollement and PFSs in the accretionary wedge. (A) The locations of major thrusts, horizons, décollement, and PFSs are derived from the interpretation of the corresponding seismic reflection profile. (B and C) Vp and coherence slice at depth 5020 mbsf centered on IL 135 in NZ3D volume showing the heterogeneity of velocity and locations of PFSs (Pf1 and Pf2) and thrust fault (T2). Abbreviations: TF, hemipelagic turbidites; CL, calcareous pelagic sediments; HKB, the volcaniclastics of the Cretaceous Hikurangi Plateau.",
+ "w": 1800,
+ "h": 1370
+}

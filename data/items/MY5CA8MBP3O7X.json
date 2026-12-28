@@ -1,0 +1,37 @@
+{
+ "id": "MY5CA8MBP3O7X",
+ "title": "Environmental predictors of major archaeal, bacterial and fungal phyla (class for Proteobacteria) across the global wetland soils",
+ "types": [
+  "0602",
+  "0206"
+ ],
+ "topics": [
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Structure and function of the soil microbiome underlying N<sub>2</sub>O emissions from global wetlands",
+ "authors": "Bahram M, Espenberg M, Pärn J, Lehtovirta-Morley L, Anslan S, Kasak K, Kõljalg U, Liira J, Maddison M, Moora M, Niinemets Ü, Öpik M, Pärtel M, Soosaar K, Zobel, et al",
+ "url": "https://doi.org/10.1038/s41467-022-29161-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DC8E8F",
+  "#94BBE2",
+  "#C27272",
+  "#6A9CCF",
+  "#2D4494",
+  "#E4A6A7",
+  "#D41424",
+  "#D55458"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Environmental predictors of major archaeal, bacterial and fungal phyla (class for Proteobacteria) across the global wetland soils. The relative abundance data are based on the relative abundance of SSU rRNA genes (normalized by total SSU rRNA abundances per sample) as revealed by shotgun metagenomics (n = 74 independent sites). Boxes represent 25th–75th percentile of the data distribution with whiskers at 1.5 × the interquartile range and the middle line representing median. The size of circles corresponds to the partial importance based on Random Forest models (variability% of mean decrease in accuracy estimated based on out-of-bag-CV); blue and red depict negative and positive Spearman correlations, respectively (n = 74 independent sites). Archaeal and fungal phyla names are indicated in blue and red colour, respectively. The abbreviations are organic matter (OrM), pH (soil pH), C/N (carbon to nitrogen ratio), Ca (calcium), K(potassium), P (phosphorous), Mg (magnesium), and Von Post grade of decomposition (VPG).",
+ "w": 1800,
+ "h": 1754
+}

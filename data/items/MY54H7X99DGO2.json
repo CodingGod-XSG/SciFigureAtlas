@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7X99DGO2",
+ "title": "Schematic overview of the SEAHORSE processing workflow comprising the Stages A–D",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2022,
+ "paper": "The International Bathymetric Chart of the Southern Ocean Version 2",
+ "authors": "Dorschel B, Hehemann L, Viquerat S, Warnke F, Dreutter S, Tenberge YS, Accettella D, An L, Barrios F, Bazhenova E, Black J, Bohoyo F, Davey C, De Santis L, Dott, et al",
+ "url": "https://doi.org/10.1038/s41597-022-01366-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2C6994",
+  "#FD5501",
+  "#3F87B3",
+  "#6DAEC5",
+  "#9CB4D4",
+  "#1E4E67",
+  "#E5E897",
+  "#5B2EC8"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Schematic overview of the SEAHORSE processing workflow comprising the Stages A–D. Ice surface elevation and sub-ice bathymetry from BedMachine15, gap-filling with SRTM15+23.",
+ "w": 1800,
+ "h": 1513
+}

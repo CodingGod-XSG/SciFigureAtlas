@@ -1,0 +1,38 @@
+{
+ "id": "MY6HB6HZG7UWA",
+ "title": "Conceptual diagram of coral trade-offs across organismal to ecological scales associated with living in an extreme multi-stressor environment",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The role and risks of selective adaptation in extreme coral habitats",
+ "authors": "Scucchia F, Zaslansky P, Boote C, Doheny A, Mass T, Camp EF",
+ "url": "https://doi.org/10.1038/s41467-023-39651-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3771C8",
+  "#C83737",
+  "#C0EBD0",
+  "#37C871",
+  "#237743",
+  "#87DEAA",
+  "#A13D4E",
+  "#903F6F"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Conceptual diagram of coral trade-offs across organismal to ecological scales associated with living in an extreme multi-stressor environment. Common dynamics in biological traits observed in corals living in mangrove environments, characterized of higher temperatures (red color in the scheme), higher or lower salinity levels (red and blue color together), and lower oxygen, light, and pH levels (blue color) compared to neighboring reef sites8–11,13–15,17,18,97,98 (see Supplemental Table 1). To cope with such climate change like fluctuations in abiotic environmental features, corals put in place trade-offs spanning between different scales of biological organization (organismal to population levels). For example, higher metabolic rates, e.g. coral host respiration rates, and energy expenditure (upward arrows) leads to reduction in calcification rates and skeleton density (downward arrows). Such environmental setting also drives strong selective pressure which tends to reduce intra-population genetic diversity. At higher levels of biological hierarchy, both increases and decreases in species abundance and richness have been observed between different coral species (indicated by a slash).",
+ "w": 1800,
+ "h": 1800
+}

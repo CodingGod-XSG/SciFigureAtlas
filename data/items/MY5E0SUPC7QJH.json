@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0SUPC7QJH",
+ "title": "Comparison of simulated streamflow dynamics, including extreme events of both low flows (Slow) and high flows (Shigh), f",
+ "types": [
+  "0106",
+  "0903"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Streamflow",
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "High-resolution climate projection dataset based on CMIP6 for Peru and Ecuador: BASD-CMIP6-PE",
+ "authors": "Fernandez-Palomino CA, Hattermann FF, Krysanova V, Vega-Jácome F, Menz C, Gleixner S, Bronstert A",
+ "url": "https://doi.org/10.1038/s41597-023-02863-z",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6CA6CE",
+  "#7DAE99",
+  "#F6E0B0",
+  "#B8D7ED",
+  "#99C5E0",
+  "#D98C7E",
+  "#4371A9",
+  "#1F3B6E"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Comparison of simulated streamflow dynamics, including extreme events of both low flows (Slow) and high flows (Shigh), from raw GCM simulations (Qgcm) and reference climate-based simulated streamflow (Qref). (top) Statistical metrics and hydrological signatures and (bottom) daily values of climatological seasonal streamflow (Q) in the period 1984–2014 for representative river catchments draining into the Titicaca Lake (a,b), the Pacific Ocean (A:D), and the Amazon River (1:6). Note that observed seasonal streamflow was computed only using the days with available streamflow data.",
+ "w": 1800,
+ "h": 1509
+}

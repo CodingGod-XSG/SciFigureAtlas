@@ -1,0 +1,39 @@
+{
+ "id": "MY572X943V2C3",
+ "title": "Predicted organic carbon (OC) concentrations in surface sediments",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Carbon & Emissions",
+  "Ocean"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Hotspots of Arctic and sub-Arctic marine sediment organic carbon are dominated by the Baltic, Barents and Chukchi Seas",
+ "authors": "Langley B, Burdett HL, Cameron K, Juul-Pedersen T, Rouillard A, Slaymark C, Kamenos NA",
+ "url": "https://doi.org/10.1038/s43247-026-03720-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2C738E",
+  "#25A982",
+  "#433A82",
+  "#216470",
+  "#1D494F",
+  "#58C06E",
+  "#E6E327",
+  "#93D03E"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Predicted organic carbon (OC) concentrations in surface sediments. a Median (50th conditional quantile) OC concentration in the upper 10 cm of sediment predicted using quantile regression forest (QRF) modelling. Seas are delineated by black lines and labelled in white, and major Arctic rivers are indicated by white triangles. Insets highlight regions of elevated OC concentrations. b Lower (5th conditional quantile) and c upper (95th conditional quantile) prediction bounds, illustrating the model-based prediction uncertainty in OC concentrations. Note the non-linear colour scale across all panels.",
+ "w": 1800,
+ "h": 1975
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7WNOALZT",
+ "title": "Role of E. superba in biogeochemical cycles",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "The importance of Antarctic krill in biogeochemical cycles",
+ "authors": "Cavan EL, Belcher A, Atkinson A, Hill SL, Kawaguchi S, McCormack S, Meyer B, Nicol S, Ratnarajah L, Schmidt K, Steinberg DK, Tarling GA, Boyd PW",
+ "url": "https://doi.org/10.1038/s41467-019-12668-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4893C0",
+  "#B4D3FA",
+  "#3B799D",
+  "#7CAE6A",
+  "#58928B",
+  "#6A4933",
+  "#DC9B66",
+  "#8DB8CD"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Role of E. superba in biogeochemical cycles. Krill (as swarms and individuals) feed on phytoplankton at the surface (1) leaving only a proportion to sink as phytodetrital aggregates (2), which are broken up easily and may not sink below the permanent thermocline. Krill also release faecal pellets (3) whilst they feed, which can sink to the deep sea but can be consumed (coprophagy) and degraded as they descend (4) by krill, bacteria and zooplankton. In the marginal ice zone, faecal pellet flux can reach greater depths (5). Krill also release moults, which sink and contribute to the carbon flux (6). Nutrients are released by krill during sloppy feeding, excretion and egestion, such as iron and ammonium (7, see Fig. 2 for other nutrients released), and if they are released near the surface can stimulate phytoplankton production and further atmospheric CO2 drawdown. Some adult krill permanently reside deeper in the water column, consuming organic material at depth (8). Any carbon (as organic matter or as CO2) that sinks below the permanent thermocline is removed from subjection to seasonal mixing and will remain stored in the deep ocean for at least a year (9). The swimming motions of migrating adult krill that migrate can mix nutrient-rich water from the deep (10), further stimulating primary production. Other adult krill forage on the seafloor, releasing respired CO2 at depth and may be consumed by demersal predators (11). Larval krill, which in the Southern Ocean reside under the sea ice, undergo extensive diurnal vertical migration (12), potentially transferring CO2 below the permanent thermocline. Krill are consumed by many predators including baleen whales (13), leading to storage of some of the krill carbon as biomass for decades before the whale dies, sinks to the s",
+ "w": 1800,
+ "h": 1267
+}

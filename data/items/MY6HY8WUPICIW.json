@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8WUPICIW",
+ "title": "Overview of BLIP-2’s framework",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2023,
+ "paper": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+ "authors": "Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi",
+ "url": "https://arxiv.org/abs/2301.12597",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#147AC3",
+  "#FCF2CB",
+  "#8269AA",
+  "#7B4788",
+  "#A15A8A",
+  "#BF7689",
+  "#CC9C99",
+  "#EFB0A2"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Figure 1. Overview of BLIP-2’s framework. We pre-train a lightweight Querying Transformer following a two-stage strategy to bridge the modality gap. The first stage bootstraps visionlanguage representation learning from a frozen image encoder. The second stage bootstraps vision-to-language generative learning from a frozen LLM, which enables zero-shot instructed image-totext generation (see Figure 4 for more examples).",
+ "w": 1547,
+ "h": 712
+}

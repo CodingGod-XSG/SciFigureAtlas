@@ -1,0 +1,39 @@
+{
+ "id": "MY54H83SQIEPG",
+ "title": "Future projections of heatwaves",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation",
+  "Climate Projection"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Threefold increase in atmospheric-riverine compound heatwaves under climate change",
+ "authors": "Zhou Y, Shen Y, Zhi W, Zhou B, Zhu S, Yuan L, Wang Y, Wang C, Shi K, Aghakouchak A, van Vliet MTH, Lu C, Woolway RI",
+ "url": "https://doi.org/10.1038/s41561-026-02040-y",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2070B5",
+  "#EF3A1F",
+  "#F5B6A2",
+  "#A41015",
+  "#07519C",
+  "#73A5CF",
+  "#99C6E0",
+  "#F3967D"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Future projections of heatwaves. a, Annual maximum AT under historical and future scenarios. b, Annual total duration of AHWs under SSP2-4.5 and SSP5-8.5, with darker segments showing the portion occurring under compound conditions. c, Annual maximum WT under historical and future scenarios. d, Annual total duration of RHWs under the two scenarios, with darker segments showing the portion occurring under compound conditions. In a and c, lines and shading denote the multi-model means ± s.d, respectively. Insets in b and d zoom in on the early historical period, 1981–1990.",
+ "w": 1800,
+ "h": 1199
+}

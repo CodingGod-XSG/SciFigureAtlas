@@ -1,0 +1,39 @@
+{
+ "id": "MY53MBW8XEDIP",
+ "title": "Factors influencing high-risk zones exposed to forest pests among different ecosystem services",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Potential exposure risk of global timber production, carbon stocking, and biodiversity to forest pests",
+ "authors": "Qiao Y, Liu J, Edwards DP",
+ "url": "https://doi.org/10.1038/s41467-026-78728-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEBD86",
+  "#FF7F0E",
+  "#8EBAD9",
+  "#1E76B3",
+  "#C26468",
+  "#CB4843",
+  "#BC7D8D",
+  "#6CA9E2"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Factors influencing high-risk zones exposed to forest pests among different ecosystem services. The importance of each feature based on Gini coefficients and the mean absolute value of SHAP for potential risk zones of a timber-producing areas, d forest tree diversity, and g potential carbon stock exposed to forest pests within and outside host native ranges. Distribution of SHAP values based on the random forest model among b, c timber-producing area, e, f forest tree diversity, and h, i potential carbon stock within and outside host native ranges of forest pests, respectively. Each point represents the SHAP value for an individual observation, and the color gradient (blue to red) indicates low to high feature values.",
+ "w": 1800,
+ "h": 1313
+}

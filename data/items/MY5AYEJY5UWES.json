@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYEJY5UWES",
+ "title": "Conditional effect plots for political drivers of flood mortality",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Political development predicts reduced human cost of flooding",
+ "authors": "Vesco P, von Uexkull N, Vestby J, Buhaug H",
+ "url": "https://doi.org/10.1038/s41467-025-65914-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3B342",
+  "#EE843E",
+  "#F1ADD8",
+  "#3D5FA1",
+  "#C456CF",
+  "#8FACE7",
+  "#DDA364",
+  "#E8C388"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Conditional effect plots for political drivers of flood mortality. Each plot (a–n) shows the in-sample median of the posterior predictive distribution (black line) and the surrounding 80% predictive interval (shaded area) for the selected indicator, based on 8 × 4000 Markov chain Monte Carlo draws per model. Rug plots display the distribution of data points. All effects are computed by including the selected indicator of political development only, in addition to the baseline predictors (gray), holding other variables at their observed mean values. Colors reflect political development dimensions: blue shades for democracy indicators (accountability, inclusion), pink for institutional quality indicators (gov. effectiveness, rule of law), orange for peace breakdown indicators (conflict history, local conflict). To aid visual interpretation, the plots are shown for a subset of observations excluding the 20% most severe conflict history events, although the underlying models were estimated on the complete training sample, 2000–14 (N = 1914).",
+ "w": 1800,
+ "h": 1542
+}

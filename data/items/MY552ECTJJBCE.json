@@ -1,0 +1,35 @@
+{
+ "id": "MY552ECTJJBCE",
+ "title": "Warming triple-threat accelerates mortality risks",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Drought",
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global field observations of tree die-off reveal hotter-drought fingerprint for Earth's forests",
+ "authors": "Hammond WM, Williams AP, Abatzoglou JT, Adams HD, Klein T, López R, Sáenz-Romero C, Hartmann H, Breshears DD, Allen CD",
+ "url": "https://doi.org/10.1038/s41467-022-29289-2",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFBFBF",
+  "#DE99A0",
+  "#ACD8E5",
+  "#400202",
+  "#9A4C50"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Warming triple-threat accelerates mortality risks. Under two warming scenarios, leading indicators of tree mortality representing the triple-threat that warming poses to tree survival at the plots in our analysis departed from recent values toward drier (PDSI (a), VPD (c)) and warmer (TMAX values, b) indicating further warming will shift climatic space toward that recently associated with mortality events. In a–c, the density distributions of PDSI, TMAX, and VPD during observed (+0.7 °C, light blue) and warmed +2 °C (pink) and +4 °C (red) climate scenarios are shown. In d, open circles show the mean (n = 675 sites) frequency of mortality year hotter-drought fingerprint conditions (when for a particular location, all 6 monthly variables met or exceeded the local hotter-drought fingerprint conditions of the mortality year), while the x-axis represents the mean warming since pre-industrial (1850–1879) climate. Error bars represent 95% confidence interval and the dashed gray line is an exponential fit.",
+ "w": 1800,
+ "h": 1132
+}

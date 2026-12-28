@@ -1,0 +1,40 @@
+{
+ "id": "MY57QDT2OFV1H",
+ "title": "Partial-dependence plots showing the marginal effects environmental, forest structure and tree species features have on",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Drought",
+  "Atmosphere & Circulation",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Increasing atmospheric dryness reduces boreal forest tree growth",
+ "authors": "Mirabel A, Girardin MP, Metsaranta J, Way D, Reich PB",
+ "url": "https://doi.org/10.1038/s41467-023-42466-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C42729",
+  "#E2AD9F",
+  "#D57F7B",
+  "#F6E4B6",
+  "#CB4C50",
+  "#85A7D4",
+  "#B2DEF1",
+  "#6076AD"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Partial-dependence plots showing the marginal effects environmental, forest structure and tree species features have on the predicted sensitivity of growth to VPD across Canada’s boreal forest. The partial dependence functions were developed using a random forest algorithm and illustrated whether the relationships between the target and the features are linear, monotonic or more complex. The thick-red lines illustrate the predicted t-value changes by the random forest model, which are influenced by alterations in the features displayed on the x-axis. The lower curves represent sample density, while the grey-shaded areas indicate 95% sample coverages. Species is considered as a categorical feature, with the partial-dependence function illustrated by red bars; the number of sampled trees per species is illustrated by the grey bars. The seven predictive variables are Species, Mean Age, Mean Basal Area (Mean BA), Summer Soil Moisture Index (Summer SMI), Mean Annual Temperature (MAT), Mean Annual Precipitation (MAP) and Elevation.",
+ "w": 1800,
+ "h": 1433
+}

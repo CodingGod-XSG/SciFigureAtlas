@@ -1,0 +1,35 @@
+{
+ "id": "MY572XDL8U276",
+ "title": "Application relevance",
+ "types": [
+  "0705"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Quantum sensing for gravity cartography",
+ "authors": "Stray B, Lamb A, Kaushik A, Vovrosh J, Rodgers A, Winch J, Hayati F, Boddice D, Stabrawa A, Niggebaum A, Langlois M, Lien YH, Lellouch S, Roshanmanesh S, Ridley, et al",
+ "url": "https://doi.org/10.1038/s41586-021-04315-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BAD5E8",
+  "#676E3D",
+  "#95C17D",
+  "#7A8352",
+  "#96D6A6",
+  "#F8CAB9",
+  "#70C89D",
+  "#5B93DB"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Application relevance. a, Contour plot for typical gravity gradient signal sizes in various applications, contours in eötvös for density contrasts of 1.8 g cm−3. The parameters of the detected feature (red dot) and the statistical uncertainty of the sensor (solid line) are shown. Features in the region above the solid line are detectable with current uncertainty. b, A perspective of future gravity cartography being used with 0.5 m spatial resolution over a region, at an uncertainty level of 20 E. Expected signal sizes for a range of applications are shown. Source data",
+ "w": 1542,
+ "h": 2232
+}

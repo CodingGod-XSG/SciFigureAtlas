@@ -1,0 +1,38 @@
+{
+ "id": "MY552EA4P0X01",
+ "title": "Composites of thermodynamic and land surface changes associated with convective events (2000–2020 vs 1980–2000)",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Rapid intensification of summer convective precipitation in New England",
+ "authors": "Kodero JM, Lee JE",
+ "url": "https://doi.org/10.1126/sciadv.aea9008",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DDB2A2",
+  "#9CB7CF",
+  "#2A4195",
+  "#B7633C",
+  "#77AABF",
+  "#7080BF",
+  "#A52D27",
+  "#2E80B9"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Composites of thermodynamic and land surface changes associated with convective events (2000–2020 vs 1980–2000).Composite differences of (A) temperature (°C) and (B) vertical-velocity (Pa s−1 × 10−1) between the later period (2000–2020) and the earlier period (1980–2000), shown as functions of pressure (hPa) and time relative to the onset of extreme convective events. Differences are calculated as 2000–2020 minus 1980–2000 for events exceeding the 95th-percentile threshold and are composited from 24 hours before to 24 hours after onset. For vertical velocity in pressure coordinates, negative differences indicate stronger ascent in the later-period composite. (C) Volumetric soil-water content (SWVL) and (D) convective available potential energy (CAPE; J kg−1) are shown as period-specific mean composite time series from 72 hours before to 72 hours after event onset. The vertical dashed line denotes event onset (t=0). Temperature, vertical velocity, CAPE, and volumetric soil-water content are derived from ERA5 reanalysis.",
+ "w": 1800,
+ "h": 1449
+}

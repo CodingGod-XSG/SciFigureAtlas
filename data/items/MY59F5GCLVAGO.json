@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5GCLVAGO",
+ "title": "Maps of monthly mean β anomaly (2001–2020 climatology) for (a) January, (b) February, (c) March and (d) April 2024 over",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Drought",
+  "Soil Moisture"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A new, long-term root zone soil moisture dataset for operational agricultural drought monitoring over Africa",
+ "authors": "Maidment RI, Quaife T, Pinnington E, Black E, Ejigu A, Kumar D, Thomas S",
+ "url": "https://doi.org/10.1038/s41597-026-06585-w",
+ "fig": "Fig. 11",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#69011F",
+  "#FCD6C1",
+  "#F2A484",
+  "#F8BEA3",
+  "#E58267",
+  "#D25649",
+  "#950F26",
+  "#BA2A33"
+ ],
+ "hues": [
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Maps of monthly mean β anomaly (2001–2020 climatology) for (a) January, (b) February, (c) March and (d) April 2024 over Zambia and (e) pentadal (5-day) mean β anomaly averaged over Zambia for the crop growing season for all years since 1983 (grey lines) and 2023–2024 season (red line).",
+ "w": 1800,
+ "h": 1998
+}

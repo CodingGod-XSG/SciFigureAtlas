@@ -1,0 +1,39 @@
+{
+ "id": "MY572X6YY944U",
+ "title": "Oceanic temperature responses",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Abrupt Gulf Stream path changes are a precursor to a collapse of the Atlantic Meridional Overturning Circulation",
+ "authors": "van Westen RM, Dijkstra HA",
+ "url": "https://doi.org/10.1038/s43247-026-03309-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A6CEE3",
+  "#3979C4",
+  "#104078",
+  "#F2B799",
+  "#72A6CF",
+  "#A71F24",
+  "#E18669",
+  "#CE634C"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Oceanic temperature responses. a Sea surface temperature (SST) difference between model years 551–600 and 1–50, including the GS paths. The inset shows the yearly-averaged SST at 38°N and 71.5°W. b Temperature responses along 60°W between model years 551–600 and 1–50, including three isotherms for model year 1–50 (solid curves) and model year 551–600 (dashed curves). c, d Hovmöller diagrams of the yearly-averaged temperature and zonal heat flux along 60°W and between 42.5°N and 44°N, where the temperature responses are displayed as the difference compared to model year 1–50. Note the different spacing for the vertical axis in (b–d).",
+ "w": 1800,
+ "h": 1273
+}

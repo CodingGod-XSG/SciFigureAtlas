@@ -1,0 +1,38 @@
+{
+ "id": "MY552EECWEO7X",
+ "title": "Spread from using different extreme value analysis methods",
+ "types": [
+  "0505",
+  "0302"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Understanding extreme sea levels for broad-scale coastal impact and adaptation analysis",
+ "authors": "Wahl T, Haigh ID, Nicholls RJ, Arns A, Dangendorf S, Hinkel J, Slangen ABA",
+ "url": "https://doi.org/10.1038/ncomms16075",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#984B97",
+  "#F2E246",
+  "#DC8636",
+  "#7DB852",
+  "#3B56A0",
+  "#E6A73B",
+  "#518B4A",
+  "#9E8052"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Spread from using different extreme value analysis methods. (a–f) Return water levels are shown for selected tide gauge sites (see panel b for locations). Plotting positions (PLPs) were obtained with the Weibull formula from the observed annual maxima time series (AMAX) and are therefore directly comparable to the Gumbel (GUM) and Generalized Extreme Value (GEV) fits to AMAX but not to results obtained with the Generalized Pareto Distribution (GPD) for varying thresholds and the GEV fits to r-largest time series. Shaded bands are 95% confidence bounds of the GUM-AMAX method.",
+ "w": 1800,
+ "h": 1953
+}

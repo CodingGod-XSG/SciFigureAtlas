@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R2T7W0F5",
+ "title": "Size declines could result in negative consequences for ecosystems and people",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Recent declines in salmon body size impact ecosystems and fisheries",
+ "authors": "Oke KB, Cunningham CJ, Westley PAH, Baskett ML, Carlson SM, Clark J, Hendry AP, Karatayev VA, Kendall NW, Kibele J, Kindsvater HK, Kobayashi KM, Lewis B, Munch, et al",
+ "url": "https://doi.org/10.1038/s41467-020-17726-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#56B3E9",
+  "#6CA4B8",
+  "#8DC541",
+  "#009D71",
+  "#478AA4",
+  "#02694D",
+  "#F3AA90",
+  "#EF784D"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Size declines could result in negative consequences for ecosystems and people. Salmon body size declines over the past 30 years have negative consequences for a fecundity, b nutrient transport, c commercial fishery value, and d rural food security. We estimated the difference in ecosystem services provided by an average salmon before 1990 versus after 2010, by converting change in mass to change in services provided. A meal is the species-specific average reported meal size in grams reported by subsistence users from two villages in nearby Yukon Territory, Canada, see Methods for details. Each gray point represents an estimate for an individual population. The red line represents no change in ecosystems services provided by each fish. Center line represents the median, box limits represent the upper and lower quantiles, whiskers represent the 1.5× interquartile range. Sample sizes are presented in Supplementary Data 4.",
+ "w": 1800,
+ "h": 1156
+}

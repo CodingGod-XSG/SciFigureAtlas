@@ -1,0 +1,35 @@
+{
+ "id": "MY572X07064U5",
+ "title": "Ecological resistance and resilience strategies associated with the 500 most abundant ASVs",
+ "types": [
+  "0804"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Soil microbiomes show consistent and predictable responses to extreme events",
+ "authors": "Knight CG, Nicolitch O, Griffiths RI, Goodall T, Jones B, Weser C, Langridge H, Davison J, Dellavalle A, Eisenhauer N, Gongalsky KB, Hector A, Jardine E, Kardol, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08185-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4D317E",
+  "#AF5C20",
+  "#F4CDAD",
+  "#756AA0",
+  "#E3A979",
+  "#DD8125",
+  "#9BB5D7",
+  "#C78865"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Ecological resistance and resilience strategies associated with the 500 most abundant ASVs.a,b, ASVs associated with prokaryotes (a) and fungi (b). The central tree indicates the taxonomy of the 500 most abundant ASVs, with tips coloured by phylum (more abundant ASVs are more intensely coloured). In the rings surrounding the tree (one per disturbance treatment), purple/blue colours indicate ASVs that perform significantly worse following disturbance (P ≤ 0.05, two-tailed Wald test, relative to other organisms and to the control treatment as fitted by a linear mixed-effects model across all soils, treatments and samplings, without correction for multiple testing; n = 548 and 586 samples for bacteria and fungi, respectively). Orange colours indicate ASVs that perform relatively better following disturbance using the same criteria. The shade of colour indicates the dynamics of the response as shown in the key: the darkest shades indicate a statistically significant divergence from the control at the end of the disturbance, followed by a statistically significant change in the same direction over the following month (that is, not resilient). The palest shades indicate no significant change at the end of the disturbance, but a significant divergence over the following month. ASVs in which a model did not converge are indicated by pale grey tiles across all four perturbation rings.",
+ "w": 1800,
+ "h": 879
+}

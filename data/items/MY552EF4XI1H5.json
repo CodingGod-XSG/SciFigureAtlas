@@ -1,0 +1,39 @@
+{
+ "id": "MY552EF4XI1H5",
+ "title": "Mass balance changes at Kyzylsu Glacier simulated since 1999",
+ "types": [
+  "0303",
+  "0402"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Water Resources"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Snowfall decrease in recent years undermines glacier health and meltwater resources in the Northwestern Pamirs",
+ "authors": "Jouberton A, Shaw TE, Miles E, Kneib M, Fugger S, Buri P, McCarthy M, Kayumov A, Navruzshoev H, Halimov A, Kabutov K, Homidov F, Pellicciotti F",
+ "url": "https://doi.org/10.1038/s43247-025-02611-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#98F6FF",
+  "#D698FE",
+  "#4BC2FE",
+  "#8E6FD5",
+  "#F07F4C",
+  "#A0C26B",
+  "#F8B1A4",
+  "#AF98EC"
+ ],
+ "hues": [
+  "purple",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Mass balance changes at Kyzylsu Glacier simulated since 1999.Shaded areas indicate annual time series of mass inputs (seasonal snowfall, avalanches) and mass losses (icemelt, snowmelt, evapotranspiration, sublimation). These mass balances components add up to the net glacier mass balances (GMB), shown as vertical bars for each hydrological year and as a red line for a 5-year moving average. The 2000–2019 geodetic mass balance shown as a solid purple line and its uncertainty shown as a shaded area are from Hugonnet et al.1. Mean annual air temperature deviations from the period average are shown on top of the figure as colored rectangles.",
+ "w": 1800,
+ "h": 1653
+}

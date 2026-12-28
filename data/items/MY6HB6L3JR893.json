@@ -1,0 +1,33 @@
+{
+ "id": "MY6HB6L3JR893",
+ "title": "Conceptual architecture of UCADI",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Machine Intelligence",
+ "year": 2021,
+ "paper": "Advancing COVID-19 diagnosis with privacy-preserving collaboration in artificial intelligence",
+ "authors": "Bai X, Wang H, Ma L, Xu Y, Gan J, Fan Z, Yang F, Ma K, Yang J, Bai S, Shu C, Zou X, Huang R, Zhang C, Liu X, Tu D, Xu C, Zhang W, Wang X, Chen A, Zeng Y, Yang D, et al",
+ "url": "https://doi.org/10.1038/s42256-021-00421-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#97F9C0",
+  "#D93939",
+  "#6AAA86",
+  "#7EC99F",
+  "#497E5F",
+  "#E16C70",
+  "#EFAFAE"
+ ],
+ "hues": [
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Conceptual architecture of UCADI.The participants first download and train the three-dimensional CNN models on the basis of the data of local cohorts. The trained model parameters are then encrypted and transmitted back to the server. Finally, the server produces the federated model via aggregating the contributions from each participant without explicit access to the parameters.",
+ "w": 1800,
+ "h": 1554
+}

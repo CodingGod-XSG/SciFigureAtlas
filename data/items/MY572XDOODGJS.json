@@ -1,0 +1,37 @@
+{
+ "id": "MY572XDOODGJS",
+ "title": "Location of Lake Junín and drainage basin in the central Peruvian Andes",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "700,000 years of tropical Andean glaciation",
+ "authors": "Rodbell DT, Hatfield RG, Abbott MB, Chen CY, Woods A, Stoner JS, McGee D, Tapia PM, Bush M, Valero-Garcés BL, Lehmann SB, Mark SZ, Weidhaas NC, Hillman AL, Lars, et al",
+ "url": "https://doi.org/10.1038/s41586-022-04873-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#007BC2",
+  "#5D3C14",
+  "#04A9E2",
+  "#5DBAE2",
+  "#F69D02",
+  "#A7D7EE",
+  "#2E91C9",
+  "#169D37"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Location of Lake Junín and drainage basin in the central Peruvian Andes. Contour interval 200 m; stippled blue pattern indicates wetlands; orange arcuate lines are toes of proglacial outwash fans; red arcuate lines are 10Be-dated MIS 2 and 3 moraines6; purple lines are 10Be-dated pre-MIS 3 moraines6; grey outline is the drainage basin (see Methods). Inset map: black line demarcates the Amazon drainage basin; solid green fill is Perú; black circles indicate Andean records discussed in the text: 1, Lake Junín, Perú; 2, Sabana de Bogotá9; 3, Lake Titicaca10.",
+ "w": 1542,
+ "h": 1860
+}

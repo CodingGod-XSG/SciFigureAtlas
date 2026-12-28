@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDI6ED41N",
+ "title": "PRS-iPSC conceptual framework",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "From polygenic risk to functional genomics: a framework for precision gynecological disease modeling",
+ "authors": "Khatun M, Tapanainen JS, Salumets A",
+ "url": "https://doi.org/10.1038/s41467-026-77342-1",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D598AD",
+  "#CE958B",
+  "#B8707A",
+  "#AD5961",
+  "#8EB8D2",
+  "#4985AF",
+  "#E0CE9A",
+  "#AFD6E5"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "PRS-iPSC conceptual framework. This framework outlines an integrative strategy to investigate the functional consequences of inherited genetic variation in complex gynecological disorders. (1) Discovery and stratification. Large-scale population biobanks, such as Estonian, FinnGen, and UK Biobank, are used to identify individuals with clinically confirmed gynecological conditions. Donors are stratified using validated multi-ancestry polygenic risk scores (PRS), constructed with methods such as LDpred2 or PRS-CS, to enrich individuals in the upper percentiles of genetic liability (e.g., top 1–5%). (2) Model generation. Two complementary strategies can be employed: (A) Endogenous liability models, where somatic cells from high-PRS individuals are reprogrammed into iPSCs, preserving the native polygenic background. (B) Engineered polygenic models (synthetic PRS), where multiplexed CRISPR/Cas9 editing introduces or corrects prioritized risk variants within a controlled genetic background to isolate causal effects. (3) Functional modeling. iPSC-derived lines are differentiated into disease-relevant cell types and organoid systems modeling key gynecological conditions, including endometriosis, polyendocrine metabolic ovarian syndrome (PMOS), and gynecological cancers. These models are further extended using the hormone–pituitary–ovarian axis (HPO axis)–relevant multi-tissue systems incorporating neural, hepatic, and adipose components to better recapitulate systemic reproductive physiology. (4) Multi-omics readouts. Longitudinal, high-resolution molecular profiling (e.g., scRNA-seq, ATAC-seq, spatial transcriptomics) is applied to characterize cellular states, regulatory architecture, and variant-level epistatic interactions across disease-relevant contexts. (5) Translational",
+ "w": 1800,
+ "h": 904
+}

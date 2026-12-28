@@ -1,0 +1,37 @@
+{
+ "id": "MY572X4J4LO3S",
+ "title": "Change in local annual mean surface temperature (ΔT) due to deforestation during 2001–2020",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2025,
+ "paper": "Tropical deforestation is associated with considerable heat-related mortality",
+ "authors": "Reddington CL, Smith C, Butt EW, Baker JCA, Oliveira BFA, Yamba EI, Spracklen DV",
+ "url": "https://doi.org/10.1038/s41558-025-02411-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDF2B0",
+  "#BAAA75",
+  "#FAD085",
+  "#D4C88F",
+  "#A28859",
+  "#F4B26C",
+  "#EB8753",
+  "#DA5239"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Change in local annual mean surface temperature (ΔT) due to deforestation during 2001–2020.a–f, The maps show regions of Tropical Central and South America (a and b), Tropical Africa (c and d), and Southeast Asia (e and f). The maps in a, c and e show the deforestation-induced ΔT at the ~1 km2 pixel level. The maps in b, d and f show the population-weighted mean deforestation-induced ΔT for second-level administration divisions for populations located in areas of forest loss. The division boundaries are from GADM (https://gadm.org/index.html). The areas with no data points are shown in white.",
+ "w": 1800,
+ "h": 1451
+}

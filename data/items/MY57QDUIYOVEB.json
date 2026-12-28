@@ -1,0 +1,36 @@
+{
+ "id": "MY57QDUIYOVEB",
+ "title": "The relationship between bacteria, host-linked viruses and environmental factors",
+ "types": [
+  "0206",
+  "0402"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Response of soil viral communities to land use changes",
+ "authors": "Liao H, Li H, Duan CS, Zhou XY, Luo QP, An XL, Zhu YG, Su JQ",
+ "url": "https://doi.org/10.1038/s41467-022-33771-2",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3183BF",
+  "#E5540C",
+  "#DFDB50",
+  "#90A0D1",
+  "#736CB1",
+  "#731022",
+  "#9AE710",
+  "#B97D80"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "The relationship between bacteria, host-linked viruses and environmental factors. a Class distribution of bacterial compositions of metagenomes from various land use types. b Relative abundances of lineage-specific phages grouped at the host class level. c Mantel test showed the correlation between environmental factors and lineage-specific phages (top node, host-linked abundance) and bacterial community (bottom node, bacterial abundance). The size of circle represents Pearson Correlation Coefficient (r) among different environmental factors. The p values of mantel test were adjusted using FDR. The statistical test used was two-tailed. Source data are provided in the Source Data file.",
+ "w": 1800,
+ "h": 1999
+}

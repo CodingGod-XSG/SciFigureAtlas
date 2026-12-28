@@ -1,0 +1,40 @@
+{
+ "id": "MY59F5G24WWUH",
+ "title": "Relative changes of river flows at the warming levels of 1.5 °C, 2.0 °C, and 3.0 °C for the seven rivers",
+ "types": [
+  "1001",
+  "0903"
+ ],
+ "topics": [
+  "Streamflow",
+  "Temperature & Heat",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Non-monotonic changes in Asian Water Towers' streamflow at increasing warming levels",
+ "authors": "Cui T, Li Y, Yang L, Nan Y, Li K, Tudaji M, Hu H, Long D, Shahid M, Mubeen A, He Z, Yong B, Lu H, Li C, Ni G, Hu C, Tian F",
+ "url": "https://doi.org/10.1038/s41467-023-36804-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8AADD8",
+  "#DA5452",
+  "#F5BEBE",
+  "#E2B49C",
+  "#ACCAE8",
+  "#3E5B4F",
+  "#5F81B6",
+  "#CA8B7F"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Relative changes of river flows at the warming levels of 1.5 °C, 2.0 °C, and 3.0 °C for the seven rivers. Color bars represent the ensemble mean from the hydrological simulations driven by the output from 22 CMIP6 models, while error bars represent one standard deviation. Solid lines represent the ensemble mean, while shadings show the range. Red triangles show basin outlets. Gray shading represents elevation (in meters), while the blue shading shows the basin boundary. The Tibetan Plateau boundary is defined by the elevation contour of 2500 m65.",
+ "w": 1800,
+ "h": 1133
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY572WXK264IO",
+ "title": "Contribution of land-use types, forest types, carbon pools and countries to the difference between current and potential ecosystem-level carbon stocks",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Integrated global assessment of the natural forest carbon potential",
+ "authors": "Mo L, Zohner CM, Reich PB, Liang J, de Miguel S, Nabuurs GJ, Renner SS, van den Hoogen J, Araza A, Herold M, Mirzagholi L, Ma H, Averill C, Phillips OL, Gamarra, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06723-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#93D3FE",
+  "#308DBF",
+  "#2B7700",
+  "#F99967",
+  "#FCE1B9",
+  "#448F39",
+  "#005522",
+  "#B8AD01"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Contribution of land-use types, forest types, carbon pools and countries to the difference between current and potential ecosystem-level carbon stocks. a, Of the 328 Gt C discrepancy between current and potential carbon stocks, 226 Gt C is found outside urban and agricultural (cropland and pasture) areas, with 61% in forested regions in which the recovery of degraded ecosystems can promote carbon capture (conservation potential) and 39% in regions in which forests have been removed (restoration potential). b, Relative contribution of forest degradation (conservation potential; blue area) and land-cover change (orange colours) to the difference between current and potential ecosystem-level carbon stocks. The darker blue area represents the conservation potential of 10.5 Gt C in forest plantation regions. c, Relative contribution of tropical, temperate, boreal and dryland forests to the total forest conservation potential. d, Relative contribution of the three main carbon pools (living biomass, dead wood and litter, and soil) to the difference between current and potential carbon stocks. e, The nine countries contributing more than 50% to the difference between current and potential carbon stocks.",
+ "w": 1800,
+ "h": 2111
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY572X7UNDU9S",
+ "title": "Geographic distribution and elevation histograms of the surfaces of Earth and Mars, along with their water-formed landsc",
+ "types": [
+  "1001",
+  "0503"
+ ],
+ "topics": [
+  "Ocean",
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Identifying the topographic signature of early Martian oceans",
+ "authors": "Zaki AS, Lamb MP",
+ "url": "https://doi.org/10.1038/s41586-026-10381-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9EBBD8",
+  "#FDCFD0",
+  "#04E6E0",
+  "#46D8ED",
+  "#BDE7FE",
+  "#C28262",
+  "#61CDAD",
+  "#0887AC"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Geographic distribution and elevation histograms of the surfaces of Earth and Mars, along with their water-formed landscapes, illustrating that deltas can serve as proxies for defining the upper boundary of the Martian shelf. a,b, The distribution and elevation of land and sea landforms on Earth. c,d, A comparable sequence of water-formed landscapes on Mars. The water-formed landscapes on Earth include major rivers (195,022 data points) and deltas (10,848 data points)40,41, followed by oceanic landforms41, which consist of the continental shelf (14,820,634 data points), continental slope (7,606,463 data points), continental rise (12,144,045 data points), abyssal zone (116,749,407 data points) and hadal zone (1,238,491 data points). On Mars, a similar sequence includes valley networks (3,294,322 data points)44, outlet canyons (248,865 data points)44, depositional rivers (16,515 data points)45, interpreted deltas (48 data points)4,10,14,17—single-lobate to stacked deltaic systems, which in some cases are connected to interpreted submarine-channel belts, as in Aeolis Dorsa17—and the proposed shorelines: Arabia (10,192 data points) and Deuteronilus (42,900 data points)10,22. The elevation distributions of both landforms suggest that the transition from land to sea on Earth occurs across the continental shelf, which is characterized by shorter-wavelength topography compared with Mars. Furthermore, the data indicate that a similar transitional zone from terrestrial to oceanic environments on Earth can be identified within the first 2.5 km below sea level, representing the upper 90th percentile of the continental rise. Vertical bars in different colours highlight the 10–90% range of data points. These data points were calculated using the Zonal Statistics tool for polygons and",
+ "w": 1800,
+ "h": 1311
+}

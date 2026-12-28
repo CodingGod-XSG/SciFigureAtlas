@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDJ1HCUJN",
+ "title": "Multi-animal DeepLabCut architecture and benchmarking datasets",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Methods",
+ "year": 2022,
+ "paper": "Multi-animal pose estimation, identification and tracking with DeepLabCut",
+ "authors": "Lauer J, Zhou M, Ye S, Menegas W, Schneider S, Nath T, Rahman MM, Di Santo V, Soberanes D, Feng G, Murthy VN, Lauder G, Dulac C, Mathis MW, Mathis A",
+ "url": "https://doi.org/10.1038/s41592-022-01443-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4BB92",
+  "#B74578",
+  "#C06C39",
+  "#ABCBB1",
+  "#4F4292",
+  "#417567",
+  "#828D41",
+  "#EB0C0C"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Multi-animal DeepLabCut architecture and benchmarking datasets. a, Example (cropped) images with (manual) annotations for the four datasets: mice in an open field arena, parenting mice, pairs of marmosets and schooling fish. bpts, body parts. Scale bars, 20 pixels. b, A schematic of the general pose estimation module. The architecture is trained to predict the keypoint locations, PAFs and animal identity. Three output layers per keypoint predict the probability that a joint is in a particular pixel (score map) as well as shifts in relation to the discretized output map (location refinement field). Furthermore, PAFs predict vector fields encoding the orientation of a connection between two keypoints. Example predictions are overlaid on the corresponding (cropped) marmoset frame. The PAF for the right limb helps linking the right hand and shoulder keypoints to the correct individual. c, Our architecture contains a multi-fusion module and a multi-stage decoder. In the multi-fusion module, we add the high-resolution representation (conv2, conv3) to low-resolution representation (conv5). The features from conv2 and conv3 are downsampled by two and one 3 × 3 convolution layer, respectively to match the resolution of conv5. Before concatenation the features are downsampled by a 1 × 1 convolution layer to reduce computational costs and (spatially) upsampled by two stacked 3 × 3 deconvolution layers with stride 2. The multi-stage decoder predicts score maps and PAFs. At the first stage, the feature map from the multi-fusion module are upsampled by a 3 × 3 deconvolution layer with stride 2, to get the score map, PAF and the upsampled feature. In the latter stages, the predictions from the two branches (score maps and PAFs), along with the upsampled feature are concatenated for the",
+ "w": 1800,
+ "h": 1678
+}

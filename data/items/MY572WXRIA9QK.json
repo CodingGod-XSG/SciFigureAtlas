@@ -1,0 +1,36 @@
+{
+ "id": "MY572WXRIA9QK",
+ "title": "Pinning-point change over three epochs spanning the periods 1973–1989, 1989–2000 and 2000–2022",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Progressive unanchoring of Antarctic ice shelves since 1973",
+ "authors": "Miles BWJ, Bingham RG",
+ "url": "https://doi.org/10.1038/s41586-024-07049-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F80304",
+  "#0C70F1",
+  "#DF1218",
+  "#375FA3",
+  "#CF353D",
+  "#A7191E",
+  "#DB9195",
+  "#789FD6"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Pinning-point change over three epochs spanning the periods 1973–1989, 1989–2000 and 2000–2022.The pie charts represent the proportion of pinning points that reduced in area, remained the same or grew in area for each of the regions delineated by the dotted lines. The number of pinning points (n) mapped in each epoch is shown above each panel. Pie charts exclude data from collapsed ice shelves (Prince Gustav, Larsen A, Larsen B and Wordie). Mapped pinning-point change is overlain on the REMA mosaic of Antarctica41.Source Data",
+ "w": 1800,
+ "h": 615
+}

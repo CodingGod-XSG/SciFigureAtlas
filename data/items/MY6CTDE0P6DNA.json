@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDE0P6DNA",
+ "title": "Permafrost landsystems provide a framework enabling the transfer of knowledge of site-specific permafrost conditions across spatial scales by mapping landform assemblages",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Permafrost landsystems define regional variability in climate change effects on northern environments",
+ "authors": "Kokelj SV, Wolfe SA, Weiss N, Froese D, Baltzer JL, Lantz TC, O'Neill HB, Morse PD, Sniderhan A, Speetjens NJ, Van der Sluijs J, Alvarez A, Tank SE, Gruber S, et al",
+ "url": "https://doi.org/10.1038/s41467-026-71216-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EAE8B9",
+  "#5984B1",
+  "#BBC259",
+  "#99CAE8",
+  "#9FA83A",
+  "#CDECFC",
+  "#442727",
+  "#81C363"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Permafrost landsystems provide a framework enabling the transfer of knowledge of site-specific permafrost conditions across spatial scales by mapping landform assemblages. Permafrost landforms associated with specific ranges of soil, ground ice, and ground temperature conditions combine to form assemblages that have co-developed with ecosystems, reflecting thaw sensitivities and ecosystem vulnerabilities (1–3). Mapping or inventorying landform assemblages allows spatial patterns to be assessed and variation in soil, ground ice, and thermal conditions to be inferred within and between larger areas at the scale of a regional landsystem (3–4). A permafrost landsystem contains combinations of recurring landform assemblages (4). The bar graph describes the composition of assemblages within a landsystem, allowing regional variation in permafrost conditions to be understood and facilitating comparisons between landsystems. Integrated and systematic permafrost landform mapping is an essential step towards better understanding the linkages between landforms, permafrost conditions, and ecosystems, as well as how these conditions vary within and between landsystems (regional scales). The coupled mapping and conceptual framework provide an appropriate context for upscaling and communicating study results, supporting a better appraisal of the environmental and social consequences of climate change and thawing permafrost. Ecoregion outlines and other spatial layers derived from https://www.apps.geomatics.gov.nt.ca/arcgis/rest/services.",
+ "w": 1800,
+ "h": 893
+}

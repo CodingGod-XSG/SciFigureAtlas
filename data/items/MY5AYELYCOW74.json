@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYELYCOW74",
+ "title": "Spatial pattern of aerial river drainage types across South America",
+ "types": [
+  "1001",
+  "0303"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Hydrological regimes and drainage systems of aerial rivers across South America",
+ "authors": "Weng W, Fu P, Hung HT, Tseng KC, Wang LP, Hsu YM, Lo MH, Costa L, Dubreuil V",
+ "url": "https://doi.org/10.1038/s41467-026-76303-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#306EAC",
+  "#DCA237",
+  "#469A75",
+  "#BE7AA0",
+  "#0271B1",
+  "#0C9D6D",
+  "#25505A",
+  "#7A73A5"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Spatial pattern of aerial river drainage types across South America. a Map of the four moisture drainage types (G1, G2, G3, and G4) b Moisture drainage curves across the South American continent and their classification into four clusters. Each drainage curve represents the relationship between upwind basin size and its contribution to terrestrial-sourced rainfall at the corresponding grid cell. G1 receives a high percentage of terrestrial moisture from a small upwind basin, whereas G4 requires a significantly larger upwind basin to reach the same contribution level compared to other types. In (a), the arrows represent the long-term average 843 hPa wind field (2006–2015) from ERA-Interim. Note that the division of the four types in (a) does not align with climatic or topographic boundaries.",
+ "w": 1800,
+ "h": 832
+}

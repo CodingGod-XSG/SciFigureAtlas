@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R3OZQXJ8",
+ "title": "Counterfactuals suggest that lowering exploitation would be the most effective action to slow down the decline of vertebrate populations",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Halting predicted vertebrate declines requires tackling multiple drivers of biodiversity loss",
+ "authors": "Capdevila P, O'Brien D, Marconi V, Johnson TF, Freeman R, McRae L, Clements CF",
+ "url": "https://doi.org/10.1126/sciadv.adx7973",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D38F84",
+  "#996D64",
+  "#EFCA96",
+  "#875449",
+  "#623A32",
+  "#608092"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Counterfactuals suggest that lowering exploitation would be the most effective action to slow down the decline of vertebrate populations. The counterfactuals represent the changes in the population trends of the 1740 vertebrate time series affected by threats, had there been no pollution, no disease, no invasive species, no habitat loss, no climate change, no exploitation, or no threats. The continuous, gray line represents when the population trend is 0. The dashed gray line is the median trend of the threatened populations without any intervention. Box plots depict the distribution of population trends, where the thick line in the middle represents the median value; the lower and upper bounds of the box represent the 25th to 75th quartiles, respectively; and the straight lines represent the minimum to the lower quartile (the start of the box) and then from the upper quartile (the end of the box) to the maximum.",
+ "w": 1800,
+ "h": 1078
+}

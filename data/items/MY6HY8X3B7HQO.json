@@ -1,0 +1,35 @@
+{
+ "id": "MY6HY8X3B7HQO",
+ "title": "An example of the communication protocol (left) and iterative programming with executable feedback (right)",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "ICLR",
+ "year": 2024,
+ "paper": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+ "authors": "Sirui Hong, Mingchen Zhuge, Jiaqi Chen, Xiawu Zheng, Yuheng Cheng, Ceyao Zhang, Jinlin Wang, Zili Wang, et al",
+ "url": "https://arxiv.org/abs/2308.00352",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C2D0F3",
+  "#6394FC",
+  "#FDF897",
+  "#59927B",
+  "#D869DC",
+  "#F64560",
+  "#E2B873",
+  "#EBCBA5"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Figure 2: An example of the communication protocol (left) and iterative programming with executable feedback (right). Left: Agents use a shared message pool to publish structured messages. They can also subscribe to relevant messages based on their profiles. Right: After generating the initial code, the Engineer agent runs and checks for errors. If errors occur, the agent checks past messages stored in memory and compares them with the PRD, system design, and code files.",
+ "w": 1800,
+ "h": 909
+}

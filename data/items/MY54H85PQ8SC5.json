@@ -1,0 +1,38 @@
+{
+ "id": "MY54H85PQ8SC5",
+ "title": "Bayesian posterior distribution and sea-level projections",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Sea-level contribution from Thwaites Glacier doubles in an observation-constrained ice-sheet model",
+ "authors": "Poinelli M, Rignot E, Seroussi H, Cuzzone J, Pelle T, Larour E",
+ "url": "https://doi.org/10.1038/s41467-026-77976-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#082D56",
+  "#8DCDB8",
+  "#3F339F",
+  "#F8C641",
+  "#744B93",
+  "#6BA5AB",
+  "#F89142",
+  "#A55C86"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Bayesian posterior distribution and sea-level projections. a Normalized posterior distribution in a Bayesian framework, where P^(θi∣y) is the probability distribution of the parameter θi (melt rate and grounding-zone length) conditioned on the observed historical trend y. b Ensemble of sea-level equivalent from model simulations and the ISMIP6 envelope under constant forcing scenario41. Colored lines are simulations for different grounding-zone length and melt rate of 110 m yr−1.",
+ "w": 1800,
+ "h": 755
+}

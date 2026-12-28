@@ -1,0 +1,39 @@
+{
+ "id": "MY5FWR5L2GKOF",
+ "title": "Comparisons between current aboveground carbon-density maps and our estimations derived from 9.9 billion trees",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Precipitation"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Sub-continental-scale carbon stocks of individual trees in African drylands",
+ "authors": "Tucker C, Brandt M, Hiernaux P, Kariryaa A, Rasmussen K, Small J, Igel C, Reiner F, Melocik K, Meyer J, Sinno S, Romero E, Glennie E, Fitts Y, Morin A, Pinzon J, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05653-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9BCFD0",
+  "#F6A75B",
+  "#7DACCD",
+  "#E56A62",
+  "#B8CE5E",
+  "#B3718C",
+  "#E99687",
+  "#933C76"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Comparisons between current aboveground carbon-density maps and our estimations derived from 9.9 billion trees. a, Aboveground carbon density from state-of-the-art maps using satellite data6–11. Tree carbon from this study is derived from wood + foliage carbon plotted with ±1 standard deviation in the grey zone. b, Aboveground carbon stocks aggregated over the 0–1,000 mm year−1 rainfall zone. Our estimations (grey colour) of 0.68 Pg are wood + foliage carbon. The combined uncertainty from neural net area mapping, tree crown omission and commission errors, and allometric conversion of tree crowns into tree wood, foliage and root carbon was ±19.8% (Methods). c, Vegetation carbon density from the mean of 14 TRENDY dynamic ecosystem models and data from six individual TRENDY models for aboveground and belowground carbon23 are compared with our tree carbon with aboveground herbaceous carbon added from passive microwaves36. d, Aboveground carbon density from the LPJ-GUESS model23, selected here as it uses trees outside the prescribed forest fraction, and our estimations are compared along the rainfall gradient. L-VOD37 was converted to carbon density using coefficients from a linear correlation with our map (Extended Data Fig. 4). Aboveground herbaceous carbon was derived from ref. 36. The sample size for the 0–1,000 mm year−1 rainfall zone was 9,947,310,221 tree crowns >3 m2.",
+ "w": 1800,
+ "h": 1531
+}

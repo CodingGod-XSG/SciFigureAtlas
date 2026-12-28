@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HUWEH0K",
+ "title": "Schematic illustration of shear-wave anisotropy in the Japan Trench subduction zone",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Stagnant forearc mantle wedge inferred from mapping of shear-wave anisotropy using S-net seafloor seismometers",
+ "authors": "Uchida N, Nakajima J, Wang K, Takagi R, Yoshida K, Nakayama T, Hino R, Okada T, Asano Y",
+ "url": "https://doi.org/10.1038/s41467-020-19541-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B7D2EE",
+  "#DA7E6E",
+  "#FBBD60",
+  "#D4903A",
+  "#955649",
+  "#93AFC9",
+  "#F6D9A4",
+  "#0A7CA1"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Schematic illustration of shear-wave anisotropy in the Japan Trench subduction zone. Green double-headed arrows show the observation of the fast shear wave direction at the surface stations. Spheroids show the main location of the anisotropy along ray paths (blue arrows), with the longest axis indicating the fast direction. Spheres represent a lack of anisotropy. Grayline and cylinders show the S-net cable and OBSs, respectively. Redline and red dashed lines show the volcanic front and its deep extension. Pairs of opposite pink arrows show a slip of the subduction interface, but pairs of arrows with the same direction show the mantle material is coupled to, and travels with, the slab (interplate coupling). Triangles and thin gray lines represent volcanoes and active faults, respectively.",
+ "w": 1800,
+ "h": 1803
+}

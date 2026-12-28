@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBVGTLQQZ",
+ "title": "Kinetic energy distribution in the Southern Ocean",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Observed poleward heat transport by mesoscale eddies in the deep Southern Ocean",
+ "authors": "Liu T, Zhai X, He Q, Hogg AM, Chen D",
+ "url": "https://doi.org/10.1038/s41467-026-76674-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1BEAD",
+  "#EA8A9E",
+  "#F8DBC2",
+  "#D951A6",
+  "#B343A0",
+  "#86398F",
+  "#492975",
+  "#C9828B"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Kinetic energy distribution in the Southern Ocean. a Surface mean kinetic energy (MKE). b Surface eddy kinetic energy (EKE). c Zonal-mean kinetic energy at the surface. The black dashed and black solid lines denote the zonal-mean MKE and EKE, respectively. d MKE at 1000 m. e EKE at 1000 m. f Same as c, but for 1000 m. Shading in (f) indicates twice the standard deviation estimated from 1000 bootstrap resamplings. Black lines in (a, b, d, e) indicate the northern and southern boundaries of the Antarctic Circumpolar Current.",
+ "w": 1800,
+ "h": 1489
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY57QDUJK99EI",
+ "title": "Relationships of microbial respiration response to sunlight with dissolved organic matter (DOM) content and its chemistry",
+ "types": [
+  "0206",
+  "0201"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Photo-produced aromatic compounds stimulate microbial degradation of dissolved organic carbon in thermokarst lakes",
+ "authors": "Hu J, Kang L, Li Z, Feng X, Liang C, Wu Z, Zhou W, Liu X, Yang Y, Chen L",
+ "url": "https://doi.org/10.1038/s41467-023-39432-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EB9396",
+  "#1FA5CD",
+  "#50B8D5",
+  "#F3BDBF",
+  "#90CADA",
+  "#ED6F69"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Relationships of microbial respiration response to sunlight with dissolved organic matter (DOM) content and its chemistry. a Relationships of response ratio (RR, the ratio of variable between sunlight treatment and dark control [Variablesunlight/Variabledark]) of microbial respiration (CO2-RR) with DOM content, which is represented as the first component of principal components analysis for DOC and dissolved organic nitrogen content. Marginal histograms and density plots show the frequency distribution of CO2-RR and DOM content across the ten lakes. b–c Standardized regression coefficients of the factors of DOC chemistry and their RRs with DOM content (b) and CO2-RR (c), with the color indicating the strength and sign of the relationship. d–g Relationships of CO2-RR with the response ratios of DOC chemistry. The solid line and grey area in subfigures (a, d–g) represent the linear regression lines and the 95% confidence interval, respectively. Dots with bars indicate means ± standard error (SE) (n = 3). The two-sided statistical tests indicate significant effects by *P < 0.05, **P < 0.01. a300, the Naperian absorption coefficient at 300 nm; SUVA254, the absorbance at 254 nm divided by DOC concentration; SR, slope coefficient ratio correlated to DOC molecular weight; H/C, the ratio of the number of hydrogen atoms to the number of carbon atoms; AImod, modified aromaticity index; DBE, the double bond equivalence; NOSC, the nominal oxidation state of carbon; Uns./Ali., the ratio of highly unsaturated and phenolic compounds to aliphatic compounds; Pol./Ali., the ratio of vascular plant-derived polyphenols to aliphatic compounds; CA/Ali., the ratio of combustion-derived polycyclic aromatics to aliphatic compounds.",
+ "w": 1800,
+ "h": 1177
+}

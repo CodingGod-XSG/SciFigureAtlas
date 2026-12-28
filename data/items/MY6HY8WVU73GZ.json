@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8WVU73GZ",
+ "title": "(Left) Model architecture of Q-Former and BLIP-2’s first-stage vision-language representation learning objectives",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2023,
+ "paper": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+ "authors": "Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi",
+ "url": "https://arxiv.org/abs/2301.12597",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E78D55",
+  "#147AC3",
+  "#6FA34A",
+  "#B178C1",
+  "#F6C395",
+  "#ABCAB0",
+  "#E8A272",
+  "#C396CB"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Figure 2. (Left) Model architecture of Q-Former and BLIP-2’s first-stage vision-language representation learning objectives. We jointly optimize three objectives which enforce the queries (a set of learnable embeddings) to extract visual representation most relevant to the text. (Right) The self-attention masking strategy for each objective to control query-text interaction.",
+ "w": 1800,
+ "h": 379
+}

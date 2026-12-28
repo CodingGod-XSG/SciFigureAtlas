@@ -1,0 +1,36 @@
+{
+ "id": "MY5ELZPBFFA6N",
+ "title": "Global maps of liveability estimates",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "A physiological approach for assessing human survivability and liveability to heat in a changing climate",
+ "authors": "Vanos J, Guzman-Echavarria G, Baldwin JW, Bongers C, Ebi KL, Jay O",
+ "url": "https://doi.org/10.1038/s41467-023-43121-5",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#72A3C6",
+  "#E8CF6B",
+  "#C87A5D",
+  "#7B3737",
+  "#AB2C8C",
+  "#95BDD8",
+  "#5D7F96"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Global maps of liveability estimates. a, d Differences in median safe Mmax (maximum safe metabolic rate) (ΔMET) between the present (2016–2026) and end-of-century (2091–2100) for SSP2-4.5 and SSP5-8.5, respectively (negative values indicate less activity possible), with dotted areas indicating locations where median difference is significantly different (P < 0.05), (b, e) Median Mmax for current decade (2016–2026) for SSP2-4.5 and SSP5-8.5, respectively, where lower values (e.g., in Bangladesh) indicate the most oppressive conditions and least ability to perform activity, (c, f) the percentage of time for 2091–2100 decade with Tair > 25 °C for SSP2-4.5 and SSP5-8.5, respectively. All analyses are based on warm conditions (Tair >25 °C) for young adults. 3-hourly CMIP6 data are from GFDL ESM4 (~1° × 1.25° atmosphere/land grid) following SSP2-4.5. Areas with no data indicate locations that do not reach Tair > 25 °C in the given decade. Note: 1 MET corresponds to complete rest. CMIP6 Coupled Model Intercomparison Project phase 6, GFDL ESM4 Geophysical Fluid Dynamics Laboratory Earth Systems Model 4. SSP Shared socioeconomic pathway. Made with Natural Earth - free vector and raster map data at naturalearthdata.com. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 2087
+}

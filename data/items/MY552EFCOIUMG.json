@@ -1,0 +1,30 @@
+{
+ "id": "MY552EFCOIUMG",
+ "title": "Cumulated changes in energy for each component of the surface energy balance resulting from recent major vegetation transitions",
+ "types": [
+  "0401",
+  "0402"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "The mark of vegetation change on Earth's surface energy balance",
+ "authors": "Duveiller G, Hooker J, Cescatti A",
+ "url": "https://doi.org/10.1038/s41467-017-02810-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBD061",
+  "#FDEFCA"
+ ],
+ "hues": [
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Cumulated changes in energy for each component of the surface energy balance resulting from recent major vegetation transitions. Transitions are sorted according to decreasing absolute change in the surface energy balance. The changed area per transition, calculated based on the ESA CCI land cover maps of 2015 and 2000, are reported in megahectares on the right of the bars. The transitions shown involve the following vegetation classes: evergreen broadleaf forests (EBF), deciduous broadleaf forests (DBF), savannas (SAV), shrublands (SHR) and croplands (CRO)",
+ "w": 1526,
+ "h": 1107
+}

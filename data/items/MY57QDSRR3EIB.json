@@ -1,0 +1,37 @@
+{
+ "id": "MY57QDSRR3EIB",
+ "title": "Substrate sensitivities for eight SOM clusters",
+ "types": [
+  "0602"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Defining metabolic niches for marine microbial heterotrophs",
+ "authors": "Reynolds RC, Weiss ACB, James CC, Kojima CY, Weissman JL, Thrash JC, Levine NM",
+ "url": "https://doi.org/10.1126/sciadv.adz0537",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A62493",
+  "#F1F223",
+  "#2D088E",
+  "#5904A0",
+  "#C7467C",
+  "#86109F",
+  "#EA785C",
+  "#34163F"
+ ],
+ "hues": [
+  "purple",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Substrate sensitivities for eight SOM clusters. Bubble plot of the mean growth sensitivity values by compound class for genomes in each of our eight SOM clusters. A growth sensitivity of 1 indicates high sensitivity to that substrate such that the modeled growth rate was reduced proportionally to the reduction in the substrate’s flux (e.g., 50% substrate reduction corresponded to 50% growth rate reduction). The size of the bubbles in this plot reflects the relative sensitivity within each compound class across the eight SOM clusters. The six compound classes that resulted in significant growth reduction for at least one of the SOM clusters are shown here. Phospholipids are shown as an example of the general pattern of sensitivity for the remaining five compound classes that did not elicit substantial growth sensitivity. The full results for all 11 compound classes are provided in table S1. Cluster numbers are colored based on genome-based estimates of maximal growth rate (fig. S8).",
+ "w": 1800,
+ "h": 1224
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72O3BP8TP",
+ "title": "Land-use change of major land types at global level in the 21st century",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Food matters: Dietary shifts increase the feasibility of 1.5°C pathways in line with the Paris Agreement",
+ "authors": "Humpenöder F, Popp A, Merfort L, Luderer G, Weindl I, Bodirsky BL, Stevanović M, Klein D, Rodrigues R, Bauer N, Dietrich JP, Lotze-Campen H, Rockström J",
+ "url": "https://doi.org/10.1126/sciadv.adj3832",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E6F597",
+  "#006300",
+  "#CD3333",
+  "#66A61E",
+  "#E6AB02",
+  "#8A4513",
+  "#07579E"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Land-use change of major land types at global level in the 21st century. Cropland includes food, non-food, and feed crops. Bioenergy includes second generation bioenergy (fast growing grasses and trees such as miscanthus and poplar). Grazing area is separated in managed pasture and rangeland. Forest includes primary forest, secondary forest, timber plantations, and re-/afforestation areas. Other natural land is a residual category, which includes among others nonforest ecosystems, deserts, and shrublands. Urban land includes built-up area.",
+ "w": 1800,
+ "h": 880
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR6N6LYQ9",
+ "title": "Covariation among the community temporal trends and characterization of community trajectories",
+ "types": [
+  "1002",
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2024,
+ "paper": "Past and recent anthropogenic pressures drive rapid changes in riverine fish communities",
+ "authors": "Danet A, Giam X, Olden JD, Comte L",
+ "url": "https://doi.org/10.1038/s41559-023-02271-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#440153",
+  "#414486",
+  "#2A788E",
+  "#21A884",
+  "#79D151",
+  "#FCE725",
+  "#A2D7C0",
+  "#73B2A7"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Covariation among the community temporal trends and characterization of community trajectories. a,b, PCA biplot of the community temporal trends and their cluster assignment where the sites are coloured according to their cluster assignment (a, first and second PCA axes; b, third and fourth PCA axes). c, Boxplots displaying the distribution of the temporal trends by cluster. The centre of the box depicts the median while the bounds depict the 25% and 75% percentiles. The whiskers depict the extreme values within 1.5× interquartile range beyond the bounds of the box. d, Cluster frequencies across the three main biogeographic realms. The ellipses in a and b display the 95% intervals around the clusters assuming a Student’s t distribution. The clusters were named according to the most noticeable characteristic of changes across all the biodiversity metrics (c). In particular, ‘medium change’ cluster was associated with sites presenting moderate changes along all the biodiversity metrics considered. Sites not assigned to a cluster because of affiliation uncertainty (N = 641, 14%) are displayed in Extended Data Fig. 4. N = 46,932 sampling events across 4,476 sites.",
+ "w": 1800,
+ "h": 1929
+}

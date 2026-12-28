@@ -1,0 +1,37 @@
+{
+ "id": "MY572X93E4V6B",
+ "title": "Hemispheric compensations across components of R sustain the E–W symmetry",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Earth's east-west albedo symmetry",
+ "authors": "Zhang J, Gristey JJ, Feingold G",
+ "url": "https://doi.org/10.1038/s41586-026-10624-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6AACD4",
+  "#FA6949",
+  "#C8171D",
+  "#1F6FB4",
+  "#218643",
+  "#FBBC9F",
+  "#73C476",
+  "#6951A2"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Hemispheric compensations across components of R sustain the E–W symmetry. a, Waterfall chart showing hemispheric compensations across components of R (coloured bars), with positive (negative) values of the coloured bars denoting greater EH (WH) reflection. EH and WH are demarcated at 27° E (see main text). R is decomposed into contributions from surface (Sfc) under clear-sky, atmosphere (Atm) under clear-sky and the CRE for different cloud types (illustrated by the inset), based on the CERES FBCT product52 for 2003–2022 (inclusive). Grey bars indicate the hemispheric-mean R (R¯), which is nearly identical between the EH and the WH. A clear compensation between the low-level clouds (more reflective in the WH) and the high-level clouds (more reflective in the EH) is evident. b, As in a but here R is decomposed on the basis of surface types (using the NSIDC snow/ice coverage product53), including ice-free land (ifl), ice-free ocean (ifo) and ice-covered (ice) areas, and reflection components, including clear-sky atmosphere (Atm), clear-sky surface (Sfc) and CRE (illustrated by the inset; Methods). The CERES EBAF record51 for 2001–2025, inclusive, is used for this decomposition. The approximately 3 W m−2 difference in hemispheric R¯ between the two CERES products reflects differences in how monthly mean fluxes are derived (Methods). Through this lens, the E–W symmetry is maintained by greater reflection from the ice-free continental regions in the WH compensating for greater reflection from the ice-covered and ice-free oceanic regions in the EH.",
+ "w": 1800,
+ "h": 634
+}

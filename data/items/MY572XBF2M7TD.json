@@ -1,0 +1,37 @@
+{
+ "id": "MY572XBF2M7TD",
+ "title": "Deriving dynamic region- and sector-specific CoC estimates for the IMAGE model",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "The impact of financing cost differences on global energy and industry decarbonization",
+ "authors": "Waidelich P, Crassier C, de Boer HS, Tautorat P, van Vuuren DP, Steffen B",
+ "url": "https://doi.org/10.1038/s41558-026-02756-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00578D",
+  "#A3C3D5",
+  "#69C8B8",
+  "#FBD4B5",
+  "#F9A39E",
+  "#7ABEFB",
+  "#538DB1",
+  "#F8776D"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Deriving dynamic region- and sector-specific CoC estimates for the IMAGE model. a, Mean 2016–2025 country risk premium (start of year)54, with IMAGE model regions (countries) marked in black (grey). For territories coloured in grey, data are not available. b, Unlevered beta estimates of market risk by IMAGE sectors based on global industry-specific averages32. c, Resulting CoC estimates (nominal, after tax) for two example sectors (electricity, and iron and steel), disaggregated into the CoC without country risk for the US electricity sector (blue), CoC changes due to country risk and taxes (red; calculated as regional electricity CoC minus US electricity CoC), and additional sector risk (grey; calculated as regional iron and steel CoC minus regional electricity CoC). d, CoC reduction due to GDP per capita growth (SSP2) between 2030 and 2100 for an example sector (electricity), displayed for three example IMAGE model regions with the highest 2025 population per macroregion (high-, mid- and low-risk). Basemap in a from Natural Earth (https://www.naturalearthdata.com)55.Source data",
+ "w": 1800,
+ "h": 1591
+}

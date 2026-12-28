@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEHG3JZL9",
+ "title": "Subsurface dv/v spatiotemporal evolution",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Soil Moisture",
+  "Geology & Tectonics",
+  "Precipitation",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Fiber-optic seismic sensing of vadose zone soil moisture dynamics",
+ "authors": "Shen Z, Yang Y, Fu X, Adams KH, Biondi E, Zhan Z",
+ "url": "https://doi.org/10.1038/s41467-024-50690-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#96C5D5",
+  "#DDB597",
+  "#D59E7E",
+  "#E9C7B3",
+  "#7CB1C8",
+  "#CFE3A7",
+  "#58A6C4",
+  "#CA8761"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Subsurface dv/v spatiotemporal evolution. a Shear wave tomography beneath the Ridgecrest DAS array52. The white line delineates the shallow sedimentary layer. b 4.2 Hz dv/v results across the Ridgecrest DAS array. The white regions are either data gaps or low-quality dv/v measurements. Note the correlation between lateral variations of sediment thickness and dv/v measurements. c Precipitation data from meteorological station. Note the correlation between precipitation in (c) and horizontal dv/v anomalies in (b). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1263
+}

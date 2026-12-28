@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBUKVE12C",
+ "title": "Visualization of the propagation pathway of teleconnection in the climate network",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Arctic weather variability and connectivity",
+ "authors": "Meng J, Fan J, Bhatt US, Kurths J",
+ "url": "https://doi.org/10.1038/s41467-023-42351-x",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2072B1",
+  "#24449B",
+  "#69C0C0",
+  "#35A7C2",
+  "#192B7A",
+  "#0E2456",
+  "#B4DFBE",
+  "#F0C20A"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Visualization of the propagation pathway of teleconnection in the climate network. a illustrates the teleconnection pathway (dashed curves with arrows) between an Arctic node (77.5°N, 160°E) and a global node at (30°N, 105°E) in Southwest China, as observed in December 2018. b depicts the same pathway but for the month of February 1998. c presents the same teleconnection, but spans a longer period, covering the recent 40 years (1980–2019). The colors and white arrows represent the magnitudes and directions of the 500 hPa winds on a specific day within the network period in (a) and (b), while in (c), they represent the temporal average over the recent 40 years. Panels d–f showcase analogous information as (a–c), but for another teleconnection link between California, United States (35°N, 115°W) and the Arctic (87.5°N, 165°W). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1244
+}

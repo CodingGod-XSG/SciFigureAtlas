@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8U9BNPPE",
+ "title": "We provide an illustration of the TimesFM model architecture during training, where we show a input time-series of a spe",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2024,
+ "paper": "A decoder-only foundation model for time-series forecasting",
+ "authors": "Abhimanyu Das, Weihao Kong, Rajat Sen, Yichen Zhou",
+ "url": "https://arxiv.org/abs/2310.10688",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEFE00",
+  "#76A4AE",
+  "#45818E",
+  "#9CBBDC",
+  "#364F12",
+  "#476836",
+  "#BEBE00",
+  "#2122FE"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Figure 1: We provide an illustration of the TimesFM model architecture during training, where we show a input time-series of a specific length that can be broken down into input patches. Each patch along is processed into a vector by a residual block (as defined in the model definition) to the model dimension of the transformer layers. The vector is then added to positional encodings and fed into nl stacked transformer layers. SA refers to self-attention (note that we use multi-head causal attention) and FFN is the fully connected layer in the transformer. The output tokens are then mapped through a residual block to an output of size output_patch_len, which is the forecast for the time window following the last input patch seen by the model so far.",
+ "w": 1800,
+ "h": 1066
+}

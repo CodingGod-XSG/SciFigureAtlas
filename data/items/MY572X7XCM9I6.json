@@ -1,0 +1,38 @@
+{
+ "id": "MY572X7XCM9I6",
+ "title": "Along-flow vibroseismic profile in context of lateral bed elevation and derived parameters",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Hard rocks and deep wetlands beneath Thwaites Glacier in Antarctica",
+ "authors": "Zeising O, Eisen O, Hofstede C, Agnew R, Brisbourne A, Hoffman AO, Anandakrishnan S",
+ "url": "https://doi.org/10.1038/s43247-026-03502-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7C94C0",
+  "#606FA1",
+  "#9BB0D2",
+  "#DAC89F",
+  "#50538A",
+  "#40396E",
+  "#7C9C6D",
+  "#668654"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Along-flow vibroseismic profile in context of lateral bed elevation and derived parameters. a Map view of bed elevation (WGS 84) from Bedmap343,44 and swath airborne radar (black outline35) in lateral direction. The dotted lines represent seismic surveys at LTR34, UTG32,33, and an unpublished seismic reflection survey from summer 2023–24 in region I75. b Kirchhoff migrated vibroseismic section with a vertical exaggeration VE = 10. The Roman numerals label different areas of the bed. The dashed line indicates the intersection with the across-flow profile. c Map of Thwaites Glacier with location of vibroseismic section (blue line). Details are presented in Fig. 1c. d Basal slope mb in ice flow direction, calculated from a mean gradient over twice the Fresnel zone radius. e Basal reflection coefficient R1. f Basal acoustic impedance Zb. Coloured areas in d and e refer to sediment classification, as indicated in the legend below the panels. The shown profiles are a function of distance to grounding line. Ice flow from right to left. Error bars indicate uncertainties in the reflection coefficient and acoustic impedance, as described in the Methods.",
+ "w": 1800,
+ "h": 1296
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY53MBUBTD427",
+ "title": "Evaluation of sea-level and coastal elevation data documentation and their proper use and alignment in coastal hazard assessments (n = 385)",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Sea level much higher than assumed in most coastal hazard assessments",
+ "authors": "Seeger K, Minderhoud PSJ",
+ "url": "https://doi.org/10.1038/s41586-026-10196-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BFD8F0",
+  "#E1746D",
+  "#035458",
+  "#FAD4A4",
+  "#4C868A"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Evaluation of sea-level and coastal elevation data documentation and their proper use and alignment in coastal hazard assessments (n = 385).Complete vertical datum documentation means all necessary vertical datum information is provided in the study itself or in the cited references of the data used. Vertical datum conversion is correct if all necessary datum conversion steps required to properly align all data to a common vertical reference are properly described and applied. The correct implementation of a sea-level reference involves the use of sea-level information (for example, MDT or tide gauge data), correctly aligned with all other data used in the assessment in a common vertical reference. A sea-level reference is considered up to date if the latest available sea-level data were used. In 73% of the studies, vertical datum documentation was incomplete or completely absent. In nearly all evaluated assessments, sea-level data and their proper alignment to coastal elevation data were either not documented and datum conversion likely omitted (90.6%; see underlying presumption in main text), or (seemingly) incorrectly performed (8.6%). Only 0.3% of the evaluated studies completely documented, converted and properly adjusted coastal elevation data with sea-level information (shown with green colour). The Sankey diagram for the results of this study was created using SankeyMATIC (https://sankeymatic.com/).",
+ "w": 1800,
+ "h": 953
+}

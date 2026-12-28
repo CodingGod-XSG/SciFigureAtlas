@@ -1,0 +1,36 @@
+{
+ "id": "MY54H82NM89P9",
+ "title": "Location map and context of the Thwaites Glacier study site",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2022,
+ "paper": "Rapid retreat of Thwaites Glacier in the pre-satellite era",
+ "authors": "Graham AGC, Wåhlin A, Hogan KA, Nitsche FO, Heywood KJ, Totten RL, Smith JA, Hillenbrand CD, Simkins LM, Anderson JB, Wellner JS, Larter RD",
+ "url": "https://doi.org/10.1038/s41561-022-01019-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5E53C4",
+  "#7D71DE",
+  "#5234AE",
+  "#6875B0",
+  "#333A80",
+  "#8248C3",
+  "#8291C9",
+  "#4E5998"
+ ],
+ "hues": [
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Location map and context of the Thwaites Glacier study site. a, Map of the southern Amundsen Sea embayment in the vicinity of Thwaites Glacier. Bathymetry/topography covering marine, sub-ice shelf and grounded glacier from ref. 37. Previous grounding-line positions, as well as pinning points at the termini of the TGT and Eastern Ice Shelf, are shown in colour. Modern region of grounding hatched. T1-T3: tributary troughs. b, Long profile showing study site context. Pink bar and orange-shaded bathymetry show area of new survey. G.L., grounding line. c, AUV survey tracks at the apex of the Thwaites western ice mélange and TGT. d, AUV multibeam swath bathymetry of 1.5 m resolution superimposed on a hillshade-rendered image of shipborne EM122 swath bathymetry collected on the same research cruise. F, fan; C, crag; Ch, channel.",
+ "w": 1800,
+ "h": 1673
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572X5VAJLKT",
+ "title": "Agricultural nitrogen surplus",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Food",
+ "year": 2025,
+ "paper": "Identifying the safe operating space for food systems",
+ "authors": "Te Wierik S, DeClerck F, Beusen A, Gerten D, Maggi F, Norberg A, Noone K, Schulte-Uebbing L, Springmann M, Tang FHM, de Vries W, van Vuuren D, Vermeulen S, Rock, et al",
+ "url": "https://doi.org/10.1038/s43016-025-01252-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EC7C30",
+  "#5FA0A8",
+  "#E8CEA6",
+  "#9DD3D2",
+  "#D56C17",
+  "#EDAB64",
+  "#DFB786",
+  "#5AC1BF"
+ ],
+ "hues": [
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Agricultural nitrogen surplus. a–d, Global nitrogen input and critical input levels (where current input exceeds local thresholds) (a) and associated nitrogen uptake and surplus (b) that lead to exceedance of critical surplus value based on surface water loading, groundwater leaching and deposition in terrestrial ecosystems (c), and the spatial distribution of the critical nitrogen surplus exceedance (d). Agricultural inputs in a are provided for fertilizer application, biological nitrogen fixation, manure, and deposition from NH3. Numbers on top of the bars in a represent current inputs; the solid parts of the bars represent the required input reductions considering critical input values, assuming other nitrogen inputs will not change. Of the total inputs (233 TgN yr−1), 114 TgN yr−1 is taken up by plants while 119 TgN yr−1 is surplus. Data from refs. 10,85. See Supplementary Table 8 for details.",
+ "w": 1800,
+ "h": 896
+}

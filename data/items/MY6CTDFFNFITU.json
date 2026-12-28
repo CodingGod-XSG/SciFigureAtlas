@@ -1,0 +1,37 @@
+{
+ "id": "MY6CTDFFNFITU",
+ "title": "A proposed conceptual model for the carbon, nitrogen, and sulfur cycles in cold seep areas",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Ocean"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling",
+ "authors": "Wang S, Zhao T, He W, Li F, Wang Z, Pan R, Li L, Xi S, Luan Z, Zhang Z, Li B, Chen L, Zhang X",
+ "url": "https://doi.org/10.1126/sciadv.aef5836",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#83674A",
+  "#023069",
+  "#025B92",
+  "#6B4C2F",
+  "#9D8468",
+  "#406590",
+  "#314C7A",
+  "#593718"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "A proposed conceptual model for the carbon, nitrogen, and sulfur cycles in cold seep areas. There are certain microorganisms that can convert glycine to HCN or small molecular cyanide through the cyanoamino acid metabolism (CAM) pathway (from KEGG pathway). Subsequently, -CN (including inorganic cyanides) is metabolized by nitrogen-fixing bacteria (the SR process of sulfur-reducing bacteria can provide energy), which further provides a nitrogen source for the heterotrophic communities in the ecosystem, thereby participating in the elemental cycle of cold seep areas.",
+ "w": 1800,
+ "h": 963
+}

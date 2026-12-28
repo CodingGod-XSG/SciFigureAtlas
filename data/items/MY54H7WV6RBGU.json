@@ -1,0 +1,39 @@
+{
+ "id": "MY54H7WV6RBGU",
+ "title": "Regional comparison of ocean TF and glacier retreat during 1992–2017",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Ocean",
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2021,
+ "paper": "Ocean forcing drives glacier retreat in Greenland",
+ "authors": "Wood M, Rignot E, Fenty I, An L, Bjørk A, van den Broeke M, Cai C, Kane E, Menemenlis D, Millan R, Morlighem M, Mouginot J, Noël B, Scheuchl B, Velicogna I, Wil, et al",
+ "url": "https://doi.org/10.1126/sciadv.aba7282",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A29CCD",
+  "#EEB9B2",
+  "#F9E7A4",
+  "#AE8F6C",
+  "#B73A41",
+  "#E29728",
+  "#377E27",
+  "#322DD0"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Regional comparison of ocean TF and glacier retreat during 1992–2017.The reconstruction of ocean TF (°C)—the depth-averaged difference between the in situ water temperature and the salt- and pressure-dependent freezing point of seawater—and cumulative glacier retreat (Q^r, square kilometer) is shown for (A) all 226 marine-terminating glaciers (red; ±1σ of all regions), respectively, (B) northwest (NW), (C) central west (CW), (D) southwest (SW), (F) north (N), (G) northeast (NE), (H) central east (CE), and (I) southeast (SE) Greenland. Linear regressions in TF through stable, warming, and cooling periods are identified as three thin black lines. (E) Sample areas (thick black, numbered by region) used to evaluate TF in seven regions, with major ocean currents (white), overlaid on a reconstruction of potential temperature at 257-m depth from the MITgcm ocean model for November 2005 (3). IC, irminger current; WGC, west greenland current.",
+ "w": 1800,
+ "h": 1030
+}

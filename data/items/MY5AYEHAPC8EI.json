@@ -1,0 +1,36 @@
+{
+ "id": "MY5AYEHAPC8EI",
+ "title": "Components of water-mass transformation and formation and the location of subduction and upwelling regions",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "The southern ocean meridional overturning in the sea-ice sector is driven by freshwater fluxes",
+ "authors": "Pellichero V, Sallée JB, Chapman CC, Downes SM",
+ "url": "https://doi.org/10.1038/s41467-018-04101-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDCBCA",
+  "#B1B1FC",
+  "#9390DE",
+  "#CCCBFD",
+  "#120FE5",
+  "#F7A5A6",
+  "#F41215",
+  "#E55664"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Components of water-mass transformation and formation and the location of subduction and upwelling regions. a The annual-mean water-mass transformation (Sv) in the sea-ice sector in neutral density coordinates. The total transformation (black line) is a combination of the surface atmosphere-ocean-ice freshwater flux (blue line) and heat flux (red line). Shaded areas correspond to the estimated errors for the total surface buoyancy flux (gray), the surface freshwater flux (blue), and surface heat flux (red); see Methods section for details on the estimate of error. The vertical red line corresponds to the 27.6γ, which is found to mark the division between water that becomes lighter and water that becomes denser. b The annual-mean water-mass formation rate in Sv integrated in 0.1 kg m−3 density bins (gray bars), divided into the freshwater (blue bars) and heat (red bars) contributions. The error bars are propagated from errors shown in panel a. c Observed outcrop of isopycnal 27.3γ, 27.6γ, and 27.9γ, that denote the subduction regions (blue areas) and upwelling regions (red areas) as in panel b. Dotted black lines shows the mean position of the Polar Front23",
+ "w": 1800,
+ "h": 1291
+}

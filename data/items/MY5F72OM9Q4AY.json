@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72OM9Q4AY",
+ "title": "Bivariate distributions of drought event duration and median intensity",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Evidence of anthropogenic impacts on global drought frequency, duration, and intensity",
+ "authors": "Chiang F, Mazdiyasni O, AghaKouchak A",
+ "url": "https://doi.org/10.1038/s41467-021-22314-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDDDCF",
+  "#587BA5",
+  "#F6A99A",
+  "#F58370",
+  "#D04B4B",
+  "#6797C1",
+  "#73415C",
+  "#93BDDA"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Bivariate distributions of drought event duration and median intensity. Each distribution is based on 6-month SPI < −1.5 droughts identified from a) Central America/Mexico, b) Mediterranean, and c) Central Asia regional data from all CMIP6 models. Univariate distributions of each characteristic are displayed on the outer axes of each subplot.",
+ "w": 1800,
+ "h": 785
+}

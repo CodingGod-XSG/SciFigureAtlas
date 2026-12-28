@@ -1,0 +1,35 @@
+{
+ "id": "MY572XDNX6G1M",
+ "title": "Taxonomic patterns of extinction risk in tetrapods",
+ "types": [
+  "0404",
+  "0402"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "A global reptile assessment highlights shared conservation needs of tetrapods",
+ "authors": "Cox N, Young BE, Bowles P, Fernandez M, Marin J, Rapacciuolo G, Böhm M, Brooks TM, Hedges SB, Hilton-Taylor C, Hoffmann M, Jenkins RKB, Tognelli MF, Alexander G, et al",
+ "url": "https://doi.org/10.1038/s41586-022-04664-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#96CF9D",
+  "#F7A994",
+  "#E87A84",
+  "#FAF399",
+  "#D7E697"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Taxonomic patterns of extinction risk in tetrapods. a, Taxonomic patterns organized by class. The numbers above each column refer to the numbers and percentages of species threatened (that is, those categorized as critically endangered, endangered or vulnerable). b, Extinction risk by major taxonomic groups. Blue lines indicate the best estimate of the percentage of species threatened. CR, critically endangered; DD, data deficient; EN, endangered; EW, extinct in the wild; EX, extinct; LC, least concern; NT, near threatened; VU, vulnerable. Source data",
+ "w": 1800,
+ "h": 989
+}

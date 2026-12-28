@@ -1,0 +1,35 @@
+{
+ "id": "MY57QDUMFL1A2",
+ "title": "Distributions of observed and predicted genetic diversity mean (GDM) and evenness (GDE)",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Global determinants of insect mitochondrial genetic diversity",
+ "authors": "French CM, Bertola LD, Carnaval AC, Economo EP, Kass JM, Lohman DJ, Marske KA, Meier R, Overcast I, Rominger AJ, Staniczenko PPA, Hickerson MJ",
+ "url": "https://doi.org/10.1038/s41467-023-40936-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BF2C66",
+  "#4A7AA8",
+  "#E3A1BB",
+  "#CC5D89",
+  "#6C91B4",
+  "#D582A3",
+  "#94B0CB"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Distributions of observed and predicted genetic diversity mean (GDM) and evenness (GDE).The gray lines in (a) and (c) are 1000 random samples from the posterior distribution of the GDM and GDE models. The blue and red lines are the observed distributions of GDM and GDE, respectively. The boxplot overlaid on (c) illustrates the higher observed GDE in areas that do not freeze (minimum temperature >0 °C) versus GDE in areas that do freeze (minimum temperature <=0°). The boxplot center represents the median of the data, while the lower and upper hinges correspond to the first and third quartiles. The whiskers extend to the largest value no further than 1.5 times the inter-quartile range from the hinge. The observed differences in GDE are reflected in the posterior draws, which we highlight with two gray, dashed lines drawn through the medians of the observed data. Bayesian R2 posterior distributions are shown as insets in (a) and (c). The density plots in (b) and (d) summarize 1000 random samples from the posterior distributions of the slopes for each predictor variable. The thin bars under each density plot indicate the 95% highest posterior density interval (HDI) and the thick bars indicate the 90% HDI. The dots indicate the median of the posterior distribution. PWM precipitation of the wettest month, PDM precipitation of the driest month, MTWM maximum temperature of the warmest month, Temp. Trend historical temperature trend since the last glacial maximum, Precip. Trend historical precipitation trend since the LGM. Source data are provided as a Source data file.",
+ "w": 1800,
+ "h": 1187
+}

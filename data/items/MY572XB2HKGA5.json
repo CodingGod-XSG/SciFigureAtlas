@@ -1,0 +1,36 @@
+{
+ "id": "MY572XB2HKGA5",
+ "title": "Schematic representation of natural nucleation and growth of new particles to CCN in the Arctic marine boundary layer",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Arctic cloud condensation nuclei enhanced by iodine, sulfur and organic precursors",
+ "authors": "Du M, Brean J, Worsnop DR, Song C, Zhang Y, Chandani VL, Srivastava D, Beddows DCS, Acton WJF, Baumgardner D, Browse J, Callaghan AB, Canagaratna M, Dai Y, Edwa, et al",
+ "url": "https://doi.org/10.1038/s41561-026-02062-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5B889E",
+  "#ABCBE2",
+  "#F0943E",
+  "#7BA1B5",
+  "#619B5C",
+  "#DDBE8C",
+  "#BD9C8B"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Schematic representation of natural nucleation and growth of new particles to CCN in the Arctic marine boundary layer. Volatile gases are emitted from diverse sources including sea ice, open ocean, coastal systems and bird colonies via both biotic and abiotic processes. They then undergo oxidation to produce NPF precursors such as HIO3 (ref. 63), HIO2 (ref. 17) and H2SO4, driving particle formation, and OOMs51 and I-OOMs, which are the primary drivers of particle growth.",
+ "w": 1610,
+ "h": 1572
+}

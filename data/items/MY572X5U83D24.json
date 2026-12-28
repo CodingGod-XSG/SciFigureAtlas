@@ -1,0 +1,35 @@
+{
+ "id": "MY572X5U83D24",
+ "title": "Exceedance of intact nature by cropland",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2025,
+ "paper": "Identifying the safe operating space for food systems",
+ "authors": "Te Wierik S, DeClerck F, Beusen A, Gerten D, Maggi F, Norberg A, Noone K, Schulte-Uebbing L, Springmann M, Tang FHM, de Vries W, van Vuuren D, Vermeulen S, Rock, et al",
+ "url": "https://doi.org/10.1038/s43016-025-01252-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#238080",
+  "#9CCFCF",
+  "#8F4C15",
+  "#196565",
+  "#C7A390",
+  "#663D17",
+  "#578787"
+ ],
+ "hues": [
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Exceedance of intact nature by cropland. Intactness data (blue) represents the land where natural processes predominate11,18. Cropland (brown) data are based on HYDE3.2 for 201784. In 10% of the ecoregions, cropland alone is already covering >40% of the land area. Including grazing land increases the number of ecoregions that are in the zone of increasing risk from 10% to 43% (Supplementary Fig. 2).",
+ "w": 1800,
+ "h": 972
+}

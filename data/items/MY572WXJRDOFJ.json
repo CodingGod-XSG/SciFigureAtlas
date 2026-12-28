@@ -1,0 +1,39 @@
+{
+ "id": "MY572WXJRDOFJ",
+ "title": "Historical changes in the supply of four nutrients (calcium, iron, omega-3 fatty acids and protein) from marine fisheries and mariculture production",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Ocean",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "Climate change exacerbates nutrient disparities from seafood",
+ "authors": "Cheung WWL, Maire E, Oyinlola MA, Robinson JPW, Graham NAJ, Lam VWY, MacNeil MA, Hicks CC",
+ "url": "https://doi.org/10.1038/s41558-023-01822-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#246AA9",
+  "#DD3F0E",
+  "#8CC47D",
+  "#F4C3BC",
+  "#489B39",
+  "#F08B8D",
+  "#BF947C",
+  "#C492C3"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Historical changes in the supply of four nutrients (calcium, iron, omega-3 fatty acids and protein) from marine fisheries and mariculture production. a, Finfish and invertebrate production from marine fisheries catches and mariculture production. b,c, Changes in the four nutrients from global total fisheries catches relative to the 1950–1959 average (b) and from catches that excluded those for fishmeal and oil (c). d–f, Finfish and invertebrate production in weight from capture fisheries without those used for fishmeal and oil (d) and their estimated nutrient availability from fishes (e) and invertebrates (f). g–i, Finfish and invertebrate production in weight from mariculture (g) and their estimated nutrient availability from fishes (h) and invertebrates (i). Data from the United Nations’ Food and Agriculture Organization (FAO) fisheries statistics are included for comparison to Sea Around Us catch reconstruction data. Dotted lines represent average rates of changes in nutrient availability across the four nutrients estimated with linear regression models. Shaded bands represent the 95th percentile ranges from the uncertainties of the nutrient content estimation (including the assumption of edible portions and nutrient density of seafood) obtained from the Monte Carlo simulations (Methods). For mariculture production (h,i), separate lines were fitted to analyse the trends for the availability of omega-3 fatty acid (Methods).",
+ "w": 1800,
+ "h": 1621
+}

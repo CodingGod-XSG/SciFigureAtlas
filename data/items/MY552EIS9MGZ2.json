@@ -1,0 +1,36 @@
+{
+ "id": "MY552EIS9MGZ2",
+ "title": "Overview of the TabPFN prior",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Accurate predictions on small data with a tabular foundation model",
+ "authors": "Hollmann N, Müller S, Purucker L, Krishnakumar A, Körfer M, Hoo SB, Schirrmeister RT, Hutter F",
+ "url": "https://doi.org/10.1038/s41586-024-08328-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAD575",
+  "#7CAECE",
+  "#BA9F57",
+  "#53748A",
+  "#6B96B2",
+  "#9F884A",
+  "#685932",
+  "#83703D"
+ ],
+ "hues": [
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Overview of the TabPFN prior. a, For each dataset, we first sample high-level hyperparameters. b, Based on these hyperparameters, we construct a structural causal model that encodes the computational function generating the dataset. Each node holds a vector and each edge in the computational graph implements a function according to one of the connection types. In step 1, using random noise variables we generate initialization data, which is fed into the root nodes of the graphs and propagated through the computational graph for each to-be-generated sample. In step 2, we randomly sample feature and target node positions in the graph, labelled F and T, respectively. In step 3, we extract the intermediate data representations at the sampled feature and target node positions. In step 4, we post-process the extracted data. c, We retrieve the final datasets. We plot interactions of feature pairs and the node colour represents the class of the sample.",
+ "w": 1800,
+ "h": 842
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5ELZO4KVC2N",
+ "title": "Examples for potential applications",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2023,
+ "paper": "A high-resolution canopy height model of the Earth",
+ "authors": "Lang N, Jetz W, Schindler K, Wegner JD",
+ "url": "https://doi.org/10.1038/s41559-023-02206-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E56F29",
+  "#EE9121",
+  "#BF414F",
+  "#2B406D",
+  "#9A2E65",
+  "#F2B835",
+  "#721C5B",
+  "#2D7CB0"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Examples for potential applications. a, Biomass and carbon stock mapping. In Sabah, northern Borneo, canopy height estimated from Sentinel-2 optical images correlates strongly with aboveground carbon density (ACD) from a targeted airborne LiDAR campaign47 (5.3812° N, 117.0748° E). The boxplot shows the median, the quartiles and the 10th and 90th percentiles (n = 339, 835, 325). b, Monitoring environmental damages. In 2020, wildfires destroyed large areas of forests in northern California. The difference between annual canopy height maps is in good agreement with the wildfire extent mapped by the California Department of Forestry and Fire Protection (40.1342° N, 123.5201° W).",
+ "w": 1800,
+ "h": 1330
+}

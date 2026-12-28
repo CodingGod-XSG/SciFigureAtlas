@@ -1,0 +1,37 @@
+{
+ "id": "MY572X89FJ8GJ",
+ "title": "Flow chart of the GOFLOW product",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "An unprecedented view of ocean currents from geostationary satellites",
+ "authors": "Lenain L, Srinivasan K, Barkan R, Pizzo N",
+ "url": "https://doi.org/10.1038/s41561-026-01943-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4DAFBF",
+  "#5FD8D5",
+  "#78E4A6",
+  "#EAF2B9",
+  "#822B26",
+  "#CD8E59",
+  "#127899",
+  "#8B7234"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Flow chart of the GOFLOW product. GOFLOW is trained on 2-km hourly global Latitude–Longitude–polar Cap 4320 (LLC4320) 1/48o MIT General Circulation Model (MITgcm) solution in the Atlantic Ocean over 5.3o × 5.3o boxes. Three snapshots at times t − 1 h, t and t + 1 h are used to generate velocity fields (u, v) at time t with an associated log of their energy wavenumber spectra (with k representing wavenumber and E the kinetic energic spectrum). These are used to establish a loss function λ∣∣u−ud∣∣+(1−λ)∣∣logE−logEd∣∣ where the subscript d denotes data and λ is a weighting parameter. The inference data is a series of orbital infrared geostationary imagery, input as the logarithm of the gradient of the temperature, with an output of a velocity field. Land topography is from ETOPO 202263.",
+ "w": 1800,
+ "h": 895
+}

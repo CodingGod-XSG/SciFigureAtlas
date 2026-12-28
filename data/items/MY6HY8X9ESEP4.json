@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8X9ESEP4",
+ "title": "(State Space Models are Semiseparable Matrices.) As sequence transformations, state space models can be represented as a",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2024,
+ "paper": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+ "authors": "Tri Dao, Albert Gu",
+ "url": "https://arxiv.org/abs/2405.21060",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEFEBE",
+  "#4D6BB8",
+  "#BDE3A0",
+  "#69BDA8",
+  "#E2F39A",
+  "#FCDA86",
+  "#FBB369",
+  "#9FB5E0"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Figure 2: (State Space Models are Semiseparable Matrices.) As sequence transformations, state space models can be represented as a matrix transformation 𝑀∈R(T,T) acting on the sequence dimension T, sharing the same matrix for each channel in a head (Left). This matrix is a semiseparable matrix (Right), which is a rank-structured matrix where every submatrix contained on-and-below the diagonal (Blue) has rank at most N, equal to the SSM’s state dimension.",
+ "w": 1800,
+ "h": 704
+}

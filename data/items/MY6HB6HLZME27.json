@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HLZME27",
+ "title": "The CAPTAIN reinforcement learning frameworka, A simulated system − which could be the equivalent to a country state, an",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Sustainability",
+ "year": 2022,
+ "paper": "Improving biodiversity protection through artificial intelligence",
+ "authors": "Silvestro D, Goria S, Sterner T, Antonelli A",
+ "url": "https://doi.org/10.1038/s41893-022-00851-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9CCC85",
+  "#F6B99F",
+  "#F39C7A",
+  "#BCE0F4",
+  "#E97254",
+  "#A8222C",
+  "#ECE1AF",
+  "#13683A"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The CAPTAIN reinforcement learning frameworka, A simulated system − which could be the equivalent to a country state, an island or a large coral reef − consists of a number of cells, each with a number of individuals of various species. Once a protection unit is identified and protected, its human-driven disturbance (e.g., forest loggings or sea trawling) will immediately reduce to an arbitrarily low level, except for the well-known edge effect32 characterized by intermediate levels of disturbance. All simulation settings are provided with initial default values but are fully customizable (see Supplementary Tables 1–2). Simulated systems evolve through time (b), and are used to optimize a conservation policy using RL (c). After training the model, the optimized policy can be used to evaluate the model performance based on simulated or empirical data. In empirical, the simulated system is replaced with available biodiversity and disturbance data. b-c, Analysis flowchart integrating simulations and AI modules to maximize selected outcomes (e.g., species richness). b, System evolution between two points in time, in relation to six variables: species richness, population density, economic value, phylogenetic diversity, anthropogenic disturbance, climate and species-rank abundance (see www.captain-project.net for a time-lapse video depicting these and additional variables). c, Biodiversity features (species presence per protection unit at a minimum, plus their abundance under Full Monitoring schemes as defined here; see Methods and Supplementary Box 2 for advances in data-gathering approaches) are extracted from the system at regular steps, which are then fed into a neural network that learns from the system’s evolution to identify conservation policies that maximize a rewar",
+ "w": 1800,
+ "h": 1473
+}

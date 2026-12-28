@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5EGI2DIU",
+ "title": "The trade flows of six types of plastic waste under two scenarios",
+ "types": [
+  "0801"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "China's plastic import ban increases prospects of environmental impact mitigation of plastic waste trade flow worldwide",
+ "authors": "Wen Z, Xie Y, Chen M, Dinga CD",
+ "url": "https://doi.org/10.1038/s41467-020-20741-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4DBACA",
+  "#90236E",
+  "#1A78B4",
+  "#C16085",
+  "#7EB554",
+  "#F3D33B",
+  "#CDAD67",
+  "#4472A5"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "The trade flows of six types of plastic waste under two scenarios. a presents the global trade flows of six types of plastic waste prior to the ban (Baseline Scenario), while b presents the flows subsequent to the ban (2018 Scenario). The unit of the flows is tons. The data source of a and b is shown in Supplementary Tables 1 and 2. The flows of six types in the Figure are based on estimation (Supplementary Table 4).",
+ "w": 1800,
+ "h": 1212
+}

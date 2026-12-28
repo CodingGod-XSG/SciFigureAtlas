@@ -1,0 +1,37 @@
+{
+ "id": "MY572XB8YDXII",
+ "title": "Drought-primed trees are more resilient to the El Niño drought in 2023",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Drought",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Amazonian trees under long-term drought exposure are more resilient to El Niño extreme",
+ "authors": "Martius LR, Sanchez-Martinez P, Negrão-Rodrigues V, Bittencourt P, Cherlet W, van den Broeck W, Cooper Z, Terryn L, Buranelli C, Torres-Amaral C, Deans R, Binks, et al",
+ "url": "https://doi.org/10.1038/s43247-026-03887-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3F4688",
+  "#CC9A1C",
+  "#F1DFB6",
+  "#CFAA43",
+  "#E4CB90",
+  "#D9BA68",
+  "#6B6FA1",
+  "#58420C"
+ ],
+ "hues": [
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Drought-primed trees are more resilient to the El Niño drought in 2023.Hydraulic function, as the ratio of tree-level transpiration [kg day−1] during drought (drought resistance) and post-drought (resilience) periods relative to the pre-drought baseline (6 weeks prior to drought) of tropical trees in the eastern Amazon. This study compared trees from a control plot (deep blue) with drought-primed trees from a multi-decadal throughfall-exclusion experiment (goldenrod) during and after the 2023 El Niño drought. The depicted lines exhibit plot-level GAM-fitted trajectories, while the shaded areas represent the 95% confidence intervals centred around the daily mean of each plot. Vertical dashed lines delineate the drought onset (23 June 2023) and cessation (28 November 2023). Measured in 40 individuals (20 per plot, see Methods).",
+ "w": 1800,
+ "h": 1014
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY6K1R3GWLTLZ",
+ "title": "Mammal encounter rate across five body mass classes in paired FSC-certified and non-FSC concessions",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "FSC-certified forest management benefits large mammals compared to non-FSC",
+ "authors": "Zwerts JA, Sterck EHM, Verweij PA, Maisels F, van der Waarde J, Geelen EAM, Tchoumba GB, Donfouet Zebaze HF, van Kuijk M",
+ "url": "https://doi.org/10.1038/s41586-024-07257-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7DCCC2",
+  "#F69F99",
+  "#ED412F",
+  "#F2847F",
+  "#33BAAC",
+  "#A7DCD5"
+ ],
+ "hues": [
+  "teal",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Mammal encounter rate across five body mass classes in paired FSC-certified and non-FSC concessions. Numbers represent paired FSC-certified (n = 7) and non-FSC (n = 7) concessions, red lines represent linear mixed model predicted fixed effects (certification status) and grey lines represent random effects (concession pairs). Data are represented as boxplots, where central lines represent medians and lower and upper lines correspond to the first and third quartiles, whiskers reflect 1.5 times the interquartile range. Pairwise comparisons were multivariate t adjusted. ***P < 0.001. Exact P values are summarized in Extended Data Table 3. Note that the scales of the y axes vary. Silhouettes of Gorilla gorilla, Syncerus caffer, Potamochoerus porcus, Cephalophus sp., Hyemoschus aquaticus, Philantomba monticola, Atherurus africanus and mice were created by T. Markus. Source data",
+ "w": 1800,
+ "h": 1149
+}

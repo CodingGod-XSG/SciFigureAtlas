@@ -1,0 +1,40 @@
+{
+ "id": "MY572WWLAH499",
+ "title": "Model climate and ocean states",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Ocean",
+  "Paleoclimate",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2023,
+ "paper": "Multi-proxy constraints on Atlantic circulation dynamics since the last ice age",
+ "authors": "Pöppelmeier F, Jeltsch-Thömmes A, Lippold J, Joos F, Stocker TF",
+ "url": "https://doi.org/10.1038/s41561-023-01140-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2076B4",
+  "#CD846C",
+  "#A92C27",
+  "#DBB1A4",
+  "#BE583D",
+  "#218179",
+  "#7C0815",
+  "#D29B87"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Model climate and ocean states. a,b, Pre-industrial (a) and LGM (b) zonally averaged surface atmospheric temperature (SAT) and annual mean sea-ice area (in million km2) (top). The global mean surface air temperature (GMST) is also indicated. Filled contours (bottom) show the Atlantic meridional stream function, where positive values indicate clockwise overturning and negative values indicate anticlockwise overturning. Contour lines depict the zonally averaged fraction of NSW in the Atlantic as derived from a North Atlantic dye tracer (45–70° N), normalized to 0% and 100% at 62° S and 3.1 km and at 52° N and 2 km, respectively. Bold lines indicate the 50% isoline.",
+ "w": 1800,
+ "h": 734
+}

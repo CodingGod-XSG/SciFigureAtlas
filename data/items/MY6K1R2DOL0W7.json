@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R2DOL0W7",
+ "title": "Geochemistry of CO2-rich silicate magmas",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "The global distribution of CO&lt;sub&gt;2&lt;/sub&gt;-rich magmas is determined by lithospheric thickness",
+ "authors": "Bowman EE, Gibson SA, Sui S, Lebedev S",
+ "url": "https://doi.org/10.1038/s41561-026-01990-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8EC455",
+  "#484A81",
+  "#3D124B",
+  "#CBCB31",
+  "#23A582",
+  "#29758E",
+  "#462972",
+  "#576928"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Geochemistry of CO2-rich silicate magmas. a–d, Box-and-whisker plots showing Al2O3 (a), Dy/Yb (b), La/Sm (c) and K2O/Na2O (d) of primitive (> 8 wt% MgO) CO2-rich silicate magmas coloured according to the median lithospheric thickness of each magma type. Box-and-whisker plot lines correspond to the median value of the geochemical parameter, boxes demarcate the 25th and 75th percentiles (IQR) of the data and whiskers represent the minimum and maximum values excluding outliers (> 1.5 × IQR). Abbreviations as in Fig. 2. Sample sizes for each box-and-whisker plot are reported in Extended Data Table 2. Geochemical data sources are listed in Methods and Supplementary Data 1.",
+ "w": 1800,
+ "h": 1260
+}

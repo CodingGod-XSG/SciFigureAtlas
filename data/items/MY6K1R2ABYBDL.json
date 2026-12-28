@@ -1,0 +1,36 @@
+{
+ "id": "MY6K1R2ABYBDL",
+ "title": "Deal financing characteristics by technology",
+ "types": [
+  "0501",
+  "0402"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Quantifying the shift of public export finance from fossil fuels to renewable energy",
+ "authors": "Censkowsky P, Waidelich P, Shishlov I, Steffen B",
+ "url": "https://doi.org/10.1038/s41467-025-55981-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AA7AB3",
+  "#6BA5CD",
+  "#7CC9D3",
+  "#98CB98",
+  "#FBCB9A",
+  "#7EB47F",
+  "#0E6C31",
+  "#F39639"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Deal financing characteristics by technology. a Total deal sizes of ECA-supported energy projects (n = 866). Boxes indicate the median and the 25% and 75% of the deal size distribution. Whiskers extend to values of 1.5 times the interquartile range from the upper (or lower) quartile. The largest outliers are labeled for each technology, and we include a zoom-in showing the boxplots on a smaller x-axis scale. b Tenors of loan tranches in ECA-supported deals (n = 1768). Boxplots are equally defined as above. c Share of borrower types for tranches in ECA-supported deals. ‘Other private’ includes private companies, listed companies, financial institutions and investment managers, while ‘Public’ includes government-owned companies, governments, ECAs and public-private partnerships. Note that we omit one unspecified borrower category ‘Other’ in Panel C (n = 5 tranches). Shares are calculated by dividing the count per category by the total number of tranches. d Share of financial instruments in ECA-supported deal tranches. ‘Other ECA instruments’ refers to direct loans (75%), supplier credits (16%), performance bonds (7%), letter of credits (2%) and Islamic finance ( < 1%). ‘Other public’ refers to direct loans (93%) or guarantees (7%) by multilateral development banks or bilateral development institutions. ‘Other private’ refers to private term loans (84%), revolving credit facilities (3%), value-added tax facilities (3%), commercial loans (2%), and a dozen other small instrument categories (each less than 1%). We omit nuclear projects because of the small sample size (n = 4) as well as fossil-related deals from the power (n = 44), shipping (n = 6) and conventional hydrogen (n = 1) sectors that cannot be attributed to a succinct category.",
+ "w": 1800,
+ "h": 1657
+}

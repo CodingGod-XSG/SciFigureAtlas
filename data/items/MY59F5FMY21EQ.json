@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5FMY21EQ",
+ "title": "Carbon cycle responses to two land-use and two climate stabilization scenarios simulated by the land surface model JULES",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Land-use emissions play a critical role in land-based mitigation for Paris climate targets",
+ "authors": "Harper AB, Powell T, Cox PM, House J, Huntingford C, Lenton TM, Sitch S, Burke E, Chadburn SE, Collins WJ, Comyn-Platt E, Daioglou V, Doelman JC, Hayman G, Robe, et al",
+ "url": "https://doi.org/10.1038/s41467-018-05340-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#531889",
+  "#E5530B",
+  "#E2B4AF",
+  "#E5662A",
+  "#F7D0BC",
+  "#E79574",
+  "#9266A8",
+  "#E67E4F"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Carbon cycle responses to two land-use and two climate stabilization scenarios simulated by the land surface model JULES. Land-use scenarios are shown with different colours: IM1.9 (orange) and IM2.6 (purple), and the climate scenarios are shown with different line patterns: 1.5 °C (solid) and 2 °C (dashed) above preindustrial by 2100. Panels show simulated vegetation (a) and soil carbon (b), the cumulative storage of carbon through BECCS (c), and the total land carbon stock (including captured carbon via BECCS) (d). Shading shows ± 1 standard deviation from the ensemble mean from the 34 ESM climates represented in IMOGEN",
+ "w": 1800,
+ "h": 1581
+}

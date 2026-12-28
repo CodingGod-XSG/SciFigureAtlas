@@ -1,0 +1,36 @@
+{
+ "id": "MY52K4V3ZJ031",
+ "title": "Bankfull river discharge across ~2.87 million km of global rivers, estimated at ~1 km resolution",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin",
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global estimation of bankfull river discharge reveals distinct flood recurrences across climate zones",
+ "authors": "Liu Y, Wortmann M, Hawker L, Neal J, Yin J, Santos MS, Anderson B, Boothroyd R, Nicholas A, Smith GS, Ashworth PJ, Cloke H, Gebrechorkos S, Leyland J, Zhang B,, et al",
+ "url": "https://doi.org/10.1038/s41467-026-76433-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4A7AB6",
+  "#2F3491",
+  "#82BAD1",
+  "#AAD4DE",
+  "#5B6598",
+  "#53AABF",
+  "#2260A4",
+  "#268CB7"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Bankfull river discharge across ~2.87 million km of global rivers, estimated at ~1 km resolution. a Bankfull river discharge along the GRIT global river network. Estimations are displayed at GRIT segment scale (aggregated median value of reaches) for visual clarity. Out-of-range estimations are coloured in grey. The left inset shows the proportion of out-of-range river length attributed to river width, drainage area and both. Percentages are rounded and may not sum to exactly 100. b Fraction of river-network length that is out-of-range within each GRIT basin, defined as the proportion of total river-network length where river width or drainage area falls outside the training-data range.",
+ "w": 1800,
+ "h": 1787
+}

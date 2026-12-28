@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R4B22FFW",
+ "title": "Exceedance probability tsunami loss curves for the time-dependent hazards for different elapsed times since the last major event in 1700",
+ "types": [
+  "0505"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "npj Natural Hazards",
+ "year": 2024,
+ "paper": "Time-dependent probabilistic tsunami risk assessment: application to Tofino, British Columbia, Canada, subjected to Cascadia subduction earthquakes",
+ "authors": "Goda K, De Risi R",
+ "url": "https://doi.org/10.1038/s44304-024-00006-x",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D82224",
+  "#3650A0",
+  "#8BC7D7",
+  "#ECDE18",
+  "#4E78BA",
+  "#8ACB8B",
+  "#50B9E1",
+  "#F7951F"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Exceedance probability tsunami loss curves for the time-dependent hazards for different elapsed times since the last major event in 1700.The different colors correspond to different calendar years or elapsed times. The tidal level is set to 0 m.",
+ "w": 1148,
+ "h": 1098
+}

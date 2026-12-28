@@ -1,0 +1,37 @@
+{
+ "id": "MY572WYA3MXFT",
+ "title": "Identifying mountain regions threatened by high vertical velocities of isotherm shifts and underlying mechanisms",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Climate velocities and species tracking in global mountain regions",
+ "authors": "Chan WP, Lenoir J, Mai GS, Kuo HC, Chen IC, Shen SF",
+ "url": "https://doi.org/10.1038/s41586-024-07264-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2E2C63",
+  "#FAD29A",
+  "#ED7E56",
+  "#FAE3BE",
+  "#DE2C28",
+  "#F8A420",
+  "#EEB878",
+  "#1C688A"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Identifying mountain regions threatened by high vertical velocities of isotherm shifts and underlying mechanisms. Consensus map of the vertical velocities of isotherm shifts as estimated from the SLRT or from the MALRT (see Fig. 2). a–c, Mountain regions in which velocities are greater than the 80% quantile (that is, retaining 20%) in the calculation of either the MALRT or the SLRT are labelled as critically threatened (a,b) and displayed in red (c). d, Orange points and segments represent the mean annual temperature change between the periods 1971–1980 and 2011–2020; blue bars represent the mean water vapour pressure during 2011–2020 for each of the 17 mountain regions affected by relatively fast vertical velocities of isotherm shifts. Error bars represent s.d. See Supplementary Data 1 and ‘Data availability’ for a comprehensive breakdown for each region, including sample size information. Considering that near-zero SLRT values result in extremely high climate velocity, we removed 1% outliers that are close to zero in c. Data with alternative levels of outlier removal (0.5%, 2% and 5%) are shown in Supplementary Fig. 2. Supplementary Data 3 provides a high-resolution map.Source Data",
+ "w": 1790,
+ "h": 2400
+}

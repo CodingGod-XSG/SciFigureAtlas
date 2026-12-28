@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEIGJJSLT",
+ "title": "Procedure for identifying compounding effects in river flood drivers",
+ "types": [
+  "0701",
+  "0905"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Compounding effects in flood drivers challenge estimates of extreme river floods",
+ "authors": "Jiang S, Tarasova L, Yu G, Zscheischler J",
+ "url": "https://doi.org/10.1126/sciadv.adl4005",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9A59AD",
+  "#EC7D31",
+  "#207FD6",
+  "#26916C",
+  "#C271DC",
+  "#DFA8EA",
+  "#DFA462",
+  "#F2D0A9"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Procedure for identifying compounding effects in river flood drivers. (A) Conceptual diagram of the methodological framework. Meteorological drivers, including recent rainfall (RR) and recent temperature (RT), and catchment preconditions, including soil moisture (SM) and snowpack (SP), are used as input variables. The model output refers to all identifiable discharge peaks regardless of their magnitude (fig. S2). The interpreted interaction effects are used to identify multi-driver floods associated with compounding drivers and to determine flood complexity in subsequent analyses. (B) Illustration of SHAP interaction values for machine learning (ML) model outputs for exemplary discharge peaks. The tick labels indicate the different types of variables, distinguished by different colors as indicated in (A). The number represents the number of days before a discharge peak for the corresponding variable. (C) Locations of the 3527 catchments used in this study and the length of discharge records in individual catchments.",
+ "w": 1800,
+ "h": 1096
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572X49BA0AC",
+ "title": "Evolution of the population exposed to UG expansion",
+ "types": [
+  "0302",
+  "0402"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Mapping urban gullies in the Democratic Republic of the Congo",
+ "authors": "Mawe GI, Landu EL, Dujardin E, Imwangana FM, Bielders C, Hubert A, Michellier C, Nzolang C, Poesen J, Dewitte O, Vanmaercke M",
+ "url": "https://doi.org/10.1038/s41586-025-09371-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#763625",
+  "#FFE4B3",
+  "#336B86",
+  "#EFB2B2",
+  "#90AEC5",
+  "#FEA403",
+  "#CA0101",
+  "#CB9379"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Evolution of the population exposed to UG expansion. a, Population living less than 100 m away from a UG, within the potential expansion zone of a UG and within the expected expansion zone (Methods, ‘Estimating the exposed population’). Transparent zones indicate the estimated overall error range of ±40% (Methods, ‘Uncertainty assessment’). b, Causes of increases in population exposure between 2010 and 2023 (Methods, ‘Estimating the exposed population’). ‘Population increase’ refers to population growth within hazard zones already present in 2010. ‘Expansion of existing UGs’ refers to increases in hazard zones due to the expansion of UGs already present in 2010. ‘Formation of new UGs’ refers to increases in hazard zones due to UGs that were not present in 2010 but have formed and expanded since then. As errors on the population estimates across different years are unknown, the uncertainties on the individual causes of exposure increase could not be quantified (Methods, ‘Uncertainty assessment’).Source Data",
+ "w": 1800,
+ "h": 1032
+}

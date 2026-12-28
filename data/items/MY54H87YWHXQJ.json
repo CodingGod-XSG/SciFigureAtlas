@@ -1,0 +1,32 @@
+{
+ "id": "MY54H87YWHXQJ",
+ "title": "End-of-century changes in sea-ice concentration, temperature and vertically integrated moisture flux",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "New climate models reveal faster and larger increases in Arctic precipitation than previously projected",
+ "authors": "McCrystall MR, Stroeve J, Serreze M, Forbes BC, Screen JA",
+ "url": "https://doi.org/10.1038/s41467-021-27031-y",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D98B5F",
+  "#597DBF"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "End-of-century changes in sea-ice concentration, temperature and vertically integrated moisture flux. The end-of-century (2090–2100) changes relative to the start of the century (2005–2014) in all seasons in a open water area (million squared km), b temperature (°C) and c vertically integrated moisture flux (VIMF) at 70°N (kg m−1 s−1) for CMIP6 (blue) and CMIP5 (orange), where the colours represent the kernel distribution of all models. The solid black lines represent the multi-model ensemble means for both experiments and the dashed black lines denote the 25th and 75th percentile in each experiment.",
+ "w": 1800,
+ "h": 1166
+}

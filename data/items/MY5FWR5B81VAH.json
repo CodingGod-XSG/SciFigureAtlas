@@ -1,0 +1,36 @@
+{
+ "id": "MY5FWR5B81VAH",
+ "title": "Multidimensional ecological restoration outcomes in an oil palm-dominated landscape",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Tree islands enhance biodiversity and functioning in oil palm landscapes",
+ "authors": "Zemp DC, Guerrero-Ramirez N, Brambach F, Darras K, Grass I, Potapov A, Röll A, Arimond I, Ballauff J, Behling H, Berkelmann D, Biagioni S, Buchori D, Craven D,, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06086-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9BBC35",
+  "#C1E25B",
+  "#D8EEAA",
+  "#91AC54",
+  "#A7BD77",
+  "#526C20",
+  "#242490",
+  "#7C7CBD"
+ ],
+ "hues": [
+  "green",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Multidimensional ecological restoration outcomes in an oil palm-dominated landscape. We measured 10 and 19 indicators of biodiversity and ecosystem functioning, respectively, in tree islands and compared their responses to those in plots representing conventionally managed oil palm monocultures. For ecosystem functioning, we measured: productivity as (1) oil palm yield and (2) above-ground biomass; resistance to invasion of (3) native seeds and (4) resistance to invasive plants; pollination as (5) pollinators and (6) pollination rate; soil quality as (7) soil P, (8) soil decompaction and (9) 1/soil C:N; predation and herbivory as (10) predators (vertebrates), (11) predators (arthropods), (12) predators (soil fauna) and (13) herbivores (soil fauna); carbon and nutrient cycling as (14) decomposers, (15) litter decomposition and (16) litter input; water and climate regulation as (17) evapotranspiration, (18) water infiltration and (19) microclimate buffering. Oil palm yield (calculated per island) is considered as an ecosystem functioning because of its contribution to primary productivity, as well as agricultural productivity. a–c, Indicators of biodiversity calculated as species richness (a) and Simpson diversity (b), which emphasizes the contribution of abundant species and ecosystem functioning (c) across 52 tree islands (green polygons) compared to four control plots of conventionally managed oil palm monocultures (grey polygons). d–f, Polygon vertices represent median values for each indicator. Multidiversity and multifunctionality represent the number of indicators (species richness (d); Simpson diversity (e) and ecosystem functioning (f)) that exceed a specified threshold, which is expressed as a percentage of the maximum observed values in the oil-dominated landsca",
+ "w": 1800,
+ "h": 1268
+}

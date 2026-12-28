@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBT0KXXZ5",
+ "title": "Simulations of lake stratification phenology across the Northern Hemisphere",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Phenological shifts in lake stratification under climate change",
+ "authors": "Woolway RI, Sharma S, Weyhenmeyer GA, Debolskiy A, Golub M, Mercado-Bettín D, Perroud M, Stepanenko V, Tan Z, Grant L, Ladwig R, Mesman J, Moore TN, Shatwell T,, et al",
+ "url": "https://doi.org/10.1038/s41467-021-22657-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3B858D",
+  "#195D99",
+  "#B23A29",
+  "#CB7F66",
+  "#C26246",
+  "#71A2B7",
+  "#D39884",
+  "#DAB1A3"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Simulations of lake stratification phenology across the Northern Hemisphere. Shown are the historic, averaged over all years from 1970 to 1999, spatial patterns in a the day of year of stratification onset, b the cold-season (November–April) average air temperature, and c the relationship between stratification onset, the cold–season air temperature, and wind speed. Also shown are the spatial patterns in d the day of year of stratification break-up, e the warm-season (May–October) average air temperature, and f the relationship between stratification break-up, the warm-season air temperature, and wind speed. All results are based on the average simulations across the lake–climate model ensemble.",
+ "w": 1800,
+ "h": 1242
+}

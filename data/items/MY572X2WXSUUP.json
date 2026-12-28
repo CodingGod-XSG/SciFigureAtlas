@@ -1,0 +1,38 @@
+{
+ "id": "MY572X2WXSUUP",
+ "title": "Future global energy supply technology mixes",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Carbon & Emissions"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Battery electric vehicles show the lowest carbon footprints among passenger cars across 1.5-3.0 °C energy decarbonisation pathways",
+ "authors": "Šimaitis J, Lupton R, Vagg C, Butnar I, Sacchi R, Allen S",
+ "url": "https://doi.org/10.1038/s43247-025-02447-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#842F33",
+  "#4C69B2",
+  "#F7C079",
+  "#51A5B2",
+  "#AA4499",
+  "#39B46B",
+  "#C66A73",
+  "#1A6431"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Future global energy supply technology mixes. The key production mixes are a electricity, b diesel, and c hydrogen from TIAM-UCL across all scenarios. TIAM-UCL is a global energy-economy model representing energy systems across 16 regions, aiming for cost-effective solutions to meet future energy needs while considering climate, resource, and technological constraints. Scenarios are based on the SSP2 “Middle of the Road” pathway under four climate futures of RCP6.0 - “No climate action”, RCP4.5 - “Baseline (NDCs)”, RCP2.6 - “Ambitious ( < 2 °C)”, and RCP1.9 - “Very ambitious (1.5 °C)”.",
+ "w": 1800,
+ "h": 1742
+}

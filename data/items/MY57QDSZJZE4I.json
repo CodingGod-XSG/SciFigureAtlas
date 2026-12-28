@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDSZJZE4I",
+ "title": "Biomass of animal taxa in forests of different climatic regions",
+ "types": [
+  "0602",
+  "0203"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Energy and biomass distribution in soil food webs of temperate and tropical forests",
+ "authors": "Potapov AM, Semenyuk I, Bluhm SL, Krashevska V, Kudrin A, Migunova V, Pollierer MM, Rozanova O, Tsurikov SM, Zhou Z, Zuev AG, Zueva AI, Scheu S, Tiunov AV",
+ "url": "https://doi.org/10.1038/s41467-025-68083-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDD692",
+  "#C1E5AA",
+  "#71873E",
+  "#A2D691",
+  "#FEEAB3",
+  "#7CC079",
+  "#92AA4C",
+  "#4E6025"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Biomass of animal taxa in forests of different climatic regions. The barplot shows the distribution of fresh biomass between litter and topsoil (0–5 cm; means ± 1 SD) in southern taiga, mixed broadleaved, beech, monsoon, and rainforests. The bubble plot shows the distribution of fresh biomass among dominant taxonomic groups and trophic guilds (for predatory and bacterivorous nematodes) in different forest types. The size of the bubbles is proportional to the biomass; animal groups are sorted by descending total biomass across the studied forests.",
+ "w": 1800,
+ "h": 1578
+}

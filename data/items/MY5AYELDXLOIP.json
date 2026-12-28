@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYELDXLOIP",
+ "title": "The long-term evolution of C4 biomass over East Asia and global climate",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Ocean",
+  "Precipitation",
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Jet-induced rainfall seasonality and C&lt;sub&gt;4&lt;/sub&gt; migration over East Asia",
+ "authors": "Da J, Sun C, Serach L, Gallagher T, Lu H, Huntington K, Feng R, Zhang H, Wang H, Ji S, Sharp Z, Ji J, Breecker DO",
+ "url": "https://doi.org/10.1038/s41467-026-74312-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5E7C3",
+  "#5AB3AC",
+  "#D7B368",
+  "#04655F",
+  "#B3DE8A",
+  "#FFDD54",
+  "#8C540E",
+  "#A2CFD9"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "The long-term evolution of C4 biomass over East Asia and global climate. a Atmospheric CO2 estimates based on published proxy records via Bayesian inversion5. The dark line and shade show median and 68% credible interval, respectively. b LR04 benthic δ18O stack91. c Normalized meridional sea surface temperature gradient (ΔSSTnorm) based on the differences of compiled SST records from tropical and mid-latitude oceans (green curve) and from tropical and high-latitude oceans27 (brown curve, see “Methods”, Fig. S1). d Black carbon δ13C from IODP (Integrated Ocean Drilling Program) U1430 in the Japan Sea11. e Sediment organic matter δ13C from the G3 drilling core on the North China Plain9. f Black carbon δ13C from Lingtai section at southern CLP10. Arrows in (d–f) mark the timing of C4 expansion. g Reconstructed δ18O values of soil water (δ18Osw) from this study, color-coded by sampling sites. h Schematic diagram showing the meridional migration of the summer position of the westerly jet stream, drawn to be consistent with meridional temperature gradient (MTG) changes inferred from benthic δ18O and ΔSSTnorm. The oscillations in CLP (Chinese Loess Plateau) δ18Osw (g) and the various organic carbon δ13C records (d–f) can be understood as responses to changes in rainfall seasonality controlled by the movement of the westerly-jet tracking summer rain band.",
+ "w": 1495,
+ "h": 2047
+}

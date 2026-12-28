@@ -1,0 +1,38 @@
+{
+ "id": "MY5ELZNHL18XO",
+ "title": "Experimentally derived nutrient limitation patterns on a background of estimated nitrate upwelling",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation",
+ "authors": "Browning TJ, Moore CM",
+ "url": "https://doi.org/10.1038/s41467-023-40774-0",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#98B5CD",
+  "#D5A498",
+  "#886F4D",
+  "#7997B2",
+  "#D36816",
+  "#82A879",
+  "#FBC4BD",
+  "#58B2E5"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Experimentally derived nutrient limitation patterns on a background of estimated nitrate upwelling. Upwelled nitrate was calculated by multiplying the concentration of nitrate immediately below the mixed layer by wind-stress derived Ekman upwelling velocity. Regions of elevated soluble aerosol Fe deposition are highlighted. See Fig. 1 for symbol definitions. Source data are provided in Supplementary Data 1.",
+ "w": 1523,
+ "h": 758
+}

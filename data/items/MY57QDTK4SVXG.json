@@ -1,0 +1,39 @@
+{
+ "id": "MY57QDTK4SVXG",
+ "title": "Impacts of temperature change on yields of four major crops",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Agriculture & Food",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "New science of climate change impacts on agriculture implies higher social cost of carbon",
+ "authors": "Moore FC, Baldos U, Hertel T, Diaz D",
+ "url": "https://doi.org/10.1038/s41467-017-01792-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEC44E",
+  "#31A353",
+  "#3281BD",
+  "#DE2C26",
+  "#A2D1C4",
+  "#F59578",
+  "#FEF1BF",
+  "#D86212"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Impacts of temperature change on yields of four major crops. Based on a meta-analysis of 1010 point-estimates from 56 studies (see Methods section). Darkest, middle, and lightest lines show responses at the 75th, 50th, and 25th quantiles of baseline growing-season temperature, respectively. Dashed lines show the 95% confidence interval based on 750 block bootstraps, blocking at the study level. Plotted response curves are for temperature only and do not include CO2 fertilization or adaptation. Temperature changes are relative to a local 1995–2005 baseline. The histograms show the number of observations by crop and level of warming used to estimate the response functions. In subsequent analyses, yield losses >100% are set to losses of 99%",
+ "w": 1800,
+ "h": 1688
+}

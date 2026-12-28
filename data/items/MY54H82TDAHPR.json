@@ -1,0 +1,35 @@
+{
+ "id": "MY54H82TDAHPR",
+ "title": "Land subsidence in global deltas",
+ "types": [
+  "0103"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Global subsidence of river deltas",
+ "authors": "Ohenhen LO, Shirzaei M, Davis JL, Tiwari A, Nicholls R, Dasho O, Sadhasivam N, Seeger K, Werth S, Chadwick AJ, Onyike F, Lucy J, Atkins C, Daramola S, Ankamah A, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09928-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#07306B",
+  "#4291C4",
+  "#1D6DB0",
+  "#FEC801",
+  "#ED1100",
+  "#FFFF69",
+  "#87BDDC",
+  "#5E541F"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Land subsidence in global deltas. Each circle represents the location of the 40 deltas evaluated in this study, colour-coded by the average land subsidence rate. The size of the circle represents the percentage of the delta area subsiding faster than geocentric SLR. For visualization purposes, the geocentric SLR rate is shown as a colour gradient over entire watersheds or basins, although this does not represent the actual extent of exposure. Global coastlines are based on public-domain data from the CIA World DataBank II (using GSHHG (Global Self-consistent, Hierarchical, High-resolution Geography Database)), distributed with MATLAB. The delta basin polygons were obtained along with the sediment flux dataset from ref. 29.Source data",
+ "w": 1800,
+ "h": 954
+}

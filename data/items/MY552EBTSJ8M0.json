@@ -1,0 +1,38 @@
+{
+ "id": "MY552EBTSJ8M0",
+ "title": "Water use in Beijing for 2003–2018",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Water Resources",
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "South-to-North Water Diversion stabilizing Beijing's groundwater levels",
+ "authors": "Long D, Yang W, Scanlon BR, Zhao J, Liu D, Burek P, Pan Y, You L, Wada Y",
+ "url": "https://doi.org/10.1038/s41467-020-17428-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4E80BD",
+  "#72CCFF",
+  "#019833",
+  "#BE504C",
+  "#FCB861",
+  "#FF6702",
+  "#9999FF",
+  "#016BD0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Water use in Beijing for 2003–2018.a Annual water use (bars) in terms of different water sources (km3) and annual fractions of total water use (lines), including SW, GW, diverted, and reclaimed water. b Monthly water use in terms of different water sources (mm in terms of water thickness or million m3 in terms of volume). c Annual water use (bars) in terms of different water use sectors (km3) and their annual fractions of total water use (lines), including domestic (i.e., households, service sector, and construction), agricultural, industrial, and environmental water use. d Monthly water use in terms of different water use sectors (mm in terms of water thickness or million m3 in terms of volume). (mon) refers to monthly in terms of line graphs in (b, d).",
+ "w": 1800,
+ "h": 913
+}

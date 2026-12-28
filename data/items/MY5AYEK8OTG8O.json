@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEK8OTG8O",
+ "title": "Identification of record-shattering droughts, and the evolution of the regional and global drought areas for the major maize-producing regions",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Drought",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global record-shattering breadbasket droughts emerge from moderately extreme regional events",
+ "authors": "Li J, Zscheischler J, Bevacqua E",
+ "url": "https://doi.org/10.1038/s41467-026-70700-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FB7F72",
+  "#FDB462",
+  "#FDD601",
+  "#89CCC1",
+  "#5A9A7F",
+  "#3C60D3",
+  "#C8AA01",
+  "#F3CB32"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Identification of record-shattering droughts, and the evolution of the regional and global drought areas for the major maize-producing regions. a Representative time series of annual global drought area (%) derived from a random ensemble member of the model MIROC6. While record-breaking droughts are events that exceed all previous values by any margin (shown in blue), a record-shattering drought occurs when the annual drought area exceeds the previous record by at least 5% (red). b The six major maize-producing regions. c,d Stacked multi-model mean of the annual drought area for the six regions and globally, defined as the percentage of the global maize area under drought (Methods), under a moderate (SSP2-4.5, panel c) and high (SSP5-8.5, panel d) emission scenarios. The error bars for the global drought area indicate the inter-model range.",
+ "w": 1800,
+ "h": 1611
+}

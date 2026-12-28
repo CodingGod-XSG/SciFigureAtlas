@@ -1,0 +1,38 @@
+{
+ "id": "MY54H832L8OJ9",
+ "title": "Retreat of ice fronts with increasing warming",
+ "types": [
+  "0902",
+  "0705"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Mapping tipping risks from Antarctic ice basins under global warming",
+ "authors": "Winkelmann R, Garbe J, Donges JF, Albrecht T",
+ "url": "https://doi.org/10.1038/s41558-025-02554-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B30425",
+  "#C0D3F5",
+  "#9EBDFD",
+  "#799BF6",
+  "#2266A4",
+  "#EFCCB4",
+  "#EC8268",
+  "#F0AF8D"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Retreat of ice fronts with increasing warming. Colour shadings (red–blue) show the modelled equilibrium ice extent (elevations in metres above sea level, m a.s.l.) for different global warming levels (ΔGMT in °C, starting from the initial, pre-industrial state, shown as blue line) along the transects indicated in the central map panel. Black–grey colour shadings indicate the respective changes in the bedrock topography as it lifts up with reducing ice load (the initial, pre-industrial bedrock topography is shown as a grey line). Observed Antarctic bed topography shown in the central map panel from the Bedmap2 dataset (ref. 95).",
+ "w": 1800,
+ "h": 1592
+}

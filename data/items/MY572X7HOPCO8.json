@@ -1,0 +1,36 @@
+{
+ "id": "MY572X7HOPCO8",
+ "title": "Glacier locations and examples",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Ice-marginal proglacial lakes enhance outlet glacier velocities across Greenland",
+ "authors": "Harpur CM, Smith MW, Carrivick JL, Quincey DJ, Taylor L",
+ "url": "https://doi.org/10.1038/s43247-026-03363-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#054A73",
+  "#C99094",
+  "#9DBACE",
+  "#DC1A22",
+  "#EBA2AB",
+  "#33607F",
+  "#82A2B9",
+  "#5782A1"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Glacier locations and examples. a Map of glacier locations and ice sheet regions overlaid on the ITS_LIVE 2017 annual velocity mosaic. b An example lake terminating outlet glacier in southwest Greenland with the digitised flowline and sampling boxes. Background is Sentinel-2 imagery from August 2019. c–g show example lake- and land-terminating study glaciers from the (c) central-west (CW), (d) northwest (NW), (e) north (NO), (f) northeast (NE), and (g) southeast (SE) regions. Numbers denote the number of lake- and land-terminating glaciers sampled within each region.",
+ "w": 1800,
+ "h": 1426
+}

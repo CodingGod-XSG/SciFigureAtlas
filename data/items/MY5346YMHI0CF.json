@@ -1,0 +1,35 @@
+{
+ "id": "MY5346YMHI0CF",
+ "title": "Difference in acclimation response ratio (ARR) between assay endpoint definitions of critical thermal limits, a CTmax (k = 803) and b CTmin (k = 571)",
+ "types": [
+  "0502"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Meta-analysis reveals weak but pervasive plasticity in insect thermal limits",
+ "authors": "Weaving H, Terblanche JS, Pottier P, English S",
+ "url": "https://doi.org/10.1038/s41467-022-32953-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7478A6",
+  "#FDEB5C",
+  "#68BFA5",
+  "#AADF82",
+  "#93C7C2",
+  "#FDF294",
+  "#533B83",
+  "#C2E9A4"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Difference in acclimation response ratio (ARR) between assay endpoint definitions of critical thermal limits, a CTmax (k = 803) and b CTmin (k = 571).The endpoint of the assay is the behaviour at which the critical thermal limit is taken. Excluding ‘Death’, variables can be read as ‘Loss of…’. 95% confidence intervals (95% CIs) are depicted in heavy black lines (sometimes hidden by the mean data point, depicted by a diamond symbol), prediction intervals in thin black lines. The size of each data point is proportional to the precision of the study (1/SE (Standard Error)). k = number of effect sizes per group. Asterisk indicates that 95% CIs do not overlap, brackets on the right show that the reference group is larger than marked groups, on the left, smaller.",
+ "w": 1800,
+ "h": 1080
+}

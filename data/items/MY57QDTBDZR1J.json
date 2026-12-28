@@ -1,0 +1,37 @@
+{
+ "id": "MY57QDTBDZR1J",
+ "title": "Productivity response to summer temperature by region",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2018,
+ "paper": "Growing climatic sensitivity of U.S. agriculture linked to technological change and regional specialization",
+ "authors": "Ortiz-Bobea A, Knippenberg E, Chambers RG",
+ "url": "https://doi.org/10.1126/sciadv.aat4343",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3D4FD4",
+  "#6CBC68",
+  "#6977DE",
+  "#8590E2",
+  "#2B3FB0",
+  "#A1ABEB",
+  "#BEC6F6",
+  "#3B7039"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Productivity response to summer temperature by region. The overlay of blue response functions for each region corresponds to 1000 response functions derived from bootstrapped regressions in which years of data (1960–2004) were sampled with replacement. Mean and 95% confidence bands derived from the bootstrapped regressions are represented in darker lines. Functions were estimated separately for each USDA Climate Hub region based on state-level TFP and summer (June to August) weather data (see Materials and Methods). The green histograms below the response curves represent the percent of the time spent in each temperature bin during the summer season.",
+ "w": 1800,
+ "h": 1076
+}

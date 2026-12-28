@@ -1,0 +1,38 @@
+{
+ "id": "MY5GCKXBZWASX",
+ "title": "Evolution of the Antarctic Ice Sheet over the next centuries up to the end of the millennium",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "From short-term uncertainties to long-term certainties in the future evolution of the Antarctic Ice Sheet",
+ "authors": "Coulon V, Klose AK, Edwards T, Turner F, Pattyn F, Winkelmann R",
+ "url": "https://doi.org/10.1038/s41467-025-66178-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBFABA",
+  "#FACA8F",
+  "#440A66",
+  "#FAA06E",
+  "#16053B",
+  "#73157A",
+  "#F87460",
+  "#D03978"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Evolution of the Antarctic Ice Sheet over the next centuries up to the end of the millennium. Evolution of the Antarctic Ice Sheet over the next centuries up to the end of the millennium under emission pathways SSP1-2.6 (a, b) and SSP5-8.5 (c, d) as determined by the ice-sheet models Kori-ULB (a, c) and PISM (b, d) by 2100 and 2300 as well as 2500 and 3000 (committed). Shown is the probability of being ungrounded at these different points in time throughout this millennium. Gray regions correspond to locations where there is a 0% probability of being ungrounded.",
+ "w": 1800,
+ "h": 1590
+}

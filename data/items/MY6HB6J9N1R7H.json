@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6J9N1R7H",
+ "title": "Pipeline architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Machine Intelligence",
+ "year": 2024,
+ "paper": "Realistic morphology-preserving generative modelling of the brain",
+ "authors": "Tudosiu PD, Pinaya WHL, Ferreira Da Costa P, Dafflon J, Patel A, Borges P, Fernandez V, Graham MS, Gray RJ, Nachev P, Ourselin S, Cardoso MJ",
+ "url": "https://doi.org/10.1038/s42256-024-00864-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CBE3FE",
+  "#F9CCB1",
+  "#D582D6",
+  "#D0EA88",
+  "#FE6565",
+  "#FCFC85",
+  "#086CD0",
+  "#86B83D"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Pipeline architecture. The VQ-VAE and transformer two-stage training and inference pipeline is shown. During the VQ-VAE training (blue arrow) a Codebook representation is learned in order to minimise the reconstruction loss between the Input image and Output image. For stability a consistency loss is applied to the Codebook elements in regards to the Encoded image. For the Transformer training the autoregressive conditional generation is learned via a cross-entropy loss applied to the Rasterized code. For inference the Transformer is conditioned on the variables of interest and generates on token at a time, once the whole sequence is generated it is reshaped into a Tokenized encoded image and fed through the Codebook to the Decoder in order to obtain the Output image.",
+ "w": 1800,
+ "h": 834
+}

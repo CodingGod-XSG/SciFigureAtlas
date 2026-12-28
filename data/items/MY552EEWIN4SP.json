@@ -1,0 +1,39 @@
+{
+ "id": "MY552EEWIN4SP",
+ "title": "Dengue cases, climate variability and serotype dominance in Singapore",
+ "types": [
+  "0603",
+  "0303"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Climate variation and serotype competition drive dengue outbreak dynamics in Singapore",
+ "authors": "Finch E, Chang CC, Kucharski A, Sim S, Ng LC, Lowe R",
+ "url": "https://doi.org/10.1038/s41467-025-66411-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#79AC40",
+  "#8179B8",
+  "#34B5C5",
+  "#ED6C47",
+  "#DDBF00",
+  "#4952A2",
+  "#F3B78C",
+  "#FB9562"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Dengue cases, climate variability and serotype dominance in Singapore. Figure showing over two decades of epidemiological and climatic data for Singapore. A Bars show weekly dengue incidence per 100,000 population from 1 January 2000 to 31 December 2022. B Stacked bars show the proportion of each serotype detected through virus surveillance. To calculate this, we aggregate the number of serotyped cases for DENV1-4 at a monthly level and divide each by the total number of cases serotyped in that month. C Line graph showing weekly Niño 3.4 sea surface temperature anomalies (SSTAs), dashed lines indicate +0.5 °C and −0.5 °C, which are often used as thresholds to define El Niño and La Niña events. Blue shading indicates negative values of the Niño 3.4 index (indicating La Niña conditions), while orange shading indicates positive values, associated with El Niño conditions. Heatmaps for (D) monthly mean maximum temperature (°C), E total precipitation (mm), and F mean absolute humidity (g/m3).",
+ "w": 1800,
+ "h": 1510
+}

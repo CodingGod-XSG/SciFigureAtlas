@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4V2WXS0X",
+ "title": "Performance gains of the transport-informed model and predictive attribution from land surface and near-surface atmospheric inputs",
+ "types": [
+  "1002",
+  "0106"
+ ],
+ "topics": [
+  "Soil Moisture"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Upwind terrestrial influences on soil moisture variability across South America",
+ "authors": "Huang F, Jiang S, Shangguan W, Camps-Valls G, Winkler A, Li W, Duveiller G, Reimers C, Zhao W, Reichstein M, Dai Y",
+ "url": "https://doi.org/10.1038/s41467-026-75637-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#42759E",
+  "#EBB1A6",
+  "#294683",
+  "#F2CAC1",
+  "#1F246F",
+  "#E3867A",
+  "#6D9B9C",
+  "#BE6546"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Performance gains of the transport-informed model and predictive attribution from land surface and near-surface atmospheric inputs. a Spatial-context gain (ΔR²) from the local-only model; positive values (red) indicate that adding non-directional spatial context improves skill. b Transport-informed gain (ΔR2) from spatial-context model; positive values indicate the additional gain from transport-informed directionality. Panels a and b share the ΔR2 color scale. c Total upwind contribution: for each target grid cell, the fraction of predictive attribution originating from all upwind terrestrial grid cells, computed as the summed absolute attribution over upwind cells normalized by the summed absolute attribution over all input grid cells in its 21 × 21 window (a value of 100% indicates complete dependence on upwind information). Upwind cells are identified with UTrack34 (Methods); predictive attribution is from expected gradients38 (Methods). The two insets show, for two representative target cells (yellow points), how this attribution is distributed across the surrounding source cells; colors give the per-cell contribution (% of that target cell’s total attribution), so the value mapped in c equals the sum over the upwind cells shown in each inset. Gray arrows are climatological 850 hPa wind vectors from ERA5 (2001–2018). d Contribution by variable (%), showing the share of total upwind predictability assigned to each terrestrial variable (summing to 100% across all eight variables) in the transport-informed model. It is estimated by the fraction of total absolute attribution over all upwind grid cells assigned to each variable. Variables include leaf area index (LAI), sea surface temperature (SST), air temperature at 2 m (TA), surface downward shortwave radiation (SSRD)",
+ "w": 1800,
+ "h": 1461
+}

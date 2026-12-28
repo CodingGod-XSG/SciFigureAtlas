@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEIMDTEXO",
+ "title": "Spatial distribution of differences in distance at the threshold of 30 mm/3 hours (DIST30) between the late period (2001-2020) and the early period (1980-1999)",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Precipitation",
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Global expansion of tropical cyclone precipitation footprint",
+ "authors": "Qin L, Zhu L, Liu B, Li Z, Tian Y, Mitchell G, Shen S, Xu W, Chen J",
+ "url": "https://doi.org/10.1038/s41467-024-49115-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C34E4A",
+  "#3270AB",
+  "#F5BDAA",
+  "#92BEDF",
+  "#F19170",
+  "#559FCC",
+  "#861625",
+  "#135395"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of differences in distance at the threshold of 30 mm/3 hours (DIST30) between the late period (2001-2020) and the early period (1980-1999).Bars show the percentages of increasing and decreasing areas in each ocean basin/region. The cross indicates the difference at the location passed the Mann-Whitney test on the regression model of time series at the 99% significance level. DIST30 is collected within 4° grid cells for clear visualization of spatial patterns.",
+ "w": 1800,
+ "h": 991
+}

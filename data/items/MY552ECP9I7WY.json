@@ -1,0 +1,38 @@
+{
+ "id": "MY552ECP9I7WY",
+ "title": "Direct and indirect effects of tree species richness, asynchrony, drought-tolerance diversity, and CWMs of drought-toler",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Drought",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2021,
+ "paper": "Species richness stabilizes productivity via asynchrony and drought-tolerance diversity in a large-scale tree biodiversity experiment",
+ "authors": "Schnabel F, Liu X, Kunz M, Barry KE, Bongers FJ, Bruelheide H, Fichtner A, Härdtle W, Li S, Pfaff CT, Schmid B, Schwarz JA, Tang Z, Yang B, Bauhus J, von Oheimb, et al",
+ "url": "https://doi.org/10.1126/sciadv.abk1643",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2E6DA7",
+  "#2B5D35",
+  "#84A3C2",
+  "#99C0E0",
+  "#BA0D0E",
+  "#C5DBEA",
+  "#327FC6",
+  "#648FB6"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Direct and indirect effects of tree species richness, asynchrony, drought-tolerance diversity, and CWMs of drought-tolerance traits on the two components of stability, the temporal mean (μAWP) and the temporal SD of productivity (σAWP).μAWP and σAWP represent overyielding and variance buffering effects, respectively. Increases in μAWP enhance stability through overyielding—a higher productivity in mixtures versus monocultures—and decreases in σAWP enhance stability through buffered variations in productivity. All drivers hypothesized to influence stability, i.e., species richness, functional diversity of stomatal control (FD stomatal control), functional diversity of resistance-acquisition (FD resistance-acquisition), CWM of stomatal control (CWM stomatal control), CWM of resistance-acquisition (CWM resistance-acquisition), and asynchrony, were tested for their effects on μAWP and σAWP. Only significant pathways (P < 0.05) are shown here to avoid overplotting (see fig. S11 for the full model). Population stability was not included in this analysis as it did not respond to diversity nor CWM traits (Fig. 4). The sketches schematically illustrate the trait gradients: water-spending versus water-saving stomatal control (few versus abundant stomata) and resistant versus acquisitive (high versus low cavitation resistance). The SEM fit the data well (Fisher’s C = 9.7, global P = 0.28, df = 8, n = 218 plots). Data are based on a long, experimental species richness gradient with mixtures of 2, 4, 8, 16, and 24 tree species. Examined variables are shown as boxes and relationships as directional arrows with significant positive effects in blue, significant negative effects in red, and nonsignificant paths in dashed blue. Standardized (significant) path coefficients are shown next",
+ "w": 1800,
+ "h": 909
+}

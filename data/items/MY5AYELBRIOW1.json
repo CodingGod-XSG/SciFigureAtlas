@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYELBRIOW1",
+ "title": "Flood maps including sea-level rise to 2300",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Flood",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Quantifying UK coastal flood exposure under future sea-level rise to 2300",
+ "authors": "Palmer MD, Savage J, Bates PD, Neal J",
+ "url": "https://doi.org/10.1038/s41467-026-74982-1",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A50F15",
+  "#FA9172",
+  "#C88B87",
+  "#D67063",
+  "#C7534D",
+  "#B93938",
+  "#A15E60",
+  "#DBACAE"
+ ],
+ "hues": [
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Flood maps including sea-level rise to 2300.A Flood inundation map for the UK based on the 1-in-200-year return period for the present day and with sea-level rise for Storylines B and H2 at 2300 in the absence of flood defences, as indicated in the figure legend. Panels B–E show local flood maps for Belfast, Cardiff, Edinburgh and London.",
+ "w": 1800,
+ "h": 1194
+}

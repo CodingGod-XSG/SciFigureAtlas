@@ -1,0 +1,35 @@
+{
+ "id": "MY572XAW2G94U",
+ "title": "Regional and urban–rural actor patterns in adaptation",
+ "types": [
+  "0405"
+ ],
+ "topics": [],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "A global assessment of actors and their roles in climate change adaptation",
+ "authors": "Petzold J, Hawxwell T, Jantke K, Gonçalves Gresse E, Mirbach C, Ajibade I, Bhadwal S, Bowen K, Fischer AP, Joe ET, Kirchhoff CJ, Mach KJ, Reckien D, Segnon AC,, et al",
+ "url": "https://doi.org/10.1038/s41558-023-01824-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C55426",
+  "#A3CBE7",
+  "#0C70AA",
+  "#F47C1F",
+  "#5FA2CD",
+  "#28613B",
+  "#B36DA7",
+  "#F8BE7C"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Regional and urban–rural actor patterns in adaptation. Relative frequency of actor types reported in publications per settlement type and region. Source data",
+ "w": 1800,
+ "h": 1273
+}

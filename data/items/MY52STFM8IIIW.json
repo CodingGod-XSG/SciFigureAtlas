@@ -1,0 +1,37 @@
+{
+ "id": "MY52STFM8IIIW",
+ "title": "Location of sampled sites and monthly precipitation",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Non-structural carbohydrates mediate seasonal water stress across Amazon forests",
+ "authors": "Signori-Müller C, Oliveira RS, Barros FV, Tavares JV, Gilpin M, Diniz FC, Zevallos MJM, Yupayccana CAS, Acosta M, Bacca J, Chino RSC, Cuellar GMA, Cumapa ERM, M, et al",
+ "url": "https://doi.org/10.1038/s41467-021-22378-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#09519C",
+  "#F4A582",
+  "#D55F4D",
+  "#B2192B",
+  "#94C5DE",
+  "#4792C2",
+  "#680C1F",
+  "#E4191B"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Location of sampled sites and monthly precipitation. The map depicts mean annual precipitation in South America (mm year−1). The Amazon basin is bounded by the black outline. Bar plots show the monthly precipitation for each site, blue represents precipitation >100 mm month−1 and red ≤100 mm month−1. Data for the map and bar plots are from WorldClim v2 (1970–2010, 30 s resolution)51.",
+ "w": 1800,
+ "h": 1393
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY572XADHQG7R",
+ "title": "Relationship between atmospheric CO2 and MAP in early Eocene climate model simulations for various localities",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Carbon & Emissions",
+  "Ocean"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Enhanced marine burial of terrestrial organic carbon through the Palaeocene-Eocene Thermal Maximum",
+ "authors": "Inglis GN, Hemingway JD, Stockey RG, Hollingsworth EH, Valdes PJ, Farnsworth A, Elling FJ, Badger MPS, Zhao X, Pancost RD, Pearson A, Gernon TM, Hilton RG",
+ "url": "https://doi.org/10.1038/s41561-026-02012-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6AB6AC",
+  "#844F0D",
+  "#006159",
+  "#CBB08A",
+  "#79733F",
+  "#E9D9B9",
+  "#B88844",
+  "#9C6E30"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Relationship between atmospheric CO2 and MAP in early Eocene climate model simulations for various localities. Each data point represents the multi-model mean from the DeepMIP model ensemble38 relative to a pre-industrial ×1 CO2 simulation. Colours refer to individual sites in our proxy compilation. Each site is fitted with a linear regression with 68% confidence intervals shown. Source data",
+ "w": 1594,
+ "h": 1139
+}

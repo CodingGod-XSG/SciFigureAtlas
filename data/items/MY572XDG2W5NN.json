@@ -1,0 +1,35 @@
+{
+ "id": "MY572XDG2W5NN",
+ "title": "Multimodel mean change in marine animal biomass under strong-mitigation and high-emissions scenarios",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2021,
+ "paper": "Next-generation ensemble projections reveal higher climate risks for marine ecosystems",
+ "authors": "Tittensor DP, Novaglio C, Harrison CS, Heneghan RF, Barrier N, Bianchi D, Bopp L, Bryndum-Buchholz A, Britten GL, Büchner M, Cheung WWL, Christensen V, Coll M,, et al",
+ "url": "https://doi.org/10.1038/s41558-021-01173-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFCDCD",
+  "#CDCDFF",
+  "#D7A5CD",
+  "#FF0202",
+  "#0101FF"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Multimodel mean change in marine animal biomass under strong-mitigation and high-emissions scenarios. a, CMIP5. b, CMIP6. Blue colouring represents strong mitigation, and red represents high emissions. Coloured dots indicate years with higher ensemble means for CMIP5. All values relative to standardized reference period (1990–1999). Solid coloured lines indicate ensemble means; shaded areas indicate inter-model standard deviation. Vertical grey shaded area and line indicate reference decade and first year of projection after historical period, respectively. The full ensemble of MEMs is included for CMIP5 (7 models using IPSL and 5 models using GFDL, n = 12) and CMIP6 (9 models using IPSL and 7 models using GFDL, n = 16).",
+ "w": 1800,
+ "h": 671
+}

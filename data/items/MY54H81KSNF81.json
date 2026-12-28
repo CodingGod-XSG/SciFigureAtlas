@@ -1,0 +1,37 @@
+{
+ "id": "MY54H81KSNF81",
+ "title": "Effects of experimental OTC warming on ecosystem ER",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Environmental drivers of increased ecosystem respiration in a warming tundra",
+ "authors": "Maes SL, Dietrich J, Midolo G, Schwieger S, Kummu M, Vandvik V, Aerts R, Althuizen IHJ, Biasi C, Björk RG, Böhner H, Carbognani M, Chiari G, Christiansen CT, Cl, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07274-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#346799",
+  "#6E9CC9",
+  "#A9D1EB",
+  "#A02C04",
+  "#8ABADE",
+  "#E9CB9F",
+  "#D59B21",
+  "#EFE343"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Effects of experimental OTC warming on ecosystem ER.Experimental warming increased ER across the tundra biome but the magnitude of the response varied across time and space. Effect of OTC warming on ER Hedges’ SMD calculated as (mean ER of the warmed plots − mean ER of the control plots)/pooled standard deviation across the 136 growing season datasets (that is, unique experiment × ER measurement year combinations). On the top of the graph, a blue diamond shows the mean estimate (est. = 0.57 and 95% CI [0.44–0.70], error bars) of the ER response across the 136 datasets, as well as the Q value testing for heterogeneity and P value from the meta-analysis. Black dots represent ER Hedges’ SMDs of individual datasets and 95% CIs (black error bars) in alphabetical and chronological order. Individual datasets are represented by the experiment ID in black (left) and ER measurement year (right) in a colour scale ranging from dark blue, light blue, orange to red which represents increasingly longer warming duration at the time of ER measurements. Experiments with more than 1 year of ER data are grouped. See Supplementary Tables 1, 2 and 4 for details on the datasets and SMD and CI values. The black dashed vertical line (SMD = 0) represents no change in ER with warming whereas the areas to the right and left of it represent increased (SMD > 0) versus decreased (SMD < 0) ER with warming. Dashed vertical lines (x = 0.2, 0.5, 0.8 and −0.2, −0.5, −0.8) reflect small, medium and large positive and negative Hedges’ SMD, that is, increasingly greater ER increases and decreases with warming.",
+ "w": 1800,
+ "h": 1411
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY52STG6C63TA",
+ "title": "Responses of fish diversity to human activities across river network positions",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "River & Basin",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2026,
+ "paper": "A unified analysis of global riverine eDNA reveals common associations of fish biodiversity with drainage characteristics",
+ "authors": "Zhang Y, Zhang H, Akashi H, Albouy CP, Andres KJ, Barquín J, Brantschen J, Connon RE, Craine JM, Gleeson D, Goldenberg-Vilar A, González-Ferreras AM, Hatzenbuhl, et al",
+ "url": "https://doi.org/10.1038/s41559-026-03106-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4CEE3",
+  "#D42B86",
+  "#E08A2A",
+  "#0DAFAB",
+  "#0D9247",
+  "#A6E7EA",
+  "#D0E1A5",
+  "#E680B0"
+ ],
+ "hues": [
+  "purple",
+  "teal",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Responses of fish diversity to human activities across river network positions. Relationships between catchment area and diversity–human activities slopes for species richness (a), functional redundancy (b), MNTD (c) and genetic diversity (d) estimated from GLMMs based on 1,000 replicates of random 70% downsampling. Human activities were represented by night-time light data, and catchment area was used as a proxy for the position in the river network. Solid lines represent the mean marginal effect of catchment area derived from unified diversity metrics, while dashed lines correspond to the original individually reported or conventional metrics. Shaded areas indicate the 95% confidence intervals of the marginal effects. Slopes reflect the strength and direction of biodiversity responses to night-time light intensity. Negative slopes indicate stronger biodiversity loss with increasing human activities. All P values reflect the proportion of reshuffled models (1,000 times), with estimated effects exceeding the median of the downsampling distribution. P < 0.001 indicates that none of the 1,000 reshuffling iterations resulted in an estimated slope exceeding the median of the downsampling distribution. Source data",
+ "w": 1800,
+ "h": 1543
+}

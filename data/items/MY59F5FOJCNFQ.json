@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5FOJCNFQ",
+ "title": "Highly populated regions in South, East, and Southeast Asia are at high risk of increased eutrophication due to large an",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Societal decisions about climate mitigation will have dramatic impacts on eutrophication in the 21<sup>st</sup> century",
+ "authors": "Sinha E, Michalak AM, Calvin KV, Lawrence PJ",
+ "url": "https://doi.org/10.1038/s41467-019-08884-w",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAC548",
+  "#FAE6A7",
+  "#F47B26",
+  "#F6A723",
+  "#EB3C20",
+  "#F8D985",
+  "#96C6DE",
+  "#294485"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Highly populated regions in South, East, and Southeast Asia are at high risk of increased eutrophication due to large and robust projected increase in fertilizer application rates. a Fertilizer usage per unit area for the historical period (1976–2005) averaged across the 30 years. b Projected change in fertilizer usage per unit area by the end-of-the-century period (2071–2100) relative to the historical period, averaged across the 30 years and six scenarios and shown only for regions where at least five of the six scenarios agree on the direction of change from the historical to the end-of-the-century period. a Regions shown in white have no fertilizer usage; b regions shown in white either have no fertilizer usage or do not have at least five scenarios with a consistent direction of change",
+ "w": 1800,
+ "h": 2040
+}

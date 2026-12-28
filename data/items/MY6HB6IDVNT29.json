@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6IDVNT29",
+ "title": "Conceptual model for sedimentation during the last glaciation (MIS2)",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Meltwater sediment transport as the dominating process in mid-latitude trough mouth fan formation",
+ "authors": "Bellwald B, Planke S, Becker LWM, Myklebust R",
+ "url": "https://doi.org/10.1038/s41467-020-18337-4",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8C7559",
+  "#BDA684",
+  "#3DACA1",
+  "#A8D3E3",
+  "#735C3E",
+  "#D9CBA8",
+  "#5A4525"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Conceptual model for sedimentation during the last glaciation (MIS2).Meltwater turbidites and turbid-surface plumites are the dominating processes, and result in channel-levee systems on the North Sea Fan. Continuous sediment transport in water-rich flows build an up to 450 m thick sediment sequence in the time period of 23 to 19 ka. Dimensions are approximate, and given in km.",
+ "w": 1800,
+ "h": 1018
+}

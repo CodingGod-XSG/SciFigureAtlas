@@ -1,0 +1,38 @@
+{
+ "id": "MY54H87OX1MSX",
+ "title": "Global distribution of grassland greenhouse gas (GHG) balance during the period 1981–2010",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Climate warming from managed grasslands cancels the cooling effect of carbon sinks in sparsely grazed and natural grasslands",
+ "authors": "Chang J, Ciais P, Gasser T, Smith P, Herrero M, Havlík P, Obersteiner M, Guenet B, Goll DS, Li W, Naipal V, Peng S, Qiu C, Tian H, Viovy N, Yue C, Zhu D",
+ "url": "https://doi.org/10.1038/s41467-020-20406-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D46956",
+  "#3590AB",
+  "#FEF6BF",
+  "#FDDC94",
+  "#2E72EA",
+  "#A1CDE0",
+  "#F4A66B",
+  "#F37346"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Global distribution of grassland greenhouse gas (GHG) balance during the period 1981–2010.a Mean value, b its trend, and c the trends of CO2 fluxes versus non-CO2 fluxes. Negative values in a, the total GHG fluxes, indicate GHG sinks and positive values indicate GHG sources. Negative values in b, the trend of total GHG fluxes, indicate enhanced GHG sinks or decreased GHG emissions, while positive values indicate increased GHG emissions or attenuated GHG sinks.",
+ "w": 1800,
+ "h": 2066
+}

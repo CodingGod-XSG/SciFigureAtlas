@@ -1,0 +1,39 @@
+{
+ "id": "MY572X11J8O7R",
+ "title": "Schematic and analysis method for AMOC upwelling pathways",
+ "types": [
+  "0902",
+  "0705"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Continued Atlantic overturning circulation even under climate extremes",
+ "authors": "Baker JA, Bell MJ, Jackson LC, Vallis GK, Watson AJ, Wood RA",
+ "url": "https://doi.org/10.1038/s41586-024-08544-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EA792F",
+  "#43B043",
+  "#00AFEE",
+  "#EA9878",
+  "#F8CBB3",
+  "#84B93F",
+  "#CB04D0",
+  "#F5EF5D"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Schematic and analysis method for AMOC upwelling pathways. a,b, Meridional overturning streamfunction in sverdrups (Sv (106 m3 s−1), with 2-Sv contour intervals) from the CMCC-ESM2 pre-industrial control simulation, highlighting the methodology for separating the AMOC’s upwelling pathways. Streamfunctions are shown for the Atlantic (a) and Indo-Pacific (b) oceans north of 34.5° S (indicated by vertical dashed lines) and globally within the Southern Ocean (SO). The 0-Sv streamline is marked by a solid black line and the vertical green line at 34.5° S in b denotes the net volume transport from the Indo-Pacific to the Southern Ocean over the highlighted depth. The coloured circles highlight the meridional overturning circulation strength at these locations. The term IndoPac_ResidualUp is calculated as a residual by rearranging the equation shown below the panels. c,d, Schematic of the AMOC’s upwelling pathways in the present day (c) and under scenarios of extreme GHG or North Atlantic freshwater forcing (d). Transport pathways are sketched, with increasing water mass density illustrated by a colour gradient from yellow to dark green.",
+ "w": 1800,
+ "h": 1553
+}

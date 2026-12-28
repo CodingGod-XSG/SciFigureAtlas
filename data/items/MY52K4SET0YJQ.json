@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4SET0YJQ",
+ "title": "Cumulative heatwave exposure since birth for Brussels, Belgium",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Global emergence of unprecedented lifetime exposure to climate extremes",
+ "authors": "Grant L, Vanderkelen I, Gudmundsson L, Fischer E, Seneviratne SI, Thiery W",
+ "url": "https://doi.org/10.1038/s41586-025-08907-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#890000",
+  "#B7850A",
+  "#4881B2",
+  "#892726",
+  "#CBAB5C",
+  "#A48635",
+  "#88ADCC",
+  "#CC9693"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Fig. 1 | Cumulative heatwave exposure since birth for Brussels, Belgium. a,c,e, Multi-model mean time series of cumulative heatwave exposure for people born in 1960 (a), 1990 (c) and 2020 (e) in 1.5 °C (blue line), 2.5 °C (gold line) and 3.5 °C (red line) pathways. b,d,f, Histograms for 1960 (b), 1990 (d) and 2020 (f) birth cohorts show the pre-industrial sample density of 40,000 bootstrapped lifetime exposures overlaid with final lifetime exposures from the time series of",
+ "w": 1800,
+ "h": 1628
+}

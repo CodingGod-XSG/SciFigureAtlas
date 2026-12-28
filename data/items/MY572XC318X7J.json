@@ -1,0 +1,36 @@
+{
+ "id": "MY572XC318X7J",
+ "title": "Maximum thickening of the mean ice surface possible at Mount Faith according to cosmogenic nuclide burial interpretations",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Long-term limits on maximum ice sheet thickness around central Antarctic Peninsula nunataks",
+ "authors": "North R, Barrows TT, Wilcken K, Stuart FM, Di Nicola L, Le Brocq A, Fogwill CJ",
+ "url": "https://doi.org/10.1038/s43247-026-04202-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1B74B9",
+  "#DCBFAB",
+  "#BAE6F8",
+  "#06A7F2",
+  "#F2911E",
+  "#94D8F4",
+  "#70CBEF",
+  "#27B2E9"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Maximum thickening of the mean ice surface possible at Mount Faith according to cosmogenic nuclide burial interpretations. Orange samples have not been significantly buried by ice while blue samples show evidence of burial. Sample numbers (N.8.XX) are labelled above symbols.",
+ "w": 1800,
+ "h": 1138
+}

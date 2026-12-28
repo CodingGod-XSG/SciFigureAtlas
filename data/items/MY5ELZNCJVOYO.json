@@ -1,0 +1,37 @@
+{
+ "id": "MY5ELZNCJVOYO",
+ "title": "Distribution of permafrost in the baseline (2000–2014) and future (Representative Concentration Pathway 4.5 2041–2060) climates23",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Degrading permafrost puts Arctic infrastructure at risk by mid-century",
+ "authors": "Hjort J, Karjalainen O, Aalto J, Westermann S, Romanovsky VE, Nelson FE, Etzelmüller B, Luoto M",
+ "url": "https://doi.org/10.1038/s41467-018-07557-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#427CA3",
+  "#A2D9B5",
+  "#85BEB1",
+  "#5C96B1",
+  "#F36949",
+  "#F9B89F",
+  "#9D9AC7",
+  "#96BED2"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Distribution of permafrost in the baseline (2000–2014) and future (Representative Concentration Pathway 4.5 2041–2060) climates23. Note that the baseline extent of permafrost (blue) includes future distribution (greenish). The location and observed mean annual ground temperature (MAGT) of the data points (boreholes) are shown with coloured circles",
+ "w": 1800,
+ "h": 1675
+}

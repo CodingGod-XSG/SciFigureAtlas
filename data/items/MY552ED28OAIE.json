@@ -1,0 +1,40 @@
+{
+ "id": "MY552ED28OAIE",
+ "title": "Predicted responses of vegetation sensitivity by the minimalistic hydrological model",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Precipitation",
+  "Atmosphere & Circulation",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Increasing sensitivity of dryland vegetation greenness to precipitation due to rising atmospheric CO<sub>2</sub>",
+ "authors": "Zhang Y, Gentine P, Luo X, Lian X, Liu Y, Zhou S, Michalak AM, Sun W, Fisher JB, Piao S, Keenan TF",
+ "url": "https://doi.org/10.1038/s41467-022-32631-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E38284",
+  "#89B9DB",
+  "#AC6590",
+  "#9A5C43",
+  "#553722",
+  "#624188",
+  "#DA8B5A",
+  "#DA1325"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Predicted responses of vegetation sensitivity by the minimalistic hydrological model. a predicted responses along the aridity index. Different line colors represent different soil types, with thicker lines indicating the estimates based on global land mean values for rooting depth and rainfall depth. Thin lines indicate estimates using other possible value combinations (Supplementary Table 3). b predicted changes of sensitivity due to elevated atmospheric CO2. Three types of CO2 effect are considered, with each line represents a stepwise combination of them (see Methods). The solid lines with shaded areas indicate the ensemble mean and standard deviation of all soil and climate combinations. The results are obtained assuming all vegetation are C3.",
+ "w": 1520,
+ "h": 1432
+}

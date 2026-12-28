@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8MPZ0GQB",
+ "title": "Conceptual diagram showing dual microbial roles in mediating soil carbon dynamics under experimental warming",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Dual roles of microbes in mediating soil carbon dynamics in response to warming",
+ "authors": "Qin S, Zhang D, Wei B, Yang Y",
+ "url": "https://doi.org/10.1038/s41467-024-50800-4",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A38465",
+  "#CEB892",
+  "#FBD88C",
+  "#B59D75",
+  "#94B8E1",
+  "#F0DFBF",
+  "#B90202",
+  "#2C69AD"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Conceptual diagram showing dual microbial roles in mediating soil carbon dynamics under experimental warming. The decreased microbial carbon use efficiency (CUE) and more complex microbial network promote soil heterotrophic respiration (Rh), while preferential microbial decomposition of plant-derived carbon leads to accumulation of microbial necromass and thus elevates the proportion of mineral-associated organic carbon (MAOC). R microbial respiration, G microbial growth.",
+ "w": 1442,
+ "h": 1041
+}

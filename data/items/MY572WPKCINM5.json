@@ -1,0 +1,38 @@
+{
+ "id": "MY572WPKCINM5",
+ "title": "Spatial patterns of climate change threat",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Threats of global warming to the world's freshwater fishes",
+ "authors": "Barbarossa V, Bosmans J, Wanders N, King H, Bierkens MFP, Huijbregts MAJ, Schipper AM",
+ "url": "https://doi.org/10.1038/s41467-021-21655-w",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3B349B",
+  "#703AA5",
+  "#8C80BD",
+  "#6A5FAE",
+  "#F1E545",
+  "#964DA2",
+  "#DC7F6F",
+  "#BF5589"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Spatial patterns of climate change threat. Potentially affected fraction (PAF) of freshwater fish species due to exposure to water flow and temperature extremes beyond current levels, for different global warming levels and two dispersal assumptions. Patterns are based on the median PAF across the GCM–RCP combinations at a five arcminutes resolution (~10 km). Gray denotes no data areas (no species occurring or no data available). Source data are provided as Supplementary Data 2 and 3.",
+ "w": 1800,
+ "h": 2055
+}

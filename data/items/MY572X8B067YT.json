@@ -1,0 +1,38 @@
+{
+ "id": "MY572X8B067YT",
+ "title": "Flow kinematics and statistics computed over the Gulf Stream region from GOFLOW and AVISO",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "An unprecedented view of ocean currents from geostationary satellites",
+ "authors": "Lenain L, Srinivasan K, Barkan R, Pizzo N",
+ "url": "https://doi.org/10.1038/s41561-026-01943-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#303793",
+  "#FBD5AF",
+  "#F86C4E",
+  "#F79C80",
+  "#6298C6",
+  "#DB1B1A",
+  "#BADFF2",
+  "#286CAC"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Flow kinematics and statistics computed over the Gulf Stream region from GOFLOW and AVISO.a, The joint probability density function (JPDF) of normalized strain (α/f) vs normalized vorticity ζ/f. b,c, The conditional average of horizontal divergence (δ/f) (b) and horizontal temperature gradient magnitude (∣ ∇ T∣) (c) on the strain–vorticity distribution. White dashed contour lines in a–c show the contribution to these JPDFs from spatial scales greater than 30 km (using anisotropic uniform low-pass filter), and the green dashed contour lines in a show the corresponding AVISO JPDF, highlighting that large positive vorticity, strong negative horizontal divergence and large temperature gradients are dominated by smaller scale (submesoscale) motions. d,e, The 1D PDF of ζ/f (d) and δ/f (e) computed from GOFLOW (black), GOFLOW low-passed filtered at 30 km (blue) and AVISO (red), confirm consistency in the large-scale dynamics and emphasize that only GOFLOW captures the most intense vorticity and horizontal divergence events (the tails of the distributions). f, Kinetic energy power spectral densities computed from GOFLOW (black) and AVISO (red) demonstrate the extensive range of smaller scales resolved by GOFLOW, with dashed red and black lines showing k−2 and k−3 spectral slopes, respectively. GOFLOW statistics are computed in a 12.8o × 6.6o region on 13 April 2023 from 16:30 UTC to 20:30 UTC. AVISO statistics are computed over the same region using the corresponding daily SSALTO/DUACS product.",
+ "w": 1800,
+ "h": 1545
+}

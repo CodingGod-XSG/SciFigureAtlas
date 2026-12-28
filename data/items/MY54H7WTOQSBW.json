@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7WTOQSBW",
+ "title": "Example attributes of HydroATLAS",
+ "types": [
+  "0101",
+  "0106"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2019,
+ "paper": "Global hydro-environmental sub-basin and river reach characteristics at high spatial resolution",
+ "authors": "Linke S, Lehner B, Ouellet Dallaire C, Ariwi J, Grill G, Anand M, Beames P, Burchard-Levine V, Maxwell S, Moidu H, Tan F, Thieme M",
+ "url": "https://doi.org/10.1038/s41597-019-0300-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEF8BD",
+  "#44D250",
+  "#84E16D",
+  "#18317C",
+  "#3CAC8D",
+  "#AFE3EA",
+  "#C8EE90",
+  "#80BDC8"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Example attributes of HydroATLAS. Top panel: land surface runoff per sub-basin of BasinATLAS (level 10 subdivisions). Bottom panel: natural discharge per river reach of RiverATLAS.",
+ "w": 1800,
+ "h": 2188
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY572X2N93YY0",
+ "title": "Hydrometeorological conditions during extreme UK summer droughts",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Drought",
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Oceanic drivers of UK summer droughts",
+ "authors": "Chevuturi A, Oltmanns M, Tanguy M, Harvey B, Svensson C, Hannaford J",
+ "url": "https://doi.org/10.1038/s43247-025-02367-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1BE98",
+  "#DA9362",
+  "#AFDA7C",
+  "#F8DBC0",
+  "#EEAFD4",
+  "#AD6828",
+  "#65380A",
+  "#A8D1E4"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Hydrometeorological conditions during extreme UK summer droughts. Four extreme summer drought years’ case studies for (a, e, i, m) 1976, (b, f, j, n) 1995, (c, g, k, o) 2018 and (d, h, l, p) 2022, showcasing JJA summer (a–d) SSI3 (shaded), (e–h) SPI3 (shaded), (i–l) mean sea level pressure anomalies (shaded, Pa), and (m–p) 850hPa u-component of wind anomalies (shaded, m/s) with the 8500hPa u-component of wind climatology from 1950 to2020 (contour, 5 m/s).",
+ "w": 1800,
+ "h": 1690
+}

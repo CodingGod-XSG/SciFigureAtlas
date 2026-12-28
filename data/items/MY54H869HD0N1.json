@@ -1,0 +1,39 @@
+{
+ "id": "MY54H869HD0N1",
+ "title": "Mechanistic shifts in hydrologic fluxes and streamflow source ages under +4°C warming scenario at Dry Creek",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Streamflow",
+  "River & Basin"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Geophysics-informed hydrologic modeling reveals contrasting regolith and bedrock responses of headwater catchments to warming",
+ "authors": "Xiong C, Chen H",
+ "url": "https://doi.org/10.1126/sciadv.aeh0536",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B3E5FA",
+  "#FE8D04",
+  "#DA651B",
+  "#4E85CC",
+  "#67602E",
+  "#80BEDA",
+  "#7B340F",
+  "#FC3B05"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Mechanistic shifts in hydrologic fluxes and streamflow source ages under +4°C warming scenario at Dry Creek. (A) Conceptual summary of the mean percent change in major hydrologic fluxes across the 10 realizations under +4°C relative to baseline scenarios. Values are reported as multirealization means, with the ± values showing the maximum deviation from the mean across realizations. (B) Mean source-water age (years) for streamflow contributions from regolith and bedrock and, for ET, under baseline (blue) and +4°C (orange) scenarios. Warming slightly decreases regolith and ET ages but increases bedrock contribution age. R5 and R10 are excluded from the bedrock-age summary because their bedrock-sourced streamflow contributions are negligible. (C) Conceptual mechanism in the fractured bedrock: Reduced recharge lowers the rock moisture and the water table, resulting in a decrease in unsaturated hydraulic conductivity and longer bedrock transit times.",
+ "w": 1800,
+ "h": 973
+}

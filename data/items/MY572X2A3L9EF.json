@@ -1,0 +1,35 @@
+{
+ "id": "MY572X2A3L9EF",
+ "title": "Antarctica’s contribution to future sea level with+ 1.5 °C warming scenario versus a scenario with no warming after 2020",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Warming of +1.5 °C is too high for polar ice sheets",
+ "authors": "Stokes CR, Bamber JL, Dutton A, DeConto RM",
+ "url": "https://doi.org/10.1038/s43247-025-02299-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6666F9",
+  "#B2B2F9",
+  "#7F7FF9",
+  "#4C4CF8",
+  "#9999F9",
+  "#FC0203"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Antarctica’s contribution to future sea level with+ 1.5 °C warming scenario versus a scenario with no warming after 2020.The blue shading shows the time-evolving uncertainty (percentiles) around the median (black line) from an observationally calibrated ice sheet model27 ensemble using a range of model parameters and +1.5 °C warming scenario. The red dashed line is from the same ice sheet model27 with model parameters representing the median values used in the +1.5 °C ensemble and including MICI (see Box 1), but with no additional warming beyond 2020. The black-dashed line uses the same model27 and 2020 climate scenario shown in red, but without MICI.",
+ "w": 1504,
+ "h": 798
+}

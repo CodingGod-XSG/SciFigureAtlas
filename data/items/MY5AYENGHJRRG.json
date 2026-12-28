@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYENGHJRRG",
+ "title": "Geographical comparison of precipitation (pr), maximum temperatures (tasmax), and minimum temperatures (tasmin) with two",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Precipitation",
+  "Climate Projection"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "High-resolution monthly precipitation and temperature time series from 2006 to 2100",
+ "authors": "Karger DN, Schmatz DR, Dettling G, Zimmermann NE",
+ "url": "https://doi.org/10.1038/s41597-020-00587-y",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F36D44",
+  "#2E93BC",
+  "#FCAE61",
+  "#2561A5",
+  "#FCDF8B",
+  "#E6F49E",
+  "#78C2BC",
+  "#B3DEAC"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Geographical comparison of precipitation (pr), maximum temperatures (tasmax), and minimum temperatures (tasmin) with two different observational datasets (CHIRPS65 and CRU64). All data shown are means over the years 2006–2016. The CHELSACMIP5ts (CHELSA) data consist of an ensemble from ACCESS1-3, CESM1-BGCk, CMCC-CM, and MIROC5 and both rcp’s (rcp 4.5 and rcp 8.5).",
+ "w": 1800,
+ "h": 1238
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBSBWPAOY",
+ "title": "River WT and DO under heatwave conditions",
+ "types": [
+  "0504",
+  "0103"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Threefold increase in atmospheric-riverine compound heatwaves under climate change",
+ "authors": "Zhou Y, Shen Y, Zhi W, Zhou B, Zhu S, Yuan L, Wang Y, Wang C, Shi K, Aghakouchak A, van Vliet MTH, Lu C, Woolway RI",
+ "url": "https://doi.org/10.1038/s41561-026-02040-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#208880",
+  "#68B2A8",
+  "#4E9ECF",
+  "#A9C9DA",
+  "#015295",
+  "#006EB1",
+  "#005E56",
+  "#0A384A"
+ ],
+ "hues": [
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "River WT and DO under heatwave conditions. a, WT increase under ARCH relative to Norm (calculated as ARCH minus Norm); colour indicates magnitude and symbol size indicates elevation. b, Mean WT under Norm, SRHW and ARCH across 796 sites (n). c, DO decline under ARCH relative to Norm. d, Mean DO under the three conditions across 796 sites (n). In b,d, boxplots indicate the median, IQR and 1.5 × IQR whiskers. e, Ridgeline distributions of annual mean WT across periods and heatwave conditions. f, Corresponding DO distributions. Maps in a and c generated with US boundaries data from the US Census Bureau and Central European country boundaries data from Eurostat/GISCO Countries 2020, EuroGeographics.",
+ "w": 1800,
+ "h": 1372
+}

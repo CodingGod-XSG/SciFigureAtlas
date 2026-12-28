@@ -1,0 +1,36 @@
+{
+ "id": "MY5CA8LMI6080",
+ "title": "Elevation and temporal patterns of fire activity in European mountain regions from 2000 to 2025",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Climate-driven upward spread of forest fires in European mountain regions",
+ "authors": "Beloiu M, Loeillot T, Griess VC, Poursanidis D, Petibon F",
+ "url": "https://doi.org/10.1038/s41467-026-72551-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFEAB6",
+  "#FABB87",
+  "#8DB8D7",
+  "#F8885B",
+  "#EB6248",
+  "#D83221",
+  "#5D5958"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Elevation and temporal patterns of fire activity in European mountain regions from 2000 to 2025.a Annual fire occurrences above 800 m (D800), and elevation distributions for the 90th percentile fire activity (Z90) and the top ten fire activity (T10), showing a progressive shift toward higher elevations. b Fire occurrence density by mean elevation for the D800, Z90, and T10 datasets, comparing the periods 2000–2014 and 2015–2025. Kolmogorov–Smirnov test p-value shows significant distributional changes, with post-2015 fires occurring at higher elevation, indicating an upward shift in fire occurrence. c Temporal trends in fire occurrence by elevation class, with the strongest increases at lower elevations (800–1000 m), and smaller but consistent increases at higher elevations (>2000 m). Curves represent smoothed trends modeled using a loess function.",
+ "w": 1800,
+ "h": 1666
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY552EIGQS1KA",
+ "title": "Emissions gaps from coal infrastructure",
+ "types": [
+  "0303",
+  "1003"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Quantifying operational lifetimes for coal power plants under the Paris goals",
+ "authors": "Cui RY, Hultman N, Edwards MR, He L, Sen A, Surana K, McJeon H, Iyer G, Patel P, Yu S, Nace T, Shearer C",
+ "url": "https://doi.org/10.1038/s41467-019-12618-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C45911",
+  "#F7CCAD",
+  "#5B9CD6",
+  "#F4B081",
+  "#68A042",
+  "#4373A6",
+  "#7231A0",
+  "#B763EC"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Emissions gaps from coal infrastructure. Emissions from existing and proposed coal plants create gaps for achieving the NDC (purple), well-below 2 °C (green), and 1.5 °C (blue) targets globally (a, shown over time) and for key countries and regions (b, shown for 2030). Emissions pathways to comply with climate goals are based on country pledges for the NDC scenario and cost-effective global reductions for the well-below 2 °C and 1.5 °C scenarios. Estimated retirements in China, the US, and the EU are based on either unit-level announcements or national targets and policies; estimates in India, Indonesia, Japan, and South Korea are based on a 50-year unit lifetime. (Source data are provided as a Source Data file)",
+ "w": 1800,
+ "h": 2212
+}

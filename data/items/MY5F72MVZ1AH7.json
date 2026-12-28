@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72MVZ1AH7",
+ "title": "Distribution of the anoxic chlorophyll maximum (ACM) in the oxygen-deficient zone of Lake Tanganyika",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Anoxic chlorophyll maximum enhances local organic matter remineralization and nitrogen loss in Lake Tanganyika",
+ "authors": "Callbeck CM, Ehrenfels B, Baumann KBL, Wehrli B, Schubert CJ",
+ "url": "https://doi.org/10.1038/s41467-021-21115-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3D5B8C",
+  "#FDFDCB",
+  "#2D4364",
+  "#D1EDB4",
+  "#55A09B",
+  "#AFD6A4",
+  "#7EC59D"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Distribution of the anoxic chlorophyll maximum (ACM) in the oxygen-deficient zone of Lake Tanganyika. Data shown are from the April–May 2018 campaign, while a return expedition was made in April–May 2019 to better resolve the vertical structure and nitrogen transformation processes in the ACM, shown in Figs. 2 and 3. a In situ chlorophyll a fluorescence. The oxygen-deficient zone is delimited at an O2 cutoff of 1 μM indicated by the dotted line. The main sampling stations 2 and 7 are marked by red triangles, while additional sampling stations are indicated by black triangles. b Temperature distribution. c Vertical temperature gradient. d Bathymetry of Lake Tanganyika and the sill that separates the North, Central, and South basins, based on the bathymetry map by Cohen et al.57. The lake water column is denoted in blue, while the surrounding mountain terrain is indicated in brown.",
+ "w": 1800,
+ "h": 1172
+}

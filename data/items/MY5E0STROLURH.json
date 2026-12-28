@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0STROLURH",
+ "title": "Spatial distribution of return periods (yr) at 10 km resolution, derived from applying a 2D-wind parametrization to the synthetic tropical cyclone tracks in STORM",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Tropical Cyclone"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Estimation of global tropical cyclone wind speed probabilities using the STORM dataset",
+ "authors": "Bloemendaal N, de Moel H, Muis S, Haigh ID, Aerts JCJH",
+ "url": "https://doi.org/10.1038/s41597-020-00720-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9F7B1",
+  "#DCF09C",
+  "#FDE394",
+  "#59ADA7",
+  "#7DC6A8",
+  "#FAC577",
+  "#F89C5E",
+  "#B2DC9E"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of return periods (yr) at 10 km resolution, derived from applying a 2D-wind parametrization to the synthetic tropical cyclone tracks in STORM. The return periods are the average value of 1,000 random realizations of 10,000 years of data (sampled with replacement) and determining RPs using Weibull’s plotting formula to each realization at each coordinate at Category 1 (wind speeds ≥ 29 m/s) (a), and Category 3 tropical cyclone strength (wind speeds ≥ 43.4 m/s) (b), respectively.",
+ "w": 1800,
+ "h": 1461
+}

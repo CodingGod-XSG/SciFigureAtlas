@@ -1,0 +1,35 @@
+{
+ "id": "MY572X9T03I90",
+ "title": "Food category relative contributions at baseline",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Reduced meat and dairy consumption improves health, environmental and most nutritional outcomes without increasing diet costs among Scottish adults",
+ "authors": "Kennedy J, Clark M, Stewart C, Runions R, Vonderschmidt A, Frank SM, Scarborough P, Comrie F, McDonald A, McNeill G, Alexander P, Jaacks LM",
+ "url": "https://doi.org/10.1038/s43016-026-01384-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9367BC",
+  "#D52728",
+  "#FFBA78",
+  "#2C9F2C",
+  "#97DF89",
+  "#FE9795"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Food category relative contributions at baseline. Relative contribution of each food category to intake of select nutrients, food costs and environmental indicators in a representative sample of adults 16+ years living in Scotland (2021) (n = 3,447).",
+ "w": 1607,
+ "h": 1063
+}

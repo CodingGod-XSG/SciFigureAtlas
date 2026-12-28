@@ -1,0 +1,35 @@
+{
+ "id": "MY552EC37XS49",
+ "title": "Enrichment of HERV-specific T cells in patients correlates with enhanced expression of HERV elements",
+ "types": [
+  "0601"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Human endogenous retroviruses form a reservoir of T cell targets in hematological cancers",
+ "authors": "Saini SK, Ørskov AD, Bjerregaard AM, Unnikrishnan A, Holmberg-Thydén S, Borch A, Jensen KV, Anande G, Bentzen AK, Marquard AM, Tamhane T, Treppendahl MB, Gang A, et al",
+ "url": "https://doi.org/10.1038/s41467-020-19464-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBFDB9",
+  "#F99965",
+  "#3C92B9",
+  "#FDE08E",
+  "#FCC379",
+  "#D64759",
+  "#B9D795",
+  "#D890D8"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Enrichment of HERV-specific T cells in patients correlates with enhanced expression of HERV elements. RNA-seq analysis of previously published data of 18 patients from the Australian patient cohort was performed to quantify the expression of the 49 HERVs tested for T cell analysis. a Expression of the 49 HERVs in each of the patients (before, n = 18, and after, n = 16, AZA treatment) compared with healthy donors (n = 14). Mann–Whitney–Wilcoxon test, two-tailed, p < 2.2e−16 (healthy donors vs pre-AZA), p < 2.2e−16 (healthy donors vs post--AZA). Wilcoxon Signed-Rank test, two-tailed, p = 1.8e−4 (pre-AZA vs post-AZA). RNA-seq data of healthy donors were obtained from previously published data (Supplementary Table 6). Healthy donors, n = 588 (49 HERVs across 12 healthy donors; pre- and post-AZA, n = 784 (49 HERVs across 16 patients). b Correlation of HERV-specific T cell responses identified in patient samples (shown in Fig. 2) with the expression of their associated HERVs. X-axis shows expression of the HERV transcripts (mean across the 18 patients, before or after treatment). Y-axis shows the proportion of identified T cell epitopes (before and after AZA treatment), i.e., number of T cell epitopes detected out of total predicted epitopes from a given HERV. Spearman correlation between HERV expression and T cell responses, r = 0.47 was significantly different from zero (p = 0.018) (source data are provided as Source data file). c Expression of the 18 HERV loci recognized by T cell populations compared with the expression of the 31 HERV loci not contributing to any T cell response. Expression was quantified as transcripts per million of total reads (TPM) and is given as the mean value for patients, including values both before and after AZA treatment; Mann–Whitney–Wilcoxon t",
+ "w": 1800,
+ "h": 2218
+}

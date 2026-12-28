@@ -1,0 +1,33 @@
+{
+ "id": "MY6K1R2R0VRG4",
+ "title": "Biogeographical sectors are consistent with environmental filtering showing associations with environmental variables and community dissimilarity attributed to nestedness",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2025,
+ "paper": "A general rule on the organization of biodiversity in Earth's biogeographical regions",
+ "authors": "Bernardo-Madrid R, González-Suárez M, Rosvall M, Rueda M, Revilla E, Carrete M, Tella JL, Astigarraga J, Calatayud J",
+ "url": "https://doi.org/10.1038/s41559-025-02724-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFD600",
+  "#7CBC7C",
+  "#E4BF00",
+  "#6AA16A",
+  "#C8A803"
+ ],
+ "hues": [
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Biogeographical sectors are consistent with environmental filtering showing associations with environmental variables and community dissimilarity attributed to nestedness. a, McFadden’s pseudo-R2 from multinomial logistic models across combinations of biogeographical regions and taxa, using biogeographical sectors as the dependent variable and environmental factors as the explanatory variables. See model results across bioregions and taxa in Supplementary Figs. 14–20. b, Proportion of dissimilarity due to nestedness among assemblages of characteristic (dark green boxplots) and non-characteristic (light green boxplots) species across sectors within the same biogeographical region. In both panels, circles represent individual analyses conducted for each biogeographical region. In the nestedness analyses, we conducted one analysis for each origin of the non-characteristic species. On the boxplots, the solid line is the median, the black box is the interquartile range, the whiskers are the minimum and maximum values excluding outliers and the circles are the outliers.",
+ "w": 1241,
+ "h": 2400
+}

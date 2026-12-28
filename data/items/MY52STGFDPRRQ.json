@@ -1,0 +1,36 @@
+{
+ "id": "MY52STGFDPRRQ",
+ "title": "Model overview and global model evaluation on held-out GEDI reference data",
+ "types": [
+  "0704",
+  "0202"
+ ],
+ "topics": [],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2023,
+ "paper": "A high-resolution canopy height model of the Earth",
+ "authors": "Lang N, Jetz W, Schindler K, Wegner JD",
+ "url": "https://doi.org/10.1038/s41559-023-02206-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9CC58",
+  "#962765",
+  "#3CA7A8",
+  "#67176C",
+  "#BD3A50",
+  "#F68811",
+  "#E15A32",
+  "#F8B622"
+ ],
+ "hues": [
+  "yellow",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Model overview and global model evaluation on held-out GEDI reference data. a, Illustration of the model training process with sparse supervision from GEDI LiDAR. The CNN takes the Sentinel-2 (S2) image and encoded geographical coordinates (lat, lon) as an input to estimate dense canopy-top height and its predictive uncertainty (variance). The two model outputs are estimated from the shared feature representation with separate convolutional layers (conv). b, Residual analysis w.r.t. canopy height intervals and ablation study of model components. Negative residuals indicate that estimates are lower than reference values. The boxplot shows the median, the quartiles and the 10th and 90th percentiles (n = 88, 332, 537). RMSE, root mean square error; MAE, mean absolute error; ME, mean error (i.e. bias). aRMSE, aMAE and aME are the balanced versions of these metrics, where the metric is computed separately in each 5-m height interval and then averaged across all intervals. c, Confusion plot for the final model ensemble, showing good agreement between predictions from Sentinel-2 and GEDI reference. d, Biome-level analysis of final ensemble estimates: GEDI reference height, residuals and number of samples per biome. The boxplots show the median, the quartiles and the 10th and 90th percentiles (n = 88, 332, 537).",
+ "w": 1800,
+ "h": 1699
+}

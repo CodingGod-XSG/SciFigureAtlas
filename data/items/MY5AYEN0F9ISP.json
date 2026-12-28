@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEN0F9ISP",
+ "title": "The GFPLAIN250m global floodplain dataset",
+ "types": [
+  "0108",
+  "0106"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Scientific Data",
+ "year": 2019,
+ "paper": "GFPLAIN250m, a global high-resolution dataset of Earth's floodplains",
+ "authors": "Nardi F, Annis A, Di Baldassarre G, Vivoni ER, Grimaldi S",
+ "url": "https://doi.org/10.1038/sdata.2018.309",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4E7B3B",
+  "#183A66",
+  "#7F984C",
+  "#28624D",
+  "#B5B460",
+  "#205F9A",
+  "#A0C4DF",
+  "#6192BD"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "The GFPLAIN250m global floodplain dataset. The GFPLAIN250m is presented in blue color. Insets show floodplains of four major global rivers superimposed on the SRTM dataset.",
+ "w": 1800,
+ "h": 1334
+}

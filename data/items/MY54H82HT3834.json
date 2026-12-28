@@ -1,0 +1,37 @@
+{
+ "id": "MY54H82HT3834",
+ "title": "The extreme 2021 summer flood in the Meuse Basin",
+ "types": [
+  "0903"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Extreme river flood exposes latent erosion risk",
+ "authors": "Barneveld HJ, Frings RM, Mosselman E, Venditti JG, Kleinhans MG, Blom A, Schielen RMJ, Toonen WHJ, Meijer D, Paarlberg AJ, van Denderen RP, de Jong JS, Beemster, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09305-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B1D5FF",
+  "#89BEDE",
+  "#62A1CB",
+  "#05A6F7",
+  "#D38E8C",
+  "#E61E1E",
+  "#27B1F8",
+  "#4DBDF7"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The extreme 2021 summer flood in the Meuse Basin. a, Location of Western Europe. b, Location of Meuse Basin. BE, Belgium; DE, Germany; FR, France; NL, the Netherlands. c, Meuse Basin with the cumulative 48-h rainfall on 13–14 July 2021 in millimetres, locally assessed as a 1,000-year event37. Numbers in the map show river kilometres from the Dutch border. Scale bar, 80 km. d, Observed discharges at St Pieter, Maastricht, km 10.8, for floods in 1926, 1993, 1995 and 2021. e, Observed discharges at Lith, km 202.4, according to the moment of the peak at St Pieter, showing larger wave damping for the 2021 flood. Geographical details of the Dutch Meuse River, such as slope, incision trend and sediment composition, are presented in Extended Data Fig. 1a–d.Source data",
+ "w": 1800,
+ "h": 2075
+}

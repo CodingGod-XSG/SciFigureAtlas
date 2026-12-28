@@ -1,0 +1,38 @@
+{
+ "id": "MY54H82VKIQCN",
+ "title": "Relative contributions of land subsidence and SLR in global deltas",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Global subsidence of river deltas",
+ "authors": "Ohenhen LO, Shirzaei M, Davis JL, Tiwari A, Nicholls R, Dasho O, Sadhasivam N, Seeger K, Werth S, Chadwick AJ, Onyike F, Lucy J, Atkins C, Daramola S, Ankamah A, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09928-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8AF1B",
+  "#1A82F9",
+  "#FEF89D",
+  "#9B431E",
+  "#7EDFE4",
+  "#F6A84D",
+  "#81B8DA",
+  "#01027C"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Relative contributions of land subsidence and SLR in global deltas. a, Bubble plot comparing geocentric (absolute) SLR (mm yr−1) and land subsidence (mm yr−1) across 40 deltas. Deltas in which subsidence rates exceed geocentric SLR fall to the right of the 1:1 line, whereas those in which geocentric SLR exceeds subsidence fall to the left. Bubble colours indicate the total delta population, ranging from fewer than 100,000 (lighter colours) to more than 100 million (darker colours). Bubble size represents the percentage population living in delta land areas subsiding faster than geocentric SLR. b, Same as a, but considering only the population living at elevations below 1 m. Note that the Brantas and Yellow River deltas have values greater than 15 mm yr−1 and are not represented on the plot for visual clarity. c, Bar plots comparing the range of land subsidence rates, contemporary and projected SLR for 30 representative deltas. The maximum subsidence rate is calculated as the median of the 50 highest rates to avoid biases from single extreme values. The dashed vertical line shows the maximum 2100 projected SLR rate across all deltas. Source data",
+ "w": 1800,
+ "h": 1489
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY52K4RUVJVE1",
+ "title": "Temperature dependence of diffusive CH4 emissions",
+ "types": [
+  "0202",
+  "0503"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "River & Basin",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Global methane emissions from rivers and streams",
+ "authors": "Rocher-Ros G, Stanley EH, Loken LC, Casson NJ, Raymond PA, Liu S, Amatulli G, Sponseller RA",
+ "url": "https://doi.org/10.1038/s41586-023-06344-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#27A483",
+  "#88A8BA",
+  "#62A1A0",
+  "#BFDB44",
+  "#A1C7CC",
+  "#418190",
+  "#82C5A4",
+  "#86C36E"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Fig. 4 | Temperature dependence of diffusive CH4 emissions. a, The relationship of water temperature with measured diffusive CH4 emissions in GRiMeDB13 coloured by latitude. The solid coloured lines are linear fits for sites that have more than 20 observations and the black solid line is the linear model for all data. The dashed black line represents the slope from the average activation energy of other aquatic systems from ref. 1. The x axis shows the standardized temperature following ref. 1, where k is the Boltzmann constant, T is the water temperature in kelvin and Tc is 15 °C. The colour scale shows the absolute values of latitudinal decimal degrees. b, A kernel density plot (y axis represents the relative number of observations) of the apparent activation energy—that is, the slope of the lines in a—for rivers (this study) and other freshwater systems compiled in ref. 1. The vertical dashed line shows the zero x intercept.",
+ "w": 1601,
+ "h": 2400
+}

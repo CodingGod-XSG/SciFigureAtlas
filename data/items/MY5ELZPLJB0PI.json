@@ -1,0 +1,36 @@
+{
+ "id": "MY5ELZPLJB0PI",
+ "title": "Climate mitigation potential of 21 NCS in the United States",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2018,
+ "paper": "Natural climate solutions for the United States",
+ "authors": "Fargione JE, Bassett S, Boucher T, Bridgham SD, Conant RT, Cook-Patton SC, Ellis PW, Falcucci A, Fourqurean JW, Gopalakrishna T, Gu H, Henderson B, Hurteau MD,, et al",
+ "url": "https://doi.org/10.1126/sciadv.aat1869",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#88B97E",
+  "#348A41",
+  "#1E602F",
+  "#FEC728",
+  "#48A8DA",
+  "#973836",
+  "#B2D6E1"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Climate mitigation potential of 21 NCS in the United States. Black lines indicate the 95% CI or reported range (see table S1). Ecosystem service benefits linked with each NCS are indicated by colored bars for air (filtration), biodiversity (habitat protection or restoration), soil (enrichment), and water (filtration and flood control). See the Supplementary Materials for detailed findings and sources.",
+ "w": 1800,
+ "h": 1828
+}

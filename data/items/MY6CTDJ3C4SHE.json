@@ -1,0 +1,36 @@
+{
+ "id": "MY6CTDJ3C4SHE",
+ "title": "Geographic distribution of distant and close relatives of the Catoctin individuals among members of the US cohort",
+ "types": [
+  "1001",
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2023,
+ "paper": "The genetic legacy of African Americans from Catoctin Furnace",
+ "authors": "Harney É, Micheletti S, Bruwelheide KS, Freyman WA, Bryc K, Akbari A, Jewett E, Comer E, Gates HL, Heywood L, Thornton J, Curry R, Esselmann SA, Barca KG, Sedig, et al",
+ "url": "https://doi.org/10.1126/science.ade4995",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7A1460",
+  "#0C5990",
+  "#E7E238",
+  "#EEEB9D",
+  "#E8E35B",
+  "#F7F6BE",
+  "#468494",
+  "#9FAEC2"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "purple"
+ ],
+ "best": 2,
+ "caption": "Geographic distribution of distant and close relatives of the Catoctin individuals among members of the US cohort. (A) Proportion of 23andMe research participants in the US cohort who share IBD with Catoctin. Only coordinates representing at least 25 participants after 80% downsampling are shown. Marker size corresponds to the number of participants associated with each coordinate, while color indicates the proportion of participants with shared IBD. Marker outlines indicate the number of participants at each coordinate who share ≥30 cM of IBD with one or more Catoctin individuals. The same information is shown for (B) participants with ≥5% Sub-Saharan African ancestry and (C) participants with ≥99% European ancestry. (D) IBD network of the closest present-day relatives of Catoctin individuals among 23andMe research participants. Circles represent modularity clusters consisting of close Catoctin relatives (sharing ≥30 cM of IBD) along with their relatives (sharing ≥100 cM with a close relative of a Catoctin individual). Clusters are outlined according to their average ancestry and arranged by the average pairwise IBD sharing between clusters using a Force Atlas layout. Catoctin individuals, displayed as squares, are projected based on the average IBD shared with each familial group (shown as lines).",
+ "w": 1800,
+ "h": 1571
+}

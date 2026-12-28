@@ -1,0 +1,37 @@
+{
+ "id": "MY572X6XCS8EH",
+ "title": "Gulf Stream path changes during AMOC collapse",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Abrupt Gulf Stream path changes are a precursor to a collapse of the Atlantic Meridional Overturning Circulation",
+ "authors": "van Westen RM, Dijkstra HA",
+ "url": "https://doi.org/10.1038/s43247-026-03309-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BAC9F3",
+  "#E4AFAF",
+  "#4068DE",
+  "#B12222",
+  "#FF0000",
+  "#C55F60",
+  "#611010",
+  "#21346E"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Gulf Stream path changes during AMOC collapse. a The monthly-averaged GS paths for model year 11, including the time-mean GS path for model years 1–50. For the latter, first, the time-mean DSL is obtained, and then the GS path is determined. The GS paths are derived from DSL isolines starting at 26.5°N, where the DSL at the maximum zonal DSL gradient is used (the stars in the inset) for the GS path. b Similar to panel a, but now the monthly-averaged GS paths for model year 591 and time-mean GS path for model years 551–600. c The GS paths for model years 1–50 and model years 551–600, where first the time-mean DSL field is obtained and then the GS path is determined. The shading represents the GS path variability using 50 different years, where first the yearly-averaged DSL field is obtained and then the GS path is determined. d The monthly-averaged GS latitude at 71.5°W, including a 11-year moving average (red curve). The inset shows a zoomed-in version from model year 388–398.",
+ "w": 1800,
+ "h": 1379
+}

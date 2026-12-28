@@ -1,0 +1,40 @@
+{
+ "id": "MY54H85AJIN9W",
+ "title": "Nitrogen inputs to rivers and their dominant source",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "River & Basin",
+  "Climate Projection",
+  "Water Quality & Sediment",
+  "Water Resources"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "A triple increase in global river basins with water scarcity due to future pollution",
+ "authors": "Wang M, Bodirsky BL, Rijneveld R, Beier F, Bak MP, Batool M, Droppers B, Popp A, van Vliet MTH, Strokal M",
+ "url": "https://doi.org/10.1038/s41467-024-44947-3",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C6D59E",
+  "#EE7507",
+  "#0F118A",
+  "#490768",
+  "#D2741C",
+  "#B67334",
+  "#41397C",
+  "#AFB786"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Nitrogen inputs to rivers and their dominant source. The maps below show Total Dissolved Nitrogen (TDN) inputs to rivers (left panel) and the dominant source of TDN inputs to rivers (right panel) at the sub-basin scale in 2010 and 2050. For 2050, three scenarios are analyzed: SSP1-RCP2p6, SSP2-RCP2p6, SSP5-RCP8p5. Details of the scenarios based on the Shared-economic pathways (SSPs) and Representative Concentration Pathways (RCPs) are available in Supplementary Tables S9–S11 in the Supporting Information.",
+ "w": 1800,
+ "h": 1226
+}

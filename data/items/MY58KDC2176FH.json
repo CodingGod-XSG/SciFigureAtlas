@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDC2176FH",
+ "title": "Historic and future projections of lake stratification phenology",
+ "types": [
+  "1001",
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Phenological shifts in lake stratification under climate change",
+ "authors": "Woolway RI, Sharma S, Weyhenmeyer GA, Debolskiy A, Golub M, Mercado-Bettín D, Perroud M, Stepanenko V, Tan Z, Grant L, Ladwig R, Mesman J, Moore TN, Shatwell T,, et al",
+ "url": "https://doi.org/10.1038/s41467-021-22657-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#820F27",
+  "#FAD3C6",
+  "#B34230",
+  "#C2654C",
+  "#CB8570",
+  "#935351",
+  "#E41A1C",
+  "#540D1C"
+ ],
+ "hues": [
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Historic and future projections of lake stratification phenology. Temporal and spatial variations in a, b the onset and c, d the break-up of thermal stratification, as well as e, f the duration of the thermally stratified period. The temporal changes in lake stratification phenology are shown a, c, e from 1901 to 2099 under historic and future climate forcing (RCP 2.6, 6.0, 8.5). The thick lines show the average across all lake–climate models, and the shaded regions represent the standard deviation across the model ensemble. b, d, f show the spatial patterns in stratification phenology anomalies by the end of the twenty-first century (averaged over all years from 2070 to 2099) under RCP 8.5. Anomalies are quoted relative to the 1970–1999 base-period average.",
+ "w": 1800,
+ "h": 2026
+}

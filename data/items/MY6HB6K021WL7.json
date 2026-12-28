@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6K021WL7",
+ "title": "Ithaca’s architecture processing the phrase ‘δήμο το αθηναίων’ (‘the people of Athens’)",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Restoring and attributing ancient texts using deep neural networks",
+ "authors": "Assael Y, Sommerschield T, Shillingford B, Bordbar M, Pavlopoulos J, Chatzipanagiotou M, Androutsopoulos I, Prag J, de Freitas N",
+ "url": "https://doi.org/10.1038/s41586-022-04448-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6BBDEA",
+  "#FFC937",
+  "#186C96",
+  "#51B55E",
+  "#41A0D5",
+  "#C58ABB",
+  "#9BD4A3",
+  "#98CFED"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Ithaca’s architecture processing the phrase ‘δήμο το αθηναίων’ (‘the people of Athens’).The first three characters of the phrase were hidden and their restoration is proposed. In tandem, Ithaca also predicts the inscription’s region and date.",
+ "w": 1576,
+ "h": 917
+}

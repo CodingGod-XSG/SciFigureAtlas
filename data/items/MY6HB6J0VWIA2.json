@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6J0VWIA2",
+ "title": "The model architecture of ProRefiner",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "ProRefiner: an entropy-based refining strategy for inverse protein folding with global graph attention",
+ "authors": "Zhou X, Chen G, Ye J, Wang E, Zhang J, Mao C, Li Z, Hao J, Huang X, Tang J, Heng PA",
+ "url": "https://doi.org/10.1038/s41467-023-43166-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#40719C",
+  "#829DCD",
+  "#D98B5F",
+  "#597DBF",
+  "#E2A686",
+  "#91CC8D",
+  "#78BF70",
+  "#70AC46"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The model architecture of ProRefiner. A partial sequence, either given or constructed from a base model’s generation, and the backbone structure are encoded to obtain the graph features. Several memory-efficient global graph attention layers are employed to propagate the graph features and learn global residue interactions. Finally the whole sequence is generated in one shot.",
+ "w": 1800,
+ "h": 915
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72N04343Q",
+ "title": "Forced versus natural variability in lake ice",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Emerging unprecedented lake ice loss in climate change projections",
+ "authors": "Huang L, Timmermann A, Lee SS, Rodgers KB, Yamaguchi R, Chung ES",
+ "url": "https://doi.org/10.1038/s41467-022-33495-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#93C2DB",
+  "#6E9FBF",
+  "#E6E5A2",
+  "#7E4D8D",
+  "#463E93",
+  "#BA5B6D",
+  "#E69059",
+  "#98D168"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Forced versus natural variability in lake ice.a Scatter plot of annual mean air temperature anomaly against ice duration anomaly for individual lakes over the period 1950–2100 (anomalies are calculated relative to the 2000–2020 reference period). The simulation year is represented by dot color. A sample of 100,000 data points presented in this chart is chosen randomly from the total sample of 42,525,000 data points of ice-covered lakes and 90 ensemble members. The marginal plots on the right and top sides are normalized histograms of ice duration and annual mean air temperature, respectively. Contour lines covering scattered points represent a kernel density estimate of the joint probability density distribution of ice duration and air temperature. The darker the contour, the higher the probability density. b Same scatter plot as (a), except for the observed ice duration data obtained from the Global Lake and River Ice Phenology dataset25 and surface air temperature taken from the CRUTEM4 dataset69. All lake ice observations used here cover at least 20 years since 1950. The inserted scatter plot shows the temporal least-squares regression slopes (P value <0.1) of individual lakes between the annual mean surface air temperature and ice duration. The y axis is the slope in the observations (275 records) and the x axis is the slope in the model for the nearby lakes and same period. Cyan points represent value of one ensemble member, and solid blue points represent the ensemble mean. Lines and shaded bands represent the regression line and 95% confidence interval of the least-squared regression between the observation and the model. Blue line indicates the linear regression of the ensemble mean. The blue histogram represents the distribution of slopes in the model. The oran",
+ "w": 1800,
+ "h": 1711
+}

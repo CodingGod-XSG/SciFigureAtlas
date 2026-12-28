@@ -1,0 +1,39 @@
+{
+ "id": "MY572XD7IM5VG",
+ "title": "Heatwave atmospheric conditions from Wouters et al",
+ "types": [
+  "0601",
+  "0204"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Temperature & Heat"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2023,
+ "paper": "Commonly used indices disagree about the effect of moisture on heat stress",
+ "authors": "Simpson CH, Brousse O, Ebi KL, Heaviside C",
+ "url": "https://doi.org/10.1038/s41612-023-00408-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#66001F",
+  "#EB9273",
+  "#CF5448",
+  "#F9C7AF",
+  "#AD162A",
+  "#063060",
+  "#2F77B1",
+  "#B8D8E9"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Heatwave atmospheric conditions from Wouters et al. (points).Difference in M of UTCI versus Ts (shading): a positive number (red) means that UTCI is less sensitive to relative humidity (as opposed to temperature) than Ts is. A number close to zero (paler colours) indicates that the HSIs agree. The points are all in the red shaded area, indicating that evaluating these changes using Ts will place much more emphasis on changes in humidity than if they were evaluated with UTCI.",
+ "w": 1489,
+ "h": 1501
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY572X2ZG95RW",
+ "title": "Seafloor imprint on water-column Nd concentration in the Pacific",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Abyssal seafloor as a key driver of ocean trace-metal biogeochemical cycles",
+ "authors": "Du J, Haley BA, McManus J, Blaser P, Rickli J, Vance D",
+ "url": "https://doi.org/10.1038/s41586-025-09038-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2A778D",
+  "#239C86",
+  "#34538C",
+  "#E5BDAB",
+  "#DA9F88",
+  "#CA7C6C",
+  "#74A5B7",
+  "#3CB875"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Seafloor imprint on water-column Nd concentration in the Pacific. a,b, Results of model experiments (see ‘Water-column model’ in Methods), including scavenging with: (1) POM only; (2) with added MnO2 scavenging; and (3) with added benthic flux. a, Modelled horizontally averaged concentrations of all three experiments. b, Modelled zonal mean concentrations for experiment (3) (see Extended Data Fig. 4 for scavenging by other biogenic particles, and Extended Data Fig. 5 for results of experiments (1) and (2)). Compiled Pacific seawater data are indicated by grey dots in a and colour-coded dots in b (see ‘Nd data compilation’ in Methods). The mean values and 1σ range of the data are shown by the grey line and shading, respectively, in a. c,d, Estimated particulate MnO2 concentrations (see ‘Water-column model’ in Methods; also see Extended Data Fig. 6). The GEOTRACES data25,38 are compared with neural-network-derived results on the model grids in c, and the zonally averaged concentrations (background colour) are shown in d together with GEOTRACES data (coloured dots). e,f, Benthic flux and the geometry of the ocean basin57, showing the depth distributions of benthic flux per unit area and unit volume (horizontal average; e) and seafloor-area-to-volume ratio (zonal average; f). In e, the black dots are porewater-based estimates of per unit area flux (see ‘Water-column model’ in Methods), the black line is its depth profile used in the model and the yellow line is the corresponding per unit volume flux. This flux profile is not made to best-fit the existing data, which is highly scarce, but to demonstrate that given reasonable estimates of benthic flux within the constraint of the data, we can explain the depth profiles of seawater Nd. In f, the area-to-volume ratio is computed",
+ "w": 1800,
+ "h": 2122
+}

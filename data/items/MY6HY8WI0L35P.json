@@ -1,0 +1,36 @@
+{
+ "id": "MY6HY8WI0L35P",
+ "title": "VAR involves two separated training stages",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "NeurIPS",
+ "year": 2024,
+ "paper": "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction",
+ "authors": "Keyu Tian, Yi Jiang, Zehuan Yuan, Bingyue Peng, Liwei Wang",
+ "url": "https://arxiv.org/abs/2404.02905",
+ "fig": "Fig. 4",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "colors": [
+  "#BAD7F2",
+  "#F1C412",
+  "#73C1DD",
+  "#95ADC7",
+  "#6E9DAD",
+  "#528898",
+  "#BB8512",
+  "#9D8F4E"
+ ],
+ "hues": [
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Figure 4: VAR involves two separated training stages. Stage 1: a multi-scale VQ autoencoder encodes an image into K token maps R = (r1, r2, . . . , rK) and is trained by a compound loss (5). For details on “Multi-scale quantization” and “Embedding”, check Algorithm 1 and 2. Stage 2: a VAR transformer is trained via next-scale prediction (6): it takes ([s], r1, r2, . . . , rK−1) as input to predict (r1, r2, r3, . . . , rK). The attention mask is used in training to ensure each rk can only attend to r≤k. Standard cross-entropy loss is used.",
+ "w": 1800,
+ "h": 550
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY552EBH0MXJV",
+ "title": "Factors and processes leading to low and high groundwater DOC concentrations",
+ "types": [
+  "0702",
+  "0705"
+ ],
+ "topics": [
+  "Groundwater",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Changes in global groundwater organic carbon driven by climate change and urbanization",
+ "authors": "McDonough LK, Santos IR, Andersen MS, O'Carroll DM, Rutlidge H, Meredith K, Oudone P, Bridgeman J, Gooddy DC, Sorensen JPR, Lapworth DJ, MacDonald AM, Ward J, B, et al",
+ "url": "https://doi.org/10.1038/s41467-020-14946-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4E9DC9",
+  "#3D7356",
+  "#947056",
+  "#17548A",
+  "#88C2DE",
+  "#AED6E9",
+  "#FBA24E",
+  "#2C6FA0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Factors and processes leading to low and high groundwater DOC concentrations. a Conditions leading to low groundwater DOC concentrations. b Conditions leading to high groundwater DOC concentrations. Factors negatively correlated with groundwater DOC concentrations include increasing pH, DO, Na and Si, precipitation in the wettest and driest months, temperature in the warmest quarter, sample depth, elevation and aquifer age. Factors positively correlated with groundwater DOC concentrations include Mn, Ca, Fe, and K, groundwater temperature and temperatures in the wettest quarter. Urban land use was found to be 18% and 19% higher in groundwater DOC concentrations than agricultural and natural land uses, respectively.",
+ "w": 1800,
+ "h": 1190
+}

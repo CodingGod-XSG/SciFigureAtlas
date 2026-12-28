@@ -1,0 +1,33 @@
+{
+ "id": "MY572WXOV3LCI",
+ "title": "Connectivity between Amazonian countries involving atmospheric moisture flow",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Precipitation",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Critical transitions in the Amazon forest system",
+ "authors": "Flores BM, Montoya E, Sakschewski B, Nascimento N, Staal A, Betts RA, Levis C, Lapola DM, Esquível-Muelbert A, Jakovac C, Nobre CA, Oliveira RS, Borma LS, Nian, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06970-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8EB3DF",
+  "#B7D5EF",
+  "#060A67",
+  "#6E93C0",
+  "#464B8A"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Connectivity between Amazonian countries involving atmospheric moisture flow. Brazil holds 60% of the Amazon forest biome and has a major responsibility towards its neighbouring countries in the west. Brazil is the largest supplier of rainfall to western Amazonian countries. Up to one-third of the total annual rainfall in Amazonian territories of Bolivia, Peru, Colombia and Ecuador depends on water originating from Brazil’s portion of the Amazon forest. This international connectivity illustrates how policies related to deforestation, especially in the Brazilian Amazon, will affect the climate in other countries. Arrow widths are proportional to the percentage of the annual rainfall received by each country within their Amazonian areas. We only show flows with percentages higher than 10% (see Methods for details).",
+ "w": 1579,
+ "h": 1338
+}

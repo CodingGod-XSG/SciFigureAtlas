@@ -1,0 +1,39 @@
+{
+ "id": "MY54H81SUXKNF",
+ "title": "Evolution of water storage and associated bedrock displacements within the GrIS at different stages of the melt season",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Water Resources",
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Vertical bedrock shifts reveal summer water storage in Greenland ice sheet",
+ "authors": "Ran J, Ditmar P, van den Broeke MR, Liu L, Klees R, Khan SA, Moon T, Li J, Bevis M, Zhong M, Fettweis X, Liu J, Noël B, Shum CK, Chen J, Jiang L, van Dam T",
+ "url": "https://doi.org/10.1038/s41586-024-08096-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B6D3E6",
+  "#B39A79",
+  "#93C9DC",
+  "#32587B",
+  "#567EA6",
+  "#FEEBBF",
+  "#FDE48A",
+  "#2EB7DA"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Evolution of water storage and associated bedrock displacements within the GrIS at different stages of the melt season. a, Ice sheet before melt season. Water mass is minimal; actual vertical position of the bedrock is consistent with that computed on the basis of background models (dashed white line). b, Early phase of the melt season. Liquid water rapidly accumulates because discharge into the ocean is minimal, so that the actual vertical position of the bedrock shows only a minor uplift (brown arrow); position of the bedrock based on background models, which do not take the water accumulation into account, is above the true position, showing a rapid uplift (white arrow); the separation between the actual and calculated positions increases, so that the residual bedrock displacement becomes more and more negative (blue arrow directed downwards), reflecting a continuing water accumulation. c, Late phase of the melt season. Both accumulated and newly produced water is subject to rapid discharge into the ocean through an efficient system of englacial and subglacial channels; position of the bedrock based on the background models is still above the true position, but the separation between the actual and calculated positions decreases owing to a decreasing water mass, so that the residual bedrock displacement becomes less and less negative (blue arrow directed upwards).",
+ "w": 1560,
+ "h": 2400
+}

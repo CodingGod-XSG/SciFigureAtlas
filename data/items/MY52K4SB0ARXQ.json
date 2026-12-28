@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4SB0ARXQ",
+ "title": "Implications of increasing fire size on future climate and fire activity",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Forest fire size amplifies postfire land surface warming",
+ "authors": "Zhao J, Yue C, Wang J, Hantson S, Wang X, He B, Li G, Wang L, Zhao H, Luyssaert S",
+ "url": "https://doi.org/10.1038/s41586-024-07918-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9D6330",
+  "#BF802E",
+  "#346534",
+  "#6F9956",
+  "#4A7C49",
+  "#E26F16",
+  "#1C4A18",
+  "#EFAA32"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Fig. 4 | Implications of increasing fire size on future climate and fire activity. a, Prefire state using boreal ENF as an example, followed by burning the same total area as several small fires (left column) or a single large fire (right column). b–e, Effects of fire size on CO2 emissions (b), postfire biogeophysical Enhanced soil CO2 emissions",
+ "w": 1800,
+ "h": 1564
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY54H8180QSWW",
+ "title": "Twenty-first century groundwater-level trends in globally distributed monitoring wells",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Rapid groundwater decline and some cases of recovery in aquifers globally",
+ "authors": "Jasechko S, Seybold H, Perrone D, Fan Y, Shamsudduha M, Taylor RG, Fallatah O, Kirchner JW",
+ "url": "https://doi.org/10.1038/s41586-023-06879-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DABEA2",
+  "#9C0725",
+  "#C18E85",
+  "#CE362E",
+  "#F7D893",
+  "#E9724E",
+  "#AE6D62",
+  "#983F46"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Twenty-first century groundwater-level trends in globally distributed monitoring wells. Each point represents one monitoring well, coloured to represent the Theil–Sen trend of annual median groundwater levels during the twenty-first century. Blue and red points indicate shallowing and deepening, respectively, of groundwater levels over time, with darker colours indicating faster rates. a, Spatial distributions of groundwater-level trends in globally distributed monitoring wells. b–o, Regional maps illustrating the substantial spatial variability in groundwater-level trends. Supplementary Notes 16 and 17 show monitoring wells and their groundwater-level trends at subcontinental scales (Supplementary Note 16) and in 207 individual aquifer systems (Supplementary Note 17). Background imagery shown in b–o from https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9.Source Data",
+ "w": 1800,
+ "h": 1471
+}

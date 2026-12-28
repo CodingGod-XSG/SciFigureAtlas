@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDI4H7194",
+ "title": "Overview of the AI-driven robotics platform for free-space optics",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "AI-driven robotics for optics",
+ "authors": "Uddin SZ, Vaidya S, Choudhary S, Chen Z, Salib RK, Huang L, Englund DR, Soljačić M",
+ "url": "https://doi.org/10.1126/sciadv.aee1381",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8DB9D4",
+  "#1A88BA",
+  "#459028",
+  "#A24051",
+  "#5C718F",
+  "#EA9D4A",
+  "#79A1BA",
+  "#91BF7F"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Overview of the AI-driven robotics platform for free-space optics. (A) A researcher specifies goals for optics experiments, which are interpreted by an LLM fine-tuned to generate an optical setup design (“Optics agent”). The setup is then validated for accuracy and physical feasibility and translated into robot-executable code for assembly (“Coding agent”). Subsequently, a robotic arm autonomously performs setup assembly, alignment, and optical measurements. (B) Schematic of the robotic platform, consisting of a 7-degree-of-freedom robotic arm, computer vision systems, custom 3D-printed casings for optical components, and magnetic bases. (C) Schematic of the robot-deployable fine-alignment tool, which consists of two motors with Allen keys mounted on their shafts and an onboard computer vision system enabled by a camera and a white-light LED. (D) Pipeline for autonomous assembly of optical setups. First, the computer vision system performs a coarse estimation of the position and orientation of the components in the working area using the 4K cameras. The robotic arm then refines this estimate using the onboard LiDAR sensor. Next, a coarse pick-and-place operation positions and orients the component as desired within the optical setup, achieving submillimeter and subdegree precision. Last, the robot-deployable fine-alignment tool executes adjustments of component degrees of freedom.",
+ "w": 1800,
+ "h": 1176
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4SHMEKVO",
+ "title": "The most deprived face significantly higher chance of ULE to heatwaves",
+ "types": [
+  "1001",
+  "0401"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Global emergence of unprecedented lifetime exposure to climate extremes",
+ "authors": "Grant L, Vanderkelen I, Gudmundsson L, Fischer E, Seneviratne SI, Thiery W",
+ "url": "https://doi.org/10.1038/s41586-025-08907-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8A0000",
+  "#AFDFE6",
+  "#4682B4",
+  "#B8850A",
+  "#208924",
+  "#EADAB5",
+  "#035C27",
+  "#399C54"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Fig. 4 | The most deprived face significantly higher chance of ULE to heatwaves. a, Geographic distribution of the 20% highest (brown markers) and 20% lowest (green markers) scoring 2020 birth cohort members (with roughly equal population) in the GRDI16. Grid cell marker sizes and colours are scaled by their population. b, Fraction of these two groups projected to experience ULE to heatwaves under the current policies pathway of 2.7 °C warming by 2100 for every fifth birth year. Light-coloured bars show total cohort sizes per birth year Millions of people",
+ "w": 1800,
+ "h": 1316
+}

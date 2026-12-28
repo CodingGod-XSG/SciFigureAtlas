@@ -1,0 +1,38 @@
+{
+ "id": "MY572X3XF2SRE",
+ "title": "Bed topography of the EAIS",
+ "types": [
+  "0108",
+  "0902"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Extensive fluvial surfaces at the East Antarctic margin have modulated ice-sheet evolution",
+ "authors": "Paxman GJG, Jamieson SSR, Ross N, Bentley MJ, Carter CM, Jordan TA, Cui X, Lang S, Sugden DE, Siegert MJ",
+ "url": "https://doi.org/10.1038/s41561-025-01734-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#30609C",
+  "#3B5907",
+  "#8EA1CD",
+  "#6B711B",
+  "#19255A",
+  "#BFCDF3",
+  "#5B7FBD",
+  "#A8B6E4"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Bed topography of the EAIS.a, Bed elevation of the study area (relative to mean sea level) from BedMachine4 version 3. Thin black lines mark the modern grounding line and ice calving front. Thick black lines mark the locations of RES profiles shown in panels b–e. Geographical features mentioned in the text are labelled. Inset shows the study area (red box) within Antarctica. b, Elevation-corrected radargram from the 2017 CHINARE (CHA2) survey24 (profile B–B’). c, Elevation-corrected radargram from the 2019 Operation IceBridge survey25 (profile C–C’). d, Elevation-corrected radargram from the 2009 ICECAP survey15 (profile D–D’). e, Elevation-corrected radargram from the 2019 Operation IceBridge survey25 (profile E–E’). In each radargram, the solid line marks the ice surface; the major reflector below is the bed topography. Elevations are relative to the WGS84 ellipsoid. Flight line ID numbers are labelled.",
+ "w": 1800,
+ "h": 1289
+}

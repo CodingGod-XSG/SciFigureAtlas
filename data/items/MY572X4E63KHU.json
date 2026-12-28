@@ -1,0 +1,39 @@
+{
+ "id": "MY572X4E63KHU",
+ "title": "Decline in snowfall, snow depth and snow cover at Kyzylsu catchment",
+ "types": [
+  "0603"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Water Resources",
+  "River & Basin"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Snowfall decrease in recent years undermines glacier health and meltwater resources in the Northwestern Pamirs",
+ "authors": "Jouberton A, Shaw TE, Miles E, Kneib M, Fugger S, Buri P, McCarthy M, Kayumov A, Navruzshoev H, Halimov A, Kabutov K, Homidov F, Pellicciotti F",
+ "url": "https://doi.org/10.1038/s43247-025-02611-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9FC4D7",
+  "#F2DFB0",
+  "#8B74B4",
+  "#D8BA7A",
+  "#D6A352",
+  "#7A2083",
+  "#C37222",
+  "#B68944"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Decline in snowfall, snow depth and snow cover at Kyzylsu catchment. a Mean monthly snowfall amounts averaged over the catchment area. b Mean monthly snowfall anomaly relative to the mean of all years in a given month. c Simulated snow persistence anomaly and d snow persistence anomaly derived from the MODIS daily snow cover product, where pink-colored pixels indicate an absence of data for the corresponding month. H-year in panels (b–d) refers to the hydrological year (October 1st to September 30th). The horizontal red line shown in (a–d) separates the first (1999–2018) and the second, drier sub-period (2018–2023). e Simulated annual snowfall average over the whole period (1999–2023). f–h Changes in mean snow persistence between 2018–2023 and 1999–2018 for the months of March to June observed by Landsat 5/7/8/9 and Sentinel-2 imagery (f), simulated by the land-surface model (g) and observed by MODIS (h), using only dates for which Landsat 5/7/8/9 or Sentinel-2 scenes are available and cloud-free. Glacier outlines shown as gray lines in (e–h) are from the RGI 6.0 inventory.",
+ "w": 1800,
+ "h": 1464
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5D17SML8",
+ "title": "Differences in relative abundance of bacterial taxa between the rhizosphere and bulk soil",
+ "types": [
+  "0804"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Rhizosphere bacteriome structure and functions",
+ "authors": "Ling N, Wang T, Kuzyakov Y",
+ "url": "https://doi.org/10.1038/s41467-022-28448-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#56B3E8",
+  "#FECB00",
+  "#071967",
+  "#07F5F6",
+  "#09DC80",
+  "#9E150E",
+  "#507793",
+  "#EEA4CC"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Differences in relative abundance of bacterial taxa between the rhizosphere and bulk soil. a Difference at the amplicon sequence variants (ASV) level. Blue and yellow bubbles represent ASVs with significant enrichment (FDR < 0.05) in rhizosphere and bulk soil, respectively, based on statistical analysis with ALDEx2. Bubble sizes represent the ALDEx2 effect size between the relative abundance of ASV in the rhizosphere and in the bulk soils. The largest circles in black represent the phylum level, and the innermost circles in green represent the order level. All ASVs that can be annotated at genus level were marked next to the corresponding bubbles. b Differences at phylum level. Positive values indicate higher relative abundance of the phylum in rhizosphere, while negative values indicate higher relative abundance of the phylum in the bulk soil. The differences were statistically analyzed using ALDEx2. An asterisk (*) indicates a significant difference with FDR < 0.05 based on statistical analysis with ALDEx2. Source data are provided as a Source data file.",
+ "w": 1800,
+ "h": 1465
+}

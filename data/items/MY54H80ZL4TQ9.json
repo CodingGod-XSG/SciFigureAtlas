@@ -1,0 +1,39 @@
+{
+ "id": "MY54H80ZL4TQ9",
+ "title": "Mitigations of China’s carbon neutrality (CNCN) and extension scenarios with additional CH4 and NO2 emission reductions",
+ "types": [
+  "1003"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Mitigation of China's carbon neutrality to global warming",
+ "authors": "Li L, Zhang Y, Zhou T, Wang K, Wang C, Wang T, Yuan L, An K, Zhou C, Lü G",
+ "url": "https://doi.org/10.1038/s41467-022-33047-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAC1BC",
+  "#C4DEA3",
+  "#D6B3EF",
+  "#F57E76",
+  "#5FC8C8",
+  "#9DCE99",
+  "#F5A39F",
+  "#9ADEE0"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Mitigations of China’s carbon neutrality (CNCN) and extension scenarios with additional CH4 and NO2 emission reductions accompanied by the CO2 emission reductions for CNCN (CNCNext) to global mean surface temperature (GMST).a Evolution of GMST changes relative to the preindustrial period (1850–1900 average) (∆T, unit in °C) for the default CMIP6, CNCN and CNCNext scenarios from 2015 to 2100. b–d represent mitigations of the CNCN and CNCNext scenarios for each shared socioeconomic pathway (SSP) over the near term (2021–2040), mid-term (2041–2060) and long term (2081–2100). The mitigation effect is calculated as the difference in GMST between the CNCN (or CNCNext) and the default CMIP6 scenarios. The segment lines represent the original values and the shaded areas around the smooth line represent the confidence at level of 0.05 for each scenario. The box plots in panels b–d show the 25th, the median and the 75th percentile range (box) and the minimum–maximum range (whiskers). The symbols * and *** represent statistical significance at levels of 0.01 and 0.001, respectively. “ns” represents statistical insignificance at level of 0.01. Symbols with underscores shown above the head of the box in b–d represent comparisons between the CNCN and CNCNext scenarios and those shown above the x-axis are referred to as comparisons between the CNCN (or CNCNext) and the default CMIP6 scenarios. The paired t test was used to calculate the significance.",
+ "w": 1800,
+ "h": 1206
+}

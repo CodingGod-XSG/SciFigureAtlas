@@ -1,0 +1,35 @@
+{
+ "id": "MY6CV7IQIXVBE",
+ "title": "Spatial distribution of survey responses",
+ "types": [
+  "0107"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "Household COVID-19 risk and in-person schooling",
+ "authors": "Lessler J, Grabowski MK, Grantz KH, Badillo-Goicoechea E, Metcalf CJE, Lupton-Smith C, Azman AS, Stuart EA",
+ "url": "https://doi.org/10.1126/science.abh2939",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2C808B",
+  "#3C5C8B",
+  "#DCA6CA",
+  "#22A38D",
+  "#96CFCD",
+  "#CD79B1",
+  "#59B9B6",
+  "#63BC6D"
+ ],
+ "hues": [
+  "teal",
+  "purple",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Spatial distribution of survey responses. (A) Number of survey respondents reporting a school-aged student in the household by county. (B) Percentage of households with school-aged children reporting any in-person schooling by county, excluding counties with fewer than 10 responses (excluded counties are shown in dark gray). (C) Percentage of households reporting a child in in-person schooling who report full-time in-person schooling, excluding counties with fewer than 10 reporting in-person schooling. (D) Average number of school-based mitigation measures reported for children with in-person schooling, excluding counties with fewer than 10 reporting in-person schooling.",
+ "w": 1800,
+ "h": 1748
+}

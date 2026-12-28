@@ -1,0 +1,38 @@
+{
+ "id": "MY572X449EHRF",
+ "title": "Robust zonal-mean impacts of constraining Pacific SST trends through hindcast conditioning and pacemaking resemble ENSO variability",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Temperature & Heat"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "Robust impact of tropical Pacific SST trends on global and regional circulation in boreal winter",
+ "authors": "Kang JM, Thomas R, Dunstone N, Shaw TA, Woollings T",
+ "url": "https://doi.org/10.1038/s41612-025-01192-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A4CFE5",
+  "#67AACF",
+  "#B6E3AF",
+  "#3378B3",
+  "#F6B495",
+  "#7FC380",
+  "#9F77B1",
+  "#174C50"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Robust zonal-mean impacts of constraining Pacific SST trends through hindcast conditioning and pacemaking resemble ENSO variability. Impact of constraining tropical Pacific SST trends (ΔPac) on the zonal-mean DJF temperature trend (1981/82-2018/19) from (a) hindcast conditioning and (b) pacemaking. d, e Similar results to (a, b), but on the zonal wind trend. c, f Similar to (a, b) and (d, e) but for ENSO response (ΔENSO) in reanalysis (ERA5). Stipples indicate statistically significant impacts at the 5% significance level. The blue dashed vertical lines in (a) and (b) show where the tropical temperature is averaged in Fig. 5.",
+ "w": 1800,
+ "h": 1791
+}

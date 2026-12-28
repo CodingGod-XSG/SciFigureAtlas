@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4V8Y3A1I",
+ "title": "Overview of the study area",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Environmental DNA allows upscaling spatial patterns of biodiversity in freshwater ecosystems",
+ "authors": "Carraro L, Mächler E, Wüthrich R, Altermatt F",
+ "url": "https://doi.org/10.1038/s41467-020-17337-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D3C703",
+  "#E9E405",
+  "#C3A205",
+  "#5D2B0C",
+  "#A27705",
+  "#794B16",
+  "#0909F8",
+  "#C1BFAF"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Overview of the study area. a Digital elevation model of the Thur catchment and the respective extracted river network used in the analysis. eDNA and kicknet sampling sites are identified by circles. Kicknet was not performed in one site (denoted by a cross). In the bottom-left insert, the location of the Thur catchment within Switzerland is shown. The blue triangles show the positions of the hydrological stations. b Partition of the river network into 17 clusters, corresponding to the respective geographical covariates. The legend indicates the covariates’ ID, with letters abbreviating the name of the corresponding stream (TH = Thur, GON = Gonzenbach, DIE = Dietfurterbach, LUT = Luteren, GL = Glatt, WIS = Wissbach, NE = Necker). c Strahler stream order values for all network reaches. Note that stream order is calculated on the extracted river network; as a result, stream orders differ from those used by Mächler et al.36.",
+ "w": 1800,
+ "h": 985
+}

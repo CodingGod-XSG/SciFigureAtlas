@@ -1,0 +1,35 @@
+{
+ "id": "MY5F72LYNXR3L",
+ "title": "Changes in seabed elevation, and patterns of localised seabed erosion, along two sections of the upper Congo Canyon between September–October 2019 and October 2020",
+ "types": [
+  "0108"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Longest sediment flows yet measured show how major rivers connect efficiently to deep sea",
+ "authors": "Talling PJ, Baker ML, Pope EL, Ruffell SC, Jacinto RS, Heijnen MS, Hage S, Simmons SM, Hasenhündl M, Heerema CJ, McGhee C, Apprioual R, Ferrant A, Cartigny MJB,, et al",
+ "url": "https://doi.org/10.1038/s41467-022-31689-3",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DAC392",
+  "#D3986F",
+  "#C05856",
+  "#9B4256",
+  "#A8936A",
+  "#896D48",
+  "#FAA86E",
+  "#E9D6AE"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Changes in seabed elevation, and patterns of localised seabed erosion, along two sections of the upper Congo Canyon between September–October 2019 and October 2020.Depth of erosion is shown in red, with (hillshaded) bathymetry from 2019 shown underneath in grey-scale. A Location where deep erosion in 2019–2020 is associated with knickpoints (steeper zones in canyon long-profile), between moorings M4 and A2/M1 (see Fig. 1b for mooring locations). Note also the prominent canyon side-wall failures in 2019–2020 (blue arrows), and an older (pre-2019) landslide-dam (black arrow) that created a major knickpoint64. B Location between moorings A3 and M2/9 (Fig. 1b) where turbidity currents in 2019–2020 caused much less erosion of the canyon floor. Also see Supplementary Figs. 7 and 8 for additional maps showing patterns and magnitudes of seafloor erosion.",
+ "w": 1800,
+ "h": 1900
+}

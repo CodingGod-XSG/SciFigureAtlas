@@ -1,0 +1,37 @@
+{
+ "id": "MY572X3NWFHTE",
+ "title": "Comparison of value distributions: ESM, de-biased ESM, reanalysis data, predictions",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "A Generative Framework for Probabilistic, Spatiotemporally Coherent Downscaling of Climate Simulation",
+ "authors": "Schmidt J, Schmidt L, Strnad FM, Ludwig N, Hennig P",
+ "url": "https://doi.org/10.1038/s41612-025-01157-y",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#017F01",
+  "#FFE4B2",
+  "#B2B2FE",
+  "#015B48",
+  "#2E6741",
+  "#458B03",
+  "#529E56",
+  "#8BC285"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Comparison of value distributions: ESM, de-biased ESM, reanalysis data, predictions. This plot visualizes aggregated value distributions of reanalysis data (green), ESM simulations (two different models: MPI in purple, HadGEM in yellow), and downscaled predictions (black). The top row compares the raw, uncorrected ESM simulations with the reanalysis data to visualize the biases in the respective climate distributions. The middle row shows the bias-adjusted ESM simulations alongside the same reanalysis data to visualize the effect of the quantile-mapping procedure. The bottom row compares the value distribution of the bias-adjusted ESM simulations (same as middle row) with their downscaled counterpart (black). The eight solid/dotted lines correspond to downscaled predictions of the MPI/HadGEM model. Two things are demonstrated: Comparing the top row and the middle row shows that the distribution mismatch between both ESM ensembles and the reanalysis data (a–d) is mitigated through the bias-correction step (e–h). There is some mismatch remaining, likely due to the short evaluation period. Secondly, the bottom row shows for each variable separately (i–l) that the distribution of the downscaled climate trajectories aligns with the coarse model input. The considered time range is the year 2014. The model predicts 1-hourly steps starting January 01 at 06:00 A.M. and ending December 31 at 06:00 A.M. based on the corresponding 6-hourly coarse input. Visualizing two distinct CMIP6 ensembles (MPI and HadGEM) allows a comparison of the distributional mismatch, a between the respective climate outputs (purple vs. yellow) and b between climate outputs and reanalysis data.",
+ "w": 1800,
+ "h": 991
+}

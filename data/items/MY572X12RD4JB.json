@@ -1,0 +1,39 @@
+{
+ "id": "MY572X12RD4JB",
+ "title": "The Southern Ocean high resolution model (SOHI)",
+ "types": [
+  "1002",
+  "0108"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Seasonal regimes of warm Circumpolar Deep Water intrusion toward Antarctic ice shelves",
+ "authors": "Lanham J, Mazloff M, Naveira Garabato AC, Siegert M, Mashayek A",
+ "url": "https://doi.org/10.1038/s43247-025-02091-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4960A7",
+  "#2F3D7F",
+  "#D46453",
+  "#6C95B4",
+  "#C53D58",
+  "#A63830",
+  "#CB8F72",
+  "#912162"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The Southern Ocean high resolution model (SOHI).Pictured centrally is the maximum temperature in the water column (yellow-red colormap) and the Gaussian-filtered depth at which this maximum occurs (blue-green contouring). Both the temperature maximum and depth are consistent with the properties of Circumpolar Deep Water. A metric for ASF detection is shown in black (for more information on the method see Supplementary Information, Section S1.1 and Fig. S2). The 3D visualisations illustrate the near shelf regions of both the Amundsen (left) and Weddell (right) seas. Shelf cavities are visible in both plots. 2D slices of the temperature field from the dotted pink line illustrate the horizontal resolution of the model and the contrasting regimes at each shelf. All plots use a 24-h average on September 1st, 2005.",
+ "w": 1800,
+ "h": 1284
+}

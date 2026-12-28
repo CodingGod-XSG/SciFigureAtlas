@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDBAPZY0V",
+ "title": "Impacts of ambient particle viscosity and phase on climate and health",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Aerosol & Air Quality",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "The viscosity of atmospherically relevant organic particles",
+ "authors": "Reid JP, Bertram AK, Topping DO, Laskin A, Martin ST, Petters MD, Pope FD, Rovelli G",
+ "url": "https://doi.org/10.1038/s41467-018-03027-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4F9584",
+  "#046DF8",
+  "#6337AF",
+  "#FFD1DE",
+  "#852593",
+  "#40D480",
+  "#C3F0F8",
+  "#FF7E2B"
+ ],
+ "hues": [
+  "teal",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Impacts of ambient particle viscosity and phase on climate and health. a Although low-viscosity aerosol particles equilibrate in composition rapidly, highly viscous particles may require time to achieve an equilibrium composition through the gas-particle partitioning of water, semi-volatile organic compounds (SVOCs) and other pollutants. b Unlike liquid droplets, glassy particles can act as heterogeneous nuclei for ice nucleation. c Heterogeneous chemistry can occur rapidly in low-viscosity particles throughout the particle bulk. In viscous particles, heterogeneous chemistry may occur only very slowly and be confined to the particle surface. d In combination, differences in the mechanisms and rates of microphysical processing in viscous aerosol particles when compared to low-viscosity solution droplets can have important consequences for the impacts of aerosols on climate, visibility, air quality and health",
+ "w": 1800,
+ "h": 1478
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY54H85W8Q4JF",
+ "title": "Distributions of Maximum Severity across Global Warming Levels (GWLs)",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Recent extreme heatwaves are no match for future events",
+ "authors": "Aglas-Leitner P, Perkins-Kirkpatrick SE, Brunner L, Undorf S, Aglas-Leitner F, Fischer E, Stone DA",
+ "url": "https://doi.org/10.1038/s41467-026-76809-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDF6BC",
+  "#692806",
+  "#F9D97D",
+  "#F68C22",
+  "#FBB441",
+  "#DA5E0B",
+  "#0D0CFB",
+  "#00BFFE"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Distributions of Maximum Severity across Global Warming Levels (GWLs).Kernel density estimates of maximum heatwave severity for different global warming levels (GWLs) in CMIP6-MME. Area under each curve is normalized to 1. Maximum heatwave severity of the observed event is indicated by vertical lines in dark blue (Berkeley Earth) and light blue (ERA5).",
+ "w": 1800,
+ "h": 1642
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4UDFJRWH",
+ "title": "Global distribution of estimated vascular plant alpha diversity in non-forest ecosystems",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global patterns of vascular plant alpha diversity",
+ "authors": "Sabatini FM, Jiménez-Alfaro B, Jandt U, Chytrý M, Field R, Kessler M, Lenoir J, Schrodt F, Wiser SK, Arfin Khan MAS, Attorre F, Cayuela L, De Sanctis M, Dengler, et al",
+ "url": "https://doi.org/10.1038/s41467-022-32063-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#35A786",
+  "#34798F",
+  "#E42022",
+  "#397FB8",
+  "#405089",
+  "#6BACAB",
+  "#63C769",
+  "#97C9BB"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Global distribution of estimated vascular plant alpha diversity in non-forest ecosystems. Spatial grains: A 10 m2; B 100 m2; C 1000 m2. The maps on the left show the median estimated species richness at the corresponding spatial grain for each 2.5 arcminute grid cell of the World, averaged across 99 boosted regression tree models based on different resampled datasets. Colors are on a log2 scale. The maps on the right show the distribution of hotspots (red) and coldspots (blue), i.e., areas where species richness is above the 95th or below the 5th global percentile, respectively. We only show alpha diversity estimates for locations where the land cover ‘herbaceous vegetation’ occurs based on a consensus map that integrates multiple global remote sensing-derived land-cover products209. Hatching represents data-poor regions, i.e., regions farther than 500 km from any vegetation plots, for which we did not generate predictions. Global maps with predictions for these data-poor regions can be found in Supplementary Fig. 5. Values are averaged over 2600 km2 hexagons. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1511
+}

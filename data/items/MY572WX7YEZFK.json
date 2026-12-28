@@ -1,0 +1,36 @@
+{
+ "id": "MY572WX7YEZFK",
+ "title": "Distribution and characterization of nature valuation studies",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Diverse values of nature for sustainability",
+ "authors": "Pascual U, Balvanera P, Anderson CB, Chaplin-Kramer R, Christie M, González-Jiménez D, Martin A, Raymond CM, Termansen M, Vatn A, Athayde S, Baptiste B, Barton, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06406-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6D5F97",
+  "#B3D588",
+  "#679239",
+  "#8194BC",
+  "#E7855B",
+  "#066C69",
+  "#01958F",
+  "#C75022"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "teal"
+ ],
+ "best": 2,
+ "caption": "Distribution and characterization of nature valuation studies. From 48,781 peer-reviewed studies reported with explicit geo-referenced information (depicted in the map), a stratified random sample of those published between 2010 and 2020 provided 1,163 studies applying specific valuation methods. a, Global distribution of valuation studies. b, Characterization of nature valuation studies reported. c, Habitats in which valuation was applied. These were reviewed in depth and used to develop the figure’s statistical graphics7,29.",
+ "w": 1800,
+ "h": 2104
+}

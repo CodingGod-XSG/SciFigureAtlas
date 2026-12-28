@@ -1,0 +1,35 @@
+{
+ "id": "MY572X0U6C2LK",
+ "title": "Topography of the study area showing the position of the 2.3 µm metal–OH band in Fe/Mg-rich smectite minerals from CRISM data",
+ "types": [
+  "0103"
+ ],
+ "topics": [],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Dichotomy retreat and aqueous alteration on Noachian Mars recorded in highland remnants",
+ "authors": "McNeil JD, Fawdon P, Balme MR, Coe AL, Cuadros J, Turner SMR",
+ "url": "https://doi.org/10.1038/s41561-024-01634-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6FA19C",
+  "#C7B28E",
+  "#CD8A82",
+  "#80513B",
+  "#F23C04",
+  "#437771",
+  "#F3DA05",
+  "#93C6BE"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Topography of the study area showing the position of the 2.3 µm metal–OH band in Fe/Mg-rich smectite minerals from CRISM data. Analysis of 28 CRISM cubes in the lowlands (circles and crosses, this study) reveal that smectite spectra from mounds, such as Oxia Planum22, exhibit long-shifted 2.3 µm bands (modal per cube), indicating a Mg-rich composition closer to saponite (red circles). The Mawrth Vallis plateau and highlands exhibit short-shifted 2.3 µm bands, signifying a more Fe-rich composition closer to nontronite (yellow-orange squares). Intermediate (orange) values could indicate mixing or intermediate compositions20. Dichotomy boundary shown by thick black line. The locations of 109 bright mound outcrops are shown by white points. Detections of phyllosilicate minerals by Observatoire pour la Minéralogie, l’Eau, les Glaces et l’Activité (OMEGA) are shown in pale pink71. Basemap: HRSC DTM/hillshade.",
+ "w": 1800,
+ "h": 1581
+}

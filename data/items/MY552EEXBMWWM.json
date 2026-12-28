@@ -1,0 +1,40 @@
+{
+ "id": "MY552EEXBMWWM",
+ "title": "Transient snowline evolution as a fraction of glacier area from 2017 to 2024 for twelve subregions across Alaska",
+ "types": [
+  "1001",
+  "0402"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "Seasonal progression of melt and snowlines in Alaska from SAR reveals impacts of warming",
+ "authors": "Wells A, Rounce DR, Fahnestock M",
+ "url": "https://doi.org/10.1038/s41612-026-01321-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ADD9E6",
+  "#9D7849",
+  "#D18EC3",
+  "#2E733B",
+  "#6BA353",
+  "#B0AC66",
+  "#173B6E",
+  "#367778"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Transient snowline evolution as a fraction of glacier area from 2017 to 2024 for twelve subregions across Alaska. The symbols indicate approximate dates of the start (June 23) and end (July 10) of the 2019 heat wave in Alaska, and the colors correspond to the maximum snowline during each month throughout the summer. Years without snowlines denote data gaps due to insufficient coverage in a given year.",
+ "w": 1800,
+ "h": 1316
+}

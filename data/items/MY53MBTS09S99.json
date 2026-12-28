@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBTS09S99",
+ "title": "Spatial distribution of the accelerating, decelerating, wetting, and drying streamflow trends in Brazil",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Climate and land management accelerate the Brazilian water cycle",
+ "authors": "Chagas VBP, Chaffe PLB, Blöschl G",
+ "url": "https://doi.org/10.1038/s41467-022-32580-x",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B31535",
+  "#77BACD",
+  "#E7987C",
+  "#D15A4B",
+  "#EFCEBD",
+  "#0F80BD",
+  "#456756",
+  "#8B6A9A"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Spatial distribution of the accelerating, decelerating, wetting, and drying streamflow trends in Brazil. a The location of the four quadrants of regional streamflow trends, with darker colors indicating larger change intensities. b Explanation of the color code of a. Accelerating water cycle has occurred in 29% of the region (2.7 million km2); deceleration in 4% (0.4 million km2); drying in 42% (3.9 million km2); and wetting in 25% (2.4 million km2).",
+ "w": 1800,
+ "h": 1135
+}

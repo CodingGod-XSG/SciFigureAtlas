@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4VAQ9TFU",
+ "title": "Characteristics of the study area",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Carbon emission from Western Siberian inland waters",
+ "authors": "Karlsson J, Serikova S, Vorobyev SN, Rocher-Ros G, Denfeld B, Pokrovsky OS",
+ "url": "https://doi.org/10.1038/s41467-021-21054-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8FC1DC",
+  "#6496C7",
+  "#4077B4",
+  "#215F9F",
+  "#F08F71",
+  "#FBC1AC",
+  "#CC311F"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Characteristics of the study area. Map of Western Siberia with a location of the Ob’, Pur, and Taz River basins (red line), b permafrost extent51, c partial pressure of carbon dioxide (pCO2, ppm) in the Ob’ main channel (red gradient bar), distribution of main river network (blue lines)1 and location of 58 study rivers (gray circles), d lake abundance2 and location of 6 sites (gray triangles) with 89 study lakes.",
+ "w": 1800,
+ "h": 1965
+}

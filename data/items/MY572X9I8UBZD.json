@@ -1,0 +1,37 @@
+{
+ "id": "MY572X9I8UBZD",
+ "title": "AI advances statistical downscaling by making black-box models more explainable and acknowledges the limitations of meth",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "New horizons in statistical downscaling and AI approaches for sustainable km-scale climate simulations",
+ "authors": "Chun KP, Aragão L, Olmo ME, Nguyen VD, Risanto CB, Bettolli ML, Ezber Y, Toker E, Varotsos KV",
+ "url": "https://doi.org/10.1038/s41612-026-01424-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#09769F",
+  "#78206D",
+  "#065589",
+  "#5D357A",
+  "#295B94",
+  "#4392BA",
+  "#74AECD",
+  "#A0C8DD"
+ ],
+ "hues": [
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "AI advances statistical downscaling by making black-box models more explainable and acknowledges the limitations of methods where we lack control over parameters or variables.",
+ "w": 1523,
+ "h": 1016
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDDOEX2VM",
+ "title": "Methodological process flow for creation of a global plastic pollution emissions inventory, as part of the ‘Spatio-tempo",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "A local-to-global emissions inventory of macroplastic pollution",
+ "authors": "Cottom JW, Cook E, Velis CA",
+ "url": "https://doi.org/10.1038/s41586-024-07758-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C5DFA0",
+  "#A7D2EE",
+  "#814F37",
+  "#F0623B",
+  "#F4AE43",
+  "#3DB691",
+  "#BC9467",
+  "#A2BC83"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Methodological process flow for creation of a global plastic pollution emissions inventory, as part of the ‘Spatio-temporal quantification of plastic pollution origins and transport’ model (SPOT).Key plastic pollution sources and generalized waste management and circular economy flows are shown in this explanatory framework. Detailed materials and methods are available in the Supplementary Information.",
+ "w": 1800,
+ "h": 1275
+}

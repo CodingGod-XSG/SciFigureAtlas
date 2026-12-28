@@ -1,0 +1,39 @@
+{
+ "id": "MY5ELZNRLRIPU",
+ "title": "Overview of the European drought in 2022",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Soil Moisture",
+  "Temperature & Heat",
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Temperature extremes of 2022 reduced carbon uptake by forests in Europe",
+ "authors": "van der Woude AM, Peters W, Joetzjer E, Lafont S, Koren G, Ciais P, Ramonet M, Xu Y, Bastos A, Botía S, Sitch S, de Kok R, Kneuer T, Kubistin D, Jacotot A, Loub, et al",
+ "url": "https://doi.org/10.1038/s41467-023-41851-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8EEB8",
+  "#FDDF91",
+  "#93CFCF",
+  "#DCBF7D",
+  "#BA7E2E",
+  "#CBA057",
+  "#FCB267",
+  "#985C14"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Overview of the European drought in 2022.a Soil moisture and b vapour pressure deficit (VPD) anomalies, representing soil and atmospheric drought respectively. c Temperature anomalies, indicating elevated temperatures over large parts of Europe. Geopotential height (GPH) anomalies (500hPa, in metres), relative to 1980–2022, for MJJA 2022 are indicated with contours. Soil moisture is taken from ERA5-Land50, temperature, VPD and GPH are taken from ERA529.",
+ "w": 1248,
+ "h": 2400
+}

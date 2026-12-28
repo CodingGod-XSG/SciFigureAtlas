@@ -1,0 +1,37 @@
+{
+ "id": "MY52STH1AKNAE",
+ "title": "Distribution, abundance and δ18O values of zircon versus reconstructed latitude",
+ "types": [
+  "0503",
+  "0202"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Latitude-constrained low-&lt;sup&gt;18&lt;/sup&gt;O magmatism links plate motion to Earth's hydrosphere-lithosphere cycle",
+ "authors": "Huang Y, Wang XL, Bindeman IN, Spencer CJ, Mitchell RN, Xu ZQ",
+ "url": "https://doi.org/10.1126/sciadv.aeg2420",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7BCAEC",
+  "#63B2D2",
+  "#4997C5",
+  "#D36081",
+  "#AEDEC7",
+  "#3976AB",
+  "#A3D4E8"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Distribution, abundance and δ18O values of zircon versus reconstructed latitude. (A) Latitudinal distribution of global zircon. (B) Latitudinal distribution and proportion of low-δ18O zircon. The dashed lines in (A) and (B) denote the 45° latitude midline, highlighting the greater abundance of low-δ18O zircon in mid- to high-latitude regions. (C) Hexbin density plot of global zircon δ18O values versus latitude. The color intensity in each hexagonal bin scales with the number of data points. Global zircon δ18O trend (solid line) with 95% confidence bands is calculated via weighted bootstrap resampling with LOWESS smoothing. See Materials and Methods for calculation details.",
+ "w": 1595,
+ "h": 2342
+}

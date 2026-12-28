@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72N9M7ZO7",
+ "title": "Soil establishment during the Holocene, resulting in the formation of podzol",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Vegetation & Ecosystem",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Postglacial bioweathering, soil nutrient cycling, and podzolization from palaeometagenomics of plants, fungi, and bacteria",
+ "authors": "von Hippel B, Stoof-Leichsenring KR, Çabuk U, Liu S, Melles M, Herzschuh U",
+ "url": "https://doi.org/10.1126/sciadv.adj5527",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D17947",
+  "#A87C51",
+  "#94C5C4",
+  "#F47C65",
+  "#006031",
+  "#5C501B",
+  "#D44B25",
+  "#3F8045"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Soil establishment during the Holocene, resulting in the formation of podzol. With the onset of the Holocene, Pinaceae invaded the area and an early Larix (larch) forest was established. During the thermal optimum in the Holocene, this early Larix forest was replaced by Picea (spruce), leading to an increase in iron (Fe) cycling in the soil and the start of podzol development. The changes in the soil properties enabled the remigration of Larix with Vaccinium taxa as an herbaceous soil cover. The nutrient cycling in the Holocene is dominated by nitrogen (N) cyclers in the soil. Additionally, carbon (C) cycling changed toward polysaccharide cycling and sulfur cycling diversified. In the late Holocene, iron cycling increased. All cyclers besides Mortierella (fungus) are representing bacterial taxa.",
+ "w": 1800,
+ "h": 1293
+}

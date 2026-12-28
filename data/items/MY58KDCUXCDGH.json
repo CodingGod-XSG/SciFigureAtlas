@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDCUXCDGH",
+ "title": "Simulated daily diets",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Changing mercury exposure in the Yukon Watershed linked to traditional diet shifts and permafrost thaw",
+ "authors": "Smith MI, Seelen EA, Mutter EA, Godduhn AR, Lowe ME, Magyar JS, West AJ",
+ "url": "https://doi.org/10.1038/s41467-026-79288-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C3AA92",
+  "#D38DC1",
+  "#FBE1C6",
+  "#F2BEF3",
+  "#9E1363",
+  "#C6A7E4",
+  "#EA7F2D",
+  "#2A72B4"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Simulated daily diets. Kernel density plots showing distribution of Hg intake associated with 10,000 random daily diets for each scenario simulated, for Interior (A, B) and Coastal regions (C, D). Diets were generated for different scenarios: A, C diet change due to the collapse of the salmon fishery (orange and magenta shaded regions), and B, D increased Hg concentrations (yellow and red shaded regions) in resident freshwater fish only due to permafrost thaw. Blue shaded regions represent controls. Diets were generated 10,000 times for a 77 kg person who eats 2020 calories a day (see “Methods”). Protein substitution (diet change) and permafrost thaw scenarios (increased Hg concentrations) were run independently of each other; density plots for synergy scenarios, i.e., those including both protein substitution and permafrost thaw, are shown in the Supplementary Information (Supplementary Figs. 13–16). The protein substitution scenario removed salmon and replaced it with other food sources, and the permafrost thaw scenario accounted for projected changes in Hg content in resident freshwater fish only in the Yukon. THg intake in permafrost thaw scenarios was approximately proportional to the increase in fish Hg content (21 and 175%, respectively, for the moderate and severe climate change scenarios). Supplementary Fig. 8 shows equivalent plots applying increases in Hg content to all fish and marine mammals, not just resident freshwater fish. The food group proportions used for these plots were fixed (Supplementary Tables 6 and 7) as peaks associated with specific aquatic proteins were more prominent. Unfixed proportions (using a Dirichlet distribution with a 5% standard deviation from baseline proportions) are shown for comparison in Supplementary Figs. 9–12.",
+ "w": 1800,
+ "h": 1154
+}

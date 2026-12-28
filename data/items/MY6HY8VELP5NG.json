@@ -1,0 +1,35 @@
+{
+ "id": "MY6HY8VELP5NG",
+ "title": "(a) The proposed Swin Transformer builds hierarchical feature maps by merging image patches (shown in gray) in deeper la",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICCV",
+ "year": 2021,
+ "paper": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+ "authors": "Ze Liu, Yutong Lin, Yue Cao, Han Hu, Yixuan Wei, Zheng Zhang, Stephen Lin, Baining Guo",
+ "url": "https://arxiv.org/abs/2103.14030",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AC6864",
+  "#E4E2AD",
+  "#9C4241",
+  "#901515",
+  "#C2BB89",
+  "#C79691",
+  "#DCD98B"
+ ],
+ "hues": [
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Figure 1. (a) The proposed Swin Transformer builds hierarchical feature maps by merging image patches (shown in gray) in deeper layers and has linear computation complexity to input image size due to computation of self-attention only within each local window (shown in red). It can thus serve as a general-purpose backbone for both image classification and dense recognition tasks. (b) In contrast, previous vision Transformers [20] produce feature maps of a single low resolution and have quadratic computation complexity to input image size due to computation of self-attention globally.",
+ "w": 1527,
+ "h": 881
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDF4CVXXR",
+ "title": "Valley and local-scale processes that contribute to channelization in permafrost settings under a warming climate",
+ "types": [
+  "0705",
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "High Arctic channel incision modulated by climate change and the emergence of polygonal ground",
+ "authors": "Chartrand SM, Jellinek AM, Kukko A, Galofre AG, Osinski GR, Hibbard S",
+ "url": "https://doi.org/10.1038/s41467-023-40795-9",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A5A575",
+  "#0A85F9",
+  "#FEF073",
+  "#69A0EB",
+  "#B8D9F8",
+  "#EBB18E",
+  "#F92724",
+  "#104CA4"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Valley and local-scale processes that contribute to channelization in permafrost settings under a warming climate. a Precipitation in Muskox Valley is partitioned between snow and rain. The balance between these two phases may shift under a warming climate6,20,37. The seasonal energy budget of the ground surface is a function of the incoming solar radiation. Geothermal flux contributes energy to the base of the permafrost. b Snowmelt runs over the snow surface for relatively short distances and then vertically into the snowpack, where it can move down slope following multiple possible flow paths39. The dominant flow path is assumed to be at the base of the snow on the ground surface, in contact with the uppermost active layer substrate. The flow path taken influences the arrival time of snowmelt components to the basin39. c Down-valley channel pathways develop randomly as water flows down gradient through polygon troughs. The occurrence of polygons has a strong control on channel path selection7,8,11,22,23,30. d Water flows into polygon troughs and thermal contraction cracks and down the channel network, eroding the boundary and delivering heat to the active layer and the top of the permafrost. Channel boundary erosion and seasonal thermal changes to the active layer accentuate channel development. Heat delivery to the top of the permafrost and the active layer produces thaw and melt water which can move back into the channel network and add to water runoff. d inset. Channel incision and cross-section development occur over time influenced by the timing and occurrence of sediment transporting flows, and relative mobility and erosivity of sediment particles resting on the river bed surface18. Sediment particle mobility and erosivity in permafrost setting rivers are uncert",
+ "w": 1800,
+ "h": 1370
+}

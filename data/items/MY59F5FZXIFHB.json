@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5FZXIFHB",
+ "title": "Sensitivity of 2050 net CO2 emissions attributable to the cement and concrete cycle in Japan to the implementation level",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Efficient use of cement and concrete to reduce reliance on supply-side technologies for net-zero emissions",
+ "authors": "Watari T, Cao Z, Hata S, Nansai K",
+ "url": "https://doi.org/10.1038/s41467-022-31806-2",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AED3E6",
+  "#2D76B4",
+  "#AB2832",
+  "#FACEB7",
+  "#4C98C6",
+  "#75B2D4",
+  "#F4AB8B",
+  "#E07A62"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Sensitivity of 2050 net CO2 emissions attributable to the cement and concrete cycle in Japan to the implementation level of demand-side strategies and the proportion of kilns equipped with carbon capture and storage (CCS).The black lines mark the divisions between pathways that do (blue) and do not (red) achieve net-zero emissions. In all scenarios, all supply-side strategies are expected to be implemented except CCS, which is shown on the vertical axis.",
+ "w": 1520,
+ "h": 1273
+}

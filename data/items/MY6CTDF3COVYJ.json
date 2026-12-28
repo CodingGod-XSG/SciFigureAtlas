@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDF3COVYJ",
+ "title": "Conceptual diagram of how suppression influences fire",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Fire suppression makes wildfires more severe and accentuates impacts of climate change and fuel accumulation",
+ "authors": "Kreider MR, Higuera PE, Parks SA, Rice WL, White N, Larson AJ",
+ "url": "https://doi.org/10.1038/s41467-024-46702-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBE162",
+  "#F7B85E",
+  "#EE947E",
+  "#ED835C",
+  "#FDDE05",
+  "#D7182B",
+  "#EAA5A3",
+  "#EB9B1B"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Conceptual diagram of how suppression influences fire. a Potential fire behavior depends on the fire triangle (topography, weather, fuel) and ignitions. Intentional ignitions (i.e., prescribed fires and cultural burning) do not pass through the suppression filter, as they are allowed to burn unimpeded if within prescription. Unplanned human ignitions and lightning ignitions only burn if they successfully pass through the “suppression filter.” Fire “removed” by the suppression filter leads to fuel accumulation, influencing fires from all ignition types (suppression paradox, brown color). Wildfires that do burn are biased toward the fire that was not removed (suppression bias, red). These wildfires, together with intentional fires, form the realized fire regime with the suppression paradox and suppression bias inherently incorporated. b The suppression filter. 1) Initial attack success probability as a function of fireline intensity and fire size at initial attack (from Hirsch et al.69); 2) Proportion of escaped fire suppressed as a function of fire intensity. Suppression becomes increasingly impossible at high fire intensities. Colors depict the suppression scenarios used in the simulation. c Fire perimeters (viewed from overhead) after the first day of burning for an example ignition. Colors correspond to suppression scenarios shown in panel b. Fire intensity of the burned area is displayed with a color ramp.",
+ "w": 1800,
+ "h": 1428
+}

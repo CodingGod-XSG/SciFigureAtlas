@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6J8N7OB1",
+ "title": "TranSiGen’s architecture and application",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Deep representation learning of chemical-induced transcriptional profile for phenotype-based drug discovery",
+ "authors": "Tong X, Qu N, Kong X, Ni S, Zhou J, Wang K, Zhang L, Wen Y, Shi J, Zhang S, Li X, Zheng M",
+ "url": "https://doi.org/10.1038/s41467-024-49620-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDD966",
+  "#AFC8E8",
+  "#9FC384",
+  "#558ED0",
+  "#EB0303",
+  "#E87F2B",
+  "#ECB07C",
+  "#1A6EB1"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "TranSiGen’s architecture and application. a The data processing flow for TranSiGen. b The architecture and inference process of TranSiGen. c The applications of TranSiGen-derived representation. X1 represents the control profile treated with DMSO, X2 represents the transcriptional profile treated with the compound, X^1 represents the reconstructed control profile, X^2 represents the reconstructed transcriptional profile, X2′ represents the predicted transcriptional profile, ΔX′ represents the predicted differential expression profile, Z1 represents the latent representation of X1, Z2 represents the latent representation of X2, Zmol represents the hidden representation of the compound, Z2FZ1 represents the latent representation from X1 and perturbation representation, encoderx1 represents the encoder for X1, decoderx1 represents the decoder for X1, encoderx2 represents the encoder for X2, and decoderx2 represents the decoder for X2.",
+ "w": 1800,
+ "h": 1392
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEM0E39GM",
+ "title": "Main environmental and biotic characteristics of saline lakes and the management challenges (blue boxes) they pose",
+ "types": [
+  "0702",
+  "0705"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "The overlooked conservation values of saline lakes",
+ "authors": "Burian A, Wilson R, Kratina P, Ábrám Ö, Afonina E, Alcocer J, Alfonso MB, Anderson T, Anufriieva E, Balci N, Barbosa LG, Baxter BK, Bazarova B, Bazhenov Y, Beck, et al",
+ "url": "https://doi.org/10.1038/s41467-026-76684-0",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4F9AAA",
+  "#C0A183",
+  "#9CCDD2",
+  "#E1BB86",
+  "#8DA870",
+  "#75945E",
+  "#A47565",
+  "#F1D6BC"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Main environmental and biotic characteristics of saline lakes and the management challenges (blue boxes) they pose. Central are terminal catchments, which is a feature of almost all saline lakes, driving their high natural variability (sometimes complex interactions with groundwater are not illustrated for simplicity). Resulting biotic characteristics and adaptations, such as complex spatio-temporal niches, the existence of alternative states, and the linkage of individual lakes into meta-ecosystems, make it difficult to define key management questions (bottom). Additional features, such as the large environmental diversity of saline lakes and their often transnational catchments, result in practical management challenges (top).",
+ "w": 1800,
+ "h": 1972
+}

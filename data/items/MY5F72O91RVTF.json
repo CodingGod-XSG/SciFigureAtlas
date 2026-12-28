@@ -1,0 +1,36 @@
+{
+ "id": "MY5F72O91RVTF",
+ "title": "Adaptation outcomes accounting for crop shifting",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Crop switching reduces agricultural losses from climate change in the United States by half under RCP 8.5",
+ "authors": "Rising J, Devineni N",
+ "url": "https://doi.org/10.1038/s41467-020-18725-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B79F00",
+  "#609CFF",
+  "#F464E3",
+  "#01B939",
+  "#F5786E",
+  "#02BFC3"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Adaptation outcomes accounting for crop shifting. (Top) The portion of the area allocated to each crop, under the optimization, in percent labeled boxes. Flows between the allocations show the portion of the area previously allocated to the crop on the left, and flowing into its new allocation on the right. The difference between observed and optimized crop allocations (first transition) is due to replacing secondary crops with primary crops. (Bottom) Profits under observed and optimized crop allocations for the current climate (first box), 2050, and 2070. The first bar in each column gives estimates of profits without relocation of crops, and the second bar is with optimization. The bars show mean profits across posterior draw Monte Carlo optimizations and the error ranges show 95% credible intervals.",
+ "w": 1800,
+ "h": 1632
+}

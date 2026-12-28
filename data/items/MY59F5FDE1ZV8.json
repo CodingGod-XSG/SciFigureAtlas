@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5FDE1ZV8",
+ "title": "Relative abundance and diversity of soda lake metagenome-assembled-genomes",
+ "types": [
+  "0804"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "A shared core microbiome in soda lakes separated by large distances",
+ "authors": "Zorz JK, Sharp C, Kleiner M, Gordon PMK, Pon RT, Dong X, Strous M",
+ "url": "https://doi.org/10.1038/s41467-019-12195-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AAFFED",
+  "#B00985",
+  "#7FE5FF",
+  "#BC8FFF",
+  "#02AF8F",
+  "#FEA515",
+  "#FF0707",
+  "#FAA27B"
+ ],
+ "hues": [
+  "teal",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Relative abundance and diversity of soda lake metagenome-assembled-genomes. a Sunburst diagram showing relative abundances and GTDB taxonomic classifications of metagenome-assembled-genomes (MAGs) obtained from Cariboo lakes. Core-microbiome MAGs with closest relatives among Central Asian (Kulunda) soda lake MAGs are shown in grey. Red outlines indicate new clades that were not yet represented in GTDB. For example, MAG C1, the most abundant MAG, is affiliated with the genus Nodosilinea, which was represented in GTDB, with a Kulunda MAG more similar than any genome present in GTDB. b Scatter plot showing for each core microbiota the genetic distance between Cariboo and Kulunda representatives as a function of the abundance in Cariboo mat samples. This relationship is statistically significant (Pearson’s correlation r: −0.49, n = 48, p < 0.05), but no such relationship was detected for the abundance of Kulunda MAGs. See also Supplementary Data 2",
+ "w": 1800,
+ "h": 1786
+}

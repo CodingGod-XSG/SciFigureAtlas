@@ -1,0 +1,39 @@
+name: Handle contribution
+# Members' issues are handled at once. Anyone else's wait until a member adds the "approved" label.
+on:
+  issues: { types: [opened, edited, labeled] }
+permissions: { contents: write, issues: write, actions: write }
+concurrency: { group: intake, cancel-in-progress: false }
+jobs:
+  intake:
+    if: >-
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, 'add-figure') || contains(github.event.issue.labels.*.name, 'edit-figure')) &&
+      (contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) || contains(github.event.issue.labels.*.name, 'approved')) &&
+      (github.event.action != 'labeled' || github.event.label.name == 'approved')
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: "${{ github.token }}", N: "${{ github.event.issue.number }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet "pillow>=11,<13"
+      - id: take
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_APPROVED: ${{ contains(github.event.issue.labels.*.name, 'approved') }}
+          ISSUE_KIND: ${{ contains(github.event.issue.labels.*.name, 'edit-figure') && 'edit' || 'add' }}
+        run: |
+          set +e; python scripts/intake.py; code=$?; echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ $code -ne 0 ] && [ $code -ne 2 ] && [ $code -ne 3 ]; then exit $code; fi
+      - if: steps.take.outputs.code == '0'
+        run: |
+          python scripts/build.py --check
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items images; git diff --cached --quiet || { git commit -qm "Contribution #$N"; git pull -q --rebase; git push -q; }
+          gh workflow run pages.yml
+      - run: gh issue comment "$N" --body-file reply.md
+      - if: steps.take.outputs.code == '0'
+        run: gh issue close "$N"

@@ -1,0 +1,38 @@
+{
+ "id": "MY552EIJ4GL16",
+ "title": "Future unfished spawning stock biomass",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Ecosystem-based fisheries management forestalls climate-driven collapse",
+ "authors": "Holsman KK, Haynie AC, Hollowed AB, Reum JCP, Aydin K, Hermann AJ, Cheng W, Cheng W, Faig A, Ianelli JN, Kearney KA, Punt AE",
+ "url": "https://doi.org/10.1038/s41467-020-18300-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8DFC4",
+  "#F0C095",
+  "#E9AD72",
+  "#3C5D9A",
+  "#8CACC5",
+  "#E7804A",
+  "#6486AD",
+  "#E6B54F"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Future unfished spawning stock biomass. Unfished spawning stock biomass for pollock (a, b), Pacific cod (c, d), and arrowtooth flounder (e, f) under future climate change scenarios: moderate mitigation (RCP 4.5; left column), high-baseline emissions (RCP 8.5; right column), and a persistence baseline climatology (solid gray lines in each panel). Vertical dashed line represents the start of the projection period (2018–2100). Solid lines represent the 50th quantile, while shading indicates the 10th and 90th quantiles from 100 random draws from estimated recruitment parameters.",
+ "w": 1800,
+ "h": 1577
+}

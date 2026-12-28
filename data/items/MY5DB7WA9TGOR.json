@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7WA9TGOR",
+ "title": "Scale-dependent richness in soil seed banks across ecosystems",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Divergent patterns of richness and density in the global soil seed bank",
+ "authors": "Auffret AG, Ladouceur E, Haussmann NS, Keil P, Daouti E, Elumeeva TG, Kačergytė I, Knape J, Kotowska D, Low M, Onipchenko VG, Paquet M, Rubene D, Plue J",
+ "url": "https://doi.org/10.1038/s41467-026-77079-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D7A44E",
+  "#DBC4A1",
+  "#52A152",
+  "#CEAF75",
+  "#8AB9CC",
+  "#99AB6B",
+  "#BE7313",
+  "#F4DEBB"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Scale-dependent richness in soil seed banks across ecosystems. Panels a–d represent realms, with the terrestrial realm separated into arable and non-arable systems. Each ecosystem is represented by four density curves and point-and-whiskers, showing species richness at the alpha (α; 0.01 m2; lower curves, smaller points) and gamma (γ; 15 m2; upper curves, larger points) scales, and in undisturbed (coloured curves and circular points) and degraded (grey curves and triangular points) ecosystems. Note that arable systems are not separated into disturbed and undisturbed and have only two curves per ecosystem and a square point. Points represent average predicted species richness, surrounded by 50% (thick) and 90% (thin) credible intervals. Density curves represent 24,000 predictive draws of the posterior distributions of overall richness at each scale, within each ecosystem and degradation group. Sample sizes can be found in Table 1. Values of modelled slope estimates and credible intervals are shown in Table S3.",
+ "w": 1800,
+ "h": 1591
+}

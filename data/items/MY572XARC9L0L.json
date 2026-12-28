@@ -1,0 +1,38 @@
+{
+ "id": "MY572XARC9L0L",
+ "title": "TX7d trends based on air and soil temperatures from 1996 to 2021 over Europe",
+ "types": [
+  "0107",
+  "0102"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "Soil heat extremes can outpace air temperature extremes",
+ "authors": "García-García A, Cuesta-Valero FJ, Miralles DG, Mahecha MD, Quaas J, Reichstein M, Zscheischler J, Peng J",
+ "url": "https://doi.org/10.1038/s41558-023-01812-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3B6A3",
+  "#9DD0E5",
+  "#F39378",
+  "#508CBE",
+  "#A61212",
+  "#F27C3F",
+  "#F9EAAE",
+  "#122B7F"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "TX7d trends based on air and soil temperatures from 1996 to 2021 over Europe. a–c, From left to right, trend in TX7d based on air (TX7dAir) and soil temperatures (TX7dSoil), the difference between absolute values of trends in soil and air (Abs. TX7dSoil − TX7dAir), and the difference between trends where both trends are positive (Incr. TX7dSoil − TX7dAir). The TX7d index is defined as the mean value of daily maximum temperatures over the hottest week per year. Results are obtained from meteorological stations (a), a combination of CM SAF satellite data and Earth observations (E-OBS gridded dataset) (b) and the ERA5Land re-analysis (c). Dots indicate areas with significant trends above the 90% confidence level.",
+ "w": 1800,
+ "h": 1299
+}

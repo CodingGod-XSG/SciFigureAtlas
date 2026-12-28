@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDDMPTL5E",
+ "title": "Diarrhea cases prevented by a combined WASH intervention along a continuous wealth gradient during the seasonal monsoon",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Climate Projection",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "WASH interventions and child diarrhea at the interface of climate and socioeconomic position in Bangladesh",
+ "authors": "Ante-Testard PA, Rerolle F, Nguyen AT, Ashraf S, Parvez SM, Naser AM, Benmarhnia T, Rahman M, Luby SP, Benjamin-Chung J, Arnold BF",
+ "url": "https://doi.org/10.1038/s41467-024-45624-1",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#22948F",
+  "#64C064",
+  "#E9BE17",
+  "#9B1E6F",
+  "#5E1444",
+  "#4AA8B6",
+  "#CC476F",
+  "#E4982F"
+ ],
+ "hues": [
+  "teal",
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Diarrhea cases prevented by a combined WASH intervention along a continuous wealth gradient during the seasonal monsoon per grid-cell at a 1-kilometer resolution and per district in rural Bangladesh. A WASH Benefits Study clusters that were included in the analysis (n = 360, 3981 child measurements) and gridded population density of children <3 years estimated from WorldPop. B Distribution of relative wealth rank based on the Demographic and Health Surveys wealth index with Bayesian model-based geostatistics and high resolution gridded spatial covariates and aggregated phone data per grid-cell at 1-km resolution estimated from WorldPop. C The projected diarrhea cases prevented by combined WASH by wealth during monsoon season per month in children <3 years per grid-cell at 1-km resolution. Masked urban areas defined by the Global Human Settlement and grid-cells with less than or equal to 2 children <3 years. D The projected diarrhea cases prevented by combined WASH per 1000 children <3 years per month in panel (C) aggregated for each administrative district (n = 64 districts). The bars represent the sum of the grid-cell projected diarrhea cases prevented by combined WASH during monsoon season in children <3 years per month at the district level. Error bars represent 95% confidence intervals.",
+ "w": 1800,
+ "h": 1819
+}

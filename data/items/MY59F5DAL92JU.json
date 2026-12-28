@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5DAL92JU",
+ "title": "Climate-driven prediction of fire CO2 emissions in tropical South America",
+ "types": [
+  "0601",
+  "0301"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Unprecedented role of tropical South American fires in the record atmospheric CO&lt;sub&gt;2&lt;/sub&gt; growth in 2024",
+ "authors": "Yun J, Pandey S, W Bowman K, Miyazaki K, Liu J",
+ "url": "https://doi.org/10.1126/sciadv.aei3621",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#88BFDB",
+  "#5198C6",
+  "#A7D0E5",
+  "#F6B69A",
+  "#FACFB8",
+  "#EE987A",
+  "#910E23",
+  "#F30809"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Climate-driven prediction of fire CO2 emissions in tropical South America. Annual fire CO2 emissions estimated from CO-based inversions (black) and from a multiple linear regression model (red). The model is driven by anomalies in VPD, accumulated precipitation (ΣP), and the TNA and ONI indices. The lower panel shows standardized anomalies (z-scores) of the regional-mean input variables, with grid cells where mean annual fire emissions are below 5 gC m−2 year−1 masked out. The correlation between inversion-estimated and modeled emissions was evaluated using Pearson’s correlation (n = 25 years; two-sided t test, P < 0.01).",
+ "w": 1800,
+ "h": 1214
+}

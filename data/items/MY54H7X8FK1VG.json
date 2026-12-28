@@ -1,0 +1,37 @@
+{
+ "id": "MY54H7X8FK1VG",
+ "title": "Spatially varying abiotic-biotic interactions that likely modified blister rust range shifts",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Nonlinear shifts in infectious rust disease due to climate change",
+ "authors": "Dudney J, Willing CE, Das AJ, Latimer AM, Nesmith JCB, Battles JJ",
+ "url": "https://doi.org/10.1038/s41467-021-25182-6",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#235F76",
+  "#6C93A3",
+  "#457384",
+  "#1B4355",
+  "#EDBAB9",
+  "#C3986D",
+  "#82A7B6",
+  "#E4DB97"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Spatially varying abiotic-biotic interactions that likely modified blister rust range shifts. a Predicted probability of Ribes spp. occurrence (blue line) across elevation with 95% C.I. bands. Blue shade on mountain displays the corresponding declining abundance of Ribes spp. hosts with increasing elevation. b Predicted mortality of infected hosts (black line) across elevation; showing 95% C.I. bands. c, d Boxplots show difference in needle expansion (length) between high and low elevation regions during drought (yellow) and non-drought (green) years for whitebark pine (n = 193) and sugar pine (n = 107). Boxplots show the 25–75% quantile range and the 50% quantile center line. Whiskers depict data points within 1.5 times the interquartile range; includes outlier points in dark gray and jittered data points in light shades. Yellow dots on the mountain show the predicted range in which drought led to decreases in white pine host needle growth. e Observed blister rust prevalence (prop. = proportion) from the first (red) and second (blue) surveys across elevation; includes quasi-binomial smoothed lines and 95% C.I. bands. Black vertical lines on the mountain illustrate the ranges of the susceptible white pine hosts. Mountain figure designed by Zuzanna Drozdz.",
+ "w": 1800,
+ "h": 1113
+}

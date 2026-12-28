@@ -1,0 +1,35 @@
+{
+ "id": "MY572WWTK95RP",
+ "title": "Salinity and meridional heat and freshwater transports across the OSNAP section",
+ "types": [
+  "0902"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Seasonality of the Meridional Overturning Circulation in the subpolar North Atlantic",
+ "authors": "Fu Y, Lozier MS, Biló TC, Bower AS, Cunningham SA, Cyr F, de Jong MF, deYoung B, Drysdale L, Fraser N, Fried N, Furey HH, Han G, Handmann P, Holliday NP, Holte, et al",
+ "url": "https://doi.org/10.1038/s43247-023-00848-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CDCCFE",
+  "#04A5CB",
+  "#FED4C6",
+  "#98E0B4",
+  "#51CDBC",
+  "#FDCD68",
+  "#C29AD5",
+  "#0A4078"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Salinity and meridional heat and freshwater transports across the OSNAP section. a Cumulative MHT (red) and MFT (blue) integrated from west to east. Northward transport is defined as positive. Shading indicates the corresponding standard deviation over the 6-year observational period. b The 6-year mean salinity section (colored shading) with moorings marked by the vertical black lines. The horizontal black lines represent the isopycnals of 27.10, 27.70, 27.80, and 27.88 kg m−3.",
+ "w": 1800,
+ "h": 1184
+}

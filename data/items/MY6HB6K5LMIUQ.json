@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6K5LMIUQ",
+ "title": "Overview of the idpGAN network architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Direct generation of protein conformational ensembles via machine learning",
+ "authors": "Janson G, Valdes-Garcia G, Heo L, Feig M",
+ "url": "https://doi.org/10.1038/s41467-023-36443-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#33679C",
+  "#FBAA86",
+  "#2DA67E",
+  "#187A8D",
+  "#48186B",
+  "#F8C70A",
+  "#236B21",
+  "#906021"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Overview of the idpGAN network architecture. A z latent sequence is used as input to the G network. Amino acid information a is also provided as input to G. The output of the last transformer block of G is mapped to 3D Cartesian coordinates r through a position-wise fully-connected network. Conformations r from G and the training set are converted in distance matrices and their upper triangles are used as input to a set of D networks, which also receive as input a. The objective of the D networks is to correctly classify real (MD) and fake (generated) samples. The objective of G is to generate increasingly realistic samples to decrease the performance of D. Once idpGAN is trained, the generated coordinates r from G can be directly used without converting them to distance matrices. Molecular structures were rendered with NGLview68.",
+ "w": 1800,
+ "h": 1013
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY52K4PGY0RGT",
+ "title": "Historical (1950–1980) frequency of compound events and associated uncertainties",
+ "types": [
+  "0107"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Advancing research on compound weather and climate events via large ensemble model simulations",
+ "authors": "Bevacqua E, Suarez-Gutierrez L, Jézéquel A, Lehner F, Vrac M, Yiou P, Zscheischler J",
+ "url": "https://doi.org/10.1038/s41467-023-37847-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A3BBD9",
+  "#F6BE9D",
+  "#64260E",
+  "#F1E0B5",
+  "#8782B3",
+  "#F65E44",
+  "#FA9C7E",
+  "#CD211F"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Fig. 1 | Historical (1950–1980) frequency of compound events and associated uncertainties. a Ensemble mean frequency of compound hot-dry events (fHD; during the warm season) based on the MPI-GE model. Stippling indicates areas where the compound event ensemble-mean frequency is smaller than expected in a reference case that assumes independence between the compound drivers (here, independence between average temperature and precipitation during the warm season). d, g fHD of the ensemble members associated with the 5th and 95th per- centiles amongst all the members, respectively, of the fHD averaged over the region",
+ "w": 1800,
+ "h": 1263
+}

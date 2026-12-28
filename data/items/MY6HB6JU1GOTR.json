@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6JU1GOTR",
+ "title": "The architecture of the deep learning augmentation",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Single-atom level determination of 3-dimensional surface atomic structure via neural network-assisted atomic electron tomography",
+ "authors": "Lee J, Jeong C, Yang Y",
+ "url": "https://doi.org/10.1038/s41467-021-22204-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#84D2ED",
+  "#0674B3",
+  "#B6E2F3",
+  "#035F72",
+  "#5BBDE4",
+  "#26A0CF",
+  "#0184FF",
+  "#FF4606"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The architecture of the deep learning augmentation. The deep learning augmentation follows a 3D-unet structure (see “Methods” section). The set of boxes represents the feature map. The number of channels is denoted below each feature map.",
+ "w": 1800,
+ "h": 958
+}

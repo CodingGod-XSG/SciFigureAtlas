@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDFFAYL07",
+ "title": "Maximum probability of increased flood hazard during an ENSO event",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Flood",
+  "Streamflow",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Complex picture for likelihood of ENSO-driven flood hazard",
+ "authors": "Emerton R, Cloke HL, Stephens EM, Zsoter E, Woolnough SJ, Pappenberger F",
+ "url": "https://doi.org/10.1038/ncomms14796",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#281E60",
+  "#A4CAE2",
+  "#D08298",
+  "#E29DB1",
+  "#B9667E",
+  "#64A6CB",
+  "#2A6EAD",
+  "#F2B8CA"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Maximum probability of increased flood hazard during an ENSO event. Maximum probability of abnormally high river flow in any month during (a) an El Niño event and (b) a La Niña event. Based on the mean of the 10 ERA-20CM-R ensemble members exceeding the 75th percentile, or falling below the 25th percentile, of the 110-year river discharge climatology during, or shortly after the decay of, an ENSO event. Stippling indicates where the uncertainty surrounding this probability is high, i.e., the range of the ensemble members exceeds 25% probability.",
+ "w": 1800,
+ "h": 1677
+}

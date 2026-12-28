@@ -1,0 +1,39 @@
+{
+ "id": "MY572X3CT0SUQ",
+ "title": "Spatial distribution of TC precipitation over the Arabian Peninsula and its seasonal contribution over the Najd subbasin",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Tropical Cyclone",
+  "Precipitation",
+  "Groundwater"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Intensifying tropical cyclones in the Arabian Sea replenish depleting aquifers",
+ "authors": "Saleh H, Sultan M, Yan E, Save H, Elhaddad H, Karimi H, Abdelmohsen K, Emil MK, Qamshouai SA",
+ "url": "https://doi.org/10.1038/s43247-025-02493-w",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDFBBE",
+  "#9CC1EC",
+  "#FCDEA2",
+  "#F9BA83",
+  "#EB5155",
+  "#F48C66",
+  "#7FA3CD",
+  "#143756"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of TC precipitation over the Arabian Peninsula and its seasonal contribution over the Najd subbasin. a Total TCP across the southern AP between April 2002 and September 2021 showing maximum accumulation over the Najd subbasin (outlined in blue), which comprises part of the Rub Al Khali desert (outlined in red dashed lines). TC intensity is color-coded from yellow (lowest accumulation) to black (highest accumulation). b Percentage of total precipitation attributed to TCs during the same period, with the highest relative contributions over the Najd subbasin. TC contribution is color-coded from yellow (lowest percentage) to black (highest percentage). c Comparison of seasonal precipitation contributions, monsoon (green bars), winter (blue bars), and TC (red bars), to the annual precipitation (black dashed line) in the Najd subbasin.. Three major cyclones impacted the Najd subbasin during the study period: Cyclone Keila (2011), Cyclone Mekunu (2018), and Cyclone (2020).",
+ "w": 1800,
+ "h": 1574
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7Y9BWNCV",
+ "title": "Trends in atmospheric and sea ice conditions in the North Water region since the mid-twentieth century",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Vulnerability of the North Water ecosystem to climate change",
+ "authors": "Ribeiro S, Limoges A, Massé G, Johansen KL, Colgan W, Weckström K, Jackson R, Georgiadis E, Mikkelsen N, Kuijpers A, Olsen J, Olsen SM, Nissen M, Andersen TJ, S, et al",
+ "url": "https://doi.org/10.1038/s41467-021-24742-0",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF8C9",
+  "#383E69",
+  "#93A7D9",
+  "#4551A8",
+  "#FFE1AA",
+  "#BF3115",
+  "#F8B984",
+  "#E7754C"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Trends in atmospheric and sea ice conditions in the North Water region since the mid-twentieth century. a Anomaly map showing the difference in May–September sea ice concentration following the extreme AO + anomaly year of 1989 compared to the extreme AO-anomaly year of 1996 and location of the weather station at Pituffik (Thule Air Base). Extreme AO + conditions resulted in 5% sea-ice cover reduction in the ice arch area and an increase in drift ice in the polynya area compared to AO- conditions. b Air temperature anomaly for May–September at Pituffik. c Winter AO index. d. Average sea ice concentrations during May–September for the two regions of interest based on satellite observations (see Methods for details); e, f Fluxes of the sea ice biomarkers IP25 and HBI III, respectively, in the box-core marine sediment record. The grey bar denotes a regime shift in sea ice (declining %) and air temperatures (positive anomalies) after 1998.",
+ "w": 1800,
+ "h": 997
+}

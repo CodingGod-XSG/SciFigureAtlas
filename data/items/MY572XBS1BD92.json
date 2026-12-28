@@ -1,0 +1,36 @@
+{
+ "id": "MY572XBS1BD92",
+ "title": "Geographical reporting and detection biases confound inference of global emerging infectious disease drivers",
+ "types": [
+  "1001",
+  "0403"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "The anthropogenic fingerprint on emerging infectious diseases",
+ "authors": "Gibb R, Ryan SJ, Pigott DM, Fernandez MDP, Muylaert RL, Albery GF, Becker DJ, Blackburn JK, Caceres-Escobar H, Celone M, Eskew EA, Frank HK, Han BA, Hulland EN,, et al",
+ "url": "https://doi.org/10.1038/s41586-026-11058-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCEDB7",
+  "#E9BEAA",
+  "#95D1CC",
+  "#DDC488",
+  "#D1AD71",
+  "#339087",
+  "#BF9651",
+  "#AC7830"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Geographical reporting and detection biases confound inference of global emerging infectious disease drivers. a–c, Points, and wide and narrow error bars show the linear fixed effects of driver covariates on outbreak event risk across all diseases (posterior marginal median, 67% and 95% credible interval). Each posterior distribution was estimated across an ensemble of 100 Bayesian logistic regression submodels fitted to randomized subsamples of the full dataset (n = 49,239 outbreak events between 1985 and 2022 and 50,000 background points) containing equal sample sizes for each disease (Methods). Slope estimates denote the marginal effect of each z-score scaled covariate on spatial outbreak risk, and background shading denotes driver type. Panels denote model specification: including either only socio-environmental fixed effects (no adjustment, that is, excluding local detection covariates, a), adding a continuous geospatial random effect (geospatial, b) or adding a geospatial effect and local detection covariates (geospatial + detection, c). d, The geospatial random effect (Gauss–Markov random field) reflects residual (unexplained) spatial variation in observed outbreak event risk, including due to macro-scale sampling processes such as biases in awareness and reporting. Map colour scale denotes contribution to the observed pattern of outbreak events (log odds scale), calculated as the mean over 100 submodels (geospatial + detection model), with outbreak locations overlaid as translucent points. The geospatial effect was inferred only within the latitudinal range of available data; areas outside these bounds are shaded in grey. Inferred effects were very similar for models fitted to subsets of diseases with different transmission characteristics (either zoonotic or vec",
+ "w": 1800,
+ "h": 1433
+}

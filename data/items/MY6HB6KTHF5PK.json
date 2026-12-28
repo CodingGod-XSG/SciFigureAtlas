@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6KTHF5PK",
+ "title": "Architectures of PINNs for continuum solid mechanics",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2022,
+ "paper": "Analyses of internal structures and defects in materials using physics-informed neural networks",
+ "authors": "Zhang E, Dao M, Karniadakis GE, Suresh S",
+ "url": "https://doi.org/10.1126/sciadv.abk0644",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0C6A4",
+  "#F5CF50",
+  "#CFA17B",
+  "#6692D0",
+  "#A28668",
+  "#8CAEDC",
+  "#DA8036",
+  "#B1C8E8"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Architectures of PINNs for continuum solid mechanics. We established the PINNs for plane-strain problems involving geometry and material identification. Three material models are considered, including (A) compressible linear elasticity, (B) incompressible hyperelasticity, and (C) deformation plasticity. (A to C) We apply NNs with trainable parameters λ to approximate primary solution fields with respect to the in-plane coordinates (X1, X2). Mechanical laws are integrated to derive relevant mechanical quantities of interest from the NN outputs, such as strain, stress, and the residual of equilibrium PDEs, during which unknown material parameters θmat are involved. The loss function ℒ is formulated to represent the prediction error of each condition in the problem, such as PDEs, BCs, and data in (A), during which unknown geometric parameters θgeo are involved because of the variable computational domain. Last, parameter estimation is conducted through the minimization of loss function. In this process, λ and θ = (θmat, θgeo) are iteratively updated. The final solution of the identification problem is the updated value of θ after iterations. (D) Definitions of the notations in (A) to (C).",
+ "w": 1800,
+ "h": 1599
+}

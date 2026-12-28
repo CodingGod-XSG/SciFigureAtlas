@@ -1,0 +1,38 @@
+{
+ "id": "MY54H82MGHQQG",
+ "title": "Spatiotemporal distribution of sea-level proxies and cities",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Modern sea-level rise breaks 4,000-year stability in southeastern China",
+ "authors": "Lin Y, Kopp RE, Xiong H, Hibbert FD, Zheng Z, Yu F, Kumar P, Dangendorf S, Yi H, Zhang Y",
+ "url": "https://doi.org/10.1038/s41586-025-09600-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EDEDBE",
+  "#786ED1",
+  "#4D133B",
+  "#77A0DE",
+  "#C64D4C",
+  "#7951B6",
+  "#743C9A",
+  "#5F1C5E"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Spatiotemporal distribution of sea-level proxies and cities. a, Spatial distribution of sea-level proxies and main cities along the China coastline, annotated with relevant river systems, provincial boundaries and tectonic plate configurations. Cities were selected for modern sea-level budget analysis based on the concurrent availability of sea-level data and contemporary VLM observations, listed from north to south: Changzhou (Jiangsu), Wuxi (Jiangsu), Suzhou (Jiangsu), Shanghai, Hangzhou (Zhejiang), Shaoxing (Zhejiang), Ningbo (Zhejiang), Wenzhou (Zhejiang), Fuzhou (Fujian), Xiamen (Fujian), Chaozhou (Guangdong), Shantou (Guangdong), Guangzhou (Guangdong), Foshan (Guangdong), Dongguan (Guangdong), Shenzhen (Guangdong), Zhongshan (Guangdong), Hong Kong, Haikou (Hainan) and Sanya (Hainan). Ocean bathymetry data are sourced from the GEBCO database (http://www.gebco.net/) and background topography is from Natural Earth relief data (https://www.naturalearthdata.com/). b, RSL reconstructions across study sites for early (11700–8200 BP, referenced to 1950 CE), middle (8200–4200 BP) and late (4200 BP to present) Holocene intervals, n = 292. RSL and chronological data presented with 2σ uncertainty intervals. c, Temporal distribution histogram of sea-level proxies. This sea-level database was sourced from previous publications22,30,34,51–56.",
+ "w": 1800,
+ "h": 1015
+}

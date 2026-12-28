@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72MZC44HP",
+ "title": "Projections of lake ice phenology and thickness",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Emerging unprecedented lake ice loss in climate change projections",
+ "authors": "Huang L, Timmermann A, Lee SS, Rodgers KB, Yamaguchi R, Chung ES",
+ "url": "https://doi.org/10.1038/s41467-022-33495-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#76A7CA",
+  "#771D6B",
+  "#BA3750",
+  "#EA6A2A",
+  "#F9B82C",
+  "#2B0D5C",
+  "#F4DA94",
+  "#D2768B"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Projections of lake ice phenology and thickness. Timeseries of lake-area weighted global mean ice freeze date (a), ice breakup date (b), duration of ice cover (c), and maximum ice thickness (d) in each year in the CESM2-LE simulations. Black lines represent the 90-member ensemble mean (μ). Shaded bands indicate the standard deviations (σ) across ensemble members (circles). The y axes in (a) and (b) represent the day of the year. e–g are the patterns of the temporal trends of the ensemble mean for ice freeze date, ice breakup date, and ice duration during 2000–2100, respectively. Intermittent frozen lakes (defined as at least one winter without ice within 10 years) are represented by red points (2000–2009) and cyan points (2090–2099). Lakes without ice coverage for the period 2000–2009 and lakes in Antarctica and Greenland are not shown in the plot. h Trends of the ensemble mean of maximum lake ice thickness over 2000–2100. Pie charts in (e), (f), (g), and (h) show the spatial percentage of lake surface area corresponding to the values indicated by the color bar. The total extent of the pie charts represents the global lake area (excluding the Antarctic and the Greenland lakes).",
+ "w": 1800,
+ "h": 973
+}

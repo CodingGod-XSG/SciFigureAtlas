@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5DDCV62F",
+ "title": "Distribution of Prochlorococcus nutrient stress as suggested by molecular biomarkers",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation",
+ "authors": "Browning TJ, Moore CM",
+ "url": "https://doi.org/10.1038/s41467-023-40774-0",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6E87A2",
+  "#8FAEC7",
+  "#D5650E",
+  "#5AB5E9",
+  "#AAC7D9",
+  "#D6A29A",
+  "#FBC3BB",
+  "#6A885A"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Distribution of Prochlorococcus nutrient stress as suggested by molecular biomarkers. Split symbols indicate co-stress by two nutrients. Data points are from the tropical Pacific study of ref. 57. (highlighted with triangles) and ref. 61. (all remaining data). Nutrient stressors in ref. 57. were defined here as (i) the presence of P-II indicating N stress, (ii) the presence of idiA as indicating Fe stress, (iii) the presence of both as indicating N-Fe co-stress. For ref. 61, all data come from their principal component analysis of nutrient stress genes61. Background shading indicates climatological surface nitrate and aerosol Fe deposition (see Fig. 1).",
+ "w": 1523,
+ "h": 758
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8LCJG8TM",
+ "title": "Comparison between the NS mode and JJA Scandinavian pattern (SCAND) over 1000–2000 CE",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Drought",
+  "Temperature & Heat",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Scandinavian pattern and temperature changes shape European summer droughts over the past millennium",
+ "authors": "Xue H, Goosse H, Dalaiden Q, Seftigen K, Gennaretti F, Shi F",
+ "url": "https://doi.org/10.1038/s41467-026-72385-w",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#63031C",
+  "#0C4366",
+  "#99CBDA",
+  "#C23E3D",
+  "#043B38",
+  "#532F0B",
+  "#E38A6C",
+  "#307AB3"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Comparison between the NS mode and JJA Scandinavian pattern (SCAND) over 1000–2000 CE.a, b Regression of PDSI onto the NS-mode principal component (PC; a) and the SCAND index (b). Positive (negative) values indicate wetter (drier) conditions. c, d Regression of sea-level pressure (SLP; Pa) onto the NS-mode PC (c) and the SCAND index (d). Hatched areas indicate statistical significance (p < 0.05). All regressions are computed using unfiltered annual JJA anomalies.",
+ "w": 1800,
+ "h": 1433
+}

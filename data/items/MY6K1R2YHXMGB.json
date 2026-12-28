@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R2YHXMGB",
+ "title": "The provisioning of individual ecosystem service and their relationship with salinity",
+ "types": [
+  "0501",
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "The overlooked conservation values of saline lakes",
+ "authors": "Burian A, Wilson R, Kratina P, Ábrám Ö, Afonina E, Alcocer J, Alfonso MB, Anderson T, Anufriieva E, Balci N, Barbosa LG, Baxter BK, Bazarova B, Bazhenov Y, Beck, et al",
+ "url": "https://doi.org/10.1038/s41467-026-76684-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6E89A4",
+  "#EEAD5D",
+  "#92A87A",
+  "#811812",
+  "#D9ABA7",
+  "#B56B5C",
+  "#9C3D38",
+  "#C78785"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The provisioning of individual ecosystem service and their relationship with salinity. A The distribution of average salinity values of lakes that provide a given service. Colours reflect provisioning (blue), supporting and regulating (green) and cultural (yellow) ecosystem services. The presence of endangered species and the formal protection of a lake by national law or international agreements (RAMSAR) are used as indicators for biodiversity, and, hence supporting ecosystem services. B–E The probability of provisioning individual ecosystem service was modelled as a function of salinity using logistic regressions. Displayed are all significant results (p < 0.05). Red lines represent regression predictions, and red bands indicate 95% confidence interval bands. Boxplots in A display median, interquartile range (coloured area), range of data without outlayers (whiskers) and out-layers (points; distance to quartile is larger than 1.5 times the interquartile range). Equations of regression predictions are displayed in Supplementary Table S1.",
+ "w": 1800,
+ "h": 1726
+}

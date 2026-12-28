@@ -1,0 +1,30 @@
+{
+ "id": "MY52STILT46FH",
+ "title": "Temporal evolution of exposure and disaster impacts from 1990 to 2020 by sHDI group",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Inequality in human development amplifies climate-related disaster risk",
+ "authors": "Teber K, Sippel S, Krause M, Zscheischler J, Mahecha MD",
+ "url": "https://doi.org/10.1038/s41467-026-73873-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1A4E72",
+  "#85C0E9",
+  "#2D85C0"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Temporal evolution of exposure and disaster impacts from 1990 to 2020 by sHDI group. a–e Show annual sums of exposed population (billion people), affected people (million people), fatalities (thousand people), exposed GDP (trillion US dollars), and total economic losses (billion US dollars) as stacked area charts, with shades of blue indicating sHDI from lightest (low) to darkest (very high). Median trends are estimated using quantile regression (τ = 0.5, the 0.5 quantile) for the global aggregate and for each sHDI group separately; the five corresponding slopes per panel are indicated in the figure, and p-values are provided in Supplementary Table 6. f–j Show the proportional share of each sHDI group of the corresponding exposure and impact variable (y-axis, 0–1).",
+ "w": 1800,
+ "h": 882
+}

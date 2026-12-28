@@ -1,0 +1,37 @@
+{
+ "id": "MY552EIC3UVNH",
+ "title": "Global changes in the current total cropland area within the SCSs in crop groups",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2025,
+ "paper": "Climate change threatens crop diversity at low latitudes",
+ "authors": "Heikonen S, Heino M, Jalava M, Siebert S, Viviroli D, Kummu M",
+ "url": "https://doi.org/10.1038/s43016-025-01135-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#872154",
+  "#CC6677",
+  "#87CCED",
+  "#DDCC78",
+  "#45A999",
+  "#DEA3AD",
+  "#B7DFF3",
+  "#B77996"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Global changes in the current total cropland area within the SCSs in crop groups. The bars show the crop group median estimates of the ratio of gained cropland area (positive values on the vertical axis) and the ratio of lost cropland area (negative values on the vertical axis) within the SCS compared with the baseline from eight GCMs, the black whiskers show the 25th and 75th percentiles of these estimates, and the grey dots show estimates from individual GCMs. The white diamond shape shows the median percentage net change in cropland within the SCS, the white whiskers show the 25th and 75th percentiles of the GCM estimates, and the white dots show estimates from individual GCMs. The area changes were first calculated for the 30 individual crop types by comparing the cropland area within the crop-specific SCSs under global warming levels from 1.5 °C to 4 °C to the total cropland area within the crop-specific SCSs under baseline climate conditions (1990–2020). Then the change in area was aggregated within five crop groups and converted to a percentage change or area ratio (Methods). The classification of crop types into crop groups is shown in Supplementary Table 1.Source data",
+ "w": 1613,
+ "h": 1395
+}

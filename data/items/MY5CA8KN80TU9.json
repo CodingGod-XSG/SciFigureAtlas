@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8KN80TU9",
+ "title": "Spatial association between potentials for cropland intensification and endemism richness for a regular or marginal crop",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Global impacts of future cropland expansion and intensification on agricultural markets and biodiversity",
+ "authors": "Zabel F, Delzeit R, Schneider JM, Seppelt R, Mauser W, Václavík T",
+ "url": "https://doi.org/10.1038/s41467-019-10775-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2978B5",
+  "#EEA518",
+  "#C11A1A",
+  "#14964D",
+  "#5381AB",
+  "#C8A26D",
+  "#4E925C",
+  "#A35A43"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Spatial association between potentials for cropland intensification and endemism richness for a regular or marginal cropland users and b forest or natural habitat specialists. They are calculated using local indicators of spatial association (LISA) at 55-km resolution. High–high clusters indicate hotspot locations (red), in which areas most suitable for intensification of cropland are significantly associated with high values of cropland users/forest or natural habitat specialists (at 0.05 significance level). Low–low clusters (blue) show cold spot locations, in which areas with low potential for intensification are associated with low values of cropland users/forest or natural habitat specialists. High–low and low–high clusters show inverse spatial association",
+ "w": 1800,
+ "h": 1945
+}

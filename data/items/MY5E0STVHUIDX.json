@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0STVHUIDX",
+ "title": "Spatial patterns of evapotranspiration across forest and non-forest areas in Amazon floodplain environments",
+ "types": [
+  "1002",
+  "0108"
+ ],
+ "topics": [
+  "Flood",
+  "Vegetation & Ecosystem",
+  "Evapotranspiration"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Patterns and drivers of evapotranspiration in South American wetlands",
+ "authors": "Fleischmann AS, Laipelt L, Papa F, Paiva RCD, de Andrade BC, Collischonn W, Biudes MS, Kayser R, Prigent C, Cosio E, Machado NG, Ruhoff A",
+ "url": "https://doi.org/10.1038/s41467-023-42467-0",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#096402",
+  "#6BACAF",
+  "#3588B5",
+  "#9DC5DA",
+  "#A2D5A6",
+  "#2A7520",
+  "#E3E9AA",
+  "#5C9861"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Spatial patterns of evapotranspiration across forest and non-forest areas in Amazon floodplain environments. A Long term evapotranspiration (ET) (2000-2015) across different land covers in the Central Amazon floodplains. The lower reaches are associated to larger cover of non-forest vegetation (savanna and grasslands) and higher flood fraction. B Land cover. Note that forest refers to both flooded and non-flooded areas. C Flooding (maximum and minimum inundation extent, considering high and low water periods derived from the LBA-ECO LC-07 Wetland Extent, Vegetation, and Inundation: Lowland Amazon Basin dataset - https://daac.ornl.gov/LBA/guides/LC07_Amazon_Wetlands.html; Hess et al.94). D River longitudinal profile showing ET, flood fraction and forest cover. Forest land cover data for the year 2009 from the Project MapBiomas - Collection 4.1 of Brazilian Land Cover & Use Map Series, accessed on 1st Dec 2021 through the link https://plataforma.mapbiomas.org/.",
+ "w": 1800,
+ "h": 1733
+}

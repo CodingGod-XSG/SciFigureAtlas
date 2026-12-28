@@ -1,0 +1,36 @@
+{
+ "id": "MY6CTDJ8DFPAK",
+ "title": "Analysis of movement along the canonical path",
+ "types": [
+  "1002",
+  "0404"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2019,
+ "paper": "Measles and the canonical path to elimination",
+ "authors": "Graham M, Winter AK, Ferrari M, Grenfell B, Moss WJ, Azman AS, Metcalf CJE, Lessler J",
+ "url": "https://doi.org/10.1126/science.aau6299",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCF8CE",
+  "#DDEBBC",
+  "#84CABC",
+  "#44ABBF",
+  "#4664AB",
+  "#F2CEC0",
+  "#DD4A55",
+  "#E4AD26"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Analysis of movement along the canonical path. (A) The position of each country (light lines) and mean position of each WHO region (heavy lines) along the canonical path, measured as percentage complete. (B) The speed of movement along the path as percentage per year. (C) Heat map of the predicted angle of movement in incidence space based on the projected position of each country onto the canonical path in each year (inner circle) versus the actual observed angles of movement (outer circle). Bluer shades represent a higher proportion of countries moving (or being predicted to move) in that direction. The inner number shows the median difference between the predicted and observed angles of movement across all countries and years. (D) Predicted and observed angles of movement among all countries in each WHO region in each decade period since 1990.",
+ "w": 1800,
+ "h": 1253
+}

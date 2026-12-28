@@ -1,0 +1,34 @@
+{
+ "id": "MY6HB6K2I58U7",
+ "title": "Overview of AlphaTensor",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+ "authors": "Fawzi A, Balog M, Huang A, Hubert T, Romera-Paredes B, Barekatain M, Novikov A, R Ruiz FJ, Schrittwieser J, Swirszcz G, Silver D, Hassabis D, Kohli P",
+ "url": "https://doi.org/10.1038/s41586-022-05172-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FF90A2",
+  "#EA5A82",
+  "#FFBFCA",
+  "#ADD277",
+  "#E0134B",
+  "#758E50"
+ ],
+ "hues": [
+  "red",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Overview of AlphaTensor. The neural network (bottom box) takes as input a tensor St, and outputs samples (u, v, w) from a distribution over potential next actions to play, and an estimate of the future returns (for example, of −Rank(St)). The network is trained on two data sources: previously played games and synthetic demonstrations. The updated network is sent to the actors (top box), where it is used by the MCTS planner to generate new games.",
+ "w": 1800,
+ "h": 1304
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY54H7X3C3Y44",
+ "title": "Input data to AgTile-US GIS model for generating gridded tile drainage data for the U",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Mapping of 30-meter resolution tile-drained croplands using a geospatial modeling approach",
+ "authors": "Valayamkunnath P, Barlage M, Chen F, Gochis DJ, Franz KJ",
+ "url": "https://doi.org/10.1038/s41597-020-00596-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EECF7E",
+  "#5EA9CA",
+  "#518BB9",
+  "#C2AC5D",
+  "#7DBBB7",
+  "#4EAD50",
+  "#DBD59B",
+  "#CF7732"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Input data to AgTile-US GIS model for generating gridded tile drainage data for the U.S. (a) County-level tile drainage area (ha) from USDA Census of Agriculture 2017, (b) National Land Cover Database (NLCD) 2016 cropland mask at 30 m resolution, (c) Shuttle Radar Topography Mission Digital Elevation Model derived slope (%) at 30 m, and (d) Spatial pattern of soil drainage characteristics based on the SSURGO database at 30 m.",
+ "w": 1800,
+ "h": 1166
+}

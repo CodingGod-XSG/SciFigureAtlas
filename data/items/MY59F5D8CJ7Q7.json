@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5D8CJ7Q7",
+ "title": "Urban fire plumes exhibit distinct chemical signatures compared to wildfire smoke",
+ "types": [
+  "0108",
+  "0401"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Fire at the boundary: Airborne toxic metals from the 2025 Los Angeles urban firestorm",
+ "authors": "Baliaka HD, Ward RX, Raffuse SM, Ries B, Cui Y, Wu D, Liu R, Barut C, Hasheminassab S, Tissot FLH, Russell AG, Seinfeld JH, Flagan RC, Bahreini R, Wennberg PO,, et al",
+ "url": "https://doi.org/10.1126/sciadv.aei4455",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C67F2D",
+  "#55337D",
+  "#765D44",
+  "#D33221",
+  "#E1BD93"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Urban fire plumes exhibit distinct chemical signatures compared to wildfire smoke. (A) NOAA-20 satellite image of the wildfire plume observed on 10 September 2024. The orange location pin denotes the Rubidoux monitoring site in Riverside, CA. (B) NOAA-20 satellite image of the urban fire plume over Los Angeles on 9 January 2025, with the Pico Rivera site marked by a purple pin. Red markers denote VIIRS active fire/thermal anomalies. (C) Fire enhancement ratios (plume period over background period) for PM2.5 concentrations and the retained suite of measured elements (ordered by decreasing wildfire enhancement ratio (K through Ti) and increasing urban fire enhancement ratio (Se through Pb) comparing the wildfire (based on the Rubidoux measurements) and urban fire (based on the Pico Rivera measurements) plumes.",
+ "w": 1800,
+ "h": 1185
+}

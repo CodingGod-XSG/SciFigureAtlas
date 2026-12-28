@@ -1,0 +1,39 @@
+{
+ "id": "MY6CTDG24SCPQ",
+ "title": "ATM overview. a ATM model training",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Anatomy-to-tract mapping infers white matter pathways without diffusion streamline propagation",
+ "authors": "Tan YF, Huynh KM, Liu S, Phan RC, Ting CM, Yap PT",
+ "url": "https://doi.org/10.1038/s41467-025-66615-w",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EF8753",
+  "#1953A1",
+  "#6AA42A",
+  "#FBBE06",
+  "#75A0CE",
+  "#5C6CA3",
+  "#494279",
+  "#15733A"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "ATM overview. a ATM model training. ATM takes as inputs anatomical T1w images and streamlines, projects them into different latent spaces through the T1w encoder EA and bundle encoder ES, respectively. T1w segmentation decoder DA guides anatomical feature extraction. Bundle decoder DS reconstructs the output streamlines from the latent space zs, conditioned on the anatomical features a extracted using EA. b ATM inference. The probability density function of the streamline embeddings is estimated using KDE. ATM utilizes points sampled from the estimated probability density function, conditioned on anatomical features a, to generate streamlines of a particular bundle. c Bundle filtering and trimming. The generated bundle is refined by filtering out excess streamlines with guidance from a T1w-derived tissue mask. The filtered bundle is subsequently trimmed based on the white matter surface. d Population-level bundle inference. T1w scans from the testing population are non-linearly registered to the MNI152 space at 1 mm isotropic resolution. The registered scans are averaged to create a population template, which the trained ATM model uses to extract anatomical features and infer bundles representative of the population.",
+ "w": 1800,
+ "h": 1208
+}

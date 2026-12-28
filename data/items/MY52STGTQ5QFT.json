@@ -1,0 +1,38 @@
+{
+ "id": "MY52STGTQ5QFT",
+ "title": "Impact of compounding drivers on the severity of river flood events",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Compounding effects in flood drivers challenge estimates of extreme river floods",
+ "authors": "Jiang S, Tarasova L, Yu G, Zscheischler J",
+ "url": "https://doi.org/10.1126/sciadv.adl4005",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7D96B3",
+  "#FADAA7",
+  "#FCEAC8",
+  "#F8C585",
+  "#C45242",
+  "#5A0F1F",
+  "#EE9750",
+  "#D2907B"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Impact of compounding drivers on the severity of river flood events. (A) The magnitude ratio of multi-driver floods to single-driver floods in individual catchments. The ratio was calculated as the mean magnitude of multi-driver floods divided by the mean magnitude of single-driver floods. The inset box plot compares the magnitude ratio between dry catchments (CMI < 0) and wet catchments (CMI ≥ 0) (fig. S3A). (B) Proportion of multi-driver floods associated with different return periods. The height of the bars indicates the event-wise proportion, whereas the points indicate the median of the catchment-wise proportions and error bars indicate the 25th and 75th percentiles. (C) Comparison between multi-driver and single-driver floods in terms of the minimum rank of RR and antecedent SP before individual events. The minimum rank is determined on the basis of the lower of the catchment-specific ranks of RR and SP for the largest flood event in each catchment. Lower ranks correspond to higher magnitudes. (D and E) Event-wise ranks of RR against event-wise ranks of annual maximum (AM) discharges when RR is the sole contributor (D) and when RR contributes in combination with other drivers (E). The color indicates the two-dimensional histogram of RR-AM discharge rank pairs across all catchments, with darker shades indicating more counts. The number of bins for each dimension was set to 20.",
+ "w": 1800,
+ "h": 1254
+}

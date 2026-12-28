@@ -1,0 +1,37 @@
+{
+ "id": "MY5CA8LFZDQ4C",
+ "title": "AMOC–North Atlantic SST relationship in model simulations",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Regime shifts of AMOC-sea surface temperature relationship",
+ "authors": "Fan Y, Chan D, Danabasoglu G, Kim WM, Zhang P, Li L",
+ "url": "https://doi.org/10.1038/s41467-026-76149-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A3C8E2",
+  "#ED9A78",
+  "#FCCEC0",
+  "#5C9CD6",
+  "#2871B5",
+  "#8371EE",
+  "#0D3A70",
+  "#F77D2D"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "AMOC–North Atlantic SST relationship in model simulations. a Annual mean AMOC index (Sv) versus warming hole SST (WHSST, °C) in CESM2 simulations under various forcing conditions, indicated by different colors (see “Methods” for information about these simulations). The AMOC index is the maximum overturning transport below 500 m at 40° N; WHSST is the subpolar North Atlantic mean (45°–60°N, 20°–50°W; boxed in inset) minus the global mean. Data are smoothed with a 15-year window, with one point plotted every three years. Vertical dashed lines mark the two detected change points, dividing the relationship into three regimes. Black solid lines indicate the least squared regression with the change points. The inset shows observed SST trends minus global mean SST trend (1900–2014, °C century⁻¹) based on the average of three SST datasets as used in Fan et al. (2024). b Values of the two AMOC change points (CP1, CP2) in CESM2 and four other models (scatters). The violin plot (middle horizontal line, median; shade, density distribution; whiskers, range) represents the proxy distribution when change points are detected from a limited ensemble size rather than from large ensembles (“Methods”). c As in (b) but for WHSST sensitivity to AMOC (regression slope) across regimes. d Spatial patterns of SST sensitivity to AMOC weakening (–1 °C Sv⁻¹) in the three regimes, estimated by regressing SST anomalies relative to the global mean against AMOC (“Methods”).",
+ "w": 1800,
+ "h": 1876
+}

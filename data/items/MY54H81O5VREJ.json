@@ -1,0 +1,37 @@
+{
+ "id": "MY54H81O5VREJ",
+ "title": "Protection status of GDEs",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Groundwater-dependent ecosystem map exposes global dryland protection needs",
+ "authors": "Rohde MM, Albano CM, Huggins X, Klausmeyer KR, Morton C, Sharman A, Zaveri E, Saito L, Freed Z, Howard JK, Job N, Richter H, Toderich K, Rodella AS, Gleeson T,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07702-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F45950",
+  "#F8D30A",
+  "#9F6160",
+  "#C07F7C",
+  "#C55E5B",
+  "#7DA2C1",
+  "#E76E6A",
+  "#835546"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Protection status of GDEs.The proportion of mapped GDEs with no protection (red) is 79%, with the remaining 21% having some degree of protection (blue and purple). GDEs shown in purple exist on protected areas or in jurisdictions with sustainable groundwater management policies. GDEs shown in blue are protected by both measures (protected area and sustainable groundwater management policy). GDE area density is shown in this figure at 30 arcsecond resolution (roughly 1 km grids).",
+ "w": 1800,
+ "h": 842
+}

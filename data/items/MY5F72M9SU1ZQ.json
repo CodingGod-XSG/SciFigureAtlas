@@ -1,0 +1,33 @@
+{
+ "id": "MY5F72M9SU1ZQ",
+ "title": "Climate and modeled glaciation history in west Greenland throughout the last 1 Myr",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Ocean",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "One million years of glaciation and denudation history in west Greenland",
+ "authors": "Strunk A, Knudsen MF, Egholm DL, Jansen JD, Levy LB, Jacobsen BH, Larsen NK",
+ "url": "https://doi.org/10.1038/ncomms14199",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D1DF92",
+  "#00ACEB",
+  "#CB2628"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Climate and modeled glaciation history in west Greenland throughout the last 1 Myr.(a) The stacked benthic marine δ18O record23 is a proxy for global ice volume and is divided into numbered marine isotope stages (MIS). We determine the exposure history by applying a threshold to this global climate record. (b) The diatom productivity curve from Lake El'gygytgyn35, which is a temperature proxy based on limnic Arctic data, indicating very warm conditions during MIS 11. (c) Quantification of the most likely periods of exposure (‘Exp' and green coloration) and burial by ice cover (‘Bur' and blue coloration) based on 39 bedrock samples (black lines) from four sites in the Fjord Area of west Greenland1920242526 (the Sisimiut exposure/burial history covers the sample sites Itilleq and Sukkertoppen). Red lines mark the glaciation history of samples that only have experienced very short durations of burial and therefore have 26Al/10Be ratios at or above the production ratio of 6.75. The red lines are based on three samples from Sisimiut and seven samples from Uummannaq. It is likely that the ice sheet extended to the shelf edge and deposited glacial debris flows during the five most prolonged ice-covered periods537.",
+ "w": 1800,
+ "h": 2051
+}

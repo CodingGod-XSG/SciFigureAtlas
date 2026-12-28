@@ -1,0 +1,39 @@
+{
+ "id": "MY54H7XSQKL3N",
+ "title": "Assessment of catchment controls on the SO42− yield and temperature sensitivity (Q10)",
+ "types": [
+  "0206"
+ ],
+ "topics": [
+  "River & Basin",
+  "Temperature & Heat",
+  "Snow & Ice"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Temperature sensitivity of the mineral permafrost feedback at the continental scale",
+ "authors": "Walsh EV, Hilton RG, Tank SE, Amos E",
+ "url": "https://doi.org/10.1126/sciadv.adq4893",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#134982",
+  "#EB9879",
+  "#D1584A",
+  "#BD3236",
+  "#A9CDE3",
+  "#2971B1",
+  "#6FA8CB",
+  "#F5C5AE"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Assessment of catchment controls on the SO42− yield and temperature sensitivity (Q10).(A) Principal components analysis (PCA) of catchment characteristics (Fig. 1). Points are colored by the Q10 value (for SO42− yield data) and the size of the points represents the mean catchment SO42− yield. The angle between vectors details the correlation between different components: 0°, 90°, and 180° correspond to correlation, no correlation, and inverse correlation, respectively, where sites near each other have similar catchment characteristics. (B) Correlation matrix of catchment characteristics and SO42− data. Shading reflects the correlation coefficient and the significance of the relationship is demarcated within each point.",
+ "w": 1800,
+ "h": 918
+}

@@ -1,0 +1,32 @@
+{
+ "id": "MY5346YGG9CBX",
+ "title": "Mean effect sizes and shared outbreak drivers differ between emerging infectious disease groups",
+ "types": [
+  "0403"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "The anthropogenic fingerprint on emerging infectious diseases",
+ "authors": "Gibb R, Ryan SJ, Pigott DM, Fernandez MDP, Muylaert RL, Albery GF, Becker DJ, Blackburn JK, Caceres-Escobar H, Celone M, Eskew EA, Frank HK, Han BA, Hulland EN,, et al",
+ "url": "https://doi.org/10.1038/s41586-026-11058-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E9BEAA",
+  "#FCEDB7",
+  "#FBE393",
+  "#DD9D80",
+  "#B7C5EA"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Mean effect sizes and shared outbreak drivers differ between emerging infectious disease groups. a–c, Results are summarized across individual disease models, for all diseases (a; n = 31) and for subsets of zoonotic diseases whose main mode of transmission to humans is either vector-borne (b; n = 17) or direct (c; n = 10). For each driver, estimates of the mean marginal effect size are shown (posterior median, 67% and 95% credible interval) across all diseases for which that driver was tested. Mean effect distributions were generated using 5,000 sets of posterior samples drawn from individual fitted disease models (Methods). Numbers in parentheses show the number of diseases used to calculate the mean effect; only drivers tested for at least five diseases were included (hunting pressure, mining and urban expansion were excluded). d–f, Unipartite networks show the patterns of driver sharing between all diseases (d; n = 31), vector-borne zoonoses (e; n = 17) and directly transmitted zoonoses (f; n = 10). Nodes represent drivers, with node size proportional to the number of diseases with strong evidence of a non-zero effect (‘driver occurrence’), and edges are weighted by the number of diseases for which driver pairs co-occur (‘driver co-occurrence’; that is, non-zero inferred effects of both drivers in multivariable models). Node colours denote driver type. Larger nodes reflect more prevalent drivers and darker edges reflect a higher rate of driver sharing within each group of diseases. Results are shown for ‘majority rule’ hypothesis-led models; results using other criteria are very similar (Supplementary Figs. 2 and 3).Source data",
+ "w": 1800,
+ "h": 1501
+}

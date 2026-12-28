@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R373OCZU",
+ "title": "More than 18,000 measurements of SE radius showing significant variation among ferns",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Plants",
+ "year": 2026,
+ "paper": "Fern phloem evolution records a trend of decreasing conductivity through geological time",
+ "authors": "Fu Z, Cruz R, Jensen KH, Hetherington AJ",
+ "url": "https://doi.org/10.1038/s41477-026-02440-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D99E74",
+  "#DDBD64",
+  "#5B57A4",
+  "#C15B89",
+  "#F7BD89",
+  "#5A069D",
+  "#F6EE78",
+  "#DE8FA6"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "More than 18,000 measurements of SE radius showing significant variation among ferns. The measurements of SE radius are plotted next to the species on a phylogeny extracted from the FTOL (version 1.6.0)19,56. Colour of the box corresponds to the median SE radius of each species. Boxplots show the median (centre line), 25th and 75th percentiles (lower and upper box bounds) and minimum and maximum non-outlier values (whiskers). Whiskers extend to the most extreme values within 1.5 × interquartile range (IQR) of the lower and upper quartiles. Values beyond this range are shown as outliers. Source data",
+ "w": 1800,
+ "h": 2172
+}

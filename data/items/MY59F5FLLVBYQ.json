@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5FLLVBYQ",
+ "title": "Projected change in premature mortality due to PM2.5 exposure w",
+ "types": [
+  "0302",
+  "1003"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Aerosol & Air Quality"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Ambient PM<sub>2.5</sub> exposure and expected premature mortality to 2100 in India under climate change scenarios",
+ "authors": "Chowdhury S, Dey S, Smith KR",
+ "url": "https://doi.org/10.1038/s41467-017-02755-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFB7B7",
+  "#A198D5",
+  "#CB78B1",
+  "#7A85C5",
+  "#7AD5FD",
+  "#4FA2EA",
+  "#F70EFA",
+  "#5A2B82"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Projected change in premature mortality due to PM2.5 exposure w.r.t. baseline period over the Indian landmass. Projected percentage changes in premature mortality burden from ambient PM2.5 exposure in India for the five SSP scenario population using projected baseline mortality under a RCP4.5 and b RCP8.5 scenarios. The range (1–99%) of premature mortality (as a function of standard error in baseline mortality model and the range of PM2.5 from CMIP5 models) is shown as shades around the mean values as bold lines.",
+ "w": 1800,
+ "h": 666
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR502PYFU",
+ "title": "Past changes in precipitation regimes for peat core CEN-17.4 relative to the current climate space of tropical African, American and Asian/Oceanian peatlands",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Hydroclimatic vulnerability of peat carbon in the central Congo Basin",
+ "authors": "Garcin Y, Schefuß E, Dargie GC, Hawthorne D, Lawson IT, Sebag D, Biddulph GE, Crezee B, Bocko YE, Ifo SA, Mampouya Wenina YE, Mbemba M, Ewango CEN, Emba O, Bola, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05389-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#92C5C4",
+  "#FBCDA6",
+  "#83C797",
+  "#235BAB",
+  "#4B96EE",
+  "#B5189F",
+  "#529E88",
+  "#63B3B0"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "Past changes in precipitation regimes for peat core CEN-17.4 relative to the current climate space of tropical African, American and Asian/Oceanian peatlands. Climate space (precipitation amount, seasonality index48) of tropical peatland areas derived from the CHELSA dataset49 with spatial extent derived from the PEATMAP dataset50, plotted as bivariate kernel density estimates (KDEs; see Methods). Dark-coloured and light-coloured surfaces indicate 68% and 95% contours, respectively, from the peak density of the KDEs. Solutions for amount and seasonality of precipitation are derived from peat δDn‐C29 values at the CEN-17.4 site, for both the pre-drying period (at 5,000 cal. yr bp, dashed lines) and the end of the drying trend (at 2,000 cal. yr bp, solid lines), and are shown as inferred using the modern relationships δDprecip–precipitation amount from Bangui, Kisangani and Kinshasa (Extended Data Figs. 5 and 6). Central Congo hosts about 77% of Africa’s current tropical peatland area. The seasonality index is dimensionless. The grey shaded region marked 'No data' is outside the solution space.",
+ "w": 1557,
+ "h": 1595
+}

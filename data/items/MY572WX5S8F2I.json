@@ -1,0 +1,35 @@
+{
+ "id": "MY572WX5S8F2I",
+ "title": "Timeline and data distribution",
+ "types": [
+  "1002"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "The recovery of European freshwater biodiversity has come to a halt",
+ "authors": "Haase P, Bowler DE, Baker NJ, Bonada N, Domisch S, Garcia Marquez JR, Heino J, Hering D, Jähnig SC, Schmidt-Kloiber A, Stubbington R, Altermatt F, Álvarez-Cabri, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06400-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#726EB1",
+  "#FCD7B8",
+  "#2B2D7B",
+  "#CC2026",
+  "#F58A1E",
+  "#8CCCEF",
+  "#E94845",
+  "#904A27"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Timeline and data distribution. a, A timeline of major stressors (above the line) and environmental legislation (below the line) affecting Europe’s freshwater ecosystems (citations are provided in Supplementary Table 1). UN/ECE LTRAP, United Nations Economic Commission for Europe Long-Range Transboundary Air Pollution. b, The sampling sites (points) and the rate of temporal change in taxon richness of freshwater invertebrate communities (colour of points) across 22 European countries (black). c, The distribution of sampling sites over time and countries. ‘Other’ includes countries with fewer than 50 sampling sites.",
+ "w": 1800,
+ "h": 1414
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5346YVTDCRB",
+ "title": "Global abandoned cropland: extent, suitability, and potential",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The neglected role of abandoned cropland in supporting both food security and climate change mitigation",
+ "authors": "Zheng Q, Ha T, Prishchepov AV, Zeng Y, Yin H, Koh LP",
+ "url": "https://doi.org/10.1038/s41467-023-41837-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2FB7F",
+  "#5A9266",
+  "#C67253",
+  "#A0ED50",
+  "#AC4B2D",
+  "#DA9F82",
+  "#EBC6AD",
+  "#3584AF"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Global abandoned cropland: extent, suitability, and potential. Abandoned cropland extent (a) and binary maps of suitable area for recultivation and reforestation (b). Proportions (donut chart) and spatial distribution (maps) of four suitability types of abandoned cropland: only suitable for either recultivation (11%) or reforestation (33%), suitable for both purposes (50%), and not suitable for both purposes (7%). Food production potential (c) and climate change mitigation potential (d) when either recultivation or reforestation is solely considered. The colored areas in the donut charts illustrate which suitability types and proportions of abandoned cropland are allocated for either recultivation (brown) or reforestation (green). The color scales are categorized by every 20th quantile, and the maps are aggregated from 10 arc-second to 1 arc-degree resolution for better visualization (similarly hereinafter).",
+ "w": 1800,
+ "h": 948
+}

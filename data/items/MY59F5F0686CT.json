@@ -1,0 +1,36 @@
+{
+ "id": "MY59F5F0686CT",
+ "title": "Integrated effect of sea ice on momentum transfer",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Snow & Ice",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Future sea ice weakening amplifies wind-driven trends in surface stress and Arctic Ocean spin-up",
+ "authors": "Muilwijk M, Hattermann T, Martin T, Granskog MA",
+ "url": "https://doi.org/10.1038/s41467-024-50874-0",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#008083",
+  "#F0A122",
+  "#377476",
+  "#F9DDB1",
+  "#096466",
+  "#F6C982"
+ ],
+ "hues": [
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Integrated effect of sea ice on momentum transfer. Doughnut charts indicate the total dampening effect (energy loss) of ice on the transfer of atmosphere to ocean stress (Methods) during the current period (2015﻿–2030) and projected future (2085﻿–2100). Arrows show the climate change response, where negative values indicate a reduced dampening effect. CAMS-CSM1-0 was excluded from this analysis due to unavailable atmospheric data. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1129
+}

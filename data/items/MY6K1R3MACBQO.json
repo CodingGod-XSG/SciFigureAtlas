@@ -1,0 +1,33 @@
+{
+ "id": "MY6K1R3MACBQO",
+ "title": "Effect of political concordance on discernment and skepticism bias",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Human Behaviour",
+ "year": 2025,
+ "paper": "Spotting false news and doubting true news: a systematic review and meta-analysis of news judgements",
+ "authors": "Pfänder J, Altay S",
+ "url": "https://doi.org/10.1038/s41562-024-02086-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBDB65",
+  "#7B50BB",
+  "#42049E",
+  "#FBCE25",
+  "#9C7DC9",
+  "#EFE2B1"
+ ],
+ "hues": [
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Effect of political concordance on discernment and skepticism bias. Distribution of the n = 44 effect sizes for politically concordant and discordant items. The black dots represent the predicted average of the meta-regression, the black horizontal bars the 95% confidence intervals. Note that the figure does not represent the different weights (that is, the varying sample sizes) of the data points, but these weights are taken into account in the meta-regression. For the boxplots, the box represents the interquartile range (IQR), that is, the distance between the first and third quartiles, the centre line indicates the median, and the outer lines (whiskers) extend to 1.5 times the IQR or the most extreme values within this range. Data beyond the end of the whiskers are considered 'outlying' points and are plotted individually.",
+ "w": 1610,
+ "h": 1085
+}

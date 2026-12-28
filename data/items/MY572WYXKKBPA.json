@@ -1,0 +1,33 @@
+{
+ "id": "MY572WYXKKBPA",
+ "title": "Density plot showing subjective estimates of future climate outcomes in four categories",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2024,
+ "paper": "Perceptions of carbon dioxide emission reductions and future warming among climate experts",
+ "authors": "Wynes S, Davis SJ, Dickau M, Ly S, Maibach E, Rogelj J, Zickfeld K, Matthews HD",
+ "url": "https://doi.org/10.1038/s43247-024-01661-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D3604D",
+  "#4B7396",
+  "#9C629C"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Density plot showing subjective estimates of future climate outcomes in four categories. a Predicted maximum warming by or before 2100. Vertical line indicates median current trajectory according to existing policies (2.7 °C) and national pledges and targets (2.1 °C) while range indicates upper and lower bounds24. One data point with maximum warming estimated at 10 °C is outside of the range plotted here. b Likelihood that Earth will experience 3 °C of warming or more by or before 2100. c Year that human CO2 emissions will reach net zero globally with dashed line at 2050 indicating a net zero year consistent with limiting global warming to 1.5 °C and solid line (at 2082.5) consistent with limiting warming to 2 °C1. d Estimated rate of carbon dioxide removal in 2050 with gray region indicating range consistent with achieving Paris Targets25.",
+ "w": 1800,
+ "h": 1291
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY5DB7WGKHAY9",
+ "title": "Conceptual model of the seasonal vertical dispersal of Calanus hyperboreus in the Central Arctic Ocean during the summer",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Seasonal vertical migration of large polar copepods reinterpreted as a dispersal mechanism throughout the water column",
+ "authors": "Schmidt K, Niehoff B, Cornils A, Hagen W, Flores H, Heuzé C, Welteke N, Knϋppel N, Dorschner S, Woll M, Jones K, Laudone G, Campbell RG, Ashjian CJ, Gelfman CE,, et al",
+ "url": "https://doi.org/10.1038/s43247-025-02389-9",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#143852",
+  "#96C4E3",
+  "#6C92A3",
+  "#15DFDC",
+  "#517291",
+  "#375575",
+  "#1C73DB",
+  "#A2ECF8"
+ ],
+ "hues": [
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Conceptual model of the seasonal vertical dispersal of Calanus hyperboreus in the Central Arctic Ocean during the summer-winter transition, with related aspects of feeding history, predator avoidance and recruitment. The depicted copepods represent subadult (CV) and adult females (AF) of Calanus hyperboreus, while the copepod eggs and Calanus nauplii were not identified to species level but coincide with the winter reproduction period of C. hyperboreus. For each season and life stage, 50 specimens illustrate the vertical distribution observed during MOSAiC based on the relative abundance data (%) presented in Table S1. In summer, >80% of CV and AF accumulate in the upper 200 m water column, while in winter, the population spreads evenly across the 2000 m water column. During the winter dispersal, ~30% of AF and ~10% of CV reside in the upper 200 m (depicted as 10 specimens, 20%), while ~31% of AF and ~51% of CV migrate to waters deeper than 1000 m (depicted as 20 specimens, 41%). The circles to the right indicate differences in the feeding history, reproduction and types of predators between the upper (circles 1–3) and the deeper ocean (circles 4–6). In the upper 200 m, females mainly fed on non-diatom taxa during late summer, numbers of mature females and eggs are high during winter and key predators include other copepod species that feed on the offspring (e.g. Metridia longa, Paraeuchaeta spp.), polar cod (Boreogadus saida) and ctenophores. In deeper water, trophic markers indicate a feeding history on ice-associated diatoms in late summer, the number of mature females and eggs is lower and key predators are cnidarians, chaetognaths and deep-sea amphipods and shrimps.",
+ "w": 1800,
+ "h": 1839
+}

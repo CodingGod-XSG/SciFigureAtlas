@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBRVP2SOA",
+ "title": "Local marginal effects of dominant seasonal climate anomalies on predicted tree mortality risk",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Rising tree mortality in France is associated with distinct seasonal climate anomalies",
+ "authors": "Schneider P, Pellissier-Tanon A, Zhou C, Ciais P, Piedallu C, Viana-Soto A, Lever JJ, Gessler A",
+ "url": "https://doi.org/10.1038/s41467-026-74613-9",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E29683",
+  "#F1C1A8",
+  "#BB7282",
+  "#CB4945",
+  "#86B2CF",
+  "#9F1938",
+  "#CDB28C",
+  "#5A3B18"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Local marginal effects of dominant seasonal climate anomalies on predicted tree mortality risk. Violin plots show the change in predicted mortality risk when a single temperature or water-balance feature is increased by one standard deviation, while all other predictors in the model remain constant (see “Methods”). The perturbed features correspond to the main temperature and CWB anomalies identified in Figs. 4 and 5. For each violin plot, the darker (left) distribution summarizes responses across the nine most common species, and the lighter (right) distribution summarizes responses across all 52 species. Values below each distribution indicate the mean change in predicted mortality risk and the number of contributing models (N); in bold for the nine most common species and in normal font for all 52 species. Boxplots show the median, 25th and 75th percentiles for model outputs across all 52 species; whiskers extend to the minimum and maximum values within 1.5 times the interquartile range from the quartiles.",
+ "w": 1800,
+ "h": 740
+}

@@ -1,0 +1,32 @@
+{
+ "id": "MY572WZFJBJZA",
+ "title": "The effect of feasibility constraints on the long-term cumulative capture and storage of CO2 in 2030–2070 and 2030–2100 in IPCC AR6 pathways",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Feasible deployment of carbon capture and storage and the requirements of climate targets",
+ "authors": "Kazlou T, Cherp A, Jewell J",
+ "url": "https://doi.org/10.1038/s41558-024-02104-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A6CEE2",
+  "#7EC87E",
+  "#98D099",
+  "#93B2C2"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "The effect of feasibility constraints on the long-term cumulative capture and storage of CO2 in 2030–2070 and 2030–2100 in IPCC AR6 pathways. The x axis contains different groups of mitigation pathways before and after imposing feasibility constraints, including feasible by 2030 under realistic project plans and failure rates, feasible by 2040 under acceleration rates similar to those of the reference cases, and feasible in the long term under maximum annual growth similar to the growth of the reference cases when normalized to capturable emissions today (G2022) and capturable emissions when the maximum growth is achieved (GTMax). ‘Most optimistic’ illustrates a group of pathways with relaxed constraints—0% failure rate and a doubling of plans, acceleration and stable growth (G2022) of FGD (Extended Data Fig. 4 and Supplementary Table 7). ‘All pathways’ is n = 218 for 1.5 °C in the left-hand panels and n = 423 for the 2 °C pathways in the right-hand panels. Violins and boxplots illustrate the cumulative CO2 capture and storage by 2070 and 2100 (in Gt) in these groups of pathways (left-hand y axis)—boxplots show the IQR, with the median marked by a black line and whiskers extending from the IQR range to the non-outlier minimum and maximum. Grey bars illustrate the share of pathways in each group (right-hand y axis). In groups with fewer than 10 pathways, we use dots rather than violins and boxplots. Source data",
+ "w": 1800,
+ "h": 1800
+}

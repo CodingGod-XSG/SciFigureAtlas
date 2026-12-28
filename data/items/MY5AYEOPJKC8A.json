@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEOPJKC8A",
+ "title": "Net connectivity and cumulative alteration in the CONUS HUC8 basins",
+ "types": [
+  "0104",
+  "0106"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Science Advances",
+ "year": 2022,
+ "paper": "A river ran through it: Floodplains as America's newest relict landform",
+ "authors": "Knox RL, Morrison RR, Wohl EE",
+ "url": "https://doi.org/10.1126/sciadv.abo1082",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#450956",
+  "#4A286A",
+  "#405B86",
+  "#CC3012",
+  "#9E4B39",
+  "#744F87",
+  "#3C9480",
+  "#74AE8D"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Net connectivity and cumulative alteration in the CONUS HUC8 basins. (A) Net connectivity compares whether each HUC8 basin has more anthropogenically connected or more anthropogenically disconnected floodplain area. Basins with no change in connectivity are indicated by white. (B) Cumulative alteration by anthropogenically connected and disconnected floodplain areas. The 18 HUC2 basins are annotated in each figure with black lines and by numbers.",
+ "w": 1597,
+ "h": 1748
+}

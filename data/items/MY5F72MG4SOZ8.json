@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72MG4SOZ8",
+ "title": "Distributed acoustic sensing observatory (DASO) and track of Typhoon Muifa (2022)",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Tropical Cyclone",
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Monitoring ocean currents during the passage of Typhoon Muifa using optical-fiber distributed acoustic sensing",
+ "authors": "Lin J, Fang S, He R, Tang Q, Qu F, Wang B, Xu W",
+ "url": "https://doi.org/10.1038/s41467-024-45412-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#59F8AD",
+  "#426094",
+  "#6896B7",
+  "#F0C1A8",
+  "#5DBA8F",
+  "#EC8C52",
+  "#23B1AA",
+  "#93DEB6"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Distributed acoustic sensing observatory (DASO) and track of Typhoon Muifa (2022).a Regional map showing the typhoon track (curved black line), with the solid color-coded circles representing the wind intensity. The black star indicates the DASO location. The background image is an FY4A/AGRI satellite image of Typhoon Muifa at 06:15 UTC on September 14, 2022. b Local map showing the relative locations of the submarine optical-fiber (OF) cable (solid blue line with black crosses at a 5-km interval and dashed black line) and typhoon track (curved black line). The black triangle denotes the entry point of the cable into the sea. The purple short lines mark the channel locations corresponding with the spectrograms in Fig. 2b–e. The two red segments along the cable are selected for the horizontal current measurements. The nearby ocean buoy is marked by a green diamond, and the corresponding local wind record during the passage of Muifa is shown as colored feather plot. Typhoon Muifa passed over the DASO at around 14:00 UTC on September 14, 2022. c Water depth along the ocean-bottom cable starting from the entry point.",
+ "w": 1800,
+ "h": 1145
+}

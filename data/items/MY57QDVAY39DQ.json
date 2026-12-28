@@ -1,0 +1,39 @@
+{
+ "id": "MY57QDVAY39DQ",
+ "title": "Spatial attribution analysis of artificial light at night (ALAN) effects on the date of foliar senescence (DFS)",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Vegetation & Ecosystem",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Increased artificial illumination delays urban autumnal foliar senescence",
+ "authors": "Chen Y, Qu W, Zohner CM, Peñuelas J, Wu C",
+ "url": "https://doi.org/10.1038/s41467-025-68246-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F28080",
+  "#93DFD1",
+  "#FBE38A",
+  "#623908",
+  "#014337",
+  "#98601C",
+  "#B8833D",
+  "#15746C"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Spatial attribution analysis of artificial light at night (ALAN) effects on the date of foliar senescence (DFS).a The relative importance of factors controlling the spatial variability of ALAN effects on DFS (i.e., SVALAN), determined by a random-forest model (R2 = 0.83, N = 438) using mean absolute SHAP values. The inner subplot indicates the average importance of factors associated with development, vegetation, and climate. b The right beeswarm plot shows the distribution of SHAP values for each factor. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1001
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY6K1R323ZATR",
+ "title": "Skill level demand distributions and dependencies",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Human Behaviour",
+ "year": 2025,
+ "paper": "Skill dependencies uncover nested human capital",
+ "authors": "Hosseinioun M, Neffke F, Zhang L, Youn H",
+ "url": "https://doi.org/10.1038/s41562-024-02093-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EF8F9C",
+  "#7A7DB5",
+  "#5C5EA1",
+  "#433FB7",
+  "#DB495F",
+  "#999DCE",
+  "#D72D46",
+  "#FCC5CD"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Skill level demand distributions and dependencies. a–c, The number of occupations requiring given skill levels within each of the three skill groups (Supplementary Section 1): specific (a), intermediate (b) and general (c). The box plots display the data range, with the boxes representing the interquartile range, the central line indicating the median and the whiskers extending to the minimum and maximum data points within the interquartile range. Skills are categorized on the basis of the characteristic shapes of their level distribution across occupations, exemplified by the insets. These categories are labelled as general (31 skills), intermediate (43 skills) and specific (46 skills), with an arrow at the top indicating increasing specificity from right to left. The skewed distribution shapes (blue on the left) peak at zero; that is, most occupations require little or no proficiency in these skills, and only a few require advanced levels. As we move general skills (red on the right), the distribution shifts towards the higher levels, indicating that a wide range of jobs require high proficiency in those skills. d, A schematic illustrating our inference method for dependency between skill pairs using the asymmetric conditional probability in job requirements—one skill being required given that another is. For example, if math skill is more likely needed given the presence of programming in occupations (compared with the reverse), p(skillmath∣skillprogram) >> p(skillprogram∣skillmath), we infer a directional dependency: math → programming, weighted by the level of asymmetry. Similarly, oral expression → negotiation, but math ↛ dynamic flexibility, as rare and independent events are filtered out (Methods).",
+ "w": 1800,
+ "h": 1348
+}

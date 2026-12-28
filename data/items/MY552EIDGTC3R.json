@@ -1,0 +1,39 @@
+{
+ "id": "MY552EIDGTC3R",
+ "title": "Global and regional percentage changes in potential food crop diversity",
+ "types": [
+  "1001",
+  "0402"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Food",
+ "year": 2025,
+ "paper": "Climate change threatens crop diversity at low latitudes",
+ "authors": "Heikonen S, Heino M, Jalava M, Siebert S, Viviroli D, Kummu M",
+ "url": "https://doi.org/10.1038/s43016-025-01135-w",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#70A7C4",
+  "#580006",
+  "#D29674",
+  "#1D6D9C",
+  "#C1612E",
+  "#022A6F",
+  "#8A2706",
+  "#E5BFAA"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Global and regional percentage changes in potential food crop diversity. The map shows the global change in the potential diversity of 30 food crop types under 2 °C global warming, and stacked bar plots show in seven regions (Supplementary Fig. 1) and globally the share of current cropland area in categories of potential diversity change under four global warming levels from 1.5 °C to 4 °C. The change in potential diversity is measured as the percentage change in the number of crops that could be cultivated at each location given the temperature and moisture conditions, from baseline climate conditions (1990–2020) to a future global warming level. The number of crops that could be cultivated in a location is determined by the extent of cropland within the crop-specific SCSs in the baseline climate and under each warming level, regardless of the current cultivation area of each crop. For an individual crop, a single location is defined within the SCS under a warming level if at least half of the eight GCMs indicate so. ‘Marginal in baseline and outside the SCS under warming level’ indicates that the location currently hosts marginal crop production and does not shift into the SCS of any crop under the warming level. ‘Cropland with emerging climatic potential’ indicates that the location currently hosts marginal crop production but shifts into the SCS of at least one crop under the warming level. Basemap from Natural Earth (naturalearthdata.com).Source data",
+ "w": 1800,
+ "h": 1408
+}

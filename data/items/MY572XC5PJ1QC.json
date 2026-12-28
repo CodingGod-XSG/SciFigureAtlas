@@ -1,0 +1,39 @@
+{
+ "id": "MY572XC5PJ1QC",
+ "title": "Paleoclimatic context of the MIS 10 glacial inception at Klaus Cramer Cave",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Climatic transitions across Marine Isotope Stage 10-12 in the Alps evidenced by subglacial speleothems",
+ "authors": "Baker JL, Honiat A, Moseley GE, Wynn PM, Ruan J, Hollowood S, Mertz-Kraus R, Jia X, Cheng H, Lawrence Edwards R, Spötl C",
+ "url": "https://doi.org/10.1038/s43247-026-03942-w",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#01CCFF",
+  "#FF0101",
+  "#CC6734",
+  "#1589FF",
+  "#036835",
+  "#B8DDFF",
+  "#99B0FB",
+  "#5ACCFF"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Paleoclimatic context of the MIS 10 glacial inception at Klaus Cramer Cave.a June insolation at 65°N. b Composite speleothem δ18O record from the East Asian Summer Monsoon region59. Measured speleothem c δ18O and d Mg in Klaus Cramer Cave (Northern Alps, this study) and e δ18O in Piani Eterni Cave (Southern Alps)52. f Atmospheric methane from EPICA Dome C86. g Orbital obliquity parameter, scaled arbitrarily. Blue and red shading mark conventional isotope stage boundaries in LR0434. Timing of the glacial inception, as defined by the OxCal age model (Fig. S2), is depicted as the median model age (bold line) and 95% confidence interval (thin lines). Black markers with horizontal error bars denote the measured U-Th age of individual samples and the 2-σ analytical uncertainty (Table S2).",
+ "w": 1620,
+ "h": 2400
+}

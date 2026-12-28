@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6ILMZR6V",
+ "title": "Overview of the Voronoi tessellation-based road centreline extraction workflow",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Urban & Population"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A Global Dataset of Unified Road Centrelines for 2073 Coastal Urban Areas Using Voronoi Tessellation",
+ "authors": "Yang T, Wan B, Zhong W, Lu B, Chen N, Law S, Penn A, Lin X",
+ "url": "https://doi.org/10.1038/s41597-026-07881-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#79B9DB",
+  "#0A2946",
+  "#2594B7",
+  "#304861",
+  "#C5712B",
+  "#558FA8",
+  "#516C86",
+  "#B6DEEB"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Overview of the Voronoi tessellation-based road centreline extraction workflow. The process transforms multi-lane road data (left) into unified centreline representations (right) through Voronoi tessellation applied within a density-based spatial partitioning grid (middle), followed by geometric simplification and node consolidation.",
+ "w": 1800,
+ "h": 1005
+}

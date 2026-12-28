@@ -1,0 +1,39 @@
+{
+ "id": "MY54H815KBFSS",
+ "title": "Mechanism of SSA production from the sublimation of wind-blown saline snow particles and climate impacts in the Arctic",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Atmosphere & Circulation",
+  "Ocean",
+  "Aerosol & Air Quality"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2023,
+ "paper": "Arctic warming by abundant fine sea salt aerosols from blowing snow",
+ "authors": "Gong X, Zhang J, Croft B, Yang X, Frey MM, Bergner N, Chang RY, Creamean JM, Kuang C, Martin RV, Ranjithkumar A, Sedlacek AJ, Uin J, Willmes S, Zawadowicz MA, P, et al",
+ "url": "https://doi.org/10.1038/s41561-023-01254-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#006FC0",
+  "#9DC3E6",
+  "#005CA0",
+  "#70319F",
+  "#FB7204",
+  "#06AE54",
+  "#5D97B7"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Mechanism of SSA production from the sublimation of wind-blown saline snow particles and climate impacts in the Arctic. The Arctic Ocean surface transitions from open water to the marginal ice zone and then to packed ice as surface temperature decreases. A saline snow layer overlies the sea ice (green text and lines indicate the pathway of supplying sea salt ions to marine snow). In the saltation layer, the snowdrift is transported upwards in ambient air by winds. The snow particles are lofted into the atmosphere when wind speed exceeds a critical threshold. Sublimation of blowing snow produces residual aerosol particles, including mainly sea salt (purple text and lines indicate the pathway of particle production). Together with other aerosol particles, these blowing-snow-produced SSAs both directly reflect solar radiation (direct radiative effects) and act as CCN thereby influencing cloud formation and microphysical properties (indirect radiative effects).",
+ "w": 1800,
+ "h": 860
+}

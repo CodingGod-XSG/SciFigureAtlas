@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5G7AWVBT",
+ "title": "Globally harmonized maps of above and belowground living biomass carbon densities",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Harmonized global maps of above and belowground biomass carbon density in the year 2010",
+ "authors": "Spawn SA, Sullivan CC, Lark TJ, Gibbs HK",
+ "url": "https://doi.org/10.1038/s41597-020-0444-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9FCC5",
+  "#D4EDA6",
+  "#B1DD92",
+  "#81C57A",
+  "#14793E",
+  "#359751",
+  "#5FB068"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Globally harmonized maps of above and belowground living biomass carbon densities. (a) Aboveground biomass carbon density (AGBC) and (b) belowground biomass carbon density (BGBC) are shown separately. Maps have been aggregated to a 5 km spatial resolution and reprojected here for visualization.",
+ "w": 1800,
+ "h": 2329
+}

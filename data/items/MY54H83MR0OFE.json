@@ -1,0 +1,38 @@
+{
+ "id": "MY54H83MR0OFE",
+ "title": "Core location and precipitation regimes during the summer and winter monsoon seasons",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Precipitation"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Contrasting drivers of South Asian summer and winter monsoon evolution during the last deglaciation",
+ "authors": "Obreht I, Lückge A, Mohtadi M, Zahajská P, Schefuß E, Scholz D, Wörmer L, Hällberg P, Budsky A, Adolphi F, Haug GH, Grosjean M, Hinrichs KU",
+ "url": "https://doi.org/10.1038/s41561-026-02023-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#72D79D",
+  "#7980D7",
+  "#73ACD7",
+  "#D78C8D",
+  "#73D3C9",
+  "#CD6768",
+  "#F50E0E",
+  "#EEB0B2"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Core location and precipitation regimes during the summer and winter monsoon seasons. a, Plot of the winter (December, January, February) precipitation by WorldClim 2 (ref. 53). b, Back trajectories for 240 h during winter. c, Plot of the summer (June, July, August) precipitation by WorldClim 2 (ref. 53). d, Back trajectories for 240 h during summer. In all panels, longitude and latitude are shown in degrees (°) and the core location is indicated by a dark-blue diamond, where the rectangle displays the region for the calculation of the trajectories in b and d. This site was selected as representative of the middle Indus catchment and because of its proximity to the Timata and Bitto caves. Other sites discussed in this study are indicated by numbers (caves: black triangles; lakes: black circles): 1, Bittoo Cave; 2, Timta Cave; 3, Mawmluh Cave; 4, Lake Nam Co; 5, Lake Tengchongqingha; 6, Lake Tianchi; 7, Lake Chenghai; 8, Lake Dian; 9, Huguang Maar.",
+ "w": 1800,
+ "h": 1212
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7VQN90EO",
+ "title": "Future evolution of regional avalanche contribution",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Topographically-controlled contribution of avalanches to glacier mass balance in the 21st century",
+ "authors": "Kneib M, Maussion F, Brun F, Carcanade G, Farinotti D, Huss M, van Tiel M, Jouberton A, Schmitt P, Schuster L, Dehecq A, Champollion N",
+ "url": "https://doi.org/10.1038/s41467-025-65608-z",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4BFAB",
+  "#D9AAA0",
+  "#D52121",
+  "#FDE3CA",
+  "#F9790B",
+  "#1772B1",
+  "#5D91B8",
+  "#D04948"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Future evolution of regional avalanche contribution. Projected changes of glacier area (a, d, g), avalanche contribution to accumulation (b, e, h) and total snow accumulation (c, f, i) for Central Europe (a–c), New Zealand (d–f) and the Low Latitudes (g–i), in the ‘Avalanches’ scenario. The scales are identical between the panels but for the avalanche contribution the 0% line marked by a black dashed horizontal line changes position. The black line corresponds to the historical period over which the mass balance model was calibrated using W5E5v2.0 data33. The colored lines show the median future projections for different SSP scenarios, and the shaded areas indicate the 25th–75th percentile range. The different curves were smoothed using a 5-year rolling mean, except for the historical accumulation.",
+ "w": 1800,
+ "h": 1733
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY5DB7W6T5LHJ",
+ "title": "Chronological data from lacustrine and fluvial deposits, alongside regional palaeoclimate records and hydrological indicators from the Arabian Peninsula",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "River & Basin",
+  "Paleoclimate"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Monsoonal imprint on late Quaternary landscapes of the Rub' al Khali Desert",
+ "authors": "Zaki AS, Delaunay A, Baby G, Haghipour N, Blanchet C, Dallmeyer A, Sternai P, Woor S, Wani O, Khalil H, Schuster M, Petraglia M, Sylvestre F, Peyrotty G, Ali M,, et al",
+ "url": "https://doi.org/10.1038/s43247-025-02224-1",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#148EF9",
+  "#CBD09A",
+  "#EDF3BE",
+  "#674532",
+  "#C4926A",
+  "#73B9DB"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Chronological data from lacustrine and fluvial deposits, alongside regional palaeoclimate records and hydrological indicators from the Arabian Peninsula. A Chronological data showing the radiocarbon ages obtained from the lacustrine deposit (green), fluvial deposit (blue), and the possible age of the outlet valley (red) (Supplementary data 3). The curves were generated using kernel density estimation. B Hoti Cave δ18Oca1 record, which indicates a significant humid decline at nearly 6.2 ka BP3. C A compilation of 397 OSL and radiocarbon ages was obtained from records indicative of hydrological changes, such as lacustrine, fluvial, springs, and palaeosols, from across the Arabian Peninsula (Supplementary data 1 and 2). This compilation shows that the HHP began at approximately 11 ka BP, and peaked from nearly 9.5 ka BP to nearly 7.2 ka BP.",
+ "w": 1800,
+ "h": 1723
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY58KDDK3AGJE",
+ "title": "County-level yearly average outage events lasting 8+ h and 1+ hour in 2447 counties with 1 + years of reliable data",
+ "types": [
+  "0105"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Spatiotemporal distribution of power outages with climate events and social vulnerability in the USA",
+ "authors": "Do V, McBrien H, Flores NM, Northrop AJ, Schlegelmilch J, Kiang MV, Casey JA",
+ "url": "https://doi.org/10.1038/s41467-023-38084-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#879FDB",
+  "#E98A31",
+  "#7B4B72",
+  "#FAD769",
+  "#A93328",
+  "#E4A1A9",
+  "#BDCDFE",
+  "#9FB7F1"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "County-level yearly average outage events lasting 8+ h and 1+ hour in 2447 counties with 1 + years of reliable data. Counties shaded in white lacked any reliable data. a Geographic distribution for county-level yearly average of 8+ hour outage events. b Geographic distribution for county-level yearly average of 1+ hour outage events. Power outage data was purchased from PowerOutage.us and county basemaps were obtained from the usmap R package version 0.6.1.",
+ "w": 1800,
+ "h": 1765
+}

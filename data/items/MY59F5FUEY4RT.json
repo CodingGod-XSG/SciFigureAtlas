@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5FUEY4RT",
+ "title": "Global emission and climate results",
+ "types": [
+  "1003",
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Deep mitigation of CO<sub>2</sub> and non-CO<sub>2</sub> greenhouse gases toward 1.5 °C and 2 °C futures",
+ "authors": "Ou Y, Roney C, Alsalam J, Calvin K, Creason J, Edmonds J, Fawcett AA, Kyle P, Narayan K, O'Rourke P, Patel P, Ragnauth S, Smith SJ, McJeon H",
+ "url": "https://doi.org/10.1038/s41467-021-26509-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B95B59",
+  "#F1D2B9",
+  "#1BA9D7",
+  "#C37D7C",
+  "#49B9DD",
+  "#97D8ED",
+  "#E19C5B",
+  "#DBA997"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Global emission and climate results. a 1.5 °C and (b) 2 °C scenarios, including total CO2 emissions from fossil fuels and land-use changes, total non-CO2 GHG (CH4, N2O, HFCs, P.F.C.s, and SF6) emissions, total radiative forcing, and global mean surface temperature change. Reference assumes no GHG mitigation. CO2 abatement only cannot achieve the 1.5 °C target under all modeled 1.5 °C pathways but achieves the 2 °C target if reaching net-zero CO2 by 2030 under 2 °C pathways; CO2-driven GHG abatement achieves the 1.5 °C target if reaching net-zero CO2 by 2032 under 1.5 °C pathways or achieves the 2 °C target if reaching net-zero CO2 by 2045 under 2 °C pathways; Comprehensive GHG abatement achieves the 1.5 °C target if reaching net-zero CO2 by 2053 under 1.5 °C pathways or achieves the 2 °C target if reaching net-zero CO2 by 2075 under 2 °C pathways. The faint lines are colored based on non-CO2 mitigation pathways, representing scenarios with CO2 emission constraints reaching net-zero in alternative years. Non-CO2 GHG emissions were aggregated with GWP-100 from ref. 28.",
+ "w": 1800,
+ "h": 1315
+}

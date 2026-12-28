@@ -1,0 +1,38 @@
+{
+ "id": "MY54H87L6EG8A",
+ "title": "Tundra greenness and summer air temperature trends and correlations across the Arctic",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Summer warming explains widespread but not uniform greening in the Arctic tundra biome",
+ "authors": "Berner LT, Massey R, Jantz P, Forbes BC, Macias-Fauria M, Myers-Smith I, Kumpula T, Gauthier G, Andreu-Hayles L, Gaglioti BV, Burns P, Zetterberg P, D'Arrigo R,, et al",
+ "url": "https://doi.org/10.1038/s41467-020-18479-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7F708",
+  "#7ADBF4",
+  "#F4AA07",
+  "#F6A9C2",
+  "#52DC11",
+  "#33890B",
+  "#A4A441",
+  "#CAF5AF"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Tundra greenness and summer air temperature trends and correlations across the Arctic. Top panels (a–d) depict Landsat NDVImax trends, summer warmth index (SWI) trends, and NDVImax–SWI correlations from 1985 to 2016, while bottom panels (e–h) depict trends and correlations from 2000 to 2016. Trends in tundra greenness were inferred at random sampling sites (Fig. 1b, c) using NDVImax time series and Mann–Kendall trend tests. The percent of sites with positive (a, e) and negative (b, f) trends [α = 0.10] was summarized within 50 × 50 km2 grid cells. c, g Changes in annual SWI derived using an ensemble of five temperature data sets. d, h Mean Spearman’s correlation (rs) between annual NDVImax and SWI among sites within each 50 × 50 km2 grid cell. The maps also depict areas in the Arctic that are barren [mean NDVImax < 0.10; dark gray] or lacked adequate Landsat data for trend and correlation assessments [black].",
+ "w": 1800,
+ "h": 947
+}

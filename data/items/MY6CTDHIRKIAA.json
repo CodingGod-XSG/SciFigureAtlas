@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDHIRKIAA",
+ "title": "Schematic of the analysis steps and modelling framework",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Mechanisms and interventions promoting healthy frontostriatal dynamics in obsessive-compulsive disorder",
+ "authors": "Naze S, Hearne LJ, Sanz-Leon P, Robinson C, Hall CV, Sonkusare S, Burgher B, Zalesky A, Roberts JA, Cocchi L",
+ "url": "https://doi.org/10.1038/s41467-025-62190-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A0C9E1",
+  "#FCD6A2",
+  "#F49F1F",
+  "#FBC47C",
+  "#539CC8",
+  "#8BCD7D",
+  "#9672B2",
+  "#BADC8F"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Schematic of the analysis steps and modelling framework. A Resting-state functional connectivity (FC) of the frontostriatal system was computed from subjects with OCD and matched healthy controls. B Frontostriatal resting-state neural dynamics were simulated using our computational model. The model parameters were optimised to fit the empirical FC of the two groups. C The optimisations produced group-specific distributions of the model parameters (denoted by θ) and simulated FC. Parameter differences correspond to core neural mechanisms underpinning OCD frontostriatal pathology. Virtual interventions were performed by permuting sets of model parameters from OCD subjects (orange) to distributions observed in healthy controls (blue). D Subjects with OCD (real data) were paired to their digital twins (simulated data) via a distance measure in FC space (Methods). E Predictions of model parameters that contribute the most to normalise FC were derived from the virtual interventions. These predictions were tested by assessing the relationship between changes in the isolated neural parameters, FC, and fluctuations of obsessive and compulsive symptoms over time.",
+ "w": 1800,
+ "h": 1351
+}

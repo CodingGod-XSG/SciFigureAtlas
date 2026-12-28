@@ -1,0 +1,30 @@
+{
+ "id": "MY57QDW86Y3FN",
+ "title": "Perceived and objective carbon footprint distributions",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "The carbon perception gap in actual and ideal carbon footprints across wealth groups",
+ "authors": "Köchling J, Koller JE, Straßheim J, Rehm Y, Chancel L, Diehl C, Schupp HT, Renner B",
+ "url": "https://doi.org/10.1038/s41467-025-61505-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#085AA5",
+  "#3181BD",
+  "#6BADD6"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Perceived and objective carbon footprint distributions. Higher shares indicate a worse carbon footprint (i.e., higher GHG emissions) for the respective national wealth quintile (bottom 20% light blue–top 20% dark blue). Perceptions of ideal (n = 1174) and actual (n = 1374) carbon footprints of each of the five wealth quintiles were reverse-coded, divided by the total sum of these ratings, and converted into percentages (%). For the ideal and actual shares, 12 participants had to be excluded due to missing values on one or more items.",
+ "w": 1800,
+ "h": 1273
+}

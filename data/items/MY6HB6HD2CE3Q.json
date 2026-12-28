@@ -1,0 +1,38 @@
+{
+ "id": "MY6HB6HD2CE3Q",
+ "title": "Overview of workflow implemented in the present study to integrate mechanistic dispersal kernels and correlative climati",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Bryophytes are predicted to lag behind future climate change despite their high dispersal capacities",
+ "authors": "Zanatta F, Engler R, Collart F, Broennimann O, Mateo RG, Papp B, Muñoz J, Baurain D, Guisan A, Vanderpoorten A",
+ "url": "https://doi.org/10.1038/s41467-020-19410-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F70202",
+  "#F8D2B0",
+  "#F8F60B",
+  "#9DF223",
+  "#E36909",
+  "#E78F55",
+  "#42DD37",
+  "#AEE1E0"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Overview of workflow implemented in the present study to integrate mechanistic dispersal kernels and correlative climatic suitability models in simulations of future wind-dispersed species distributions under climate change. Species distribution data (left) are combined with climatic variables to produce climatic suitability models that are calibrated under present and projected under future climatic conditions (Part 1) and used to build mechanistic dispersal models (Part 2). The latter combine species intrinsic features (spore settling velocity Vt and release height Z0) and extrinsic environmental features (mean horizontal wind speed Ū and canopy height h) to generate maps of spatially explicit dispersal kernels. Climatic suitability and dispersal kernel maps, updated at regular intervals, are finally combined to parameterize simulations of dynamic range shifts under changing climatic conditions (Part 3).",
+ "w": 1800,
+ "h": 1116
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY552ECRIKZNA",
+ "title": "Hotter-drought fingerprint of global tree mortality",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Drought",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global field observations of tree die-off reveal hotter-drought fingerprint for Earth's forests",
+ "authors": "Hammond WM, Williams AP, Abatzoglou JT, Adams HD, Klein T, López R, Sáenz-Romero C, Hartmann H, Breshears DD, Allen CD",
+ "url": "https://doi.org/10.1038/s41467-022-29289-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E3B2B5",
+  "#EE7E7E",
+  "#18C1F7",
+  "#96E4FA",
+  "#9B5859",
+  "#EE9697",
+  "#51393E"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Hotter-drought fingerprint of global tree mortality. The z-scores of climate variables during climatological warmest/driest months for the 4 years preceding, 4 years following, and during the onset of tree mortality events. For each variable, circles indicate the mean z-score of all sites (n = 675), while whiskers represent the 95% confidence interval of that mean. Panels are arranged chronologically from left to right, top to bottom, from 4 years before mortality began through 4 years after. During the year of onset of mortality, a hotter-drought fingerprint on forest mortality events was revealed as the mean of plot z-scores for all climate variables significantly shifted toward values characteristic of warmer and drier conditions, with the year prior and the year following mortality showing similar, but weaker, tendencies (this 3-year window, centered on the year mortality began, is outlined in red). The z-scores for TMAX, VPD, and CWD are shown with their original sign, while the sign of z-scores for PPT, SOIL M, and PDSI were flipped such that positive indicates warm/dry, and negative indicates cool/wet across all variables. Point color represents the variable condition relative to long-term (1958–2019) climate: white indicates no difference, blue is significantly wetter/cooler, and red is significantly warmer/drier.",
+ "w": 1800,
+ "h": 1260
+}

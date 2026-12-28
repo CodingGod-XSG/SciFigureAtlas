@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4S652V5T",
+ "title": "Global predicted skill",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "River & Basin",
+  "Flood"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Global prediction of extreme floods in ungauged watersheds",
+ "authors": "Nearing G, Cohen D, Dube V, Gauch M, Gilon O, Harrigan S, Hassidim A, Klotz D, Kratzert F, Metzger A, Nevo S, Pappenberger F, Prudhomme C, Shalev G, Shenzis S,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07145-1",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#269F82",
+  "#F1E52D",
+  "#9EC94E",
+  "#57B671",
+  "#C6D83D",
+  "#79BE61",
+  "#69B99C",
+  "#E7E55C"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Fig. 6 | Global predicted skill. This map shows predictions of 2-year return period F1 scores over 1.03 million HydroBASINS level-12 watersheds for the AI forecast model. Basemap from GeoPandas34.",
+ "w": 1598,
+ "h": 621
+}

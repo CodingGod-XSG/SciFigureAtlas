@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDURJYRAB",
+ "title": "Increasing heatwave trends over the midlatitudes and Europe",
+ "types": [
+  "0102",
+  "0503"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Accelerated western European heatwave trends linked to more-persistent double jets over Eurasia",
+ "authors": "Rousi E, Kornhuber K, Beobide-Arsuaga G, Luo F, Coumou D",
+ "url": "https://doi.org/10.1038/s41467-022-31432-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B68479",
+  "#F9CEB7",
+  "#7CA8CB",
+  "#F1A283",
+  "#E07B61",
+  "#A9D0E5",
+  "#814436",
+  "#C0443D"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Increasing heatwave trends over the midlatitudes and Europe. a Decadal trends in heatwave frequency (days/decade) and b heatwave cumulative intensity (°C/decade) for July-August 1979–2020. c Probability density distributions of decadal trends of heatwave frequency of all land grid points for Europe (in dark red, as the region included in the dashed box of (a, b): 35–70°N and 10oW-50°E) and the midlatitudes (20–70°N) excluding Europe (in blue) and d probability density distributions of decadal trends of heatwave cumulative intensity. The mean trend for each distribution is shown with dashed vertical lines and provided on the top right of the panels. The continuous vertical lines correspond to 0 (i.e. no trend). The two distributions were compared for each case with a Kolmogorov-Smirnov test (p values shown on the center-right).",
+ "w": 1800,
+ "h": 865
+}

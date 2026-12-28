@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R3S5WI0Y",
+ "title": "Excess emissions and electricity price from natural gas price surge",
+ "types": [
+  "1001",
+  "0501"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "EU-ETS emergency reserve price curbs coal use and shields consumers during natural gas price shocks",
+ "authors": "Bento AM, Koch N, Marmarelis ZE",
+ "url": "https://doi.org/10.1038/s41467-026-73559-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4D18C",
+  "#68988F",
+  "#861D77",
+  "#E05A78",
+  "#EEAFBE",
+  "#6AB8C7",
+  "#1D5C9B",
+  "#FAFABD"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Excess emissions and electricity price from natural gas price surge. The estimated responsiveness of coal generation to the relative price of natural gas to coal and pass-through of natural gas to wholesale electricity price allow us to quantify the excess CO2 emissions and wholesale electricity price across EU countries from April 2021 to June 2022. Maps in Panel A, B and E were created using visualisation tools by Datawrapper. A Excess coal and lignite generation reflects the additional coal generation above the predicted coal generation under “non-crisis price environment.\" This is calculated by subtracting the estimated amount of coal generated under the pre-crisis (January-March 2021) scenario with lower relative prices (34% lower at 1.25 as opposed to 1.88; Supplementary Fig 14 & 15 use alternative baselines) from the actual observed coal generation (panel D). The relative percentage increase is compared to this pre-crisis period. B Excess carbon emissions generated from excess coal generation (panel A), using standard lignite and hard coal emission factors (see Methods). C Average coal responsiveness estimates per country. D Average coal generation per country, with vertical box plots capturing the ± 1.5 × IQR (the inter-quartile range) with bounds at the 25th percentile (Q1) and 75th percentile (Q3). The center line of the box represents the median (50th percentile). Whiskers extend to the smallest and largest values within 1.5 times IQR of the lower and upper quartiles, respectively. The sample size is: Bulgaria 10,223, Czechia 10,224, Germany 10,224, Denmark 10,223, Spain 10,193, Finland 8882, Greece 10,213, Croatia 7,981, Hungary 10,210, Italy 10,224, Ireland 9974, Netherlands 10,206, Poland 10,224, Romania 10,173. Supplementary Fig. 17 excludes the outliers G",
+ "w": 1800,
+ "h": 1792
+}

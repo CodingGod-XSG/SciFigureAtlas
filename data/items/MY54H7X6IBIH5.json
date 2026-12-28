@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7X6IBIH5",
+ "title": "Changes in glacier volume and total ablation by 2100 implied by 2000-2016 mass balance regime, based on a glacier retreat and advance flow parameterization",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Health and sustainability of glaciers in High Mountain Asia",
+ "authors": "Miles E, McCarthy M, Dehecq A, Kneib M, Fugger S, Pellicciotti F",
+ "url": "https://doi.org/10.1038/s41467-021-23073-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BA0E0E",
+  "#E67716",
+  "#DDC49F",
+  "#CFA874",
+  "#1867BA",
+  "#9B6723",
+  "#BB8D4C",
+  "#623D0D"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Changes in glacier volume and total ablation by 2100 implied by 2000-2016 mass balance regime, based on a glacier retreat and advance flow parameterization. Regional icons depict the portion of glaciers with positive (blue) or negative (red) glacier-wide mass balance, implied volume change by 2100 as portion of glacier volume (black), and implied change in total annual glacier ablation by 2100 as a portion of current total annual ablation (orange). Background is a hillshade of the GTOPO30 dataset sourced from the USGS (10.5066/F7DF6PQS).",
+ "w": 1800,
+ "h": 1304
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SUKCFWL6",
+ "title": "CTWS and CT in the northern extra-tropics during four seasons",
+ "types": [
+  "0602"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Carbon & Emissions",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Regional and seasonal partitioning of water and temperature controls on global land carbon uptake variability",
+ "authors": "Wang K, Bastos A, Ciais P, Wang X, Rödenbeck C, Gentine P, Chevallier F, Humphrey VW, Huntingford C, O'Sullivan M, Seneviratne SI, Sitch S, Piao S",
+ "url": "https://doi.org/10.1038/s41467-022-31175-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4AA79F",
+  "#86D0C4",
+  "#A86918",
+  "#CA9440",
+  "#157F78",
+  "#015B52",
+  "#EAD49E",
+  "#7E480A"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "CTWS and CT in the northern extra-tropics during four seasons. CTWS and CT indicate contributions to the global correlations of interannual variability of net ecosystem exchange (NEEIAV) against terrestrial water storage (rTWS) and temperature (rT), respectively. NEEIAV is estimated by atmospheric inversions (a), DGVMs from the TRENDY project in simulation S2 (NEE output) (b), and FLUXCOM models (c). The four seasons are boreal spring (MAM, March–May), summer (JJA, June–August), autumn (SON, September–November), and winter (DJF, December and January–February). Positive values of CTWS or CT mean that removing the seasonal NEEIAV would reduce the absolute value of the global correlation rTWS or rT. The larger rectangles indicate the higher absolute values of the CTWS or CT. For atmospheric inversions and FLUXCOM models, the black edges of the rectangles indicate that the signs of the CTWS or CT are the same among all models. For DGVMs from the TRENDY project, black edges of the rectangles indicate that the signs of CTWS or CT derived from more than 10 out of 14 models are consistent with those from the model ensemble mean.",
+ "w": 1800,
+ "h": 594
+}

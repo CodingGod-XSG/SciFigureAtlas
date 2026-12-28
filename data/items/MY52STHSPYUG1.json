@@ -1,0 +1,34 @@
+{
+ "id": "MY52STHSPYUG1",
+ "title": "Emergent constraint on the SW cloud optical depth (τ) feedback",
+ "types": [
+  "0205"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Observational constraints from global ice-phase fraction indicate moderate climate sensitivity",
+ "authors": "Zhou R, Dou T, Zhou C, Tan I, Chen D, Xu G, Yang Y, Gong X, Ju X, Wang A, Xiao C",
+ "url": "https://doi.org/10.1126/sciadv.aea0731",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFAC9F",
+  "#E3211E",
+  "#FEA708",
+  "#99D2EA",
+  "#FFCAC6"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Emergent constraint on the SW cloud optical depth (τ) feedback. (A) Scatterplot showing the emergent relationship between RCI2W (x axis) and the SW τ feedback (W m−2 K−1; y axis) across CMIP6 models (gray circles, N = 8). The black dashed line denotes the best-fit linear regression (R2 = 0.87, P < 0.001). Gray shading around the regression line indicates the standard prediction error (Eq. 5), representing uncertainty in the regression relationship. The observational reference from DARDAR-MODIS is shown by the vertical orange dashed line, with its SE indicated by orange shading. Horizontal dashed lines mark the resulting constrained estimate of the SW τ feedback. (B) Probability density functions (PDFs) of the SW τ feedback. The constrained posterior distribution (pink shading), calculated following Eq. 9, is shown alongside the unconstrained prior distribution from the CMIP6 model ensemble (blue shading).",
+ "w": 1800,
+ "h": 674
+}

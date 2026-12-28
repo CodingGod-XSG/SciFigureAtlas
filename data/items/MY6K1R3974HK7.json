@@ -1,0 +1,35 @@
+{
+ "id": "MY6K1R3974HK7",
+ "title": "Heritability of sociability in guppies",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2024,
+ "paper": "Functional convergence of genomic and transcriptomic architecture underlies schooling behaviour in a live-bearing fish",
+ "authors": "Corral-Lopez A, Bloch NI, van der Bijl W, Cortazar-Chinarro M, Szorkovszky A, Kotrschal A, Darolti I, Buechel SD, Romenskyy M, Kolm N, Mank JE",
+ "url": "https://doi.org/10.1038/s41559-023-02249-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ED9B20",
+  "#DEC89F",
+  "#F9E3C2",
+  "#E8964A",
+  "#F2C27C",
+  "#B97851",
+  "#D69879",
+  "#E24447"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Heritability of sociability in guppies. a, Female, but not male, guppies from polarization-selected lines (n = 763, orange) presented higher alignment to the group direction (left) and shorter distances to their nearest neighbour (higher alignment; right) than guppies from control lines (n = 724, grey) when swimming with unfamiliar same-sex conspecifics (see Supplementary Tables 1 and 2). For all boxplots, horizontal lines indicate medians, boxes indicate the interquartile range and whiskers indicate all points within 1.5 times the interquartile range. Boxes in top left position of each facet indicate Tukey adjusted P values for multiple contrasts (P < 0.05 in bold) for statistical contrasts by sex in an LMM comparing alignment and attraction between selection line treatments (see Supplementary Tables 1 and 2). b, Animal models using same-sex pedigrees and full pedigrees with alignment and attraction (nearest neighbour distance) phenotypes in 195 families of polarization-selected and control guppy lines indicated a moderate heritability in female guppies for both biologically relevant aspects of sociability measured, alignment (left) and attraction (right). In males, we found moderate heritability in attraction, but CIs in alignment estimates overlapped with 0, suggesting low heritability of this sociability aspect. Our full-pedigree animal models provided large CIs for male–female correlations in sociability, with estimates overlapping 0 in alignment, but a positive correlation between sexes in attraction (see Supplementary Tables 4 and 5). Red diamonds indicate mean heritability values with 95% CIs.Source data",
+ "w": 1800,
+ "h": 1560
+}

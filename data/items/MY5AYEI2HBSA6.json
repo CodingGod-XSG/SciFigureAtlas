@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEI2HBSA6",
+ "title": "General circulation and rainfall patterns in Southeast Asia",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Precipitation",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Deciphering local and regional hydroclimate resolves contradicting evidence on the Asian monsoon evolution",
+ "authors": "Wolf A, Ersek V, Braun T, French AD, McGee D, Bernasconi SM, Skiba V, Griffiths ML, Johnson KR, Fohlmeister J, Breitenbach SFM, Pausata FSR, Tabor CR, Longman J, et al",
+ "url": "https://doi.org/10.1038/s41467-023-41373-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9DCAE1",
+  "#6CBFA5",
+  "#4091C5",
+  "#106D33",
+  "#D96019",
+  "#F5A020",
+  "#145198",
+  "#C57C5F"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "General circulation and rainfall patterns in Southeast Asia.Precipitation and circulation patterns during (a) the summer monsoon season and (b) the autumn/winter monsoon season (NEM) in Southeast Asia (red star indicates GNIP (Global Network of Isotopes in Precipitation) station in Dong Hoi central Vietnam, ca. 70 km from Thien Duong Cave used in this study). During summer, strong southwesterlies prevail over mainland Southeast Asia, leading to intense rainfall during the summer monsoon. Between mid-September and December strong northeasterly winds carry moisture into central Vietnam. δ18O (VSMOW) and rainfall recorded at the GNIP station in central Vietnam (c), showing low values in summer and high values in winter. Rainfall and δ18O data are from 2014 to 2021 and error bars give standard error of the mean. Effective precipitation and amount-weighted δ18O were calculated from the GNIP data and TerraClimate dataset88 d. Precipitation is shown in green and δ18O in orange. Shading in (a) and (b) shows long-term mean monthly precipitation rate from the GPCP (Global Precipitation Climatology Project) Version 2.3 Combined Precipitation Dataset89, covering 1981 to 2010. The arrows indicate surface wind strength at 10 m using the u and v components of the ERA5 data set90. Circles show the location of proxy records discussed in this work: D Dongge Cave (China)91, LH Lake Huguang Maar (China)16, TM Tham Doun Mai Cave (Laos)43, TD Thien Duong Cave (Vietnam, red star), K Klang Cave (Thailand)92, BA Bukit Assam Cave (Borneo)41, T Tangga Cave (Sumatra)25,74, LL Liang Luar Cave, Flores (Indonesia)93.",
+ "w": 1800,
+ "h": 1446
+}

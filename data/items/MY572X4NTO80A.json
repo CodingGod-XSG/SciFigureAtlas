@@ -1,0 +1,37 @@
+{
+ "id": "MY572X4NTO80A",
+ "title": "Evolution of the 2025 Santorini crisis",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Volcanic crisis reveals coupled magma system at Santorini and Kolumbo",
+ "authors": "Isken MP, Karstens J, Nomikou P, Parks MM, Drouin V, Rivalta E, Crutchley GJ, Haghighi MH, Hooft EEE, Cesca S, Walter TR, Hainzl S, Saul J, Anastasiou D, Raptak, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09525-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#31B993",
+  "#59C0A4",
+  "#95AFCC",
+  "#0EA288",
+  "#86BF9D",
+  "#A89944",
+  "#914438",
+  "#0F7765"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Evolution of the 2025 Santorini crisis. a, The preparatory phase from June 2024 to January 2025. The influx of magma from a mid-crustal magma reservoir into the shallow magma reservoir beneath Santorini resulted in surface uplift and increased seismicity at the caldera. The green 3D body shows the locations of a low P-wave velocity anomaly L4 (21% lower νP). High-velocity anomalies H1 and H2 are interpreted as rheologically strong layers, whereas low-velocity anomalies L3 and L4 represent branches of a mid-crustal magma storage system at different depths (see refs. 30,31). b, Volcano–tectonic crisis: diking and faulting. Starting on 27 January 2025, a dike intrusion was initiated from a mid-crustal magma reservoir and propagated laterally upwards into the Anhydros block. Seismicity (coloured dots) occurred at the tip and boundaries of the dike rupture, and shallow crustal normal faults were activated by changes in stress and fluid pressure (black lines). The concurrent deflation of a shallower mid-crustal melt reservoir led to subsidence, which was measured at Santorini and Kolumbo. Scale bar, 10 km. VE, vertical exaggeration.",
+ "w": 1647,
+ "h": 1985
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8U6JD79M",
+ "title": "A universal forecaster is a large pre-trained model capable of handling any time series forecasting problem",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2024,
+ "paper": "Unified Training of Universal Time Series Forecasting Transformers",
+ "authors": "Gerald Woo, Chenghao Liu, Akshat Kumar, Caiming Xiong, Silvio Savarese, Doyen Sahoo",
+ "url": "https://arxiv.org/abs/2402.02592",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5195CB",
+  "#FC4A5D",
+  "#86DCF8",
+  "#B3BFE5",
+  "#1E81B7",
+  "#90BCD7",
+  "#6BB0C6",
+  "#279F87"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Figure 1. A universal forecaster is a large pre-trained model capable of handling any time series forecasting problem. It is trained on a large-scale time series dataset spanning multiple domains. Compared to the existing paradigm, universal forecasting faces the three key issues of i) multiple frequencies, ii) any-variate forecasting, and iii) varying distributions.",
+ "w": 1546,
+ "h": 955
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY552ECULZJII",
+ "title": "van Krevelen Diagram (VKD) with marginal density plots of molecular formulae",
+ "types": [
+  "0201",
+  "0503"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "A new conceptual framework for the transformation of groundwater dissolved organic matter",
+ "authors": "McDonough LK, Andersen MS, Behnke MI, Rutlidge H, Oudone P, Meredith K, O'Carroll DM, Santos IR, Marjo CE, Spencer RGM, McKenna AM, Baker A",
+ "url": "https://doi.org/10.1038/s41467-022-29711-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7ECDB9",
+  "#359580",
+  "#F1CD7C",
+  "#6A9AB3",
+  "#D99E19",
+  "#A32B07",
+  "#E8B442",
+  "#5EBDAC"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "van Krevelen Diagram (VKD) with marginal density plots of molecular formulae. VKD shows formulae unique to only deep groundwater (yellow), shallow groundwater (blue) or stream water (green), and molecular formulae common to all samples (black) as presented in Supplementary Table 4. Black solid lines represent the direction of change in H/C and O/C for chemical reactions including hydrogenation, methylation (or alkyl chain elongation), reduction, and condensation112. Marginal density plots are area-normalized and use a Gaussian kernel function for kernel density estimation. Individual VKDs for all samples are shown in Supplementary Figure 1. The approximate region where carboxylic-rich alicyclic molecules (CRAM) lie is represented by the red dashed polygon57. It is noted that CRAM formulae may represent a highly complex mixture of isomers40. As FT-ICR MS does not allow for discrimination between isomers, it is not possible to determine the chemical structure of these individual CRAM formulae.",
+ "w": 1800,
+ "h": 1574
+}

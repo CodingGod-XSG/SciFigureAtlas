@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6KAGIVIJ",
+ "title": "Study overview. Illustration of the organization of the study and the multi-task learning approach",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Computational Science",
+ "year": 2024,
+ "paper": "Overcoming data scarcity in biomedical imaging with a foundational multi-task model",
+ "authors": "Schäfer R, Nicke T, Höfener H, Lange A, Merhof D, Feuerhake F, Schulz V, Lotz J, Kiessling F",
+ "url": "https://doi.org/10.1038/s43588-024-00662-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9FB8D0",
+  "#67AB9F",
+  "#71AC4A",
+  "#FFE5CC",
+  "#D37E82",
+  "#B95555",
+  "#658BBC",
+  "#ECA59B"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Study overview. Illustration of the organization of the study and the multi-task learning approach. a, Heterogeneous data sources from histology (red), tomographic imaging (blue) and X-rays (gray) form the generalized training database. b, The pretraining process trains generally applicable neural network components (shared blocks). Our training loop, based on gradient accumulation and detailed in Algorithm 1, allows for joint training incorporating all pretraining tasks at each optimization step despite different label types. c, Depending on the label type of the current task being processed, our modular architecture is assembled from a set of three shared blocks. More information about each shared block is provided in Fig. 2. Icon sources: CXR54, WSI55 and MRI56. d, The applicability of the pretrained neural components to medical imaging was evaluated using a diverse benchmark consisting of several clinically relevant small datasets categorized as in-domain or out-of-domain. The performance of UMedPT was compared with that of ImageNet-1K pretraining. Image credits: a, device images, Servier Medical Art under a Creative Commons license CC BY 4.0; b,d, neural network created with BioRender.com. Panel c reproduced with permission from: middle back, ref. 57, Cancer Imaging Archive; middle middle, bottom front, ref. 55 courtesy of the authors; top middle, top front, middle front, bottom back, ref. 58, Kaggle; bottom middle, ref. 56, IEEE.",
+ "w": 1800,
+ "h": 2097
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY5E0SVWFSUIE",
+ "title": "Annually resolved hydroclimatic variability from tree-ring δ18O on the northeastern Tibetan Plateau over 3476 years",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Recent centennial drought on the Tibetan Plateau is outstanding within the past 3500 years",
+ "authors": "Liu Y, Song H, An Z, Li Q, Leavitt SW, Büntgen U, Cai Q, Liu R, Fang C, Sun C, Treydte K, Ren M, Mo L, Song Y, Cai W, Zhang Q, Zhou W, Bräuning A, Grießinger J,, et al",
+ "url": "https://doi.org/10.1038/s41467-025-56687-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9CCDFF",
+  "#BEDEFF",
+  "#EE6B23",
+  "#017EFB",
+  "#0717D9",
+  "#EAA57E",
+  "#7090F2",
+  "#3F4CEC"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Annually resolved hydroclimatic variability from tree-ring δ18O on the northeastern Tibetan Plateau over 3476 years. a Correlation of the tree-ring δ18O chronology with monthly precipitation, temperature, and relative humidity spanning from the previous July to the current October (AD 1960–2010). Bars indicate the strength and direction of the correlations for each month, with significance denoted by the dashed line at α = 0.05. b Relationship between the annual precipitation totals from previous September to current August and corresponding tree-ring δ18O values, underpinning the precipitation reconstruction model. c Time series comparison of observed and reconstructed annual precipitation (PS-A) demonstrating the accuracy of the tree-ring δ18O-based reconstruction against instrumental records. d Long-term annually resolved 3476-yr precipitation reconstruction for the northeastern Tibetan Plateau (thin blue line), juxtaposed with a 100-yr low-pass filtered representation (thick blue line) to highlight broader climatic trends. The overall mean of the reconstruction is depicted by the horizontal red dashed line, and blue dashed lines indicate the bounds of one standard deviation from the mean. Notable long-term drying trends are marked by black arrows. Historical Chinese dynasties are chronologically annotated at the top, providing historical context to the climatic data. Bold blue numbers represent nine severe drought periods identified from the 100-yr low-pass filter. The light gray shading in (d) represents the ±1σ error range of the record after 100-yr filtering, and the star marks the 13-yr maximum in precipitation across the entire reconstruction. Red segments along the 100-yr filter line denote periods of extreme drought where precipitation fell below the mean–1σ t",
+ "w": 1800,
+ "h": 1253
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY54H7YM7K4LK",
+ "title": "Association between ENSO and dengue epidemics in 1980–2019",
+ "types": [
+  "0602"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Rising dengue risk with increasing El Niño-Southern Oscillation amplitude and teleconnections",
+ "authors": "Tian Y, Xu Y, Liang Y, Zhou Z, Susong KM, Chen Y, Joshi K, Campbell AM, Lim A, Lin Q, Ma Z, Wei Y, Yang Y, Sun C, Feng J, He Q, Wang Z, Cazelles B, Guo Y, Liu K, et al",
+ "url": "https://doi.org/10.1038/s41467-025-63655-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D17879",
+  "#E3B0B1",
+  "#DA9798",
+  "#A9C6DD",
+  "#7698BE",
+  "#B54A49"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Association between ENSO and dengue epidemics in 1980–2019.a Interannual time series of global dengue cases (black line) and the DJF NINO3.4 index (calculated as the December–February average of sea surface temperature anomalies over the region at 5°N–5°S and 170°W–120°W; bars). El Niño events (red bars) and La Niña events (blue bars) are represented by the DJF NINO3.4 index being above and below the thresholds of +0.5 °C and −0.5 °C, respectively, and the remaining were neutral events (grey bars)66. The grey shading indicates dengue outbreaks occurred in El Niño years. The dashed line highlights the recent decade with the strongest correlation coefficient (r = 0.68) and its significant level based on a two-tailed test (P = 0.03) between detrended DJF NINO3.4 and global dengue cases compared to previous decades. Source data are provided as a Source Data file. b Comparison of annual dengue cases during El Niño and La Niña years in each country. Dots represent the average annual number of cases for a country (n = 57), and error bars denote the standard deviation. The dot colour denotes the Pearson correlation coefficients between ENSO (represented by the DJF NINO3.4 index) and annual dengue cases: red for positive, blue for negative, with darker colours indicating significant correlations (P ≤ 0.05). +: positive; −: negative. The dot size represents the total number of standardised dengue cases reported from 1980 to 2019. Source data are provided as a Source Data file. c Schematic of the proposed mechanism of ENSO’s effects on dengue cases through its teleconnections with local climates. d Teleconnections measured as the maximum partial correlation between DJF ENSO indices and local temperature (upper panel) and precipitation (lower panel) across 3-month running intervals",
+ "w": 1800,
+ "h": 1746
+}

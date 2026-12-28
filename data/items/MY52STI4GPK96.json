@@ -1,0 +1,40 @@
+{
+ "id": "MY52STI4GPK96",
+ "title": "Temporal evolution of CO2 and climate forcing",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Climate Projection",
+  "Paleoclimate",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Future climate forcing potentially without precedent in the last 420 million years",
+ "authors": "Foster GL, Royer DL, Lunt DJ",
+ "url": "https://doi.org/10.1038/ncomms14845",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE8D86",
+  "#0201FE",
+  "#8281FF",
+  "#AF4A94",
+  "#9170DD",
+  "#5F52F1",
+  "#A89FF5",
+  "#D27EA8"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Temporal evolution of CO2 and climate forcing. (a,b) Proxy-based atmospheric CO2 (Supplementary Data 1) on a log timescale with best fit LOESS and associated uncertainty envelope (Supplementary Data 2). (c) Ice core atmospheric CO2 from ref. 82 on log timescale. (d) Atmospheric CO2 on line timescale from ice core and observation record82 and future RCP8 and other41 scenarios (RCP3PD—grey, RCP4.5—orange, RCP6—red, RCP8.5—brown, Wink12k -black)3840. (e–h) ΔFCO2,sol calculated from data shown in a–d as described in text. In (c) ΔFCO2,sol is calculated from ice core CO2 estimates assuming no change in solar output82. No change in solar output is also applied to the records in h.",
+ "w": 1800,
+ "h": 1244
+}

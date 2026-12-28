@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72MPAK8F6",
+ "title": "Acceleration of mean sea level (MSL) change rates from tide gauges, satellite altimetry, and steric height over 1993–2020",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Acceleration of U.S. Southeast and Gulf coast sea-level rise amplified by internal climate variability",
+ "authors": "Dangendorf S, Hendricks N, Sun Q, Klinck J, Ezer T, Frederikse T, Calafat FM, Wahl T, Törnqvist TE",
+ "url": "https://doi.org/10.1038/s41467-023-37649-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EA9171",
+  "#99C7DF",
+  "#F7BA99",
+  "#FDD2BA",
+  "#CD4F48",
+  "#3374AB",
+  "#DC725E",
+  "#B92632"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Acceleration of mean sea level (MSL) change rates from tide gauges, satellite altimetry, and steric height over 1993–2020.a Quadratic coefficients fit to satellite altimetry and tide-gauge records (circles; after removing vertical land motion and inverted barometer contributions; see Methods). b Same as (a), but for steric height based on gridded fields derived from in-situ temperature and salinity observations from ref. 50.",
+ "w": 1800,
+ "h": 874
+}

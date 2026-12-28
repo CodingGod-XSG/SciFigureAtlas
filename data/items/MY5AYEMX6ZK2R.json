@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEMX6ZK2R",
+ "title": "Summer net precipitation in the Asian monsoon domain and modern day salinity and δ18Osw measurements",
+ "types": [
+  "1001",
+  "0102"
+ ],
+ "topics": [
+  "Precipitation",
+  "Atmosphere & Circulation",
+  "Evapotranspiration"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Southern Hemisphere forcing of South Asian monsoon precipitation over the past ~1 million years",
+ "authors": "Gebregiorgis D, Hathorne EC, Giosan L, Clemens S, Nürnberg D, Frank M",
+ "url": "https://doi.org/10.1038/s41467-018-07076-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEF7BE",
+  "#393EA0",
+  "#BAE3EF",
+  "#80B1CF",
+  "#9CCBDE",
+  "#6293C1",
+  "#4770B4",
+  "#F8C77E"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Summer net precipitation in the Asian monsoon domain and modern day salinity and δ18Osw measurements. a Precipitation minus evaporation (mm/day) in the Asian monsoon domain for the period 1979–2015 (precipitation and evaporation data from ERA-Interim global reanalysis dataset). Andaman Sea core sites NGHP 17 (ref. 27) and SSK 168 (refs. 28,29) are shown in yellow and dark green-filled circles. Filled circles show cave and core locations from mainland China15,19, the Arabian Sea9,10 and the equatorial eastern Indian Ocean (ODP758)13. b Paired δ18Osw and salinity measurements from surface water samples collected from the Andaman Islands in 2011 and 2013 (see Methods) and estimates of δ18Osw calculated based on planktic foramifera late Holocene (0–2 kyrs) δ18O values and modern day mean annual SST50(see Methods for δ18O–temperature calibration equation) for six core locations along the N-S transect shown in black circles with numbers (see legend). Measured δ18Osw values shown in red-filled circles are from Achyuthan et al.51 and are collected close to the Andaman Islands in December 2008",
+ "w": 1800,
+ "h": 865
+}

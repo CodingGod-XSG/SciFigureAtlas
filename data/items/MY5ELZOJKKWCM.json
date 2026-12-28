@@ -1,0 +1,34 @@
+{
+ "id": "MY5ELZOJKKWCM",
+ "title": "Global variability and latitudinal patterns of the potential structural complexity",
+ "types": [
+  "0502"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Global patterns and climatic controls of forest structural complexity",
+ "authors": "Ehbrecht M, Seidel D, Annighöfer P, Kreft H, Köhler M, Zemp DC, Puettmann K, Nilus R, Babweteera F, Willim K, Stiers M, Soto D, Boehmer HJ, Fisichelli N, Burnet, et al",
+ "url": "https://doi.org/10.1038/s41467-020-20767-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#207450",
+  "#5087B5",
+  "#8BC691",
+  "#B1CADF",
+  "#498E70",
+  "#104C34",
+  "#3D6C95"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Global variability and latitudinal patterns of the potential structural complexity. Globally modeled forest structural complexity (SSCIpot), expressing the potential structural complexity across and within biomes (a), latitudes (b), and realms (c). Data points (n = 21,851) are samples based on a systematic global sampling grid with a distance of 50 km between points. Letters in a indicate significant differences in SSCIpot between biomes (one-way ANOVA, Tukey HSD post-hoc test, p < 0.0001). White dots mark the median, black lines the interquartile range and colored violins the probability density of the underlying distribution. The black band in b represents the 95% confidence interval of a thin-plate regression spline based on a generalized additive model (p < 0.0001).",
+ "w": 1800,
+ "h": 1988
+}

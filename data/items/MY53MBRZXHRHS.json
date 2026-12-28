@@ -1,0 +1,35 @@
+{
+ "id": "MY53MBRZXHRHS",
+ "title": "Grain Ca, Fe, Se and Zn concentrations of crop species in Ethiopia and Malawi",
+ "types": [
+  "0502"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2021,
+ "paper": "The nutritional quality of cereals varies geospatially in Ethiopia and Malawi",
+ "authors": "Gashu D, Nalivata PC, Amede T, Ander EL, Bailey EH, Botoman L, Chagumaira C, Gameda S, Haefele SM, Hailu K, Joy EJM, Kalimbira AA, Kumssa DB, Lark RM, Ligowe IS, et al",
+ "url": "https://doi.org/10.1038/s41586-021-03559-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0070AF",
+  "#CC79A7",
+  "#D35E00",
+  "#009D72",
+  "#55B4E9",
+  "#EEE242",
+  "#E59F00",
+  "#023545"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Grain Ca, Fe, Se and Zn concentrations of crop species in Ethiopia and Malawi. Boxes within the violins show the interquartile range, medians are marked as horizontal lines; whiskers indicate the minimum and maximum values. DM, dry matter.",
+ "w": 1563,
+ "h": 1629
+}

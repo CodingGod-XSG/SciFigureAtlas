@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYEHB9HO36",
+ "title": "Daily anomalies of Antarctic circulation in August to December 2016",
+ "types": [
+  "0901",
+  "0304"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Compounding tropical and stratospheric forcing of the record low Antarctic sea-ice in 2016",
+ "authors": "Wang G, Hendon HH, Arblaster JM, Lim EP, Abhik S, van Rensch P",
+ "url": "https://doi.org/10.1038/s41467-018-07689-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#88C2DA",
+  "#B5E0EC",
+  "#327DB8",
+  "#163E77",
+  "#63A6CC",
+  "#FFF6BB",
+  "#F5C73E",
+  "#FCEB93"
+ ],
+ "hues": [
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Daily anomalies of Antarctic circulation in August to December 2016. a Zonal mean zonal wind anomalies averaged 50–70˚S (shading, m s−1) superimposed with climatological zonal mean zonal wind (contour interval 10 m s−1, easterly values dashed, and zero contour thickened). b Standardised amplitudes of the daily U60–65S index (shading) and the NOAA CPC Antarctic Oscillation index that represents SAM (curve). Plots were generated using the NCAR Command Language version 6.4.0 (www.ncl.ucar.edu)",
+ "w": 1800,
+ "h": 1779
+}

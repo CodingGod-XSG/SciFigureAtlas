@@ -1,0 +1,36 @@
+{
+ "id": "MY6CV7IO12MC7",
+ "title": "Rapid spread of VOC 202012/01 in England",
+ "types": [
+  "1002",
+  "0601"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "Estimated transmissibility and impact of SARS-CoV-2 lineage B.1.1.7 in England",
+ "authors": "Davies NG, Abbott S, Barnard RC, Jarvis CI, Kucharski AJ, Munday JD, Pearson CAB, Russell TW, Tully DC, Washburne AD, Wenseleers T, Gimma A, Waites W, Wong KLM,, et al",
+ "url": "https://doi.org/10.1126/science.abg3055",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#042335",
+  "#F2D749",
+  "#F6B63E",
+  "#F38F46",
+  "#0E305D",
+  "#4A3D9B",
+  "#D76A5F",
+  "#7D4E8E"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Rapid spread of VOC 202012/01 in England. (A) Proportion of S gene target failure among positive Pillar 2 community SARS-CoV-2 tests in upper-tier local authorities of England from 1 October 2020 to 10 January 2021, sorted by latitude. (B) Spread of S gene target failure by age, index of multiple deprivation decile (1 = most deprived), and sex within Greater London. (C and D) Estimates of R0 from CoMix social contact survey (12) compared to Rt estimates from REACT-1 prevalence survey (9) for England, with 90% CIs. Rt estimates based on single and aggregated REACT-1 survey rounds are shown. Horizontal error bars in (C) show the date range over which Rt was measured. (E and F) Percentage change (95% CI) in Google Mobility indices relative to baseline over time (E) and setting-specific mean contacts (95% CI) from the CoMix study (12) over time and by age for Tier 4 local authorities compared to the rest of England (F). Tier 4 local authorities are areas within the South East, East of England, and London regions that were placed under stringent restrictions from 20 December 2020 because of high prevalence of VOC 202012/01 and growing case rates. Gray shaded areas show the second national lockdown in England.",
+ "w": 1800,
+ "h": 1093
+}

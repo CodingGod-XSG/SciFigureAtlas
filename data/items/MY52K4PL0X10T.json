@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4PL0X10T",
+ "title": "Sub-national estimates of exposed populations",
+ "types": [
+  "0405",
+  "0104"
+ ],
+ "topics": [
+  "Flood",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Flood hazard potential reveals global floodplain settlement patterns",
+ "authors": "Devitt L, Neal J, Coxon G, Savage J, Wagener T",
+ "url": "https://doi.org/10.1038/s41467-023-38297-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6679F",
+  "#FA9FB6",
+  "#FBC5C0",
+  "#DB3496",
+  "#7A0274",
+  "#AB027C",
+  "#A45573",
+  "#5A0D5A"
+ ],
+ "hues": [
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Fig. 2 | Sub-national estimates of exposed populations. Percentage of the population in each sub-national administrative region that live on floodplains, which is defined as the 1000-year flood extent. The proportion of the reaches that",
+ "w": 1800,
+ "h": 946
+}

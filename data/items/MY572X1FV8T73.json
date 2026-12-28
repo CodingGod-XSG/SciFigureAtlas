@@ -1,0 +1,37 @@
+{
+ "id": "MY572X1FV8T73",
+ "title": "Global map of mangrove width classes in purple 0–100 meters, in yellow 100–500 meters, in green everything larger than 500 meters",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Quantifying uncertainty in wave attenuation by mangroves to inform coastal green belt policies",
+ "authors": "van Wesenbeeck BK, van Zelst VTM, Antolinez JAA, de Boer WP",
+ "url": "https://doi.org/10.1038/s43247-025-02178-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAEBCC",
+  "#E59F03",
+  "#069D72",
+  "#130F85",
+  "#D7BD72",
+  "#BF9A2C",
+  "#72AC9F",
+  "#728647"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Global map of mangrove width classes in purple 0–100 meters, in yellow 100–500 meters, in green everything larger than 500 meters. Pie charts show distribution of different classes for each IPCC6 region. The legend shows the total number of transects within each class. The total number of transects is n = 15.773.",
+ "w": 1800,
+ "h": 658
+}

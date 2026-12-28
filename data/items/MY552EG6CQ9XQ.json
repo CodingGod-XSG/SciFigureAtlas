@@ -1,0 +1,35 @@
+{
+ "id": "MY552EG6CQ9XQ",
+ "title": "Wood-flow Sankey diagrams for four modelled UK wood-flow scenarios",
+ "types": [
+  "0801"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Circular wood use can accelerate global decarbonisation but requires cross-sectoral coordination",
+ "authors": "Forster EJ, Healey JR, Newman G, Styles D",
+ "url": "https://doi.org/10.1038/s41467-023-42499-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99C1DD",
+  "#FFC592",
+  "#E0E09A",
+  "#E99D9E",
+  "#F4C6E0",
+  "#1B9DBF",
+  "#D57123",
+  "#5EBAD4"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Wood-flow Sankey diagrams for four modelled UK wood-flow scenarios. Flows are scaled to a UK harvest of 100% in order to clearly observe differences between scenarios. Imported harvested wood products (HWP) are not shown in this figure but are accounted for in the lifecycle assessment (LCA), as defined in the methodology text. a Business as usual (‘BAU’) wood flow is UK domestic timber production, wood processing and waste wood recovery, taken from nationally reported data24,50,51. Note that very little recovered waste wood is landfilled in the UK, so ‘BAU’ involves cascading use of recovered waste wood in particleboard manufacturing and energy production. b ‘cascading’ wood flow arises from a strategy to increase the conversion of UK harvested wood to carcassing (construction sawnwood). This results in increasing carcass production and decreasing wood panel production, compared to ‘BAU’. By virtue of this improved hierarchical use, inherent increases in further cascading use occur (carcassing (sawn wood) to particleboard to bioenergy). c ‘circular’ wood flow arises from a strategy to increase the recycling of recovered waste wood and involves recycling waste medium-density fibreboard (MDF) and producing recycled MDF. This results in less (virgin) harvested wood being used in wood panel production and diversion of ‘spared’ material to sawmills, leading to increased conversion of the harvest to sawn wood, mainly packaging/pallets and fencing. Diverting waste MDF from woodfuel to recycled MDF also results in lower wood fuel use and energy production. d ‘Cascading & circular’ is ‘cascading’ wood flow (b) combined with MDF recycling.",
+ "w": 1723,
+ "h": 2400
+}

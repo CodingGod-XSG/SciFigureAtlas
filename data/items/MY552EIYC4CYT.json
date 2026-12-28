@@ -1,0 +1,38 @@
+{
+ "id": "MY552EIYC4CYT",
+ "title": "Overview of the Pfafstetter coding scheme used in the HydroBASINS dataset",
+ "types": [
+  "0104",
+  "0106"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2019,
+ "paper": "Global hydro-environmental sub-basin and river reach characteristics at high spatial resolution",
+ "authors": "Linke S, Lehner B, Ouellet Dallaire C, Ariwi J, Grill G, Anand M, Beames P, Burchard-Levine V, Maxwell S, Moidu H, Tan F, Thieme M",
+ "url": "https://doi.org/10.1038/s41597-019-0300-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFFFC2",
+  "#C1E1FE",
+  "#FFC2D6",
+  "#FED682",
+  "#EDC2FD",
+  "#A8F97C",
+  "#0B57C7",
+  "#6E97C9"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Overview of the Pfafstetter coding scheme used in the HydroBASINS dataset. At the first level (top panel), the original watershed is divided into nine sub-basins (i.e., into the four largest tributaries and the five resultant inter-basins). At the next level (bottom panel), each sub-basin is again divided into nine sub-basins. This process is iterated for each subsequent level of subdivisions.",
+ "w": 1523,
+ "h": 2142
+}

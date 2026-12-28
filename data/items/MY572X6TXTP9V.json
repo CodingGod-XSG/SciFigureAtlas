@@ -1,0 +1,39 @@
+{
+ "id": "MY572X6TXTP9V",
+ "title": "Global overview of commodity-driven deforestation and carbon emissions from DeDuCE (2001–2022)",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Global patterns of commodity-driven deforestation and associated carbon emissions",
+ "authors": "Singh C, Persson UM",
+ "url": "https://doi.org/10.1038/s43016-026-01305-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C895DB",
+  "#67D0E1",
+  "#DBE143",
+  "#DC7170",
+  "#810F7B",
+  "#8D0A09",
+  "#D2B363",
+  "#3DD70B"
+ ],
+ "hues": [
+  "purple",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Global overview of commodity-driven deforestation and carbon emissions from DeDuCE (2001–2022).a,b, Deforestation is attributed to agriculture and forestry commodities, and the corresponding carbon emissions globally, categorized by geographical regions (a) and commodity groups (b). The left bar in each panel shows deforestation by area; the right bars present associated carbon emissions. Emissions from peatland drainage linked to deforestation are shown separately as the rightmost bar plot in each panel. Between 2001 and 2022, total deforestation associated with the production of agricultural and forestry commodities amounted to 121.8 Mha, resulting in 41.2 GtCO2 of carbon emissions (equation (1)), plus an additional 2.9 GtCO2 through peatland drainage. The relative contributions of geographical regions, commodity groups, and selected major deforestation countries and commodities are also expressed as percentages of total deforestation and carbon emissions. Furthermore, the contribution of commodities, broken down by geographical regions, is illustrated in Supplementary Fig. 2. Country- and commodity-specific estimates are available at https://www.deforestationfootprint.earth. Source data",
+ "w": 1800,
+ "h": 1245
+}

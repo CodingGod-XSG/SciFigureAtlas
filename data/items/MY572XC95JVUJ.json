@@ -1,0 +1,36 @@
+{
+ "id": "MY572XC95JVUJ",
+ "title": "Linear trend in wet-bulb temperature, dry-bulb temperature and specific humidity",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+ "authors": "Deoras A, Wilcox LJ, Samset BH, Stjern CW, Turner AG, Ivanovich CC, Birch CE, Ahmadi S, Allen RJ, MacRae M, Merikanto J, Nabat P, Takemura T, Tsigaridis K, West, et al",
+ "url": "https://doi.org/10.1038/s43247-026-04182-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8BFA5",
+  "#E58368",
+  "#C23B3B",
+  "#7A0B21",
+  "#D7AA97",
+  "#9E5F57",
+  "#B28677",
+  "#793834"
+ ],
+ "hues": [
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Linear trend in wet-bulb temperature, dry-bulb temperature and specific humidity. Linear trend in mean 2 m wet-bulb temperature (a and d; K decade−1), 2 m dry-bulb temperature (b, e, g, and h; K decade−1), and 2 m specific humidity (c and f; g kg−1 decade−1) during June–September 1975–2014. The linear trend is shown for the multi-model mean of nine CMIP6 models in (a)–(c), ERA5 (d–f), and the mean of dry-bulb temperature across four observational datasets (g and h). Hatching in (a), (c) indicates areas where at least 75% of models agree on the sign of the trend. Stippling in d–h indicates regions where trends are significantly different from zero at the 95% confidence level. Subregional boundaries denote the four regions considered in this study: NW (Northwest India), WC (West Central India), SP (South Peninsula), and ENE (East and Northeast India).",
+ "w": 1800,
+ "h": 1371
+}

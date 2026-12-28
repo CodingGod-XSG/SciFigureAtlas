@@ -1,0 +1,39 @@
+{
+ "id": "MY572WY8FAPEP",
+ "title": "Long-term Snow Storage Index (SSI) across Western North America",
+ "types": [
+  "1001",
+  "0104"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Water Resources"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Recent decreases in snow water storage in western North America",
+ "authors": "Hale KE, Jennings KS, Musselman KN, Livneh B, Molotch NP",
+ "url": "https://doi.org/10.1038/s43247-023-00751-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#23478E",
+  "#1B788E",
+  "#F1EDA7",
+  "#4B9892",
+  "#7AB09D",
+  "#E7A541",
+  "#F0CE73",
+  "#DD7817"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Long-term Snow Storage Index (SSI) across Western North America. a Long-term average SSI across the mountainous western cordillera, constrained to areas within each EPA Level III ecoregion where SSI¯ ≥ 0 for 1950-2013. Black points represent SNOTEL stations in the USA, and black diamonds represent CanSWE stations in Canada. Spatially distributed VIC modeled SSI¯ data are shown in color, with darker blue shades indicating greater SSI¯ values and darker orange shades lower values. The twelve EPA Level III ecoregions of the western cordillera are outlined in black and are labeled as: (i) North Cascades, (ii) Cascades, (iii) Eastern Cascade Slopes and Foothills, (iv) Klamath Mountains, (v) Sierra Nevada, (vi) Blue Mountains, (vii) Columbia Mountains/Northern Rockies, (viii) Idaho Batholith, (ix) Wasatch and Uinta Mountains, (x) Canadian Rockies, (xi) Middle Rockies, (xii) Southern Rockies. Panels b and c show exemplar grid cell daily average precipitation (P) and surface water inputs (SWI) data used to calculate SSI¯ in the Sierra Nevada, and Southern Rockies, respectively. Sine curves fit to the data are shown with black lines and the vertical yellow dashed lines indicate the peak of each sine curve. The horizontal dashed arrows notate the temporal difference in the peak precipitation and peak surface water inputs. The vertical dotted arrows notate the amplitude of each select curve.",
+ "w": 1800,
+ "h": 1672
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY572X9V1VV9K",
+ "title": "Ensembles of temporal bloom evolution at selected study sites",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Ubiquitous and expanding glacier algal blooms modelled around the Greenland Ice Sheet",
+ "authors": "Williamson CJ, Tedstone AJ",
+ "url": "https://doi.org/10.1038/s43247-026-03758-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E0812C",
+  "#3578A5",
+  "#CDB181",
+  "#FBDBC1",
+  "#8EBAD9",
+  "#FB7E0E",
+  "#FABB88",
+  "#B48759"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Ensembles of temporal bloom evolution at selected study sites. A–D Seasonal trajectories of daily bloom size (P) at four sites in a recent warmer year (2019, orange) and cooler year (2022, blue). Thin lines show each run in the model ensemble, the thicker lines identify the ensemble median and inter-quartile range. E Median total biomass (ΣGN) between the start of algal growth and the last productive day each year, inter-quartile range of the model ensemble shown by black bars. Inset map shows locations of study sites around Greenland.",
+ "w": 1800,
+ "h": 973
+}

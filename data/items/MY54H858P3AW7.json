@@ -1,0 +1,40 @@
+{
+ "id": "MY54H858P3AW7",
+ "title": "‘Classical water scarcity’ (WS) and ‘Clean-water scarcity’ (CWS) assessments at the sub-basin scale in 2010 and 2050",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Water Resources",
+  "Climate Projection",
+  "River & Basin",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "A triple increase in global river basins with water scarcity due to future pollution",
+ "authors": "Wang M, Bodirsky BL, Rijneveld R, Beier F, Bak MP, Batool M, Droppers B, Popp A, van Vliet MTH, Strokal M",
+ "url": "https://doi.org/10.1038/s41467-024-44947-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBFCBF",
+  "#E0B8F3",
+  "#D2CF9E",
+  "#EBA00B",
+  "#8A179E",
+  "#C78F32",
+  "#D00E0E",
+  "#C2A972"
+ ],
+ "hues": [
+  "yellow",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "‘Classical water scarcity’ (WS) and ‘Clean-water scarcity’ (CWS) assessments at the sub-basin scale in 2010 and 2050.Classical water scarcity assessment is only based on water quantity (Squantity), while clean-water scarcity assessment is based on both water quantity (Squantity) and quality (Squality). Equations on how Squantity and Squality are calculated are available in the Method section. The numbers in the arrows show the number of hotspots for classical water scarcity and clean-water scarcity assessment. Hotspots are sub-basins where either Squantity or Squality or both are considered high in Table 2. For 2050, water scarcity is calculated for three scenarios: SSP1-RCP2p6, SSP2-RCP2p6, SSP5-RCP8p5. Details of the scenarios based on the Shared-economic pathways (SSPs) and Representative Concentration Pathways (RCPs) are available in Supplementary Tables S9–S11 in the Supporting Information.",
+ "w": 1800,
+ "h": 1208
+}

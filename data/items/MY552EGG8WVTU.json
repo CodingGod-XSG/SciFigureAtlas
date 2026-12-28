@@ -1,0 +1,37 @@
+{
+ "id": "MY552EGG8WVTU",
+ "title": "Continuous internal wave activity vertically displacing the temperature layers of the fjord",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Calving-driven fjord dynamics resolved by seafloor fibre sensing",
+ "authors": "Gräff D, Lipovsky BP, Vieli A, Dachauer A, Jackson R, Farinotti D, Schmale J, Ampuero JP, Berg E, Dannowski A, Kneib-Walter A, Köpfli M, Kopp H, van der Loo E,, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09347-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D95C65",
+  "#A92493",
+  "#F7DF25",
+  "#F8B92B",
+  "#8DBBD7",
+  "#F59340",
+  "#840BA2",
+  "#26598C"
+ ],
+ "hues": [
+  "purple",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Continuous internal wave activity vertically displacing the temperature layers of the fjord. a, A 1.5-day-long temperature profile along the sloping cable from DTS (see inset at the bottom left corner of c and depth scale on the left of a). IGWs with a 15–30 min period are predominantly visible where the vertical temperature gradient is the largest (sharp transitions between yellow–orange, orange–purple and purple–blue). b, Magnification into the marked region of a. c, Unfiltered DAS raw phase record of the same cable section as in a. For the IGW frequencies shown (<10 mHz), the measured phase is proportional to the strain rate along the cable, caused by temperature change. d, Magnification into the marked region of c, showing the vertical displacement of the sharp temperature steps by changes in strain rate propagating up and down. Positive (red) values indicate an increase in temperature and negative (blue) values a decrease. m.b.s.l., metres below sea level.",
+ "w": 1800,
+ "h": 1058
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR638BH2Q",
+ "title": "Summary cartoon of the main features illuminated by the seismicity",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Seismological evidence for a multifault network at the subduction interface",
+ "authors": "Chalumeau C, Agurto-Detzel H, Rietbrock A, Frietsch M, Oncken O, Segovia M, Galve A",
+ "url": "https://doi.org/10.1038/s41586-024-07245-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A7CAEB",
+  "#D05428",
+  "#F9E918",
+  "#D6A480",
+  "#F3A123",
+  "#C27553",
+  "#E6DC97",
+  "#6C98C1"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Summary cartoon of the main features illuminated by the seismicity. Aftershocks occur primarily around the mainshock rupture and expand along the plate interface as a function of the log of time, reflecting the likely influence of afterslip. We show that plate interface earthquakes occur on a network of metres-thick, subparallel, anastomosing faults at the plate interface, occurring over a thickness of a few hundred metres.",
+ "w": 1557,
+ "h": 1004
+}

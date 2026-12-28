@@ -1,0 +1,37 @@
+{
+ "id": "MY572XA6I0MCK",
+ "title": "Winter climatology of the TEM circulation, zonal-mean precipitation, and WCB frequency",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Precipitation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "Linking warm conveyor belts to the TEM circulation in Northern Hemisphere midlatitude winter",
+ "authors": "Hwang Y, Yoo C, Lee S, Sprenger M, Federer M",
+ "url": "https://doi.org/10.1038/s41612-026-01435-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE0201",
+  "#017F01",
+  "#97D292",
+  "#B4E0AD",
+  "#20893E",
+  "#68BC71",
+  "#48AA5D",
+  "#015923"
+ ],
+ "hues": [
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Winter climatology of the TEM circulation, zonal-mean precipitation, and WCB frequency. a The TEM streamfunction, calculated from Eq. (1), depicts a clockwise circulation descending branch near 20°N and an ascending branch near 40°N (black dashed contour, 25th: 2.42 × 109, 50th: 1.81 × 1010, 80th: 4.69 × 1010, and 95th: 6.61 × 1010 percentiles are shown in kg s⁻¹). The 90th and 95th percentiles (i.e., 5.21 × 10−3 and 1.09 × 10−2 Pa s−1) of the TEM vertical velocity (−ωr) are shown in red contours. Zonal-mean WCB frequency is shown as shading, with its 75th and 95th percentiles (i.e., 0.006 and 0.022 day−1; green contours). b Zonal-mean precipitation (black line, P), the WCB-related precipitation (PWCB, black dashed line), TEM vertical velocity at 500 hPa (red line), and the vertically integrated WCB frequency (green line) are shown.",
+ "w": 1800,
+ "h": 836
+}

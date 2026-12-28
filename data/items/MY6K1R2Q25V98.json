@@ -1,0 +1,36 @@
+{
+ "id": "MY6K1R2Q25V98",
+ "title": "Grain-size control on the development of Eu anomalies and LREE enrichment by diffusive fractionation",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Evidence of ghost plagioclase signature induced by kinetic fractionation of europium in the Earth's mantle",
+ "authors": "Tilhac R, Hidas K, Oliveira B, Garrido CJ",
+ "url": "https://doi.org/10.1038/s41467-023-36753-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#819FCB",
+  "#FADB9E",
+  "#FD9A91",
+  "#D59BE0",
+  "#FFD6C7",
+  "#A0C1DF",
+  "#907366"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Grain-size control on the development of Eu anomalies and LREE enrichment by diffusive fractionation. Box-and-whisker plots showing that (a) LREE enrichment in clinopyroxene increases from coarse- to fine-grained samples and is most dispersed in porphyroclastic samples, and (b) Eu anomalies are consistently absent from fine-grained equigranular samples. The grain-size distributions for each textural group are reported in Supplementary Fig. S2. Whiskers correspond to 1.5 of the interquartile range; the mean value is shown by a cross.",
+ "w": 1519,
+ "h": 1573
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5DETQ1AG",
+ "title": "Geochronologic and isotopic record of detrital grains from the Polarstern sandstone at site PS104_20-2 compared with pot",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "A large-scale transcontinental river system crossed West Antarctica during the Eocene",
+ "authors": "Zundel M, Spiegel C, Mark C, Millar I, Chew D, Klages J, Gohl K, Hillenbrand CD, Najman Y, Salzmann U, Ehrmann W, Titschack J, Bauersachs T, Uenzelmann-Neben G,, et al",
+ "url": "https://doi.org/10.1126/sciadv.adn6056",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6BB386",
+  "#86E0A3",
+  "#EA1013",
+  "#EFA566",
+  "#03A8D5",
+  "#25743D",
+  "#8DBC78",
+  "#A0E4BD"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Geochronologic and isotopic record of detrital grains from the Polarstern sandstone at site PS104_20-2 compared with potential source regions and regional orogenic and magmatic events. Major orogenic and magmatic events discussed in the text are indicated by gray bars. Uncertainty bars for the isotopic data are 2SE. (A) U-Pb dates of detrital zircon grains, plotted against their εHf isotopic signatures. The colored fields for the isotopic compositions of the various regions are envelopes, which outline the individual εHf zircon data points published in the literature (35–45). (B) Kernel density functions of detrital zircon, rutile, and apatite grains. The scale for the y axis is color-coded (red for zircon, cyan for apatite, and dark blue for rutile).",
+ "w": 1800,
+ "h": 1907
+}

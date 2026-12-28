@@ -1,0 +1,38 @@
+{
+ "id": "MY572WXDEPLE8",
+ "title": "Methane fluxes at Trail Valley Creek",
+ "types": [
+  "0503",
+  "0301"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "Arctic soil methane sink increases with drier conditions and higher ecosystem respiration",
+ "authors": "Voigt C, Virkkala AM, Hould Gosselin G, Bennett KA, Black TA, Detto M, Chevrier-Dion C, Guggenberger G, Hashmi W, Kohl L, Kou D, Marquis C, Marsh P, Marushchak, et al",
+ "url": "https://doi.org/10.1038/s41558-023-01785-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#551C70",
+  "#167B68",
+  "#E8C457",
+  "#AB9875",
+  "#88BCB3",
+  "#C9A887",
+  "#449484",
+  "#F3E1AC"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Methane fluxes at Trail Valley Creek. a,b, Seasonal CH4 flux dynamics measured with automated chambers at Trail Valley Creek during 2019 (a) and 2021 (b). Fluxes were measured between DOY 172–236 in 2019 and DOY 150–243 in 2021. Also shown is the probability density distribution of the data. Flux data show daily sums of hourly measured fluxes and are microsite means ± s.e. of transparent and opaque chambers combined (n = 6 for lichen and tussock, n = 5 for shrub). Insets show diel variation in CH4 uptake, measured hourly, from lichen and shrub for two selected 4 day periods (2–6 July 2019 and 24–28 June 2021; date labels start at 00:00 of the labelled day). Negative flux values denote net CH4 uptake. Dashed lines in the probability density plots indicate the median flux. Note that positive CH4 fluxes (emissions) are shown on a log scale.",
+ "w": 1800,
+ "h": 1509
+}

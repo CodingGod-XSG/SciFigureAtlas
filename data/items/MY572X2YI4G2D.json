@@ -1,0 +1,37 @@
+{
+ "id": "MY572X2YI4G2D",
+ "title": "The graph illustrates the minimum mileage (x-axis) a BEV must be driven to achieve a lower life-cycle carbon footprint t",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Battery electric vehicles show the lowest carbon footprints among passenger cars across 1.5-3.0 °C energy decarbonisation pathways",
+ "authors": "Šimaitis J, Lupton R, Vagg C, Butnar I, Sacchi R, Allen S",
+ "url": "https://doi.org/10.1038/s43247-025-02447-2",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7777E8",
+  "#FE7F7F",
+  "#3A37DF",
+  "#669C60",
+  "#398733",
+  "#D66D6D",
+  "#7FB97D",
+  "#E89E3B"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The graph illustrates the minimum mileage (x-axis) a BEV must be driven to achieve a lower life-cycle carbon footprint than a HEV, given an average carbon footprint for electricity (y-axis).The analysis includes all 16 regions, four future scenarios, and the “No scenario” option, considering vehicle lifetimes of 10, 15, and 20 years. Results were calculated across various mileages for BEV and HEV models produced in 2025. The breakeven mileages could be determined given the scores over different mileages and the average electricity carbon intensity for each region, scenario, and lifetime. Each point represents a unique region, scenario, and lifetime combination. The Medium SUV size was chosen as it represents the case where the differences between BEV and HEV are the smallest, while other vehicle sizes tend to show larger differences. Other vehicle sizes would result in lower breakeven mileage with lower carbon intensities. The scatter in the data points is due to variations in the average carbon intensity of electricity and the diesel supply for the HEV. For instance, in regions with similar average carbon intensity, a lower carbon footprint from diesel supply will result in the BEV needing to be driven further to reach the breakeven point with the HEV since the HEV.",
+ "w": 1800,
+ "h": 774
+}

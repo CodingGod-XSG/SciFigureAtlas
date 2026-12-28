@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDFJ151CW",
+ "title": "Timing of annual stream flow and inundation",
+ "types": [
+  "1001",
+  "0903"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Floodplain inundation spectrum across the United States",
+ "authors": "Scott DT, Gomez-Velez JD, Jones CN, Harvey JW",
+ "url": "https://doi.org/10.1038/s41467-019-13184-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FB8C4C",
+  "#4FBA0A",
+  "#5C86C3",
+  "#48568F",
+  "#3E9923",
+  "#4A7138",
+  "#875B46",
+  "#5473A4"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Timing of annual stream flow and inundation. (outside) Regional variation across major river basins of the mean monthly proportion of total annual river flow (dotted line) and mean monthly proportion of floodplain flow to total annual river flow. The highlighted number for each basin represents the percent of total annual river flow on floodplains. The shading represents the 25th and 75th quantiles based on analysis of all gage stations within each basin. (inside) Gage stations and basin boundaries (Northeast; Southeast; Midwest; South Central; Missouri; Southwest; Pacific Northwest; Pacific Coast) are displayed, and the background color (blue, orange, and green) indicates the hydroclimatic signature (rain dominated = blue; snow dominated = orange; and mixed = green)",
+ "w": 1800,
+ "h": 1382
+}

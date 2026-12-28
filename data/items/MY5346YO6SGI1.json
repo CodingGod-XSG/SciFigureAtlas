@@ -1,0 +1,35 @@
+{
+ "id": "MY5346YO6SGI1",
+ "title": "Phase locking plot for Hudson ice stream",
+ "types": [
+  "0404"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "A mechanism for reconciling the synchronisation of Heinrich events and Dansgaard-Oeschger cycles",
+ "authors": "Schannwell C, Mikolajewicz U, Kapsch ML, Ziemen F",
+ "url": "https://doi.org/10.1038/s41467-024-47141-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CDFFCC",
+  "#3D89BD",
+  "#5AA0CC",
+  "#F59274",
+  "#FAC4AE",
+  "#7AB4D6",
+  "#B2D3E8",
+  "#2E5B79"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Phase locking plot for Hudson ice stream. a Ice volume evolution for the Hudson ice stream for a single Heinrich event cycle, (b) the unforced reference simulation and (c–f) the endmembers of the ensemble with prescribed Dansgaard-Oeschger cycle forcings. The polar plot relates ice volume on the radial axis to the Dansgaard-Oeschger cycle on the circle’s circumference. Red and blue shadings in each circle correspond to the warming and cooling phase of the Dansgaard-Oeschger cycle. Heinrich events are highlighted as thick black lines. Phase locking occurs when individual Heinrich events show a clustering. A denser clustering hereby represents stronger phase locking. In the extreme case of perfect phase locking, all Heinrich events would plot on top of each other and reduce to a single line. Green, grey and white background colours mark simulations with Heinrich event distributions that are different from the reference simulation at the 1%, between 1–10%, and >10% significance level, respectively. Radial ice volume axes range from 4 × 1015 – 5.9 × 1015m3, covering ~4.8 metres of sea-level equivalent.",
+ "w": 1782,
+ "h": 2400
+}

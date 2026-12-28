@@ -1,0 +1,40 @@
+{
+ "id": "MY54H7Z9UD3EH",
+ "title": "LUC processes and associated carbon fluxes",
+ "types": [
+  "0703",
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Contribution of land use to the interannual variability of the land carbon cycle",
+ "authors": "Yue C, Ciais P, Houghton RA, Nassikas AA",
+ "url": "https://doi.org/10.1038/s41467-020-16953-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D1F8FF",
+  "#647631",
+  "#FE2001",
+  "#495E19",
+  "#7E9C4E",
+  "#D3A05E",
+  "#018801",
+  "#D1861E"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "LUC processes and associated carbon fluxes. LUC processes considered in this study are: conversion of intact land (exemplified as intact forest (a)) into agricultural land (c), forest wood harvest for fuel wood (d), and industrial wood (e), and regeneration of secondary forest following harvest or agricultural abandonment (f). An old forest was used as an example for intact land in this figure, but similar land transitions involving natural grassland were also included. Likewise, pasture was also included as a form of agricultural land. The individual carbon fluxes comprising ELUC are: b, d Efire, immediate emissions following forest clearing through burning of aboveground biomass and other on-site disturbance, plus emissions from harvested fuel wood assumed to be burned at the year of harvest; e Elegacy, emissions from recently established agricultural land that is dominated by the decomposition of legacy slash and soil carbon inherited from former intact land; b Ewood, long-term, gradual carbon release from industrial wood product degradation; and f Srecov, carbon sink in recovering secondary forest and grassland. The net land-use change emissions (ELUC) is defined as: ELUC = Efire + Ewood + Elegacy − Srecov, with a positive sign indicating a carbon source to the atmosphere. The dashed arrows indicate conversion of secondary forest (or grassland) into agricultural land in shifting cultivation, or reharvest of wood in case of forest management.",
+ "w": 1800,
+ "h": 842
+}

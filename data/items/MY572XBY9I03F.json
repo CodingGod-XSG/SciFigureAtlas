@@ -1,0 +1,38 @@
+{
+ "id": "MY572XBY9I03F",
+ "title": "Principal sectoral and subsectoral WD within subnational regions as well as main river basins",
+ "types": [
+  "1001",
+  "0104"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Spatial and sectoral water demand assessment for the African continent",
+ "authors": "Vanham D, Gunathilake D, Gunasekara B, Tilahun S, Brouziyne Y, Zimale FA, Rawat M, Vanham R, El Hafyani M, Thowfeek A, Kumarasinghe S, Vaca-Jiménez SD, Gerbens-, et al",
+ "url": "https://doi.org/10.1038/s41586-026-11199-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00B050",
+  "#FFC000",
+  "#01B0EF",
+  "#D28725",
+  "#BF4901",
+  "#A2D07C",
+  "#0976BB",
+  "#50A52F"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Principal sectoral and subsectoral WD within subnational regions as well as main river basins. In total,12 sectors and subsectors are used. a, Principal sectoral and subsectoral WD within GADM level 1 subregions. b, Number of GADM1 regions for a principal WD of 783 regions. c, Principal sectoral and subsectoral WD within main river basins. d, WD amounts (Mm3 yr−1) for main river basins.",
+ "w": 1800,
+ "h": 1170
+}

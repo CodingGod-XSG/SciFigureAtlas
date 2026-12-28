@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDDGHXA15",
+ "title": "Schematic diagrams showing workflows for illustrative examples of agentic AI tools for climate services",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "npj Climate Action",
+ "year": 2026,
+ "paper": "Developing trustworthy AI for climate services at scale",
+ "authors": "Williams HTP, Abele A, Biswas A, Fung F, Lowe JA, Mittal N, Xie HX",
+ "url": "https://doi.org/10.1038/s44168-026-00420-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF2CD",
+  "#F2D6A7",
+  "#EEC176",
+  "#F15336",
+  "#A9D2A0",
+  "#9DAADB",
+  "#4AC6AC",
+  "#E28297"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Schematic diagrams showing workflows for illustrative examples of agentic AI tools for climate services. a Multimodal chatbot and data analysis tool for UKCP. 1. User interacts with chat interface and data workspace. 2. Chat interface provides multimodal outputs and data visualisation. 3. Data workspace holds extracted datasets, analysis/visualisations, and chat history. 4. RAG agent supports multimodal question-answering based on UKCP archive. 5. Data agent enables data extraction and generates code to perform analysis/visualisation. b Agentic workflow for generative climate service recipes. 1. User provides input: templated task/query and project description. 2. Reasoning LLM is prompted to create a “naïve” draft recipe. 3. Knowledge graph collates climate service case studies and climate models/datasets. 4. Multiple LLM agents (supervisor & specialists) augment/improve naïve recipe with specific climate models/datasets/procedures, constrained by knowledge graph. 5. Output is an actionable “final” recipe provided back to the human user.",
+ "w": 1800,
+ "h": 1794
+}

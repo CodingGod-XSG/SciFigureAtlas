@@ -1,0 +1,34 @@
+{
+ "id": "MY54H836ZCONQ",
+ "title": "Approach for identifying extreme future global climate outcomes from available climate model simulations",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Moderate global warming does not rule out extreme global climate outcomes",
+ "authors": "Bevacqua E, Fischer E, Sillmann J, Zscheischler J",
+ "url": "https://doi.org/10.1038/s41586-026-10237-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5D6C0",
+  "#BA2A34",
+  "#2970B0",
+  "#047103"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Approach for identifying extreme future global climate outcomes from available climate model simulations. For a given sector, projections from multiple climate models at a specific global warming level (in this paper, 2 °C) relative to preindustrial climate conditions (on the left) are ranked (on the right) using the global sector-mean projected climatic impact-driver (abbreviated as global climatic impact-driver), which serves as a proxy for projected potential impacts on the sector. For each climate model m, the global climatic impact-driver averages a projected sector-critical climatic impact-driver (relative to preindustrial conditions; ΔCIDm) across the critical area over which the sector operates. For example, for the global food security sector, f may quantify the projected drought frequency across key breadbasket regions relative to preindustrial conditions. The ranked model projections define climate outcomes, ranging from those with the highest to lowest values of f, referred to as worst- and best-case climate outcomes.",
+ "w": 1601,
+ "h": 1666
+}

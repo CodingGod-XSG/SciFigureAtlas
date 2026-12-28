@@ -1,0 +1,38 @@
+{
+ "id": "MY54H8352Z6R8",
+ "title": "SWOT captures river storage variability near-globally between October 2023 and September 2024",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin",
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Wide-swath altimetry maps bank shapes and storage changes in global rivers",
+ "authors": "Cerbelaud A, Wade J, David CH, Durand M, Frasson RPM, Pavelsky T, Oubanas H",
+ "url": "https://doi.org/10.1038/s41586-026-10218-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#539CCB",
+  "#75A4DC",
+  "#C37272",
+  "#B06396",
+  "#9FC4E2",
+  "#E18E5B",
+  "#9763B2",
+  "#7A79C3"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 2,
+ "caption": "SWOT captures river storage variability near-globally between October 2023 and September 2024.a, SWOT-observed timing of the peak RSA. b, SWOT-observed annual river storage variability (ΔRSA). Basemap from Natural Earth (https://www.naturalearthdata.com).",
+ "w": 1800,
+ "h": 1578
+}

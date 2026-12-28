@@ -1,0 +1,35 @@
+{
+ "id": "MY5F72L4ZQM5M",
+ "title": "Conceptual framework for evaluating Sustainability Plans and spatially assessing stakeholder protection",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Stakeholder integration predicts better outcomes from groundwater sustainability policy",
+ "authors": "Perrone D, Rohde MM, Hammond Wagner C, Anderson R, Arthur S, Atume N, Brown M, Esaki-Kua L, Gonzalez Fernandez M, Garvey KA, Heidel K, Jones WD, Khosrowshahi As, et al",
+ "url": "https://doi.org/10.1038/s41467-023-39363-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#56ADC2",
+  "#3A86AF",
+  "#259944",
+  "#0D803E",
+  "#4BD881",
+  "#306996",
+  "#9B6F48",
+  "#1DB8F1"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Conceptual framework for evaluating Sustainability Plans and spatially assessing stakeholder protection. a Stakeholder groups and their definitions. b Stakeholder integration scoring components and their definitions. c, d Spatial assessment: for each instance of a stakeholder ((c) well or (d) ecosystem), we identified monitoring wells that were at or within a horizontal distance of ~2.4 km (1.5 miles). Stakeholders nearby monitoring wells were considered covered and were assessed for how well the Sustainability Plan protects the stakeholder from losing access to water as a result of declining groundwater levels. Individual stakeholders not covered by a monitoring well were deemed not protected. For covered wells, protection was determined by comparing the depth of each stakeholder to the minimum threshold established at the nearby monitoring well. If the depth of a stakeholder was equal to or shallower than the minimum threshold at the nearby monitoring well, the stakeholder was not protected.",
+ "w": 1800,
+ "h": 1397
+}

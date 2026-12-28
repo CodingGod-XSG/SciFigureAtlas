@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDBG2JY3V",
+ "title": "TCR and ECS values and global-mean air temperature trends for all CMIP6 models with the required data to compute all three statistics (n = 56)",
+ "types": [
+  "0205"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Scientific Data",
+ "year": 2023,
+ "paper": "High-resolution (1 km) Köppen-Geiger maps for 1901-2099 based on constrained CMIP6 projections",
+ "authors": "Beck HE, McVicar TR, Vergopolan N, Berg A, Lutsko NJ, Dufour A, Zeng Z, Jiang X, van Dijk AIJM, Miralles DG",
+ "url": "https://doi.org/10.1038/s41597-023-02549-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A85239",
+  "#A9793A",
+  "#8D933C",
+  "#628841",
+  "#337D45",
+  "#9F9464",
+  "#BDA882",
+  "#DDC8A9"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "TCR and ECS values and global-mean air temperature trends for all CMIP6 models with the required data to compute all three statistics (n = 56). The yellow dotted line represents the best estimate historical trend with the yellow shaded area representing the likely range (68% confidence limit; see section “Constraining CMIP6 projections”). The gray dotted line represents the best estimate TCR from IPCC AR628 with the gray shaded area indicating the likely range (66% confidence limit) also from IPCC AR6. Each circular marker represents a model. Models without sufficient data to calculate TCR or ECS values are not shown (n = 11). See Table 3 for historical trend, TCR, and ECS values (if available) for all models (n = 67).",
+ "w": 1800,
+ "h": 1121
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDFEP7I8R",
+ "title": "Historical probability of increased or decreased flood hazard during one month of a La Niña",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Flood",
+  "Atmosphere & Circulation",
+  "Streamflow",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Complex picture for likelihood of ENSO-driven flood hazard",
+ "authors": "Emerton R, Cloke HL, Stephens EM, Zsoter E, Woolnough SJ, Pappenberger F",
+ "url": "https://doi.org/10.1038/ncomms14796",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBDFB4",
+  "#F1A344",
+  "#4A2373",
+  "#8E7DB7",
+  "#D37714",
+  "#F6BE76",
+  "#A15008",
+  "#68360F"
+ ],
+ "hues": [
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Historical probability of increased or decreased flood hazard during one month of a La Niña.(a) Probability of abnormally high (purple) or low (orange) monthly mean river discharge in the month of February during a La Niña. Based on the mean of the 10 ERA-20CM-R ensemble members exceeding the 75th percentile, or falling below the 25th percentile, of the 110-year river discharge climatology. (b) Uncertainty around the probability shown in (a), i.e., the difference between the maximum and minimum of the 10 ensemble members (%).",
+ "w": 1800,
+ "h": 2046
+}

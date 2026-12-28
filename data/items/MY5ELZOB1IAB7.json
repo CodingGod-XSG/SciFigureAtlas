@@ -1,0 +1,37 @@
+{
+ "id": "MY5ELZOB1IAB7",
+ "title": "Flow diagram of land use changes and their effects on the soil loss estimates",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "An assessment of the global impact of 21st century land use change on soil erosion",
+ "authors": "Borrelli P, Robinson DA, Fleischer LR, Lugato E, Ballabio C, Alewell C, Meusburger K, Modugno S, Schütt B, Ferro V, Bagarello V, Oost KV, Montanarella L, Panago, et al",
+ "url": "https://doi.org/10.1038/s41467-017-02142-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AF8358",
+  "#3390D4",
+  "#85613C",
+  "#677808",
+  "#486310",
+  "#709FBA",
+  "#A7CFE0",
+  "#CABE86"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Flow diagram of land use changes and their effects on the soil loss estimates. The circular forms refer to the three major land use and land cover groups obtained from the combination of the MODIS MCD12Q1 Land Cover Type (International Geosphere Biosphere Programme (IGBP) system), Global Forest Change maps, and cropland extend and harvested area statistics extracted from the Food and Agriculture Organization’s (FAO) FAOSTAT database. The arrows indicate the amount (million km2) of land use and land cover change between 2001 and 2012. Insets a–c demonstrate the net change of the land surface (million km2) and soil loss (Pg yr−1)",
+ "w": 1800,
+ "h": 1216
+}

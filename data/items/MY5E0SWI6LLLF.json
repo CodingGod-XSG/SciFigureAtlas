@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SWI6LLLF",
+ "title": "Scale-dependent effects of land system on the risks of antibiotics in soil",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "River & Basin",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Reducing risks of antibiotics to crop production requires land system intensification within thresholds",
+ "authors": "Zhao F, Yang L, Yen H, Feng Q, Li M, Chen L",
+ "url": "https://doi.org/10.1038/s41467-023-41258-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C2351F",
+  "#34638A",
+  "#77C0E2",
+  "#549AD0",
+  "#ECB7B7",
+  "#F5CC97"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Scale-dependent effects of land system on the risks of antibiotics in soil. a–d Number of analyses (20 full-parameter analyses with different datasets: segments from the upper and lower limits of the same data were excluded) with significantly positive (+, red) or negative (−, blue) or nonsignificantly positive (+, light red) or negative (−, light blue) relationships with antibiotic pollution risks based on linear regressions. The two-sided p values estimated by the t-statistic are used to identify the statistical significance when their values are less than 0.05. Land use was measured by the area proportions of arable, built-up, and natural lands. Land management was measured by manure application rate and irrigated area. The average R2 values for 20 full-parameter analyses are presented. e–h Contributions of arable land use and management to soil antibiotic pollution risks; the columns and error bars indicate mean contribution and standard deviation (n = 20 subdatasets). The points on the columns show the data distribution. The plots from left to right are the results of watershed level 1, level 2, level 3, and level 4. Level 1 corresponds to large watersheds.",
+ "w": 1800,
+ "h": 902
+}

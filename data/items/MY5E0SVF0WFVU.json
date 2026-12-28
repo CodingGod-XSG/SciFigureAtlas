@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0SVF0WFVU",
+ "title": "Seasonal effects of early or delayed snowmelt timing on ecosystem processes",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Carbon response of tundra ecosystems to advancing greenup and snowmelt in Alaska",
+ "authors": "Kim J, Kim Y, Zona D, Oechel W, Park SJ, Lee BY, Yi Y, Erb A, Schaaf CL",
+ "url": "https://doi.org/10.1038/s41467-021-26876-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99D8CE",
+  "#E7D095",
+  "#AD6E1D",
+  "#4F330B",
+  "#1E847C",
+  "#AA9A71",
+  "#83B6AE"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Seasonal effects of early or delayed snowmelt timing on ecosystem processes. A least-squares linear regression was applied for the years when meteorological conditions were similar (see Methods—Correlation analysis). A Pearson correlation (r) between early snowmelt days (deviation in snowmelt timing each year from the mean snowmelt timing) and the changes in each ecosystem process (leaf area index, LAI; gross primary productivity, GPP; autotrophic respiration, Ra; net primary productivity, NPP; heterotrophic respiration, Rh; net ecosystem productivity, NEP; deep and surface soil moisture, Θ; deep and surface soil temperature, Tsoil) from the ED2 simulation for each year (i.e., the difference between the seasonal mean and the mean value over the years), and B Pearson correlation (r) between the delayed snowmelt days and the difference between the ED2 modeled results with GSI and SGSI. Other sites are presented in Fig. S4.",
+ "w": 1800,
+ "h": 1628
+}

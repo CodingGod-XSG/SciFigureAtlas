@@ -1,0 +1,38 @@
+{
+ "id": "MY572X7AU6IM2",
+ "title": "Food systems transformations and socio-economic drivers analysed in the reviewed articles by geographical region",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Urban & Population"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "A systematic review of sustainable food systems identifies socio-economic pathways driving food systems transformations",
+ "authors": "Chrisendo D, Heikonen S, Piipponen J, Banafa T, Deryng D, El Wali M, Heino M, Irz X, Jalava M, Láng-Ritter J, Mazac R, Niva V, Pihlajamäki M, Roitto M, Tuomisto, et al",
+ "url": "https://doi.org/10.1038/s43016-026-01317-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#44AA98",
+  "#A94698",
+  "#89CBEC",
+  "#6D6228",
+  "#353085",
+  "#892357",
+  "#B86EA8",
+  "#CC93C0"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Food systems transformations and socio-economic drivers analysed in the reviewed articles by geographical region. a, Food systems transformations. b, Socio-economic drivers. Radar axes reflect the percentage of articles that mention each topic over the total number of articles for that region. ‘Global’ refers to global-scale studies, not the average or sum of all regions. Inset maps from Natural Earth (https://www.naturalearthdata.com).",
+ "w": 1800,
+ "h": 2093
+}

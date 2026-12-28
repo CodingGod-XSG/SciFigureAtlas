@@ -1,0 +1,37 @@
+{
+ "id": "MY572X4DXMUDN",
+ "title": "Snow depth reconstruction since 1999",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Water Resources"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Snowfall decrease in recent years undermines glacier health and meltwater resources in the Northwestern Pamirs",
+ "authors": "Jouberton A, Shaw TE, Miles E, Kneib M, Fugger S, Buri P, McCarthy M, Kayumov A, Navruzshoev H, Halimov A, Kabutov K, Homidov F, Pellicciotti F",
+ "url": "https://doi.org/10.1038/s43247-025-02611-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D2B28A",
+  "#8BBFBC",
+  "#E8D0A9",
+  "#126562",
+  "#100FF3",
+  "#7F4A0A",
+  "#B98E50"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Snow depth reconstruction since 1999.Simulated daily snow depth at the pluviometer station (3369 m a.s.l.) since October 1999 (in black) and measured from 20/09/2021 to 30/09/2023 (when data are available, in blue). The colored shaded background indicates the annual snowfall anomaly of the corresponding hydrological year (from October 1st to September 30th).",
+ "w": 1800,
+ "h": 738
+}

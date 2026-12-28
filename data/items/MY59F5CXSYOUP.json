@@ -1,0 +1,40 @@
+{
+ "id": "MY59F5CXSYOUP",
+ "title": "Variations in retrogressive thaw slump (RTS) susceptibility",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Snow & Ice",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Abrupt permafrost thaw drives exceptional carbon release across the Tibetan Plateau",
+ "authors": "Jia Y, Zhang C, Mu M, Du X, Song J, Wei Y, Ge Y, Li K, Liu H, Lei P, Peng X, Xia Z, Huang L, Liu R, Wangchuk S, Yang Y, Liu L, Mu C",
+ "url": "https://doi.org/10.1038/s41467-026-74850-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4D94C9",
+  "#EC554E",
+  "#8BCFC4",
+  "#172D52",
+  "#CA4333",
+  "#F5BDB9",
+  "#63B6A4",
+  "#910805"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Variations in retrogressive thaw slump (RTS) susceptibility. a Current spatial distribution of RTS susceptibility, classified into four levels: low, moderate, high, and very high. The donut chart illustrates the areal proportion of RTS-affected regions across different mountain regions; circle size corresponds to the permafrost area within each mountain region, and blue shading denotes the current extent of RTS susceptibility. Green and red arcs represent projected RTS susceptibility areas by 2100 under SSP2-4.5 and SSP5-8.5, respectively. Grey shading represents permafrost distribution, derived from Obu et al. (2019)1. b Temporal changes in simulated RTS susceptibility area from 2016 to 2100. The left panel shows area changes derived from observed RTSs during 2016–2022. The right panel shows cumulative area changes within RTS-affected zones under future climate scenarios, with future susceptibility displayed at 5-year intervals for SSP2-4.5 and SSP5-8.5. Points indicate mean values, and thick vertical bars represent uncertainty ranges quantified by the standard deviation. c–e Current and projected RTS susceptibility areas by 2100 for low to very high c, low to moderate d, and high to very high e levels. Error bars represent prediction uncertainty expressed as the standard deviation. Percentages above the bars indicate mean changes in RTS susceptibility area under different climate scenarios.",
+ "w": 1800,
+ "h": 1854
+}

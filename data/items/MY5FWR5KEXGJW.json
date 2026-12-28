@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR5KEXGJW",
+ "title": "Wood, foliage and root carbon of 9,947,310,221 trees with crown area >3 m2 across 9.7 million km2 were mapped",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Precipitation"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Sub-continental-scale carbon stocks of individual trees in African drylands",
+ "authors": "Tucker C, Brandt M, Hiernaux P, Kariryaa A, Rasmussen K, Small J, Igel C, Reiner F, Melocik K, Meyer J, Sinno S, Romero E, Glennie E, Fitts Y, Morin A, Pinzon J, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05653-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#440154",
+  "#80B8DC",
+  "#1FB936",
+  "#457E8C",
+  "#ACCCE7",
+  "#462374",
+  "#B2CD28",
+  "#DB9C91"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Wood, foliage and root carbon of 9,947,310,221 trees with crown area >3 m2 across 9.7 million km2 were mapped. a, Our study covered the southern Sahara, the Sahel and the northern Sudanian zone of Africa and showed the aggregated carbon density (foliage + wood + root) per hectare for 9,947,310,221 tree crowns from the 0–1,000 mm year−1 mean precipitation area. The isohyets mark the 150, 300, 600 and 1,000 mm year−1 rainfall zones (from north to south). b, Example showing the woody carbon stock of each single tree for an agroforestry area in Senegal. c, Mean tree carbon density at the 5th, 25th, 75th and 95th percentiles along the rainfall gradient for wood, foliage and root carbon. d, Mean carbon stock of individual trees at the 5th, 10th, 25th, 75th, 90th and 95th percentiles along the rainfall gradient. Our definition of a tree is a green leaf crown >3 m2 with an associated shadow (Extended Data Fig. 1).",
+ "w": 1800,
+ "h": 1608
+}

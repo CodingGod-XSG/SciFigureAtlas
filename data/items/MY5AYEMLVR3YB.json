@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEMLVR3YB",
+ "title": "Relative increase in affected people without adaptation measure (realization ensemble median)",
+ "types": [
+  "0107",
+  "0104"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Urban & Population"
+ ],
+ "venue": "Science Advances",
+ "year": 2018,
+ "paper": "Adaptation required to preserve future high-end river flood risk at present levels",
+ "authors": "Willner SN, Levermann A, Zhao F, Frieler K",
+ "url": "https://doi.org/10.1126/sciadv.aao1914",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5E4BF",
+  "#F58D7D",
+  "#F6B990",
+  "#602567",
+  "#BD4480",
+  "#DA597F",
+  "#92397C",
+  "#E9AEB5"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Relative increase in affected people without adaptation measure (realization ensemble median).Increase is given as the multiple of change between future and historic periods relative to the historic period. A value of 2 means that three times as many people are at risk of high-end river flooding during 2035 to 2044 compared to 1971 to 2004. Regions with affected population in the future period, but none in the historic one, are marked “new” (black). Subfigures show regional foci on the (A) United States, (B) Europe, (C) Africa, and (D) Southeast and East Asia. Decrease in affected population is cut off to 0. Pop. density, population density.",
+ "w": 1800,
+ "h": 1718
+}

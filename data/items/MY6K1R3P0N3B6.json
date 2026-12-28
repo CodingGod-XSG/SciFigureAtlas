@@ -1,0 +1,30 @@
+{
+ "id": "MY6K1R3P0N3B6",
+ "title": "Avulsion style is related to channel morphology",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Downstream changes in river avulsion style are related to channel morphology",
+ "authors": "Valenza JM, Edmonds DA, Hwang T, Roy S",
+ "url": "https://doi.org/10.1038/s41467-020-15859-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5B8AB2",
+  "#1F325F"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Avulsion style is related to channel morphology. Rivers with multiple flow threads have the smallest median SR values. Avulsions in transitional channels, or those with alternating reaches of multiple threads and single threads, also have a small median SR, but they have a larger range than events in channels with multiple threads. Avulsions on single-thread channels have the highest median SR. Numbers refer to median values of the distributions, boxes show the 2nd to 3rd quartile ranges, and lines extending from boxes represent the 1st to 2nd and 3rd to 4th quartile ranges.",
+ "w": 1113,
+ "h": 938
+}

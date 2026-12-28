@@ -1,0 +1,37 @@
+{
+ "id": "MY5346YNKAQUF",
+ "title": "Observed (a) and predicted (b and c) shifts in the distance and direction of the ranges of 378 species of European breed",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Local colonisations and extinctions of European birds are poorly explained by changes in climate suitability",
+ "authors": "Howard C, Marjakangas EL, Morán-Ordóñez A, Milanesi P, Abuladze A, Aghababyan K, Ajder V, Arkumarev V, Balmer DE, Bauer HG, Beale CM, Bino T, Boyla KA, Burfield, et al",
+ "url": "https://doi.org/10.1038/s41467-023-39093-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#932765",
+  "#6D1C69",
+  "#B33755",
+  "#3C0B61",
+  "#CD4945",
+  "#EF771F",
+  "#250C43",
+  "#F5E893"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Observed (a) and predicted (b and c) shifts in the distance and direction of the ranges of 378 species of European breeding birds between the periods 1985–1988 and 2013–2017.Observed range shifts (a) are based on the species’ range data from the European Breeding Bird Atlases (EBBAs), whilst predicted range shifts are from species distribution models fitted to species data and either climate only (b) or climate and land cover (c) data related to the 1985–1988 atlas and projected to the 2013–2017 period. Each line represents a single species. The centre of each polar plot represents either the observed (a) or predicted (b, c) centre of gravity of the 1985–1988 range for each species. Lines show the distance and direction between the observed or predicted 1985–1988 centre of gravity and the equivalent 2013–2017 range. Lines are coloured by the number of 50 × 50 km UTM grid cells a species occupied in 1985–1988 (i.e., EBBA1). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 738
+}

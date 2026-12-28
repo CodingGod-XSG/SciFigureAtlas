@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R4618N2M",
+ "title": "Piecewise structural equation models (SEM) of species richness, components of canopy structural diversity, natural distu",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Canopy structural diversity mediates the effect of climate on primary productivity in forests",
+ "authors": "Yi X, Vincent G, Hu T, Liu J, Lutz JA, Ren H, Chen L, Burslem DFRP, Birch JD, Cao M, Dalling JW, Coomes DA, Derroire G, Du H, Fang S, Jin G, Li J, Lin F, Ni H,, et al",
+ "url": "https://doi.org/10.1038/s41467-026-75043-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7BC7E9",
+  "#99CCCC",
+  "#FAB34A",
+  "#FFCE9C",
+  "#91CB36",
+  "#FA9582",
+  "#78642A",
+  "#A4D9F0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Piecewise structural equation models (SEM) of species richness, components of canopy structural diversity, natural disturbance, topography and climate as predictors of forest productivity at 50 m × 50 m scale. (n = 1568 quadrats, Fisher’s C = 5.02, p = 0.76, df = 8, AIC = 8804.87). Direct and indirect effects (a) and the standardized total effects (b) of different factors on productivity are shown. The numbers on the arrows represent the standardized path coefficients with arrow width corresponding to the strength of these coefficients (see Supplementary Table 9 for full results). Marginal R2 values in brackets represent the percentage of variance explained by all predictors after accounting for random effect of ‘plot’. Solid arrows represent significant (p < 0.05) paths, while dashed arrows represent non-significant paths (p ≥ 0.05). Climate is the first principal component of a principal component analysis with six climatic variables, capturing 70.3% of the total variance in the climatic data (see Supplementary Table 6). Key topographical variables were linearly combined into a composite variable, ‘Topography’, and the numbers adjacent to each variable represent their weights used in this linear combination. Natural disturbance history was proxied using net annual biomass change. TWI stands for the topographic wetness index of a quadrat (see details in “Methods” section). Statistical tests were two-sided, and no adjustments were made for multiple comparisons. Source Data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 792
+}

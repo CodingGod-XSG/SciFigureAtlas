@@ -1,0 +1,37 @@
+{
+ "id": "MY572XA4952QD",
+ "title": "Aboveground carbon stock scenarios of secondary forests in the Atlantic Forest",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Forest connectivity boosts carbon recovery in regenerating Atlantic Forests",
+ "authors": "Rosan TM, Vedovato LB, Heinrich VHA, Silva-Junior CHL, Brancalion PHS, Sitch S, Aragão LEOC",
+ "url": "https://doi.org/10.1038/s43247-026-03480-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#019C71",
+  "#50B1E8",
+  "#72C0EC",
+  "#BAE0F6",
+  "#96D0F1",
+  "#26A781",
+  "#AADECF",
+  "#72C7AE"
+ ],
+ "hues": [
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Aboveground carbon stock scenarios of secondary forests in the Atlantic Forest. The 2020 stock is based on the standing secondary forest area mapped from MapBiomas collection 7.1 masked with the Global Forest Watch plantation mask to exclude potential silviculture plantations, and then applied the respective regional regrowth curves to estimate the aboveground carbon stock. Scenario 1 assumes all the standing secondary forests are preserved until 2030 and 2050. Scenario 2 assumes only standing secondary forests older than 8 years in 2020 are preserved. The potential stock in 2030 and 2050 comprises the aged accumulated aboveground carbon stock from secondary forests in 2020. The stocks were calculated using the three region-specific regrowth models developed in this study.",
+ "w": 1523,
+ "h": 1276
+}

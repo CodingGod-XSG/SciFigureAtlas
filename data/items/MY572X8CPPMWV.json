@@ -1,0 +1,38 @@
+{
+ "id": "MY572X8CPPMWV",
+ "title": "EAIIST traverse map and isotopic time series",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Water isotope-temperature relationship variability across Antarctica set by atmospheric circulation",
+ "authors": "Casado M, Bailey A, Leroy-Dos Santos C, Fourré E, Favier V, Agosta C, Dutrievoz N, Kittel C, Arnaud L, Prié F, Akers PD, Cauquoin A, Werner M, Janssen L, Stenni, et al",
+ "url": "https://doi.org/10.1038/s41561-026-01961-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#67C3A5",
+  "#253682",
+  "#1667BB",
+  "#C46C52",
+  "#5357EF",
+  "#F87750",
+  "#E5AF94",
+  "#92AFCA"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "EAIIST traverse map and isotopic time series. a, Route (orange squares) and previous traverses sampling snow isotopes in East Antarctica (grey diamonds4 and squares6) over mean Modèle Atmosphérique Régional (MAR) model temperatures (between November 2019 and February 2020). Inset shows stop sites: DDU, DC and four ice core sites (AGO5, Paleo, WC and Megadunes). b–d, Mixing ratio (b), δ18O (c) and MAR-estimated air temperature (d) from 16 November 2019 to 3 February 2020 for EAIIST (orange), DDU (green, including D10, which is 10 km inland from DDU) and DC (blue). Coloured bars show the duration of traverse stops (colours match those in a). EAIIST data are shown with reduced opacity for Megadune and DC stops due to possible vapour measurement contamination (Methods). Light (Acc.) and dark (Prec.) bars show measurement accuracy and precision, respectively. Maps in a generated with MATLAB.",
+ "w": 1800,
+ "h": 2116
+}

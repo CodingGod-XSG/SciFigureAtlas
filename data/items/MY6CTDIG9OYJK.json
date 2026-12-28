@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDIG9OYJK",
+ "title": "Overview of Prov-GigaPath",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "A whole-slide foundation model for digital pathology from real-world data",
+ "authors": "Xu H, Usuyama N, Bagga J, Zhang S, Rao R, Naumann T, Wong C, Gero Z, González J, Gu Y, Xu Y, Wei M, Wang W, Ma S, Wei F, Yang J, Li C, Gao J, Rosemon J, Bower T, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07441-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BD85A2",
+  "#7970A2",
+  "#8B4D74",
+  "#6F2C54",
+  "#A86990",
+  "#503F6F",
+  "#63A3C6",
+  "#F8D4AE"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "Overview of Prov-GigaPath.a, Flow chart showing the model architecture of Prov-GigaPath. Prov-GigaPath first serializes each input WSI into a sequence of 256 × 256 image tiles in row-major order and uses an image tile-level encoder to convert each image tile into a visual embedding. Then Prov-GigaPath applies a slide-level encoder based on the LongNet architecture to generate contextualized embeddings, which can serve as the basis for various downstream applications. b, Image tile-level pretraining using DINOv2. c, Slide-level pretraining with LongNet using masked autoencoder. [CLS] is the classification token.",
+ "w": 1800,
+ "h": 1652
+}

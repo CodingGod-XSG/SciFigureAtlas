@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4UMZZI85",
+ "title": "Regional scaling anomalies in species richness across grain sizes",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global patterns of vascular plant alpha diversity",
+ "authors": "Sabatini FM, Jiménez-Alfaro B, Jandt U, Chytrý M, Field R, Kessler M, Lenoir J, Schrodt F, Wiser SK, Arfin Khan MAS, Attorre F, Cayuela L, De Sanctis M, Dengler, et al",
+ "url": "https://doi.org/10.1038/s41467-022-32063-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#21948A",
+  "#99DAA4",
+  "#63B4AB",
+  "#A1D3CA",
+  "#4A879C",
+  "#48B690",
+  "#8AAABE",
+  "#7D7BA8"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Regional scaling anomalies in species richness across grain sizes. Correspondence between estimates of plant alpha diversity at fine and coarse grains for A forest and B non-forest ecosystems. Fine-grained alpha diversity was calculated at 400 m2 and 10 m2 for forest and non-forest ecosystems, respectively. Coarse-grained alpha diversity was calculated at 1 ha and 1000 m2 for forest and non-forest ecosystems, respectively. We only show alpha diversity estimates where (A) forests would grow under current climate conditions and without human influence208, or B the land cover ‘herbaceous vegetation’ occurs, based on a consensus map integrating multiple global remote sensing-derived land-cover products209. Color codes are based on quartile distributions of species richness at the two grains. Parallel hatching represents data-poor regions, i.e., regions farther than 500 km from any vegetation plots. Values are averaged over 7700 km2 hexagons. SR: species richness. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1920
+}

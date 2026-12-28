@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6L6TZRQ7",
+ "title": "Illustration of SkinGPT-4",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Pre-trained multimodal large language model enhances dermatological diagnosis using SkinGPT-4",
+ "authors": "Zhou J, He X, Sun L, Xu J, Chen X, Chu Y, Zhou L, Liao X, Zhang B, Afvari S, Gao X",
+ "url": "https://doi.org/10.1038/s41467-024-50043-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9F734E",
+  "#C69A76",
+  "#E1AE90",
+  "#D4A555",
+  "#F1D0BC",
+  "#E3BD6D",
+  "#705031",
+  "#F29669"
+ ],
+ "hues": [
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Illustration of SkinGPT-4.SkinGPT-4 is an interactive dermatology diagnostic system based on multimodal large language models. To implement SkinGPT-4, we have designed a framework that aligned a pre-trained vision transformer with a large language model named Llama-2-13b-chat. SkinGPT-4 was trained on a vast collection (52,929) of both public and in-house skin disease images, accompanied by clinical concepts and doctors’ notes. With SkinGPT-4, users could upload their own skin photos for diagnosis, and SkinGPT-4 could autonomously determine the characteristics and categories of skin conditions, perform analysis, provide treatment recommendations, and allow interactive diagnosis. On the right is an example of interactive diagnosis.",
+ "w": 1800,
+ "h": 1060
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY53MBSCOSMA1",
+ "title": "Inter-annual variation in summer discharge in relation to the 0.1 mm per day low flow threshold",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Drought",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "The emerging role of drought as a regulator of dissolved organic carbon in boreal landscapes",
+ "authors": "Tiwari T, Sponseller RA, Laudon H",
+ "url": "https://doi.org/10.1038/s41467-022-32839-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#73BFE9",
+  "#2022F3",
+  "#E49471",
+  "#9EB8D2",
+  "#4647F0",
+  "#6B78E7",
+  "#0505B6"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Inter-annual variation in summer discharge in relation to the 0.1 mm per day low flow threshold. The jitter dots are actual average daily discharge values from site C7 in the Krycklan catchment from which the ridgeline distribution curves were estimated for each summer between 2003 and 2019.",
+ "w": 1515,
+ "h": 2400
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY572X0KQ28A1",
+ "title": "Cumulative impact score per key hazard and study area",
+ "types": [
+  "0802",
+  "1004"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "A transdisciplinary, comparative analysis reveals key risks from Arctic permafrost thaw",
+ "authors": "Gartler S, Scheer J, Meyer A, Abass K, Bartsch A, Doloisio N, Falardeau J, Hugelius G, Irrgang A, Haukur Ingimundarson J, Jungsberg L, Lantuit H, Nymand Larsen, et al",
+ "url": "https://doi.org/10.1038/s43247-024-01883-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9900FF",
+  "#359C99",
+  "#FECD35",
+  "#FF6706",
+  "#FEDEAC",
+  "#FEB567",
+  "#B347FE",
+  "#7CBEBD"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Cumulative impact score per key hazard and study area. The graphic depicts the importance of permafrost hazards in causing societal consequences, as perceived and ranked by the consortium and local rightsholders and stakeholders (c.f. Methods) and represented per study area. The thickness of the lines was calculated per study area by summing the scores between a given hazard and the six groups of societal consequences.",
+ "w": 1800,
+ "h": 1747
+}

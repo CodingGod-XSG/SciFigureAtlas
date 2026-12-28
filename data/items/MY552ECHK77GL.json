@@ -1,0 +1,39 @@
+{
+ "id": "MY552ECHK77GL",
+ "title": "Regional economic impacts of heatwaves: spatial pattern",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Current and projected regional economic impacts of heatwaves in Europe",
+ "authors": "García-León D, Casanueva A, Standardi G, Burgstall A, Flouris AD, Nybo L",
+ "url": "https://doi.org/10.1038/s41467-021-26050-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A8E1F2",
+  "#DD9E99",
+  "#F5D39A",
+  "#FBFAC2",
+  "#E96761",
+  "#A13778",
+  "#F6AA74",
+  "#C59872"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Regional economic impacts of heatwaves: spatial pattern. a Regional-level cost of heatwaves (as a share of regional GDP) in the four years analysed. b Regional impacts of heatwaves at different latitudes. Vertical lines show the average, cross-regional, annual GDP impacts of heatwaves (solid red line) and the corresponding effect over the historical period 1981–2010 (solid grey line), as obtained from simulating all the years over the historical period (see Methods). Grey-shaded areas describe the distribution percentiles of damages (1st, 10th, 25th, 50th, 75th, and 99th percentiles) over 1981–2010. Red-shaded areas denote positive anomalies in economic damages compared to the historical median effect.",
+ "w": 1800,
+ "h": 1230
+}

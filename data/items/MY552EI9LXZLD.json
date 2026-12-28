@@ -1,0 +1,35 @@
+{
+ "id": "MY552EI9LXZLD",
+ "title": "Estimating cumulative NNCE needs when accounting for climate response uncertainty",
+ "types": [
+  "1003",
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Overconfidence in climate overshoot",
+ "authors": "Schleussner CF, Ganti G, Lejeune Q, Zhu B, Pfleiderer P, Prütz R, Ciais P, Frölicher TL, Fuss S, Gasser T, Gidden MJ, Kropf CM, Lacroix F, Lamboll R, Martyr R,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08020-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4B1AA",
+  "#EC887A",
+  "#F7CEC9",
+  "#518ACF",
+  "#D85B4B"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Estimating cumulative NNCE needs when accounting for climate response uncertainty. a, Net CO2 emissions for the PROVIDE REN_NZCO2 pathway (black line) and the warming outcome uncertainty (derived using FaIR v.1.6.2; Methods). The median warming outcome is the red solid line, with each subsequent plume of varying transparency representing the 25th–75th percentile, 5th–95th percentile, and minimum to maximum ranges, respectively. b, Warming at the time of net-zero CO2 (2060) compared with the change in temperature between net-zero CO2 and 2100. c, Estimated NNCE to return warming for each peak warming outcome shown in b to 1.5 °C in 2100 (Methods). These estimates reflect NNCE implied by geophysical uncertainty of the warming outcome based on the REN_NZCO2 pathway (from top to bottom: NNCE to achieve 1.5 °C in 2100, NNCE to stabilize warming, NNCE for decline after stabilization). For comparison, the scenario uncertainty across the C1 and C2 categories from the IPCC AR6 WGIII report is shown (bottom rows). Note that this scenario uncertainty considers only median estimates of the geophysical response to emissions.",
+ "w": 1800,
+ "h": 1143
+}

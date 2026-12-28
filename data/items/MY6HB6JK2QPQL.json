@@ -1,0 +1,28 @@
+{
+ "id": "MY6HB6JK2QPQL",
+ "title": "A comparison of PLM-interact to an existing protein-protein interaction (PPI) prediction architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "PLM-interact: extending protein language models to predict protein-protein interactions",
+ "authors": "Liu D, Young F, Lamb KD, Claudio Quiros A, Pancheva A, Miller CJ, Macdonald C, Robertson DL, Yuan K",
+ "url": "https://doi.org/10.1038/s41467-025-64512-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF2CC"
+ ],
+ "hues": [
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "A comparison of PLM-interact to an existing protein-protein interaction (PPI) prediction architecture. a Typical PPI prediction models use pre-trained ‘frozen’ protein language models to extract single-protein embeddings with a trainable interaction classifier. b PLM-interact uses a protein language model with a longer context to handle a pair of protein sequences directly. Both the mask language modelling task and a binary classification task predicting interaction status are used to train the model.",
+ "w": 1800,
+ "h": 961
+}

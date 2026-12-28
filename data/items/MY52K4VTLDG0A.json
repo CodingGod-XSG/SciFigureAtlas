@@ -1,0 +1,40 @@
+{
+ "id": "MY52K4VTLDG0A",
+ "title": "Global patterns of species turnover (ST, true turnover component of Jaccard’s dissimilarity index) and changes in species associations between 2012–2031 and 2081–2100",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Major restructuring of marine plankton assemblages under global warming",
+ "authors": "Benedetti F, Vogt M, Elizondo UH, Righetti D, Zimmermann NE, Gruber N",
+ "url": "https://doi.org/10.1038/s41467-021-25385-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#433E84",
+  "#D43D4F",
+  "#3287BD",
+  "#2F6C8D",
+  "#411B67",
+  "#64779C",
+  "#84ADB5",
+  "#4AB97A"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Global patterns of species turnover (ST, true turnover component of Jaccard’s dissimilarity index) and changes in species associations between 2012–2031 and 2081–2100.a Map of annual mean ST of phytoplankton species and its zonal average (b). c and d same as a and b but for zooplankton. e and f same as a and b but for all plankton. g Changes in phytoplankton species associations with the color indicating the percentage of species associations that are lost (blue), gained (red), or that remain constant (gray). h same as g but for zooplankton. i same as g but for all plankton. j as g but for the associations between phyto- and zooplankton species. The median (±IQR) relative contribution (%) of the three types of species associations to the total number of species associations identified as significant in the contemporary and future ocean are given in g, h, i, and j. The pale contour lines in a, c, and d indicate the isopleths of 25% mean ST. The gray contours in b, d, and f illustrate the standard deviation (std) associated with the zonal average displayed by the bold line. Total sample size is N = 35,023 grid cells.",
+ "w": 1800,
+ "h": 1174
+}

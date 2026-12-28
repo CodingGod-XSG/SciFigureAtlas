@@ -1,0 +1,39 @@
+{
+ "id": "MY52STIS1219F",
+ "title": "June 2021 Pacific Northwest heatwave temperatures",
+ "types": [
+  "0301",
+  "0102"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The unprecedented Pacific Northwest heatwave of June 2021",
+ "authors": "White RH, Anderson S, Booth JF, Braich G, Draeger C, Fei C, Harley CDG, Henderson SB, Jakob M, Lau CA, Mareshet Admasu L, Narinesingh V, Rodell C, Roocroft E, W, et al",
+ "url": "https://doi.org/10.1038/s41467-023-36289-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE7700",
+  "#FD0F01",
+  "#FEA001",
+  "#FE4F01",
+  "#FFC03C",
+  "#FFE879",
+  "#BF0100",
+  "#582006"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "June 2021 Pacific Northwest heatwave temperatures. Heatwave daily maximum near-surface (2 m) temperatures (TX). a ERA5 reanalysis data maximum 3-day running mean (between 23 June and 02 July 2021) of TX anomalies relative to a daily 1981–2020 climatology (see Methods for more details). b Absolute TX values for 2021 (solid) and 1981–2020 climatology (dashed); black lines: spatial average of ERA5 data over the black box in a, with shading ±1, 2, and 3 standard deviations; red lines: observations from Lytton, British Columbia (BC), denoted by the red triangle in a—missing values from 1 to 5 July are likely due to the wildfire. Black letters and outlines in a show the main Canadian provinces and US states referred to in this study. Gray outlines and letters in a show the eight crop regions in BC, discussed further in the section on Agricultural Yields.",
+ "w": 1800,
+ "h": 1527
+}

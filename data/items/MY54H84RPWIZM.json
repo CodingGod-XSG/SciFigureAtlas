@@ -1,0 +1,36 @@
+{
+ "id": "MY54H84RPWIZM",
+ "title": "DGMR provides greater decision-making value when assessed using both economic and cognitive analyses",
+ "types": [
+  "0906"
+ ],
+ "topics": [
+  "Precipitation",
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2021,
+ "paper": "Skilful precipitation nowcasting using deep generative models of radar",
+ "authors": "Ravuri S, Lenc K, Willson M, Kangin D, Lam R, Mirowski P, Fitzsimons M, Athanassiadou M, Kashem S, Madge S, Prudden R, Mandhane A, Clark A, Brock A, Simonyan K,, et al",
+ "url": "https://doi.org/10.1038/s41586-021-03854-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#91BEDB",
+  "#4477AA",
+  "#AA3477",
+  "#CCB945",
+  "#6892BA",
+  "#B76799"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "DGMR provides greater decision-making value when assessed using both economic and cognitive analyses. a, Relative economic value analysis across 20 samples for three 90-min rainfall accumulations, using 4-km aggregations. UNet generates a single deterministic prediction. b, Meteorologist preferences for the case study in Fig. 1. c, Meteorologist rankings for medium rain (5 mm h−1) cases. d, Meteorologist rankings for heavy rain (10 mm h−1) cases. Horizontal bars show the percentage of meteorologists who chose each method as their first choice. Whisker lines show the Clopper–Pearson 95% confidence interval. Meteorologists significantly preferred DGMR to alternatives (n = 56, P < 10−4).Source data.",
+ "w": 1800,
+ "h": 1226
+}

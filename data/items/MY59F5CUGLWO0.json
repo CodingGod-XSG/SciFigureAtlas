@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5CUGLWO0",
+ "title": "Global forest, cropland and pasture/rangeland change",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Global land use changes are four times greater than previously estimated",
+ "authors": "Winkler K, Fuchs R, Rounsevell M, Herold M",
+ "url": "https://doi.org/10.1038/s41467-021-22702-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#63B806",
+  "#B89608",
+  "#0597FC",
+  "#39610D",
+  "#542315",
+  "#805F11",
+  "#BF37E8",
+  "#FA1D21"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Global forest, cropland and pasture/rangeland change. Spatial distribution of a forest, b cropland and c pasture/rangeland extent (stable area) and change (gain and loss) between 1960 and 2019. Area charts on the right show the stacked share of gains, losses and multiple change area (on which both gains and losses have occurred) related to the total area under the respective LUC category along each geographic latitude.",
+ "w": 1800,
+ "h": 2316
+}

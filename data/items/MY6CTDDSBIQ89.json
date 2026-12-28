@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDDSBIQ89",
+ "title": "Schematic representation of the research framework used to estimate suboptimal cropland and assess cropland management s",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Reconciling crop production, climate action and nature conservation in Europe by agricultural intensification and extensification",
+ "authors": "Hua T, Hu X, Austrheim G, Speed JDM, van Oort B, Cherubini F",
+ "url": "https://doi.org/10.1038/s41467-025-65201-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0170BF",
+  "#E19D7A",
+  "#9BB83C",
+  "#925235",
+  "#B28B63",
+  "#A9D887",
+  "#7ABAD3",
+  "#20A2D1"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Schematic representation of the research framework used to estimate suboptimal cropland and assess cropland management strategies to advance the land-climate-biodiversity nexus in Europe. Suboptimal cropland is identified by considering cropland that is currently characterized by low productivity, high fragmentation, or high steepness gradients (a). This suboptimal cropland is revegetated through natural vegetation regrowth or afforestation to support nature conservation strategies and favor carbon sequestration (b). This induces changes in the total amount of cropland area in Europe and a crop supply imbalance, together with benefits for climate change mitigation and biodiversity. The crop supply imbalance is complemented by adjusting cropland use modes (that is, via intensification or extensification of the remaining cropland) and crop switching, either considering the crop with the highest calorie supply or the one with the highest suitability (defined as the crop type that is more common in a given area) (c, d). Various land-use constraints are considered for cropland use mode conversion and revegetation options (e). The bottom table shows the eight investigated scenarios that are a combination of cropland use modes (I: intensification; E: extensification), crop switching strategies (HC: crops with the highest calorie supply; HS: crops with the highest suitability), and revegetation options (N: natural regrowth; NA: combination of natural regrowth and afforestation). Icons are sourced from Flaticon.com.",
+ "w": 1800,
+ "h": 1316
+}

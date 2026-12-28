@@ -1,0 +1,40 @@
+{
+ "id": "MY53MBWE4IG5B",
+ "title": "National attributes also explain extinction risk",
+ "types": [
+  "0905",
+  "0204"
+ ],
+ "topics": [
+  "Ocean",
+  "Vegetation & Ecosystem",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Half a century of rising extinction risk of coral reef sharks and rays",
+ "authors": "Sherman CS, Simpfendorfer CA, Pacoureau N, Matsushiba JH, Yan HF, Walls RHL, Rigby CL, VanderWright WJ, Jabado RW, Pollom RA, Carlson JK, Charvet P, Bin Ali A,, et al",
+ "url": "https://doi.org/10.1038/s41467-022-35091-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0C6667",
+  "#878944",
+  "#C14143",
+  "#275886",
+  "#E58A24",
+  "#487D8C",
+  "#6B97A3",
+  "#F3CDAE"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "National attributes also explain extinction risk. Variable importance for explaining proportion of threatened species of all covariates across 1,000 bootstrapped boosted regression tree models for a sharks and b rays. The marginal effect c–n of each variable on the proportion of threatened species for rays and sharks ordered by variable importance. Explanatory variables were all scaled and centred around zero for presentation purposes; raw values were used in the analysis. Explanatory variables include: c sea surface temperature, d catch-per-unit-effort (CPUE), e shelf area, f primary production, g coastal population, h Gross Domestic Product (GDP), i marine protein consumption, j World Governance Index (WGI), k fishing effort, l catch, m sightings-per-unit-effort (SPUE), and n Human Development Index (HDI).",
+ "w": 1800,
+ "h": 816
+}

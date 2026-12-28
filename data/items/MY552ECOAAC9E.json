@@ -1,0 +1,39 @@
+{
+ "id": "MY552ECOAAC9E",
+ "title": "Direct and indirect effects of tree species richness, drought-tolerance diversity, and CWMs of drought-tolerance traits on community stability",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Drought",
+  "Vegetation & Ecosystem",
+  "Urban & Population"
+ ],
+ "venue": "Science Advances",
+ "year": 2021,
+ "paper": "Species richness stabilizes productivity via asynchrony and drought-tolerance diversity in a large-scale tree biodiversity experiment",
+ "authors": "Schnabel F, Liu X, Kunz M, Barry KE, Bongers FJ, Bruelheide H, Fichtner A, Härdtle W, Li S, Pfaff CT, Schmid B, Schwarz JA, Tang Z, Yang B, Bauhus J, von Oheimb, et al",
+ "url": "https://doi.org/10.1126/sciadv.abk1643",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2E75B6",
+  "#356D46",
+  "#04B7F3",
+  "#4A9961",
+  "#955623",
+  "#548EC2",
+  "#81ABD2",
+  "#115B24"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Direct and indirect effects of tree species richness, drought-tolerance diversity, and CWMs of drought-tolerance traits on community stability. The SEM tests the direct effects of tree species richness as well as its indirect effects mediated via asynchrony and population stability on community stability (H1). Effects of functional diversity are explored through testing the effect of functional diversity of stomatal control (FD stomatal control) and functional diversity of resistance-acquisition (FD resistance-acquisition) as well as their indirect effects mediated via asynchrony on community stability (H2). Effects of CWM traits are explored through testing the effect of the CWM of stomatal control (CWM stomatal control) and the CWM of resistance-acquisition (CWM resistance-acquisition) as well as their indirect effects mediated via population stability on community stability (H3). The sketches schematically illustrate the trait gradients: water-spending versus water-saving stomatal control (few versus abundant stomata) and resistant versus acquisitive (high versus low cavitation resistance). Functional diversity was calculated as abundance-weighted functional dispersion. The SEM fit the data well (Fisher’s C = 11.7, df = 12, P = 0.47, n = 218). Data are based on a long, experimental species richness gradient with mixtures of 2, 4, 8, 16, and 24 tree species. Examined variables are shown as boxes and relationships as directional arrows with significant positive effects in blue, significant negative effects in red, and nonsignificant paths in dashed gray based on a hypothesis-driven SEM framework (fig. S8). Standardized (significant) path coefficients are shown next to each path with asterisks indicating significance (*P < 0.05, **P < 0.01, and ***P < 0.001), and path wi",
+ "w": 1800,
+ "h": 996
+}

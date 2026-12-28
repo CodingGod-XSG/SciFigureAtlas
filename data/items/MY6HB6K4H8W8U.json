@@ -1,0 +1,34 @@
+{
+ "id": "MY6HB6K4H8W8U",
+ "title": "The Allegro network. a shows the Allegro model architecture and b details a tensor product layer",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Learning local equivariant representations for large-scale atomistic dynamics",
+ "authors": "Musaelian A, Batzner S, Johansson A, Sun L, Owen CJ, Kornbluth M, Kozinsky B",
+ "url": "https://doi.org/10.1038/s41467-023-36329-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#75ACFF",
+  "#D16565",
+  "#2A7FFF",
+  "#C53737",
+  "#95BCF7",
+  "#DA8F8F",
+  "#3D5276",
+  "#4E72A8"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The Allegro network. a shows the Allegro model architecture and b details a tensor product layer. Blue and red arrows represent scalar and tensor information, respectively, ⊗ denotes the tensor product, and ⊕ is concatenation.",
+ "w": 1800,
+ "h": 1388
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR6HTW00Y",
+ "title": "Gains in primary ecosystem regulating services and wildlife habitat due to ecosystem protection and restoration were und",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2023,
+ "paper": "Natural capital investments in China undermined by reclamation for cropland",
+ "authors": "Kong L, Wu T, Xiao Y, Xu W, Zhang X, Daily GC, Ouyang Z",
+ "url": "https://doi.org/10.1038/s41559-023-02198-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00AFEF",
+  "#C00000",
+  "#2C9F2C",
+  "#A86CBE",
+  "#ADC6E8",
+  "#1C75AF",
+  "#CFB79E",
+  "#ED8F14"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Gains in primary ecosystem regulating services and wildlife habitat due to ecosystem protection and restoration were undercut by reclamation for cropland across China from 2000 to 2015.a–f, Blue indicates gains from ecosystem protection and restoration, and red indicates losses from reclamation for cropland. a, Total gains and losses for the whole country. b–f, Rosette diagrams of five clusters of reclamation-induced ecosystem service losses at the provincial level. b, the first cluster, representing areas experienced the largest loss of restoration gains in ecosystem services; c, the second cluster, representing areas providing a large supply of carbon sequestration, wildlife habitat and high grain yield, but that experienced large losses in biodiversity and ecosystem services; d, the third cluster, representing areas providing high ecosystem regulating services and biodiversity, with a humid climate and high slopes for newly reclaimed land, experienced large losses of ecosystem services; e, the fourth cluster, representing areas underwent relatively low loss of biodiversity and ecosystem services due to ecological restoration, with a humid climate; f, the fifth cluster, representing areas underwent low loss of biodiversity and ecosystem service. The histogram below each rosette summarizes gains and losses for each cluster. WH, proportion of wildlife habitat; WR, capacity for water retention; SP, capacity for sandstorm prevention; CS, capacity for carbon sequestration; SR, capacity for soil retention; RWH, reduction in wildlife habitat due to reclamation; RWR, reduction in water retention due to reclamation; RSP, reduction in sandstorm prevention due to reclamation; RCS, reduction in carbon sequestration due to reclamation; RSR, reduction in soil retention due to recla",
+ "w": 1800,
+ "h": 1790
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEI50YSC2",
+ "title": "Evapotranspiration patterns across South American wetland complexes",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Evapotranspiration",
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Patterns and drivers of evapotranspiration in South American wetlands",
+ "authors": "Fleischmann AS, Laipelt L, Papa F, Paiva RCD, de Andrade BC, Collischonn W, Biudes MS, Kayser R, Prigent C, Cosio E, Machado NG, Ruhoff A",
+ "url": "https://doi.org/10.1038/s41467-023-42467-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2F2B4",
+  "#5FAD0D",
+  "#B0DBA6",
+  "#F9D48F",
+  "#7FBCAA",
+  "#F7AB66",
+  "#4D99B0",
+  "#C2E27E"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Evapotranspiration patterns across South American wetland complexes. Long-term average evapotranspiration (ET) maps are presented together with climatology of precipitation (P), ET, net radiation (Rn) and flood fraction (Flood). The location of the wetlands in South America are presented together with the continent tree cover map. The wetlands are organized following gradients of climate (from temperate to equatorial) and wetland geomorphology (from interfluvial wetlands to river floodplains, which are more coupled to adjacent rivers). All Y-axes have the same scale, with values provided in the dashed box in the right. Tree cover from MOD44B Version 6 Vegetation Continuous Fields product for 2010, available at https://lpdaac.usgs.gov/products/mod44bv006/. Because of persistent cloud cover in the Amazon, ET was not estimated for the months of January to May; however, the available period is representative of the flood maximum and minimum stages, enabling us to understand the seasonal dynamics of ET in this region, while the small ET amplitude in Amazon enables us to estimate its annual rate.",
+ "w": 1800,
+ "h": 1430
+}

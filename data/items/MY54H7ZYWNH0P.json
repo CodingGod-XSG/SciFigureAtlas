@@ -1,0 +1,40 @@
+{
+ "id": "MY54H7ZYWNH0P",
+ "title": "River discharge, stage, and mobility",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Water Quality & Sediment",
+  "Streamflow"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "High variability in flood discharge and stage accelerates river mobility",
+ "authors": "Wu C, Kim W, Yang S, Tsai FT, Nittrouer JA, Dong TY, Keum D, Straub KM",
+ "url": "https://doi.org/10.1126/sciadv.adv7637",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7BA8D5",
+  "#547D41",
+  "#1875B9",
+  "#2D5A64",
+  "#38B34A",
+  "#F8CF29",
+  "#E1A52E",
+  "#FBE898"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "River discharge, stage, and mobility. (A) Conceptual diagram illustrating variability in river discharge and water stage. Bankfull discharge Qbf is the discharge at which the water surface reaches the levee crest elevation. Bankfull stage (T) is the water surface elevation measured from a datum at bankfull discharge. Sediment concentration, a measure of the amount of sediment in a given volume of water, will increase as water stage increases. The levee and floodplain are inundated during flood (high stage) and receive sediments from the channel. Noncohesive sediments (e.g., sand and silt) typically settle near the levee, whereas cohesive sediment (clay) can be transported farther towards the floodplain. (B to D) satellite images of the Indus River during bankfull, low and high stages. The insert in (B) shows river migration delineated by the 2015 and 2016 channel centerlines. Channel and flood extents are typically shown in blue. Average daily water discharge can differ by orders of magnitude. (E) Conceptual diagram showing the influence of curvature on the channel migration rate. Arrows are schematic migration vectors indicating the local direction and magnitude of channel migration. (F) Conceptual illustration of the effect of riverbank material properties on channel migration: Noncohesive (sandy) riverbanks are generally more erodible than cohesive (muddy) riverbanks, producing higher migration rates.",
+ "w": 1800,
+ "h": 1399
+}

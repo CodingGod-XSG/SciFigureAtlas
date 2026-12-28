@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8V3JT216",
+ "title": "An overview of GeoChat - the first grounded large vision-language model for remote sensing",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "CVPR",
+ "year": 2024,
+ "paper": "GeoChat: Grounded Large Vision-Language Model for Remote Sensing",
+ "authors": "Kartik Kuckreja, Muhammad Sohail Danish, Muzammal Naseer, Abhijit Das, Salman Khan, Fahad Shahbaz Khan",
+ "url": "https://arxiv.org/abs/2311.15826",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFEDB8",
+  "#F2B283",
+  "#1A2E51",
+  "#934034",
+  "#138ED4",
+  "#FD297C",
+  "#FFFE07",
+  "#FE7772"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Figure 2. An overview of GeoChat - the first grounded large vision-language model for remote sensing. Given an image input together with a user query, a visual backbone is first used to encode patch-level tokens at a higher resolution via interpolating positional encodings. A multi-layer perceptron (MLP) is used to adapt vision-tokens to language space suitable for input to a Large Language Model (Vicuna 1.5). Besides visual inputs, region locations can also be input to the model together with task-specific prompts that specify the desired task required by the user. Given this context, the LLM can generate natural language responses interleaved with corresponding object locations. GeoChat can perform multiple tasks as shown on top e.g., scene classification, image/region captioning, VQA and grounded conversations.",
+ "w": 1800,
+ "h": 985
+}

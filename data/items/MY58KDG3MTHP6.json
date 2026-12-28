@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDG3MTHP6",
+ "title": "Forecast bias against record exceedance",
+ "types": [
+  "1001",
+  "0906"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Physics-based models outperform AI weather forecasts of record-breaking extremes",
+ "authors": "Zhang Z, Fischer E, Zscheischler J, Engelke S",
+ "url": "https://doi.org/10.1126/sciadv.aec1433",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1E90FF",
+  "#928D42",
+  "#BEBD7E",
+  "#FBBFB9",
+  "#93BCDC",
+  "#BBA05E",
+  "#F88172",
+  "#2278B2"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Forecast bias against record exceedance. (A) Forecast bias of lead time 2 days of the maximum heat records (GraphCast). (B to D) RMSE of 2-m temperature for heat and cold records, and 10-m wind speed for wind records for events in 2020 that exceed the record by at least a certain margin (x axis). Only land pixels (excluding the Antarctic region) are considered. (E to G) Forecast bias of heat, cold, and wind records, for events that exceed the record by at least a certain margin. The transparent shaded areas indicate 95% confidence bands.",
+ "w": 1800,
+ "h": 1927
+}

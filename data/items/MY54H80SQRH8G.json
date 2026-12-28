@@ -1,0 +1,37 @@
+{
+ "id": "MY54H80SQRH8G",
+ "title": "Summary of in situ validation of the hybrid and process-based models",
+ "types": [
+  "0502",
+  "0906"
+ ],
+ "topics": [
+  "Evapotranspiration",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "A deep learning-based hybrid model of global terrestrial evaporation",
+ "authors": "Koppa A, Rains D, Hulsman P, Poyatos R, Miralles DG",
+ "url": "https://doi.org/10.1038/s41467-022-29543-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E99674",
+  "#72B6A0",
+  "#FF0000",
+  "#FFCCCC",
+  "#FF7676",
+  "#AA7B67"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Summary of in situ validation of the hybrid and process-based models. a, b Violin plots showing the distribution of the Kling-Gupta Efficiency (KGE) metric for the transpiration stress factor (St) and evaporation (E), respectively, calculated for all flux tower and sap flow measurement sites. The KGE distribution for the hybrid and process-based models are classified according to short and tall vegetation types. The dashed lines represent the median (large dashes) and the interquartile range (small dashes). The red line represents a KGE value of -0.41, above which a model prediction or simulation is considered better than the mean seasonal cycle. For the sap flow sites, transpiration estimates (Et) instead of E are used.",
+ "w": 1800,
+ "h": 867
+}

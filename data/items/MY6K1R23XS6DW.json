@@ -1,0 +1,36 @@
+{
+ "id": "MY6K1R23XS6DW",
+ "title": "Fixed and fluctuating warming reduced the overall-community stochasticity",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Legacies of temperature fluctuations promote stability in marine biofilm communities",
+ "authors": "Rindi L, He J, Miculan M, Dell'Acqua M, Pè ME, Benedetti-Cecchi L",
+ "url": "https://doi.org/10.1038/s41467-025-57258-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#33B29F",
+  "#63769F",
+  "#EA6E5D",
+  "#E1429F",
+  "#33796E",
+  "#7E54CC"
+ ],
+ "hues": [
+  "teal",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Fixed and fluctuating warming reduced the overall-community stochasticity. Time series of the phylogenetic Normalized Stochasticity Ratio (NST) under different temporal warming regimes. In the boxplots, the central line indicates the mean, the box spans the interquartile range (25th–75th percentiles), whiskers extend to the 10th–90th percentiles and individual points represent outliers. For controls and extreme-only treatments, n = 3; for the fixed warming treatment, n = 2 at the first sampling and n = 3 thereafter. Before the imposition of extreme temperatures, the control condition is shown as the average of six plots (n = 6; three extreme-only plus three control plots), while the fluctuating treatment is the average of nine plots (n = 9) from three fluctuating sequences (fluct-s1, fluct-s2, and fluct-s3). Separate trajectories for the control and extreme-only treatments are shown in Supplementary Fig. 7. Values in the boxplots are derived from n(n−1)/2 pairwise NST comparisons (see Methods). Statistical significance is indicated by asterisks (*p < 0.05, **p < 0.01, ***p < 0.001) based on a one-sided bootstrap test (n = 1000), with p-values adjusted for multiple comparisons at each sampling date using the false discovery rate (FDR) procedure. To enhance clarity, significant comparisons are reported only for the 2nd and 4th sampling dates. All statistical values appear in Supplementary Table 6 (available in the Source Data), and source data are provided as a Source Data file. Pink circles denote temperature pulses, and purple down-facing arrows mark extreme temperature events.",
+ "w": 1438,
+ "h": 1111
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572X4LZOYKF",
+ "title": "Spearman’s correlations between relative abundance of methanogens and methanotrophs (type I and type II MOB) and soil physiochemical properties in the Alaska study",
+ "types": [
+  "0206",
+  "0601"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Snow & Ice",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Methane-cycling microbiomes in soils of the pan-Arctic and their response to permafrost degradation",
+ "authors": "Wang H, Lindemann E, Liebmann P, Varsadiya M, Svenning MM, Waqas M, Petters S, Richter A, Guggenberger G, Barta J, Urich T",
+ "url": "https://doi.org/10.1038/s43247-025-02765-5",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F27D69",
+  "#FFB7A9",
+  "#A2BBDB",
+  "#E44B3C",
+  "#6A98C7",
+  "#4B86BB",
+  "#FFD2C9"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Spearman’s correlations between relative abundance of methanogens and methanotrophs (type I and type II MOB) and soil physiochemical properties in the Alaska study. a, b Heatmap showing correlations in 2019 (a) and 2021 (b). Asterisks indicate adjusted P values, *P < 0.05, **P < 0.01, ***P < 0.001. SOC soil organic carbon. TN total nitrogen, DTN dissolved total nitrogen, BS base saturation, MiA micro-aggregation, MaA macro-aggregation.",
+ "w": 1800,
+ "h": 1019
+}

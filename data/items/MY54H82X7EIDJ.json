@@ -1,0 +1,40 @@
+{
+ "id": "MY54H82X7EIDJ",
+ "title": "Glacier extinction in the twenty-first century",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Peak glacier extinction in the mid-twenty-first century",
+ "authors": "Van Tricht L, Zekollari H, Huss M, Rounce DR, Schuster L, Aguayo R, Schmitt P, Maussion F, Tober B, Farinotti D",
+ "url": "https://doi.org/10.1038/s41558-025-02513-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6F1F1A",
+  "#ED9128",
+  "#DF0001",
+  "#BB1321",
+  "#3E86A6",
+  "#F41F13",
+  "#FEC816",
+  "#D8671A"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Glacier extinction in the twenty-first century. The pie charts show the number of glaciers that are expected to disappear in each global region. The colour gradient indicates when this loss is projected to occur: red hues denote earlier loss, and yellow hues represent later loss. The dashed lines mark the years 2050 and 2075. For clarity, the colours are grouped into five-year intervals. In the central world map, glacier locations at the inventory date are shown in blue. The histograms around the world map compare the number and size of glaciers in 2025 (white bars) with projections for the year 2100 under the same four global warming levels (coloured bars). The height of each bar indicates the total number of glaciers within the corresponding size interval. A solid black line highlights the height of the white bars, representing the present-day distribution. The numbers of glaciers in 2025 (black font) and 2100 (Shared Socio-economic Pathway (SSP) colours) under different warming levels are listed to the top right of each histogram. Basemap from Natural Earth (https://www.naturalearthdata.com) with glacier outlines from RGI v.6.0 (ref. 27).",
+ "w": 1800,
+ "h": 2252
+}

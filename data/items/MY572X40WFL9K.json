@@ -1,0 +1,37 @@
+{
+ "id": "MY572X40WFL9K",
+ "title": "DAS recording ice fracturing and iceberg calving",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Calving-driven fjord dynamics resolved by seafloor fibre sensing",
+ "authors": "Gräff D, Lipovsky BP, Vieli A, Dachauer A, Jackson R, Farinotti D, Schmale J, Ampuero JP, Berg E, Dannowski A, Kneib-Walter A, Köpfli M, Kopp H, van der Loo E,, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09347-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EAB19D",
+  "#F5CDBA",
+  "#DA9183",
+  "#8DB9D5",
+  "#C36B68",
+  "#185060",
+  "#AACEE2",
+  "#6EA0C2"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "DAS recording ice fracturing and iceberg calving. a, Normalized DAS strain record (>20 Hz) of ice fracturing originating at the eastern part of the calving front (red cross in Fig. 1b). Blue indicates compressional, red extensional strain along the cable distance (left axis), and corresponding channels (right axis). The inset in the lower left corner shows an East–West cross-section of the fjord, resembling Fig. 1c, with cable sections used for this plot marked in red. Dotted and dashed lines indicate simulated arrival times. The dotted line indicates an acoustic wave travelling at 1,500 m s−1. The dashed line indicates an interface wave travelling at about 800 m s−1 from the sediment basin backscatter. b, Iceberg fracturing originating from the bay (red star in Fig. 1b), approximately above the cable segment at 1,400 m OD. The acoustic wave (simulated arrival as dotted line) is scattered stronger than in a. In the deep fjord sediments (OD > 3,000 m), a slower (about 500 m s−1) wave propagates further along the cable. We plot only ODs up to 5,000 m here, as this was the operational cable length at the time of the shown events. Corresponding normalized vertical component seismograms of broadband seismometers (see Fig. 1b for location) are shown at the top. c, A 10-min normalized DAS strain record filtered between 1 Hz and 10 Hz showing iceberg calving events (dark vertical bands). The top panels show the corresponding vertical seismograms (velocity) of the broadband seismometer station QJT03 (Fig. 1b), and circles indicate triggered calving events. d, Magnification into the 25-s-long record in the red marked region of c. Dashed lines (blue and orange) indicate modelled arrival times of both the Scholte wave and a faster propagating wave. At about 9 s, the Scholte-to-surfa",
+ "w": 1800,
+ "h": 1423
+}

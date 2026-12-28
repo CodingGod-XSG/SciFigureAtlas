@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7VX5HHWD",
+ "title": "Future sea-level contribution from the Antarctic Ice Sheet through 2300",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Sea Level & Coast",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "From short-term uncertainties to long-term certainties in the future evolution of the Antarctic Ice Sheet",
+ "authors": "Coulon V, Klose AK, Edwards T, Turner F, Pattyn F, Winkelmann R",
+ "url": "https://doi.org/10.1038/s41467-025-66178-w",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ECABB0",
+  "#CB4766",
+  "#F38E79",
+  "#6EB1E8",
+  "#DE8C9F",
+  "#A8CAEC",
+  "#829AC7",
+  "#2D64C0"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Future sea-level contribution from the Antarctic Ice Sheet through 2300.Future sea-level contribution from the Antarctic Ice Sheet through 2300 (in meters sea-level equivalent) in response to changes in Antarctic climate projected by four CMIP6 GCMs under emission pathways SSP1-2.6 (light/dark blue) and SSP5-8.5 (orange/red). Lines and shaded areas (in a) show the medians and 5--95% probability intervals of the calibrated probabilistic sea-level projections by the ice-sheet models Kori-ULB (solid lines and/or lighter colors) and PISM (dotted lines and/or darker colors). Two zoom-ins highlight (i) the period 1950-2100, and (ii) the historical period 1990-2020, where observations from IMBIE1 are shown for comparison (light gray line and shading). Boxes show the [5,17,50,83,95]th percentiles for the years 2100 and 2300. For comparison, IPCC-AR6 estimates6 of the Antarctic contribution to sea-level change by 2100 ([5,17,50,83,95]th percentiles) and by 2300 (17–83% percentile ranges) are given in light (SSP1-2.6) and dark (SSP5-8.5) gray. An additional error bar at 2300 indicates the SSP5-8.5 ISMIP6 model range19. Boxes in b show [5,17,50,83,95]th percentiles of the Antarctic sea-level contribution, depending on the four CMIP6 GCMs and the ice-sheet models.",
+ "w": 1800,
+ "h": 1341
+}

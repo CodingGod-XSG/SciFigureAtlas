@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8KHS2KNV",
+ "title": "Contributions of climate-related forcing (CRF) and direct human forcing (DHF) to regional occurrence of local deviations",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Streamflow",
+  "Soil Moisture"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Regionally divergent drivers behind transgressions of the freshwater change planetary boundary",
+ "authors": "Virkki V, Andersen LS, Te Wierik S, Gerten D, Porkka M",
+ "url": "https://doi.org/10.1038/s41467-026-73051-x",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4E92A4",
+  "#799CAF",
+  "#82C0C1",
+  "#9E5B99",
+  "#51B5B5",
+  "#53518A",
+  "#B883AE",
+  "#71739E"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Contributions of climate-related forcing (CRF) and direct human forcing (DHF) to regional occurrence of local deviations. The CRF and DHF contributions are based on comparison between each scenario against the baseline scenario (Fig. 3b, “Methods”), for dry streamflow deviations (a), wet streamflow deviations (b), dry soil moisture deviations (c), and wet soil moisture deviations (d). Before assessing contributions, 30-year means (1990–2019) of regional deviation occurrence are taken from annual ensemble medians to account for interannual variability. Scenario contributions are tested for statistical significance using the Wilcoxon signed rank sum test (two-sided test, significance level p = 0.05, n = 30) and further mapped to a bivariate palette using regionally typical interannual variability in the baseline scenario as a reference (σbsl; standard deviation in regional deviation occurrence under the baseline scenario during 1990–2019, insign.; insignificant) (“Methods”). The regions analysed here depict basins delineated by the HydroBASINS data set37 level 4 (n = 1280, mean area 103,000 km2; median area 60,000 km2).",
+ "w": 1800,
+ "h": 1551
+}

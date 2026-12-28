@@ -1,0 +1,38 @@
+{
+ "id": "MY572X04TFOEB",
+ "title": "Global habitat reshuffling leads to increased ship co-occurrence",
+ "types": [
+  "1001",
+  "0103"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Climate-driven global redistribution of an ocean giant predicts increased threat from shipping",
+ "authors": "Womersley FC, Sousa LL, Humphries NE, Abrantes K, Araujo G, Bach SS, Barnett A, Berumen ML, Lion SB, Braun CD, Clingham E, Cochran JEM, de la Parra R, Diamant S, et al",
+ "url": "https://doi.org/10.1038/s41558-024-02129-5",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D84C62",
+  "#509BC7",
+  "#698AB3",
+  "#FBC5A4",
+  "#B1D5E8",
+  "#E0768B",
+  "#82B6D4",
+  "#41598F"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Global habitat reshuffling leads to increased ship co-occurrence. a, EEZ marine regions coloured by degree of change in SCI from the 2005–2019 baseline years. Red represents an increase in SCI and blue a decrease for 2100 ssp585. b, Percentage change in SCI from the 2005–2019 baseline years within each EEZ marine region, sorted and coloured by decade and scenario combination. c, Mean SCI calculated across EEZ marine regions, coloured by decade and scenario combination where the black dotted line represents present-day baseline SCI (2005–2019) and the percentage change from baseline is shown above each bar.",
+ "w": 1800,
+ "h": 1246
+}

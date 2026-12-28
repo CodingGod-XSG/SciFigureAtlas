@@ -1,0 +1,31 @@
+{
+ "id": "MY6CTDI9SVKVK",
+ "title": "A schematic overview of this work",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Trillion-scale integrated framework for high-throughput materials databases and seamless sharing",
+ "authors": "Huang X, Liu Y, Shi S, Zhang Y, Liang Z, Zhou M, Fu H, Zheng L, Kang P",
+ "url": "https://doi.org/10.1038/s41467-026-78223-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#76D6FF",
+  "#C1ECFB",
+  "#042534",
+  "#4EAFD9",
+  "#0E9ED4",
+  "#407287"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 1,
+ "caption": "A schematic overview of this work. The upper part shows the high-entropy alloy case-study workflow from element selection to AI-predicted properties; the lower part shows the integrated framework comprising stateless parallel computation and lakehouse-based data management. I/O, input/output; S3, object storage compatible with the S3 protocol.",
+ "w": 1800,
+ "h": 1012
+}

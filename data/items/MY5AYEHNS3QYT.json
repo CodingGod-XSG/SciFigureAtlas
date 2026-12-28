@@ -1,0 +1,35 @@
+{
+ "id": "MY5AYEHNS3QYT",
+ "title": "Statistics of total ice amount",
+ "types": [
+  "0603"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "Sea ice records over more than a century at an observatory facing the Okhotsk coast of Hokkaido, Japan",
+ "authors": "Toyoda T, Tsukagawa K, Kimura Y, Abe H, Honda M, Yamada Y, Amano M, Tachibana Y, Sawa Y, Morimoto K, Ueda H, Iwamoto K, Itoh K, Shido F, Tada H, Kaneko H, Toyam, et al",
+ "url": "https://doi.org/10.1038/s41597-025-05277-1",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#450154",
+  "#B9DC2A",
+  "#268D88",
+  "#39518C",
+  "#F9E726",
+  "#462574",
+  "#7ECE51",
+  "#41BA69"
+ ],
+ "hues": [
+  "green",
+  "purple",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Statistics of total ice amount. (a) Daily total ice amount time series in 10th quantile. x-axis denotes year and y-axis denote day of year. (b,c) Weighted center (b) and accumulated SIC (c) of the total ice for each year (black line). Validation metrices, level shift (unit in day; right axis), trend shift (day/year), and standard deviation (STD) shift (day) from the previous 15 years to the following 15 years are plotted by red, green, and blue lines, respectively.",
+ "w": 1800,
+ "h": 976
+}

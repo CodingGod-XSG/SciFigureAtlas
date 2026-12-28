@@ -1,0 +1,35 @@
+{
+ "id": "MY58KDCV12P6H",
+ "title": "Oxygen isotope distributions of modern low-18O magmas",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Latitude-constrained low-&lt;sup&gt;18&lt;/sup&gt;O magmatism links plate motion to Earth's hydrosphere-lithosphere cycle",
+ "authors": "Huang Y, Wang XL, Bindeman IN, Spencer CJ, Mitchell RN, Xu ZQ",
+ "url": "https://doi.org/10.1126/sciadv.aeg2420",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCE1BE",
+  "#89AECE",
+  "#DAB29E",
+  "#B0827D",
+  "#F5A241",
+  "#4B83FF"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Oxygen isotope distributions of modern low-18O magmas. The range and variability of δ18Omelt for modern low-18O magmas in non-arc settings (A) and arc settings (B). Box plots display median, 25th and 75th percentiles. Whiskers extend to the most extreme data points within 1.5× the interquartile range (IQR) from the hinges. Shaded areas represent the density distributions of δ18Omelt for modern low-18O magmas. Orange bar represents the range of oxygen isotope composition of fractional crystallization (FC)–dominated magmas in closed-system, exhibiting δ18Omelt values ranging from +5.5 to +7.5‰ with SiO2 contents between 45 and 75% (3, 10). The plotted δ18Omelt values are whole-rock or volcanic-glass proxies, or mineral-based estimates of parental melt composition, as specified for each sample in data S1. TMC, Timber Mountain Complex; SRP, Snake River Plain.",
+ "w": 1800,
+ "h": 633
+}

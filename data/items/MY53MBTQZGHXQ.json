@@ -1,0 +1,41 @@
+{
+ "id": "MY53MBTQZGHXQ",
+ "title": "Proposed climate geoengineering techniques focused on in this review, placed in the context of mitigation efforts",
+ "types": [
+  "0702",
+  "1004"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Vegetation & Ecosystem",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Evaluating climate geoengineering proposals in the context of the Paris Agreement temperature goals",
+ "authors": "Lawrence MG, Schäfer S, Muri H, Scott V, Oschlies A, Vaughan NE, Boucher O, Schmidt H, Haywood J, Scheffran J",
+ "url": "https://doi.org/10.1038/s41467-018-05938-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9D403",
+  "#93C7DF",
+  "#18A4C8",
+  "#D3D79F",
+  "#81A528",
+  "#BBDCEB",
+  "#FAE164",
+  "#AE2543"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Proposed climate geoengineering techniques focused on in this review, placed in the context of mitigation efforts. a Mitigation is defined here as reducing the amount of CO2 and other climate forcers released into the atmosphere by either reducing the source activities (e.g., less energy consumption), increasing efficiency (thus reducing emissions per unit of the activity, e.g., kWh of energy produced), or removing forcers like CO2 directly at the source prior to their emission, e.g., from the concentrated stream of CO2 at power or industrial plants. For the latter, the captured CO2 can either be stored subsurface (CCS—carbon capture and storage), or utilized in long-lived materials such as carbonate-based cement (CCU—carbon capture and utilization). b In contrast to mitigation (including CCS and CCU), carbon dioxide removal (CDR) aims to reduce the amount of CO2 after it has been emitted into the ambient atmosphere, thus reducing greenhouse warming due to the absorption of terrestrial radiation (red arrows). The main proposed techniques are based on uptake of CO2 either by photosynthesis (techniques 1–5) or by abiotic chemical reactions (techniques 6 and 7), followed by storage of the carbon in various biosphere or geosphere reservoirs. c Radiative forcing geoengineering techniques aim to modify the atmosphere-surface radiative energy budget in order to partly counteract global warming, by two distinct approaches: increasing the amount of solar shortwave radiation (yellow arrows) that is reflected back to space (techniques 8, 9, 11, and 12), or increasing the amount of terrestrial longwave radiation which escapes to space (technique 10). The focus of this class of techniques is on inducing a negative radiative forcing (i.e., cooling). Thus, in place of the commonly use",
+ "w": 1800,
+ "h": 1323
+}

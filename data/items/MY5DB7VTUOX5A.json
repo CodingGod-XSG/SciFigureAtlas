@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7VTUOX5A",
+ "title": "Circumglobal impacts of the enhancing upstream-downstream zonal consistency in the Eurasian jet",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Record-breaking emergence of upstream-downstream zonal-consistent variation in the Eurasian jet axis",
+ "authors": "Lin L, Hu C, Chen D, Wu R, Lian T, Chen Q, Wu Z, Yang S",
+ "url": "https://doi.org/10.1038/s41467-026-68772-y",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6E9BB",
+  "#F1CC5C",
+  "#EB3A2A",
+  "#4F9943",
+  "#F4B32C",
+  "#905A15",
+  "#FD06FB",
+  "#99CA85"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Circumglobal impacts of the enhancing upstream-downstream zonal consistency in the Eurasian jet.a Regression map of 200-hPa geopotential height (shading; units: gpm) and meridional wind (contour; units: m s−1) against the projected Eurasian subtropical westerly jet index (ESWJ) during the second period (P2), with 95% confidence hatched. Vectors represent the regressed wave activity flux (WAF; units: m−2 s−2) at 200 hPa. b Regression map of heatwave frequency based on the net effective temperature (NET-heatwave; shading; unit: days month−1) over western Europe against the projected ESWJ index during P2, with 95% confidence stippled. Contours represent the regressions of the Standardized Precipitation Evapotranspiration Index (SPEI) anomalies, with 95% confidence hatched. c Similar to (b), but for North America.",
+ "w": 1800,
+ "h": 1449
+}

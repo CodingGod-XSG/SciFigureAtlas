@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDE7CIW4V",
+ "title": "Conceptual framework illustrating how plant carbon inputs, mineral association, and microbial processing jointly regulat",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Declines in organic matter persistence with increased soil carbon",
+ "authors": "Zhao G, Liang C, Liu Z, Cong N, Zheng Z, Bai E, Zhu J, Zhao B, Zhu Y, Cai M, Duan X, Wang H, Huang J, Zhang Y, Trumbore S",
+ "url": "https://doi.org/10.1038/s41467-026-75185-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#754223",
+  "#552814",
+  "#E3D4B5",
+  "#42B5E0",
+  "#F5892D",
+  "#8B5935",
+  "#6DA433",
+  "#488019"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Conceptual framework illustrating how plant carbon inputs, mineral association, and microbial processing jointly regulate soil organic matter (SOM) persistence along the soil organic carbon (SOC) gradient. In SOC-poor soils, bulk SOM is characterized by lower Δ14C values (apparent older carbon) and relatively higher indices of mineral association and chemical resistance, indicating stronger apparent persistence. As SOC increases under higher plant inputs, bulk Δ14C increases and MAOC:POC declines, reflecting a growing contribution of faster-cycling particulate pools and more chemically labile compounds. Microbial traits (e.g., higher F:B ratios, higher oxidase-to-hydrolase ratios, and higher CUE) covary with this shift, consistent with intensified processing of fresh inputs and enhanced carbon throughput. Together, these patterns suggest that SOC accrual under high-input conditions can coincide with reduced persistence because gains in SOC are increasingly dominated by younger, rapidly cycling carbon, even though mineral-associated stabilization remains operative. Mineral-associated organic carbon to particulate organic carbon ratio (MAOC:POC); F:B, the ratio of fungi to bacteria; G + : G-, the ratio of Gram-positive bacteria to Gram-negative bacteria; CUE, carbon use efficiency; O:H, the ratio of oxidase to hydrolase; MAOM, mineral-associated organic matter; POM, particulate organic matter.",
+ "w": 1800,
+ "h": 1647
+}

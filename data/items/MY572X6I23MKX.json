@@ -1,0 +1,39 @@
+{
+ "id": "MY572X6I23MKX",
+ "title": "Zonally asymmetric changes in ACC strength across the Southern Ocean",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Ocean",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Zonally asymmetric changes in the Antarctic Circumpolar Current strength over the past million years",
+ "authors": "Wu S, Mazaud A, Michel E, Erb MP, Stocker TF, Amsler HE, Le Tallec-Carado P, Lamy F, Jaccard SL",
+ "url": "https://doi.org/10.1038/s41561-025-01901-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6C7FBC",
+  "#90AACC",
+  "#584895",
+  "#840A0F",
+  "#030280",
+  "#49194F",
+  "#0303FD",
+  "#5316CE"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Zonally asymmetric changes in ACC strength across the Southern Ocean. a, Proxy-based reconstructions of the ACC variability across the Southern Ocean based on sediment cores retrieved nearby or southwards of the NB. Blue markers indicate a weakened ACC strength during interglacial periods; red dots denote a strong ACC strength. Grey dots indicate no substantial changes in ACC flow speed. The symbols used are dots for SS-based, diamonds for magnetic grain-based, and triangles for benthic foraminifer-based reconstructions (Supplementary Table 1). Yellow and blue lines indicate winter sea ice (WSI) edge with 15% sea-ice concentration at modern (M-WSI) and the Last Glacial Maximum (LGM-WSI), respectively36,37. b, Benthic foraminifera oxygen isotope LR04 stack63. c, Sea-salt sodium (ssNa) flux from the EPICA Dome C core, a proxy for WSI extent64. d, ACC strength variations at site MD11-3354 (blue) in the South Indian. e, ACC strength variations in the Southwest Indian, the Agulhas Plateau Composite, including sediment cores MD02-2588 and IODP U1475 (dark blue)21. f, Western boundary current variations at site ODP1123 (purple) east of New Zealand in the southwest Pacific55. g, ACC strength variations at IODP sites U1540 (orange), U1541 (red) in the Central South Pacific18. h, ACC strength variations at site PS97/093 (maroon) in the southeast Pacific30. The dashed lines indicate the Holocene mean level of the ACC strength. Vertical grey bars and even numbers mark the glacial stages. Basemap in a from GMRT62 with data from GODAS61 under a Creative Commons license CC BY 4.0.",
+ "w": 1800,
+ "h": 1852
+}

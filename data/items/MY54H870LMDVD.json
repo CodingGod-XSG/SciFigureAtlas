@@ -1,0 +1,39 @@
+{
+ "id": "MY54H870LMDVD",
+ "title": "Break-down of projected ESL contributions and of their uncertainty",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Climate Projection",
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Global probabilistic projections of extreme sea levels show intensification of coastal flood hazard",
+ "authors": "Vousdoukas MI, Mentaschi L, Voukouvalas E, Verlaan M, Jevrejeva S, Jackson LP, Feyen L",
+ "url": "https://doi.org/10.1038/s41467-018-04692-w",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF4AA",
+  "#B2D0E4",
+  "#FCB2A9",
+  "#88C1CE",
+  "#EE887A",
+  "#BD84BE",
+  "#FCB463",
+  "#FEED6E"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Break-down of projected ESL contributions and of their uncertainty. Projected increase of the 100-year ESL from changes in climate extremes, the high tide water level, as well as from SLR contributions from Antarctica, land-water, Greenland, glaciers, dynamic sea level (DSL), glacial isostatic adjustment (GIA), and steric-effects (a, b); variance (in m2) in components (c, d) and fraction of components’ variance in global ESL change (e, f); under RCP4.5 (a, c, e) and RCP8.5 (b, d, f). Colors represent different components as in the legend and values express the global mean of the median",
+ "w": 1800,
+ "h": 1253
+}

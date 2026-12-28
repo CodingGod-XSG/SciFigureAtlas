@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6KYIZC5H",
+ "title": "Overview of our inhibitor discovery workflow driven by CogMol, a sequence-guided deep generative foundation model",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Accelerating drug target inhibitor discovery with a deep generative foundation model",
+ "authors": "Chenthamarakshan V, Hoffman SC, Owen CD, Lukacik P, Strain-Damerell C, Fearon D, Malla TR, Tumber A, Schofield CJ, Duyvesteyn HME, Dejnirattisai W, Carrique L,, et al",
+ "url": "https://doi.org/10.1126/sciadv.adg7865",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5B285",
+  "#5C9AD2",
+  "#F7E69F",
+  "#132439",
+  "#608BB3",
+  "#833819",
+  "#7AAAE0",
+  "#F8960E"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Overview of our inhibitor discovery workflow driven by CogMol, a sequence-guided deep generative foundation model. (A and B) Molecular Variational AutoEncoder (VAE) training on large-scale chemical SMILES (x) data and mapping of existing protein-ligand affinity relations on the VAE latent space (z) by training a binding predictor, respectively. For the latter, we leverage pretrained neural network (NN) embeddings of a large volume of protein sequences. (C) Schematic representation of Controllable Latent (attribute) Space Sampling (CLaSS), which samples from the model of VAE latent vectors by using the guidance from a set of molecular property predictors (e.g., protein binding) such that, for a given target protein sequence, sampled z vectors corresponding to strong target binding affinity are accepted, while vectors corresponding to weak target binding affinity are rejected. The accepted z vectors are then decoded into molecular SMILES. (D) Candidates are then ranked and filtered according to chemical properties, docking score to target structure, and predicted retrosynthetic feasibility and toxicity. (E) A small set of prioritized molecules are synthesized, followed by wet laboratory testing in specific in vitro assays to confirm target inhibition. (F) In the present case, for each target, of the four molecules tested, two showed promising levels of inhibition. The hit discovery rate reported is therefore the fraction of the AI-designed compounds that were synthesized and experimentally tested, which showed inhibition in target-specific assays. We also report approximate sample sizes and timeline for each stage of our discovery workflow. Note the timeline does not include the training and testing of the generative and predictive machine learning models.",
+ "w": 1800,
+ "h": 1063
+}

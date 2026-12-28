@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6J1NLBNT",
+ "title": "Overview of the Merizo network",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Merizo: a rapid and accurate protein domain segmentation method using invariant point attention",
+ "authors": "Lau AM, Kandathil SM, Jones DT",
+ "url": "https://doi.org/10.1038/s41467-023-43934-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#272D69",
+  "#A089BF",
+  "#96A5D6",
+  "#5065AC",
+  "#274A99",
+  "#F5AD9D"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Overview of the Merizo network. a Summary of the network architecture. Network inputs to the IPA encoder are the single and pairwise representations and backbone frames in the style of AlphaFold2. The IPA encoder comprises six weight-shared blocks, each containing a single IPA block with RoPE positional encoding, and a bi-GRU transition block. N denotes the residue count in a given target, and k denotes the maximum number of assignable classes, set to 20. The encoder returns an updated single representation which is decoded by a masked transformer decoder. b Summary of the masked transformer decoder. In the decoder, learnable domain mask embeddings d are concatenated to the single representation and passed through a 10-layer MHA stack with ALiBi positional encoding. The attention-treated output is split to recover updated single and domain mask embeddings, and each are passed through a linear layer followed by normalisation. Domain mask predictions are made via calculating the inner product between the updated single representation s’’ and the conditioned domain embeddings d’. The positions of NDRs are predicted by passing s’’ through a two-layer bi-GRU followed by projection into two dimensions. To make per-domain pIoU predictions, the predicted domain mask tensor is split according to the predicted domain and is passed through a two-layer bi-GRU, followed by projection into one dimension to produce a single pIoU value for each domain. ndom represents the number of predicted domains.",
+ "w": 1800,
+ "h": 1642
+}

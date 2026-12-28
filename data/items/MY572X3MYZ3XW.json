@@ -1,0 +1,38 @@
+{
+ "id": "MY572X3MYZ3XW",
+ "title": "Probabilistic pipeline for spatiotemporal downscaling of multiple variables",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Machine Learning"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "A Generative Framework for Probabilistic, Spatiotemporally Coherent Downscaling of Climate Simulation",
+ "authors": "Schmidt J, Schmidt L, Strnad FM, Ludwig N, Hennig P",
+ "url": "https://doi.org/10.1038/s41612-025-01157-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4D95D4",
+  "#F6F3A9",
+  "#8CCFA8",
+  "#F8A35F",
+  "#FAD082",
+  "#B9E2A2",
+  "#5AB2AB",
+  "#EB6748"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Probabilistic pipeline for spatiotemporal downscaling of multiple variables. This work introduces a probabilistic downscaling framework that jointly predicts fine-scale and spatiotemporally consistent time series for multiple variables from coarse ESM simulations. This schematic outlines the framework. Only one exemplary variable is shown for visual clarity. A A score model is trained on sequences of reanalysis data. This is the centerpiece of the diffusion model that learns to reproduce the fine-scale spatial and temporal patterns. Note that ESM simulations are not part of the training process. B From any ESM (e.g., CMIP6), select and pre-process an ensemble run (e.g., MPI-HR) for downscaling. A bias-correction step that mitigates distributional deviations between climate output and reanalysis data can be applied as a pre-processing step. C This part establishes a relationship between coarse climate simulations and the (fine-scale) output space of the model. The observation model defines how the observed quantity (YESM) is generated---or observed---from the inferred quantity (Xreanalysis). The observation model is key to impose a constraint onto the generative model such that its samples adhere to the established relationship. D The model generates time series that preserve the statistics of the coarse climate input. During the generative process, the trained score model (A) is conditioned, i.e., the predictions are informed by the conditioning information (B), such that they adhere to the relationship established by the observation model (C).",
+ "w": 1800,
+ "h": 1028
+}

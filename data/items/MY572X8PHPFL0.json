@@ -1,0 +1,39 @@
+{
+ "id": "MY572X8PHPFL0",
+ "title": "Transition responses in the Amazon forest system with respect to global warming and deforestation",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Deforestation-induced drying lowers Amazon climate threshold",
+ "authors": "Wunderling N, Sakschewski B, Rockström J, Flores BM, Hirota M, Staal A",
+ "url": "https://doi.org/10.1038/s41586-026-10456-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#90D182",
+  "#FCCEB5",
+  "#EAA455",
+  "#AADB9E",
+  "#F5D271",
+  "#FAECA0",
+  "#DE7452",
+  "#67352A"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Transition responses in the Amazon forest system with respect to global warming and deforestation. a, Transition response to global warming only following an SSP2-4.5 emission scenario throughout the twenty-first century (time series) with average transition risks as a solid red line. The vertical pink shaded area with the hollow circle denotes the point at which the transition response is mapped out across the Amazon forest system (here, for a warming level of 2.8 °C, average from 2090 to 2099; see the map). b,c, The same but for SSP3-7.0 (average from 2090 to 2099, 4.0 °C; b) and SSP5-8.5 (average from 2090 to 2099, 4.9 °C; c). Individual contributions to the transition risks from MAP and MCWD are shown in Extended Data Fig. 5. d–f, The transition risks for SSP2-4.5 (average from 2026 to 2035, 1.5 °C; d), SSP3-7.0 (average from 2035 to 2044, 1.9 °C; e) and SSP5-8.5 (average from 2026 to 2035, 1.7 °C; f) including deforestation (hatched) pathways in addition to climate change. For all time series, the shading denotes the standard deviation of the transitioned area.",
+ "w": 1800,
+ "h": 1626
+}

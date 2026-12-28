@@ -1,0 +1,35 @@
+{
+ "id": "MY5F72NOBSQDX",
+ "title": "Projected U.S. electricity generation through 2035",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate Action",
+ "year": 2024,
+ "paper": "High-ambition climate action in all sectors can achieve a 65% greenhouse gas emissions reduction in the United States by 2035",
+ "authors": "Zhao A, O'Keefe KTV, Binsted M, McJeon H, Bryant A, Squire C, Zhang M, Smith SJ, Cui R, Ou Y, Iyer G, Kennedy S, Hultman N",
+ "url": "https://doi.org/10.1038/s44168-024-00145-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5F8591",
+  "#97C1DD",
+  "#F6F5B4",
+  "#456A85",
+  "#CBAE8D"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Projected U.S. electricity generation through 2035.Electricity generation is shown in units of terawatt hours (TWh) under (a) Current Policies and (b) Enhanced Ambition. By 2035, electricity generation reaches 50% renewable and 78% clean under the Current Policies scenario, and 57% renewable and 96% clean under the Enhanced Ambition scenario. Renewable sources include solar and wind technologies. Clean sources include solar, wind, geothermal, nuclear, hydropower, and biomass and CCS technologies.",
+ "w": 1800,
+ "h": 1282
+}

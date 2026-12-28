@@ -1,0 +1,40 @@
+{
+ "id": "MY552EBGYXRGJ",
+ "title": "Global maps of coastal groundwater discharge and comparison with surface water discharge",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Groundwater",
+  "Sea Level & Coast",
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Fresh groundwater discharge insignificant for the world's oceans but important for coastal ecosystems",
+ "authors": "Luijendijk E, Gleeson T, Moosdorf N",
+ "url": "https://doi.org/10.1038/s41467-020-15064-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F98B61",
+  "#0D69AA",
+  "#ADE0B9",
+  "#338EBD",
+  "#4FA7CA",
+  "#C36F4F",
+  "#78BFCC",
+  "#114D88"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Global maps of coastal groundwater discharge and comparison with surface water discharge. The maps show that the flow of groundwater to the oceans is highly variable, dominated by localized hotspots, and can locally be a source of water that rivals surface water discharge. a Coastal groundwater discharge (CGD), and b CGD divided by the surface water flux to the oceans. The coastal groundwater discharge and surface water discharge data that are shown here are available in Supplementary Data 3.",
+ "w": 1800,
+ "h": 1657
+}

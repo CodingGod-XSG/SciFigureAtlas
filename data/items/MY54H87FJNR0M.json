@@ -1,0 +1,36 @@
+{
+ "id": "MY54H87FJNR0M",
+ "title": "Permanent inundation surfaces predicted by CoastalDEM and SRTM given the median K17/RCP 8.5/2100 sea-level projection",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Flood",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "New elevation data triple estimates of global vulnerability to sea-level rise and coastal flooding",
+ "authors": "Kulp SA, Strauss BH",
+ "url": "https://doi.org/10.1038/s41467-019-12808-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B44793",
+  "#343B8E",
+  "#9C608D",
+  "#623C8D",
+  "#362B66",
+  "#672A63"
+ ],
+ "hues": [
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Permanent inundation surfaces predicted by CoastalDEM and SRTM given the median K17/RCP 8.5/2100 sea-level projection. Locations include (a) the Pearl River Delta, China; (b) Bangladesh; (c) Jakarta, Indonesia; and (d) Bangkok, Thailand. Low-lying areas isolated from the ocean are removed from the inundation surface using connected components analysis. Current water bodies are derived from the SRTM Water Body Dataset. Gray areas represent dry land. Axis labels denote latitude and longitude",
+ "w": 1800,
+ "h": 1931
+}

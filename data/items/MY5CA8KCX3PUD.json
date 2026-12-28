@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8KCX3PUD",
+ "title": "Sources of uncertainty in the future sea-level contribution from the Antarctic Ice Sheet through 2300",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Climate Projection",
+  "Sea Level & Coast",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "From short-term uncertainties to long-term certainties in the future evolution of the Antarctic Ice Sheet",
+ "authors": "Coulon V, Klose AK, Edwards T, Turner F, Pattyn F, Winkelmann R",
+ "url": "https://doi.org/10.1038/s41467-025-66178-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7D2D8E",
+  "#009E72",
+  "#1959BF",
+  "#ECB020",
+  "#928ECA",
+  "#C0B896",
+  "#6EB0C1"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Sources of uncertainty in the future sea-level contribution from the Antarctic Ice Sheet through 2300.Explained variance (i.e., the fraction of total variance) in the Antarctic ice-sheet contribution to global mean sea level attributed to main effects of the ice-sheet model (purple), ocean-related parameters (green), atmosphere-related parameters (blue), CMIP6 GCMs (yellow), and their two-way interactions (lighter colors), based on ANOVA for the combined Kori-ULB and PISM ensembles. Each colored area represents the fraction of total ensemble variance explained by a given source of uncertainty or interaction over time. Fractions from all individual atmospheric and ocean-related parameters are aggregated into their respective categories. The white space above the stacked areas represents variance contributions from additional two-way and higher-order interaction terms that are not shown here, as well as residual unexplained variance. Results are shown for the Antarctic Ice Sheet (a, b), the West Antarctic Ice Sheet (c, f), the East Antarctic Ice Sheet (d, g), and the Antarctic Peninsula (e, h) under emission pathways SSP1-2.6 (a, c–e) and SSP5-8.5 (b, f–h).",
+ "w": 1800,
+ "h": 1491
+}

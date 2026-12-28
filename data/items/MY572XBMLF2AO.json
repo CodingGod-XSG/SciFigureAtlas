@@ -1,0 +1,37 @@
+{
+ "id": "MY572XBMLF2AO",
+ "title": "Map of climate sensitivity types aggregated by ecodistricts of Canada",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Shifting growth-climate limitations in Canadian forests under recent climate change",
+ "authors": "Sang Z, Hamann A, Girardin MP, Manvailer V",
+ "url": "https://doi.org/10.1038/s43247-026-03713-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B5DEA7",
+  "#E7F4B5",
+  "#F8A663",
+  "#F6C882",
+  "#7AB9AE",
+  "#E86641",
+  "#D0201F",
+  "#3386B6"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Map of climate sensitivity types aggregated by ecodistricts of Canada. Climate sensitivity types (as shown in Fig. 1) color coded from drought limited (red shades) to cold limited (blue shades). Because points for chronology sites overlap in this map, a color representing the average cluster number was also applied to each ecodistrict, where data was available from at least 10 chronologies. A breakdown of response types by three consecutive 40-year periods is provided as Supplementary Fig. 1.",
+ "w": 1800,
+ "h": 1531
+}

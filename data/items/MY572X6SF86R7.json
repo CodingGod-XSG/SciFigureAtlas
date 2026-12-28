@@ -1,0 +1,37 @@
+{
+ "id": "MY572X6SF86R7",
+ "title": "Deforestation linked to agriculture and forestry from global tree cover loss estimates (2001–2022)",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Global patterns of commodity-driven deforestation and associated carbon emissions",
+ "authors": "Singh C, Persson UM",
+ "url": "https://doi.org/10.1038/s43016-026-01305-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5AB4AC",
+  "#A40F14",
+  "#FBAD91",
+  "#810F14",
+  "#B27274",
+  "#AD575A"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Deforestation linked to agriculture and forestry from global tree cover loss estimates (2001–2022).a, Bar plot illustrating deforestation driven by agriculture and forestry activities derived from global tree cover loss estimates (refers to loss of tree canopy within a 30-m-pixel globally between 2001 and 202228; tree cover density ≥25%). The difference between tree cover loss and deforestation (that is, loss of natural forests associated with deliberate clearing of forest for commodity production) is broadly referred to as forest degradation and rotational clearing. This includes tree cover loss on managed or degraded lands established before the year 2000 (for example, rotational clearing in managed forests and plantations or loss of sparse growth on degraded land systems), but excludes the conversion of natural forests into forest plantations, which is counted as deforestation. Within this, loss of natural forests due to fires, post-year 2000, that are not followed by the establishment of commodity-driven land use is indicated with hatch patterns. Additionally, the scope of deforestation driven by agriculture and forestry activities extends to include the instances where it can be directly linked to the production of these commodities, and where it occurs independently of such production. The latter scenario is examined by evaluating the extent of this deforestation that cannot be linked to any specific commodity in the DeDuCE’s modelling framework (Extended Data Fig. 1). However, in this calculation, deforestation linked to pasture does not account for variations in cattle stocking rates or pasture productivity, which could indicate clearing for speculation (rather than production). Possible mechanisms where deforestation does not lead to the production of commoditi",
+ "w": 1800,
+ "h": 808
+}

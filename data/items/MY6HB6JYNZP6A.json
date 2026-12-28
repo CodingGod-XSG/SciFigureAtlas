@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6JYNZP6A",
+ "title": "Introduction to PNNs",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Deep physical neural networks trained with backpropagation",
+ "authors": "Wright LG, Onodera T, Stein MM, Wang T, Schachter DT, Hu Z, McMahon PL",
+ "url": "https://doi.org/10.1038/s41586-021-04223-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FADBB7",
+  "#ACDDF0",
+  "#4C75B8",
+  "#9F2020",
+  "#F1952C",
+  "#88B1D2",
+  "#EDBA87",
+  "#1D3E8D"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Introduction to PNNs.a, Artificial neural networks contain operational units (layers): typically, trainable matrix-vector multiplications followed by element-wise nonlinear activation functions. b, DNNs use a sequence of layers and can be trained to implement multi-step (hierarchical) transformations on input data. c, When physical systems evolve, they perform, in effect, computations. We partition their controllable properties into input data and control parameters. Changing parameters alters the transformation performed on data. We consider three examples. In a mechanical (electronic) system, input data and parameters are encoded into time-dependent forces (voltages) applied to a metal plate (nonlinear circuit). The controlled multimode oscillations (transient voltages) are then measured by a microphone (oscilloscope). In a nonlinear optical system, pulses pass through a χ(2)crystal, producing nonlinearly mixed outputs. Input data and parameters are encoded in the input pulses’ spectra, and outputs are obtained from the frequency-doubled pulses’ spectra. d, Like DNNs constructed from sequences of trainable nonlinear mathematical functions, we construct deep PNNs with sequences of trainable physical transformations. In PNNs, each physical layer implements a controllable physical function, which does need to be mathematically isomorphic to a conventional DNN layer.",
+ "w": 1800,
+ "h": 1387
+}

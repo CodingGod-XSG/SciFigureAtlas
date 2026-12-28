@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8LUWHYB8",
+ "title": "Schematic of annual CH4 release from thermokarst lakes during ice-melting and ice-free periods on the Tibetan Plateau",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Water Resources"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Methane emissions from thermokarst lakes must emphasize the ice-melting impact on the Tibetan Plateau",
+ "authors": "Mu C, Lei P, Mu M, Zhang C, Zhou Z, Song J, Jia Y, Fan C, Peng X, Zhang G, Yang Y, Wang L, Li D, Song C, Wang G, Zhang Z",
+ "url": "https://doi.org/10.1038/s41467-025-57745-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8BBEE6",
+  "#A9D6DF",
+  "#CFA656",
+  "#DF663A",
+  "#7ABAC8",
+  "#F7C6B1",
+  "#4A8F8E",
+  "#C1A486"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Schematic of annual CH4 release from thermokarst lakes during ice-melting and ice-free periods on the Tibetan Plateau. The total annual CH4 release includes the four parts shown in the formula. During ice-melting, CH4 release from thermokarst lakes is through both ice bubble and water storage beneath lake ice. During ice-free period, CH4 release is from diffusion and ebullition. The percent data is from the integrated analysis of field observations, showing the proportion of CH4 release from the ice bubble (5.0%), water storage (12.1%), ebullition (71.7%) and diffusion (11.2%) for the whole year. The dotted black line represents the future expansion of thermokarst lakes.",
+ "w": 1800,
+ "h": 1244
+}

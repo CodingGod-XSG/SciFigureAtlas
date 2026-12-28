@@ -1,0 +1,37 @@
+{
+ "id": "MY572WX66WSIN",
+ "title": "Estimated effects of environmental drivers on biodiversity trends",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Reservoir & Dam",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "The recovery of European freshwater biodiversity has come to a halt",
+ "authors": "Haase P, Bowler DE, Baker NJ, Bonada N, Domisch S, Garcia Marquez JR, Heino J, Hering D, Jähnig SC, Schmidt-Kloiber A, Stubbington R, Altermatt F, Álvarez-Cabri, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06400-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ED2C2C",
+  "#1E90FF",
+  "#F37C7C",
+  "#70B8FE",
+  "#AFD7FF",
+  "#E94346",
+  "#F9B8B8",
+  "#F16363"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Estimated effects of environmental drivers on biodiversity trends. a–h, Estimated effects of the mean (tmax mean) and trend (tmax slope (sl.)) of annual maximum monthly mean temperatures, mean (ppt mean) and trend (ppt sl.) of the annual cumulative precipitation, the dam impact score (dam) and the percentage of the upstream catchment covered by urban areas and cropland on site-level long-term trend estimates for taxon richness (a), abundance (b), evenness (c) and turnover (d), and functional richness (e), redundancy (f), evenness (g) and turnover (h). n = 1,816 biologically independent sites for all metrics. Positive and negative estimates are shown in blue and red, respectively. For climatic drivers, mean values refer to mean long-term values at each site and represent geographical variation; trends were calculated by regressing annual mean values against year, using the coefficient as an estimate of climatic trend and represent temporal variation. All response variables are site-level trends (that is, change in biodiversity metric over time) and all covariates were standardized to units of s.d. before analysis. A positive coefficient means that sites with higher values of the driver tended to have higher trends, although not necessarily positive trends, compared with sites with lower values of the driver. For example, trends in taxon richness were higher at sites with higher maximum mean temperatures (tmax mean) but lower at sites with higher rates of temperature increase (tmax sl.; b). The bars around the estimates indicate 80%, 90% and 95% CIs. The grey horizontal lines separate the three environmental driver groups: climate, dams and land use. Estimates of stream characteristics (stream order, flow accumulation, elevation and slope) are shown in Extended Data Fig. 6",
+ "w": 1800,
+ "h": 1111
+}

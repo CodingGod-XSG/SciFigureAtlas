@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8UU22P1O",
+ "title": "With carefully-designed masking strategies across mutli-spectral and temporal images, and temporal and spectral position",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "NeurIPS",
+ "year": 2022,
+ "paper": "SatMAE: Pre-training Transformers for Temporal and Multi-Spectral Satellite Imagery",
+ "authors": "Yezhen Cong, Samar Khanna, Chenlin Meng, Patrick Liu, Erik Rozi, Yutong He, Marshall Burke, David B. Lobell, et al",
+ "url": "https://arxiv.org/abs/2207.08051",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2E74B6",
+  "#FF7A18",
+  "#F9B380",
+  "#E03135",
+  "#8FABDC",
+  "#0E3777",
+  "#560D0E",
+  "#886958"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Figure 1: With carefully-designed masking strategies across mutli-spectral and temporal images, and temporal and spectral positional encodings, our SatMAE serves as a powerful SSL vision learner for remote sensing tasks.",
+ "w": 1800,
+ "h": 987
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7WOXEPIY",
+ "title": "The global distribution of different types of river extent changes in the early 21st century: morphological dynamics (Ty",
+ "types": [
+  "1001",
+  "0106"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Satellites reveal hotspots of global river extent change",
+ "authors": "Wu Q, Ke L, Wang J, Pavelsky TM, Allen GH, Sheng Y, Duan X, Zhu Y, Wu J, Wang L, Liu K, Chen T, Zhang W, Fan C, Yong B, Song C",
+ "url": "https://doi.org/10.1038/s41467-023-37061-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E9FEBE",
+  "#D4E4B4",
+  "#FC78DE",
+  "#024D95",
+  "#29878D",
+  "#DA8CC4",
+  "#4C0E5F",
+  "#41477B"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The global distribution of different types of river extent changes in the early 21st century: morphological dynamics (Type-M), hydrological signals (Type-H), and new reservoir-type river reaches (Type-R).a The global map of different types of changes. b, c The areal statistics of different reach types in six continents (NA North America, SA South America, EU Europe, AF Africa, AS Asia, and OC Oceania) and in the 25 mega basins. Zoom-in maps (d–i) exemplify different types of water extent changes on the Occurrence Change Intensity (OCI) map.",
+ "w": 1800,
+ "h": 1075
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY572XB5WOXTO",
+ "title": "Malaria prevalence observations from 1900 to 2016",
+ "types": [
+  "1001"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "The past and future impact of climate change on childhood malaria in Africa",
+ "authors": "Carlson CJ, Carleton T, Odoulami RC, Molitor CD, Trisos CH",
+ "url": "https://doi.org/10.1038/s41586-026-10840-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBC7D2",
+  "#37A4AB",
+  "#38659D",
+  "#414485",
+  "#58C7AD",
+  "#9CDDB9",
+  "#48838A"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Malaria prevalence observations from 1900 to 2016.a, The total number of malaria prevalence surveys in children 2–10 years of age in the twentieth and early twenty-first century, as measured by Snow et al.2 and aggregated to the first administrative unit. b, Mean reported prevalence of childhood malaria over the entire sample (1900–2016, with temporal coverage varying across space). c, Observed trends in malaria prevalence, broken down by Global Burden of Disease study regions (see main text): each point is a single survey in the original dataset (and the sample size, n, is the total number of surveys) and generalized additive models were used to construct estimated trend lines (shown in solid blue, with the grey shading showing the 95% CI of the model). The pink vertical bars indicate notable periods of successful malaria prevention intervention: the Global Malaria Eradication Programme (1955–1969) and the modern period, including the Roll Back Malaria programs and Global Technical Strategy (2000–2015).",
+ "w": 1800,
+ "h": 2274
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY572X921F39E",
+ "title": "Schematic of the AR life cycle and moisture transport",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Precipitation",
+  "River & Basin"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "Global asymmetries in the moisture origins of atmospheric river precipitation",
+ "authors": "Crespo-Otero A, Insua-Costa D, M H Deman V, Hernández-García E, López C, Míguez-Macho G",
+ "url": "https://doi.org/10.1038/s41612-026-01408-6",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D2B48C",
+  "#D52AFF",
+  "#807FFF",
+  "#2BD4FE",
+  "#3986AD"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Schematic of the AR life cycle and moisture transport. Evolution of an AR from formation in the Tropics near eastern continental margins to maturity and landfall over western continental regions. Color shading represents the amount of tropical moisture, and typical tropical contributions to AR-related precipitation are indicated on the eastern and western continents.",
+ "w": 1800,
+ "h": 978
+}

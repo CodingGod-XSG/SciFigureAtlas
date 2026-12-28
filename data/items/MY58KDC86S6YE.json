@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDC86S6YE",
+ "title": "Impacts of enhancing upstream-downstream zonal consistency on Eurasian weather/climate extremes",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Precipitation",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Record-breaking emergence of upstream-downstream zonal-consistent variation in the Eurasian jet axis",
+ "authors": "Lin L, Hu C, Chen D, Wu R, Lian T, Chen Q, Wu Z, Yang S",
+ "url": "https://doi.org/10.1038/s41467-026-68772-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEF3C6",
+  "#9ACB93",
+  "#EE3F2A",
+  "#368A3B",
+  "#68B161",
+  "#FEC456",
+  "#158BF2",
+  "#FEA52D"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Impacts of enhancing upstream-downstream zonal consistency on Eurasian weather/climate extremes. a The normalized projected Eurasian subtropical westerly jet index (ESWJ; black bar) with the western jet axis (WJA; blue curve) and eastern jet axis index (EJA; red curve). b Regression map of heatwave frequency based on the net effective temperature (NET-heatwave) against the normalized projected ESWJ index during the first period (P1), with 95% confidence hatched. c, d Similar to b, but for the Standardized Precipitation Evapotranspiration Index (SPEI) and rainfall anomalies, respectively. The blue (red) line indicates the climatology of WJA (EJA), similar to that in Fig. 1a but obtained during P1. e–g Similar to b–d, but for the second period (P2). Also, the blue (red) line is obtained during P2.",
+ "w": 1800,
+ "h": 1555
+}

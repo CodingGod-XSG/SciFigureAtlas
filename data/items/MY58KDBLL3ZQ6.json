@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDBLL3ZQ6",
+ "title": "Time series of observed GMSL and individual contributions relative to 1991–2020",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Improved closure of the global mean sea level budget from observational advances since 1960",
+ "authors": "Zheng H, Cheng L, Dangendorf S, Meyssignac B, Barnoud A, Trenberth KE, Fasullo JT, Abraham J",
+ "url": "https://doi.org/10.1126/sciadv.aea0652",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4C5BA",
+  "#D94423",
+  "#0B6B0C",
+  "#9369BB",
+  "#5CA3EA",
+  "#3B8AC1",
+  "#995006",
+  "#89B7A7"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Time series of observed GMSL and individual contributions relative to 1991–2020.The inset in the panel shows the residual of the budget (observed GMSL minus the sum of components). Shading indicates the 90% confidence intervals (CI).",
+ "w": 1269,
+ "h": 1176
+}

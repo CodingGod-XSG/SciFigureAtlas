@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72NN310RL",
+ "title": "Prioritized areas for nature’s contributions to people and biodiversity (NCP) that also have high development potential across several economic sectors",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Mapping the planet's critical areas for biodiversity and nature's contributions to people",
+ "authors": "Neugarten RA, Chaplin-Kramer R, Sharp RP, Schuster R, Strimas-Mackey M, Roehrdanz PR, Mulligan M, van Soesbergen A, Hole D, Kennedy CM, Oakleaf JR, Johnson JA,, et al",
+ "url": "https://doi.org/10.1038/s41467-023-43832-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#256AA0",
+  "#D3A117",
+  "#979C42",
+  "#12986D",
+  "#569853",
+  "#538D9F",
+  "#36847B",
+  "#E0D29E"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Prioritized areas for nature’s contributions to people and biodiversity (NCP) that also have high development potential across several economic sectors. a Prioritized areas (blue) represent areas providing 90% of current levels of NCP while also achieving all species targets. Areas with high and very high development potential (orange) and areas of overlap (green). b Prioritized areas with high development potential (areas of overlap), by economic sector. Sectors include agriculture (crops and biofuels expansion) (green); mining (metallic, non-metallic, and coal) (pink); oil and gas (conventional and unconventional) (yellow); renewable energy (concentrated solar power, photovoltaic solar, wind, and hydropower) (red); urban expansion (light blue), and “multiple sectors” where sectors overlap (dark blue).",
+ "w": 1800,
+ "h": 1874
+}

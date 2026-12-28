@@ -1,0 +1,38 @@
+{
+ "id": "MY552EC43P80Z",
+ "title": "The probability of excess forest canopy mortality in Europe’s forests related to the climatic water balance (CWB)",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Excess forest mortality is consistently linked to drought across Europe",
+ "authors": "Senf C, Buras A, Zang CS, Rammig A, Seidl R",
+ "url": "https://doi.org/10.1038/s41467-020-19924-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2C5BA",
+  "#E4A6A7",
+  "#3069A9",
+  "#D46352",
+  "#F2A380",
+  "#B11B2E",
+  "#D48F85",
+  "#86A9CD"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "The probability of excess forest canopy mortality in Europe’s forests related to the climatic water balance (CWB).Values for different levels of mortality above the values expected from the long-term mortality trend are shown, with 100% excess mortality indicating a doubling of the annual area of canopy mortality. CWB is expressed as z-score, that is 0 indicates average CWB and ±1 indicate ±1 standard deviation below/above the average. Lines present the average estimate derived from n = 8,000 random draws of the full model, that is including parameter and model uncertainty. Ribbons represent the 95% credible interval derived by splitting all random draws into n = 100 bins and repeating the calculation for each bin.",
+ "w": 1157,
+ "h": 1145
+}

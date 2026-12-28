@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5F8NCMQ0",
+ "title": "Airborne eDNA provides reliable records of organisms across all domains of life",
+ "types": [
+  "0804"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Airborne eDNA captures three decades of ecosystem biodiversity",
+ "authors": "Sullivan AR, Karlsson E, Svensson D, Brindefalk B, Villegas JA, Mikko A, Bellieny D, Siddique AB, Johansson AM, Grahn H, Sundell D, Norman A, Esseen PA, Sjödin, et al",
+ "url": "https://doi.org/10.1038/s41467-025-67676-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#285779",
+  "#DFD861",
+  "#34859E",
+  "#AA3377",
+  "#3FB29D",
+  "#7CA6CA",
+  "#79BF79",
+  "#EE7E8D"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Airborne eDNA provides reliable records of organisms across all domains of life. A Taxonomic assignments of the 2739 genera detected in the air filters, according to the NCBI taxonomy. B A circular treemap showing all metazoan genera detected in the air filters (n = 402). Their taxonomic organization is visualized by nested circles, where the outermost circles represent phyla (n = 11, labels capitalized), and the innermost represent the individual genera. C Normalized read proportions (for each week, number of reads assigned to the genus divided by the total number of reads) from eight genera. Organism illustrations by Thomas Ågren.",
+ "w": 1800,
+ "h": 1802
+}

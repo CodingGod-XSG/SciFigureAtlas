@@ -1,0 +1,35 @@
+{
+ "id": "MY572X5T4MO4A",
+ "title": "Definition of the food system and inclusion of food system elements and non-food agricultural production",
+ "types": [
+  "0602"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Food",
+ "year": 2025,
+ "paper": "Identifying the safe operating space for food systems",
+ "authors": "Te Wierik S, DeClerck F, Beusen A, Gerten D, Maggi F, Norberg A, Noone K, Schulte-Uebbing L, Springmann M, Tang FHM, de Vries W, van Vuuren D, Vermeulen S, Rock, et al",
+ "url": "https://doi.org/10.1038/s43016-025-01252-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C55811",
+  "#538235",
+  "#F4B083",
+  "#A9D18E",
+  "#CD763C",
+  "#E3BCA2"
+ ],
+ "hues": [
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Definition of the food system and inclusion of food system elements and non-food agricultural production. a, Elements (columns) of the food system that are included in our estimate of the contribution of the food system to the PBs (rows). A further breakdown of elements is given in Supplementary Table 12. Elements within ‘Agriculture’ (orange) are equal to IPCC AFOLU accounting. Light shaded boxes represent elements that are partly included. Box numbers: 1, excludes surface area of ponds (only covers 0.055 Mkm2 (ref. 82); 2, includes crop feed but excludes wild fish feed; 3, includes pasture lands but excludes seminatural extensive grazing land; 4, excludes livestock drinking water (only 2% of livestock water use)83; 5, evaporation from ponds is excluded (no data); 6, higher end of range includes biomass burning; 7, includes biomass burning from vegetation clearance in forest and peatlands. b, Estimated percentage share of non-food agricultural production (that is, crop and animal production for fibre, fuel or other industrial uses) included in our presented food system contribution estimates in Table 1. See Supplementary Table 1 and the data repository for Fig. 1 for details.",
+ "w": 1800,
+ "h": 1277
+}

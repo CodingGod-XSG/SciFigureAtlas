@@ -1,0 +1,37 @@
+{
+ "id": "MY572WY9ZH79G",
+ "title": "Assessing the adiabatic LRT either through satellite observations (SLRT) or by using a mechanistic approach that accounts for water vapour (MALRT)",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Climate velocities and species tracking in global mountain regions",
+ "authors": "Chan WP, Lenoir J, Mai GS, Kuo HC, Chen IC, Shen SF",
+ "url": "https://doi.org/10.1038/s41586-024-07264-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#450254",
+  "#F6EBB3",
+  "#471E6E",
+  "#EFC492",
+  "#3D4986",
+  "#2B768C",
+  "#26A382",
+  "#E36647"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Assessing the adiabatic LRT either through satellite observations (SLRT) or by using a mechanistic approach that accounts for water vapour (MALRT).a, An example mountain range in Taiwan with a series of elevation transects, in red, defined by the highest peak at one end of the gradients and several foothills and valleys at the other end of the gradients. The background raster layer depicts the mean elevation (in m above sea level) for each spatial unit of 0.05° (around 5 km at the equator) resolution. Details can be found in the Methods and in Extended Data Fig. 1. b, Global map of the SLRT, generated at 0.5° (around 50 km at the equator) resolution across all mountain regions worldwide (except Antarctica) using satellite observations from 2011–2020. c, Three-dimensional plot showing the effect of mean annual temperature and mean annual water vapour pressure on the absolute magnitude of the MALRT (in °C per km). d, Global map of MALRT, generated at 50-km resolution across all mountain regions worldwide (except Antarctica) using climatic data from 2011–2020. Note that the colour scheme does not show the full range of data to prevent highly skewed visualization driven by extreme outliers. Source Data",
+ "w": 1800,
+ "h": 899
+}

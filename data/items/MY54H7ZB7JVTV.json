@@ -1,0 +1,37 @@
+{
+ "id": "MY54H7ZB7JVTV",
+ "title": "Overview of the global carbon cycle for 1959–2015",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Contribution of land use to the interannual variability of the land carbon cycle",
+ "authors": "Yue C, Ciais P, Houghton RA, Nassikas AA",
+ "url": "https://doi.org/10.1038/s41467-020-16953-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#887BD7",
+  "#4EA24D",
+  "#4AA6FF",
+  "#FD954B",
+  "#5BD75B",
+  "#E9AE76",
+  "#AB7952",
+  "#F9C0C9"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Overview of the global carbon cycle for 1959–2015.a ELUC was derived from the HN2017 bookkeeping model with the intact land sink, as a residual of the global carbon budget. b All ELUC component fluxes and the intact land sink were simulated by ORCHIDEE. Note that all land fluxes by ORCHIDEE include full impacts of environmental changes and climate variations. The difference between the bottom edge of the atmosphere sink and the pink line in b indicates the mismatch between the modeled and observation-based global carbon budgets.",
+ "w": 1800,
+ "h": 916
+}

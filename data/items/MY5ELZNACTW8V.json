@@ -1,0 +1,39 @@
+{
+ "id": "MY5ELZNACTW8V",
+ "title": "Location of the Lake Hazen watershed and changes in glacier surface temperatures",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "River & Basin",
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "The world's largest High Arctic lake responds rapidly to climate warming",
+ "authors": "Lehnherr I, St Louis VL, Sharp M, Gardner AS, Smol JP, Schiff SL, Muir DCG, Mortimer CA, Michelutti N, Tarnocai C, St Pierre KA, Emmerton CA, Wiklund JA, Köck G, et al",
+ "url": "https://doi.org/10.1038/s41467-018-03685-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F53A01",
+  "#F39A04",
+  "#F47702",
+  "#AECEEA",
+  "#F3C205",
+  "#886F46",
+  "#D7A62D",
+  "#C97B2A"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Location of the Lake Hazen watershed and changes in glacier surface temperatures. Changes in summer glacier surface temperatures (°C y−1) were quantified for the months of June, July and August for the period 2000–2012. The white line delineates the boundaries of the Lake Hazen watershed, and the glaciers within it (northern Ellesmere Island, Nunavut, Canada). The catchment area to lake area ratio for Lake Hazen is 12.7. The black line delineates the boundary of Quttinirpaaq National Park, Canada’s most northerly national park",
+ "w": 1800,
+ "h": 1145
+}

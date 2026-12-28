@@ -1,0 +1,34 @@
+{
+ "id": "MY552EGZB9U5O",
+ "title": "Media article co-visibility network—individual level",
+ "types": [
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Discrepancy in scientific authority and media visibility of climate change scientists and contrarians",
+ "authors": "Petersen AM, Vincent EM, Westerling AL",
+ "url": "https://doi.org/10.1038/s41467-019-09959-4",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E44911",
+  "#48608C",
+  "#EBB19B",
+  "#F8CDBD",
+  "#924C38",
+  "#A96E5B",
+  "#EC6D3E",
+  "#F3916C"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Media article co-visibility network—individual level. Clustered representation of the co-visibility network: nodes are climate change contrarians (CCCs) and climate change scientists (CCSs) who have at least one media article associated with at least one other individual. Links are colored according to three types: links between members of the CCC (CCS) group are red (blue) and links between groups are black; the percentages of links by type are reported in parentheses (e.g., 52% of links are within the CCC group). We used a modularity-maximizing clustering algorithm48 to identify three communities, with nodes ordered along each spine according to its network centrality—as such, the most prominent individuals are located at the apex. Two communities are well mixed, whereas the third represents an extremely polarized echo chamber comprised primarily of CCC. (inset) Magnification of the apex showing the most prominent individuals",
+ "w": 1800,
+ "h": 2180
+}

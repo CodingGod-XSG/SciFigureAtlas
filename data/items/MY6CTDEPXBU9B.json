@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDEPXBU9B",
+ "title": "A schematic illustration of potential material-transport pathways through high-pressure ice layer(s) in large icy moons (left) or ocean exoplanets (right)",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Ocean",
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "How high-pressure ices on large ocean worlds can support habitability: The compatibility of amino acids into ice VI and VII",
+ "authors": "Hao J, Liu C, Liu F, Zhang C, Mondal JA, Glein CR, Cardon H, Montagnac G, Cao X, Daniel I",
+ "url": "https://doi.org/10.1126/sciadv.aec2045",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#073C7B",
+  "#AD8976",
+  "#835C3F",
+  "#81BAD9",
+  "#458BC0",
+  "#63A3CD",
+  "#FBE5AE",
+  "#EA8932"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "A schematic illustration of potential material-transport pathways through high-pressure ice layer(s) in large icy moons (left) or ocean exoplanets (right).In these large extraterrestrial oceans, amino acids and other dissolved solutes may be depleted through partitioning into the high-pressure ice mantle. Nevertheless, these building blocks of life could be transported from the silicate-ice boundary, where they are synthesized or released, through heat-pipe plumes or solid-state convection within the high-pressure ice mantle. Red arrows indicate the partitioning of amino acids between the aqueous solution and high-pressure ice phase(s).",
+ "w": 1800,
+ "h": 915
+}

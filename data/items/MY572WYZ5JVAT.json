@@ -1,0 +1,38 @@
+{
+ "id": "MY572WYZ5JVAT",
+ "title": "Violin plot of participant beliefs of four future climate outcomes grouped according to self-described expertise",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2024,
+ "paper": "Perceptions of carbon dioxide emission reductions and future warming among climate experts",
+ "authors": "Wynes S, Davis SJ, Dickau M, Ly S, Maibach E, Rogelj J, Zickfeld K, Matthews HD",
+ "url": "https://doi.org/10.1038/s43247-024-01661-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FB8C62",
+  "#8C9FCA",
+  "#64C0A3",
+  "#386E5E",
+  "#4F927D",
+  "#8A4E36",
+  "#AD6245",
+  "#D77B58"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Violin plot of participant beliefs of four future climate outcomes grouped according to self-described expertise. a Estimates of maximum warming by 2100 (°C). b Estimates of likelihood of 3 °C as a percentage. c Estimates of year of net zero CO2. d Estimates of CO2 removal in 2050 (GtCO2/year). Working Group 1 (WG1) studies the Physical Science Basis, Working Group 2 (WG2) studies impacts, adaptation and vulnerability, while Working Group 3 (WG3) studies the mitigation of climate change.",
+ "w": 1800,
+ "h": 1415
+}

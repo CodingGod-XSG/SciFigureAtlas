@@ -1,0 +1,40 @@
+{
+ "id": "MY5F72MJG90WD",
+ "title": "Schematic diagram of the mechanisms driving seasonal monsoon precipitation and runoff changes in the five monsoon regions with annual precipitation increase",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Precipitation",
+  "Vegetation & Ecosystem",
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Vegetation forcing modulates global land monsoon and water resources in a CO<sub>2</sub>-enriched climate",
+ "authors": "Cui J, Piao S, Huntingford C, Wang X, Lian X, Chevuturi A, Turner AG, Kooperman GJ",
+ "url": "https://doi.org/10.1038/s41467-020-18992-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B4866C",
+  "#FEDCCB",
+  "#91DAF6",
+  "#81A919",
+  "#0CAF70",
+  "#91502A",
+  "#F9B624",
+  "#DE907F"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Schematic diagram of the mechanisms driving seasonal monsoon precipitation and runoff changes in the five monsoon regions with annual precipitation increase. Changes in precipitation, runoff and evapotranspiration (ET) in a wet and b dry seasons. Precipitation change is divided into thermodynamic effect, vertical advection, horizontal advection and land ET components as marked (see also Methods section). The solid and open arrows (or rectangles) represent the vegetation-physiological (VEG) and radiative forcings (RAD) of rising CO2 in each process, respectively. The blue or red colour indicates if the change is beneficial (+) or adverse (−) to runoff change, respectively, rather than the sign of the change itself. The size of the arrows (or rectangles) denotes the relative magnitude of each change averaged over the five monsoon regions (hence excluding North and South America). The signs of precipitation and its component changes are generally consistent among the five monsoon regions, although there are a small number of exceptions (Supplementary Table 3). In the wet season a, RAD-induced warming dominates the increases in atmospheric precipitable water, advection and precipitation, although VEG forcing via rising CO2 also increases precipitation by enhancing atmospheric circulation (vertical advection and horizontal advection). VEG-induced land ET reduction and precipitation increase result in more water flowing as runoff. In the dry season b, RAD-induced increases in vertical advection and land ET overcome the negative impacts of horizontal advection and thermodynamic decreases, facilitating precipitation increase, although VEG exerts an adverse impact on precipitation. However, VEG-induced ET decrease still drives an increase in runoff.",
+ "w": 1800,
+ "h": 1195
+}

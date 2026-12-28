@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4RZOU0QJ",
+ "title": "Observed long-term warming trends are robust throughout the Northern Hemisphere, but snowpack trends are not",
+ "types": [
+  "1001",
+  "0403"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Evidence of human influence on Northern Hemisphere snow loss",
+ "authors": "Gottlieb AR, Mankin JS",
+ "url": "https://doi.org/10.1038/s41586-023-06794-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6394EC",
+  "#7FBF7B",
+  "#AE8DC3",
+  "#FC0000",
+  "#304873",
+  "#5F8F5C",
+  "#700000"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Fig. 1 | Observed long-term warming trends are robust throughout the Northern Hemisphere, but snowpack trends are not. a,b, Agreement across observational products (Supplementary Table 1) on the sign of trends in November–March average temperature (winter T, a) and March SWE (b) from 1981 to 2020. Numbers in bottom left show the percentage of basins with each category of agreement indicated on the colour bar. Insets: the hemispheric trends for each individual product. c–e, The trends for the four most populous river basins in North America (c), Europe (d) and Asia (e) that are generally",
+ "w": 1800,
+ "h": 1425
+}

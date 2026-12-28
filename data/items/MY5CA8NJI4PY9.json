@@ -1,0 +1,40 @@
+{
+ "id": "MY5CA8NJI4PY9",
+ "title": "Pan-Arctic map, thermokarst lake carbon cycle, and sedimentary carbon source apportionments",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Water Quality & Sediment",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Pronounced methane cycling in northern lakes coincided with a rapid rise in atmospheric CH&lt;sub&gt;4&lt;/sub&gt; during the last deglacial warming",
+ "authors": "Yan X, Liu J, Kang W, Huang X, Zhou A, Chen L, Zhang J, Dong H, Chen Z, Wu J, Holmstrand H, Rühland KM, Smol JP, Chen F, Gustafsson Ö",
+ "url": "https://doi.org/10.1126/sciadv.adt2561",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#77D0D9",
+  "#FACBCD",
+  "#436F8C",
+  "#D9E5B3",
+  "#CEAA7B",
+  "#92D7F5",
+  "#167245",
+  "#CF3936"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Pan-Arctic map, thermokarst lake carbon cycle, and sedimentary carbon source apportionments. (A) Locations of basal age records (circles color coded by age) within the pan-Arctic domain (black solid line) (5). The red star represents the studied thermokarst lake. Also shown is the distribution of modern permafrost zones (23). (B) Schematic diagram of a thermokarst lake microbial carbon cycle (87), illustrating how the microbial community within the unfrozen ground layer (Talik) degrades OM to CH4. The CH4 can escape via diffusion and ebullition (the dominant pathway, bypassing CH4 oxidation) (27). The four different carbon sources are depicted by S1 to S4. (C) BOC δ13C and F14R values of sediment samples (Materials and Methods; n = 26): The data points include only those BOC δ13C samples that have corresponding F14R measurements (white dots) and the range of endmembers for methane-related OC (red; S1), permafrost carbon (brown; S2), topsoil carbon (green; S3), aquatic OC (blue; S4) and used in a dual-isotope mixing model. (D) Trends in OC fractions from different carbon sources from sediment core (NBC19/21A) over time. The shading shows the interquartile range predicted by source apportionment. kyr, thousand years.",
+ "w": 1800,
+ "h": 1352
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4ULPKFWE",
+ "title": "Snowfall and rainfall changes in CMIP6 and difference between CMIP6 and CMIP5 snowfall and rainfall at the end of the century",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Precipitation",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "New climate models reveal faster and larger increases in Arctic precipitation than previously projected",
+ "authors": "McCrystall MR, Stroeve J, Serreze M, Forbes BC, Screen JA",
+ "url": "https://doi.org/10.1038/s41467-021-27031-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A3CDE3",
+  "#053061",
+  "#F9CCB5",
+  "#317BB6",
+  "#CE574C",
+  "#7FB7D5",
+  "#F4B394",
+  "#1A5899"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Snowfall and rainfall changes in CMIP6 and difference between CMIP6 and CMIP5 snowfall and rainfall at the end of the century. The left-hand column shows the changes in a, e snowfall and c, g rainfall at the end of the century in a, c December–February (DJF) and e, g September–November (SON) in CMIP6. Straight line hatching indicates regions where differences are not statistically significant at the 95% confidence level. The right-hand column shows the difference in b, f snowfall and d, h rainfall at the end of the century (2091–2100) relative to the start of the century (2005–2014) between CMIP5 and CMIP6 (CMIP6–CMIP5) for b, d December–February and f, h September–November. Hatching indicates statistical significance at 95% confidence level.",
+ "w": 1528,
+ "h": 2400
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4V502UY4",
+ "title": "Idealized schematic illustrating the effect of eddy advection at topographic hotspots on upwelling pathways",
+ "types": [
+  "0702",
+  "0106"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Spiraling pathways of global deep waters to the surface of the Southern Ocean",
+ "authors": "Tamsitt V, Drake HF, Morrison AK, Talley LD, Dufour CO, Gray AR, Griffies SM, Mazloff MR, Sarmiento JL, Wang J, Weijer W",
+ "url": "https://doi.org/10.1038/s41467-017-00197-0",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C8AE6F",
+  "#709FCD",
+  "#B1CAE4",
+  "#F70808",
+  "#ECCB8B",
+  "#B56755",
+  "#FAF907"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Idealized schematic illustrating the effect of eddy advection at topographic hotspots on upwelling pathways. a An idealized particle trajectory (red) follows time-mean Antarctic Circumpolar Current (ACC) streamlines (black) that flow southeastward around Antarctica from east of Drake Passage (blue surface indicating the particles’ isopycnal surface, lighter color indicating shallower depths). The trajectory crosses streamlines and upwells (yellow arrows) in regions of high eddy kinetic energy (EKE; yellow shading) at major topographic features (gray shading). This creates a superimposed southward/upward spiral as the particles shift southward and upward each time they encounter a region of high EKE. b A two-dimensional vertical cross-section of the Southern Ocean from Antarctica to 30° S, indicated by the white dashed line in a. White lines show idealized isopycnal layers shoaling and thinning toward the South. The red arrows show the trajectory entering the high EKE region associated with topography along the northernmost ACC front and exiting the region, shallower and further south (front positions indicated by dotted lines)",
+ "w": 1800,
+ "h": 995
+}

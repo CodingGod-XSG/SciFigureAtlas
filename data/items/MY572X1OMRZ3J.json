@@ -1,0 +1,32 @@
+{
+ "id": "MY572X1OMRZ3J",
+ "title": "Projected relative yield change",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature Food",
+ "year": 2025,
+ "paper": "Socio-economic factors constrain climate change adaptation in a tropical export crop",
+ "authors": "Varma V, Mosedale JR, Alvarez JAG, Bebber DP",
+ "url": "https://doi.org/10.1038/s43016-025-01130-1",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8F3C38",
+  "#9C5751",
+  "#AF827C"
+ ],
+ "hues": [
+  "red"
+ ],
+ "best": 0,
+ "caption": "Projected relative yield change. The black points show the banana-area-weighted median climate-dependent yield change between recent historical and projected future (SSP2-4.5, 2061–2080) climate. The width of the coloured bars indicates the banana-area-weighted interquartile range; the height is proportional to the total banana area in BM19. The colours indicate median change. The number of grid cells per country is given in parentheses. Individual values are shown for countries with fewer than ten grid cells. Source data",
+ "w": 1142,
+ "h": 1144
+}

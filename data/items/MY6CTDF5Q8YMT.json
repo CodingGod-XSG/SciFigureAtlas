@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDF5Q8YMT",
+ "title": "Conceptual model for the deposition of weak layers",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Preconditioning of sediment failure by astronomically paced weak-layer deposition",
+ "authors": "Wang X, Maselli V, Flessati L, Wang H, Sun Z, Wang Q, Chen J, Li Q, Alberti S, Kienast M, Xie S, Sun Q",
+ "url": "https://doi.org/10.1038/s41467-025-62493-4",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#04A6B5",
+  "#82583D",
+  "#046E93",
+  "#74B7BC",
+  "#9EAE34",
+  "#E8BE94",
+  "#3E89A1",
+  "#6492A6"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Conceptual model for the deposition of weak layers. Opal-enriched layers accumulate during falling sea levels (a) until glacial lowstands (b), when the peak in opal content and sediment supply is reached. Opal-poor layers accumulate during sea level rising to highstands with low sediment supply (c). The weak layers are shown at the interfaces between glacial and interglacial sediment layers (c, d). The size of arrows in (a) and (b) indicate the intensity of Pacific water intrusion into the SCS.",
+ "w": 1800,
+ "h": 1128
+}

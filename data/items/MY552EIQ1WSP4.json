@@ -1,0 +1,31 @@
+{
+ "id": "MY552EIQ1WSP4",
+ "title": "New Tw survivability limits for younger and older adults under shaded/indoor or sun-exposed conditions",
+ "types": [
+  "0904"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "A physiological approach for assessing human survivability and liveability to heat in a changing climate",
+ "authors": "Vanos J, Guzman-Echavarria G, Baldwin JW, Bongers C, Ebi KL, Jay O",
+ "url": "https://doi.org/10.1038/s41467-023-43121-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBFBCC",
+  "#CCCDFE",
+  "#FEBFA8",
+  "#ECE784"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "New Tw survivability limits for younger and older adults under shaded/indoor or sun-exposed conditions. Physiological heat stroke Tw survivability limits (thick black line), modeled across 6 h of constant exposure for young adults (a, c) and older adults (b, d) in shaded/indoor (a, b) and sun-exposed/outdoor (c, d) conditions. Zones 1 and 2 (yellow shades) represent areas of survivability, whereas zones 3–5 are non-survivable areas due to evaporative restrictions from the environment (zone 3), sweating limits (zone 4), or both (zone 5) (see also Supplementary Fig. S1). Tw = 35 °C line is shown by the thin gray line. These physiological survivability limits illustrate the environmental conditions in which the body would reach a deadly Tcore (i.e., after reaching uncompensable heat stress and accumulating enough heat to increase base Tcore by 6 °C, from 37 °C (normothermia) to 43 °C (heat stroke)). (See Supplementary Figs. S2 and 3 for vapor pressure and specific humidity on y-axis, respectively). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1798
+}

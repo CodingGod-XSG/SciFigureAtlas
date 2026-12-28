@@ -1,0 +1,37 @@
+{
+ "id": "MY572X0GIKM8R",
+ "title": "Palaeozoic CO2 from different proxies",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Paleoclimate"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Rapid rise in atmospheric CO&lt;sub&gt;2&lt;/sub&gt; marked the end of the Late Palaeozoic Ice Age",
+ "authors": "Jurikova H, Garbelli C, Whiteford R, Reeves T, Laker GM, Liebetrau V, Gutjahr M, Eisenhauer A, Savickaite K, Leng MJ, Iurino DA, Viaretti M, Tomašových A, Zhang, et al",
+ "url": "https://doi.org/10.1038/s41561-024-01610-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9AD9DD",
+  "#99C08C",
+  "#FBD5C0",
+  "#6BA59D",
+  "#CE9A32",
+  "#E93E28",
+  "#7F57C0",
+  "#028B6B"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Palaeozoic CO2 from different proxies. Boron: this study and ref. 17; palaeosols: refs. 1,13,25,49; phytoplankton: ref. 50; plants: ref. 51; stomata: refs. 1,13,25 (and references therein). The error bars show 16% and 84% confidence intervals. LOME, Late Ordovician Mass Extinction; LDME, Late Devonian Mass Extinction; PTME, Permian–Triassic Mass Extinction. C., Cambrian; T., Triassic; Mes., Mesozoic.",
+ "w": 1607,
+ "h": 1058
+}

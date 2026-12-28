@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7YVSBNME",
+ "title": "Cropping calendars for cowpea, maize, millet, rice, and sorghum in Mali based on this dataset1 - all waves (top row), co",
+ "types": [
+  "0603"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "African Crop Calendar: A geo-referenced dataset of crop growing seasons across diverse agro-ecological regions",
+ "authors": "Waha K, Rötzer S, De Vos K, Grewer U, Tomes A, Mechiche-Alami A",
+ "url": "https://doi.org/10.1038/s41597-026-07906-9",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FF8C00",
+  "#598C28",
+  "#83A85E",
+  "#9DBE87",
+  "#FBB362",
+  "#FCDAB3",
+  "#FD9B2F"
+ ],
+ "hues": [
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Cropping calendars for cowpea, maize, millet, rice, and sorghum in Mali based on this dataset1 - all waves (top row), compared to FAO GIEWS (middle row) and USDA (lower row) cropping calendars. Green indicates planting/sowing, grey indicates growing, and orange indicates harvesting. FAO GIEWS and USDA crop calendar indicate the month of planting, growing and harvesting. Our dataset indicates the share of crop area planted, growing or harvested in each month. Maps show the location of households cultivating each crop in our dataset. National estimates are not weighed to admin level representativeness in the data.",
+ "w": 1800,
+ "h": 1996
+}

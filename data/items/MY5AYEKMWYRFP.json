@@ -1,0 +1,32 @@
+{
+ "id": "MY5AYEKMWYRFP",
+ "title": "Global and regional potential lake volumes in km3 under present-day ice cover by Randolph Glacier Inventory glacier region",
+ "types": [
+  "0203",
+  "0103"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global glacier-free topography reveals a large potential for future lakes in presently ice-covered terrain",
+ "authors": "Frank T, van Pelt WJJ, Rounce DR, Jouvet G, Hock R",
+ "url": "https://doi.org/10.1038/s41467-026-72548-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B0E0E6",
+  "#7B9CCB",
+  "#566A95"
+ ],
+ "hues": [
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Global and regional potential lake volumes in km3 under present-day ice cover by Randolph Glacier Inventory glacier region. Shaded polygons show Randolph Glacier Inventory glacier regions. Glacier cover is indicated in light grey.",
+ "w": 1800,
+ "h": 1235
+}

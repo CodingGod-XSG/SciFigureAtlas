@@ -1,0 +1,40 @@
+{
+ "id": "MY5FWR75LZ0CW",
+ "title": "Cumulative potential climate benefits of large-scale seaweed farming",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Ocean",
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Urban & Population"
+ ],
+ "venue": "Nature Plants",
+ "year": 2023,
+ "paper": "Economic and biophysical limits to seaweed farming for climate change mitigation",
+ "authors": "DeAngelo J, Saenz BT, Arzeno-Soltero IB, Frieder CA, Long MC, Hamman J, Davis KA, Davis SJ",
+ "url": "https://doi.org/10.1038/s41477-022-01305-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5D5F9B",
+  "#B5DA57",
+  "#67CE81",
+  "#F7DA3D",
+  "#139FA6",
+  "#3E76A0",
+  "#EEEEA8",
+  "#B8E498"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Cumulative potential climate benefits of large-scale seaweed farming. a,b, Total GHG emissions avoided (a) or carbon sequestered (b) each year could reach gigaton scales if seaweed were farmed over large areas of the ocean. Bars show the potential climate benefits as a function of the lowest-cost ocean area (0.1% of ocean area is roughly 360,000 km2, nearly the area of Germany and 130 times the total area of current seaweed farms), and colours indicate the average cost (or profit) per tCO2-eq emissions avoided or tCO2 sequestered using optimistically low net costs (5th percentile) from ambient-nutrient simulations. Supplementary Figs. 10 and 11 show cumulative potential and costs at the median and in limited-nutrient simulations.",
+ "w": 1800,
+ "h": 983
+}

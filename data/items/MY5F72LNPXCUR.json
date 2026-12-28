@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72LNPXCUR",
+ "title": "Bay-Marsh-Forest transect demonstrates the exchange of carbon between ecosystems and the accumulation of allochthonous carbon in marshes",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Sea Level & Coast",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Climate-driven tradeoffs between landscape connectivity and the maintenance of the coastal carbon sink",
+ "authors": "Valentine K, Herbert ER, Walters DC, Chen Y, Smith AJ, Kirwan ML",
+ "url": "https://doi.org/10.1038/s41467-023-36803-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#114D22",
+  "#D19161",
+  "#5C0D04",
+  "#F6AA91",
+  "#B37040",
+  "#FADABA",
+  "#FA2D2D",
+  "#47BCFE"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Bay-Marsh-Forest transect demonstrates the exchange of carbon between ecosystems and the accumulation of allochthonous carbon in marshes. Schematic of 2D transect model of the bay-marsh-forest system representing all modeled processes (a). Geomorphic processes are indicated with black arrows, while carbon processes are in green (autochthonous, Supplementary Fig. 4) and white (allochthonous, shown in panels b and c). The coastal transect was subjected to low [2 mm yr−1] (b) and moderate [5 mm yr−1] (c) rates of sea level rise (SLR), which resulted in more allochthonous carbon (C) under high rates of SLR. Model experiments were conducted under a 50 mg L−1 sediment supply and a 1.4 m tidal range. Color shadings along scale on right indicate the amount of allochthonous carbon [g], with red representing higher carbon content. Underlying stratigraphy was generated during the model spinup. x-axis distance is relative to initial shoreline position and y-axis is relative to initial sea level. Vertical dashed lines delineate bay-marsh and marsh-forest boundary positions at the end of the model simulations. Total carbon is presented in Supplementary Fig. 5.",
+ "w": 1800,
+ "h": 1747
+}

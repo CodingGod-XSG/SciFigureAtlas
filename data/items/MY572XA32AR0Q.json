@@ -1,0 +1,38 @@
+{
+ "id": "MY572XA32AR0Q",
+ "title": "Atlantic secondary forest aboveground carbon accumulation with increasing age for each environmental region and for the whole Atlantic Forest",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Forest connectivity boosts carbon recovery in regenerating Atlantic Forests",
+ "authors": "Rosan TM, Vedovato LB, Heinrich VHA, Silva-Junior CHL, Brancalion PHS, Sitch S, Aragão LEOC",
+ "url": "https://doi.org/10.1038/s43247-026-03480-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E0C0F0",
+  "#6C833B",
+  "#912FC0",
+  "#FFD2A7",
+  "#FC7E09",
+  "#DFA1B3",
+  "#96A46E",
+  "#A655C7"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Atlantic secondary forest aboveground carbon accumulation with increasing age for each environmental region and for the whole Atlantic Forest. The environmental regions are grouped according to similarities in average annual maximum cumulative water deficit (MCWD; mm yr−1) between 1985–2020, average maximum temperature between 1985–2020 from the ERA5 dataset52, and terrain slope from the SRTM dataset56. Shading denotes the 95% confidence interval from the Chapman-Richards regrowth model60, based on the median value of the initial aboveground carbon for each age (dots in the figure). Crosses denote the median aboveground carbon of old-growth (OG) forests for each region (may include forests older than 35 years due to the data availability), and the uncertainty line represents the median and 95% CI. The legend shows the 20-year average growth rate of secondary forests in each region and the average confidence interval (±95% CI).",
+ "w": 1523,
+ "h": 1191
+}

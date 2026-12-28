@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR5MREIJW",
+ "title": "Vegetation health of cocoa, measured by NDVI",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2023,
+ "paper": "Cocoa plantations are associated with deforestation in Côte d'Ivoire and Ghana",
+ "authors": "Kalischek N, Lang N, Renier C, Daudt RC, Addoah T, Thompson W, Blaser-Hart WJ, Garrett R, Schindler K, Wegner JD",
+ "url": "https://doi.org/10.1038/s43016-023-00751-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C53E6B",
+  "#70C275",
+  "#EA6A67",
+  "#41A95D",
+  "#8FCE83",
+  "#B6DF95",
+  "#F2BEA9",
+  "#D4EDAA"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Vegetation health of cocoa, measured by NDVI.a,b, Computing NDVI per district using only locations with actual cocoa plantings diminishes biases due to other types of vegetation (a) and allows targeted actions up to the farm level when comparing at the native map resolution (b). The red dot in a indicates the approximate location in b.",
+ "w": 1800,
+ "h": 1409
+}

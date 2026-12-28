@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDBB0GU5D",
+ "title": "Controls on surface ocean ∆CH4",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Ocean",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Global ocean methane emissions dominated by shallow coastal waters",
+ "authors": "Weber T, Wiseman NA, Kock A",
+ "url": "https://doi.org/10.1038/s41467-019-12541-7",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E6211D",
+  "#FA4927",
+  "#FEF5B8",
+  "#FB9F41",
+  "#FDE083",
+  "#B60314",
+  "#FCC45C"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Controls on surface ocean ∆CH4. a Joint probability distribution for mapped ∆CH4 and seafloor depth (zsf) in coastal ocean regions (<2000 m depth). Color scale represents the frequency of gridcells with a given combination of log10(depth) and log10(∆CH4), after averaging together all 200,000 machine-learning maps. Black line is the best fit for the mapped data (∆CH4 = 67zsf−0.7, R2 = 0.55). b Scatter plot of observed ∆CH4 versus depth. Gray points show raw data; black circles with errorbars show mean ± s.d. ∆CH4 within depth bins. Red line is best fit to the binned data (CH4 = 69zsf−0.8, R2 =0.94). c, d Same as a and b, but for the relationship of mapped c and observed d ∆CH4 to net primary production (NPP) in open ocean (>2000 m depth) environments. In c, black line is the best fit for mapped data (∆CH4 = (0.5NPP − 62)/103, R2 = 0.30), and symbols represent large-scale averages (Supplementary Fig. S8). In d, black circles show mean ± s.d. ∆CH4 within NPP bins, and red line is best fit to the binned data (∆CH4 = (0.3NPP + 14)/103, R2 = 0.91)",
+ "w": 1800,
+ "h": 1667
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY572X3LAZS7E",
+ "title": "Spatially heterogeneous nature of the mantle upwelling beneath Afar",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Mantle upwelling at Afar triple junction shaped by overriding plate dynamics",
+ "authors": "Watts EJ, Rees R, Jonathan P, Keir D, Taylor RN, Siegburg M, Chambers EL, Pagli C, Cooper MJ, Michalik A, Milton JA, Hincks TK, Gebru EF, Ayele A, Abebe B, Gern, et al",
+ "url": "https://doi.org/10.1038/s41561-025-01717-0",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B08161",
+  "#EE8005",
+  "#EEC89A",
+  "#EC9E1D",
+  "#E2580C",
+  "#F3B73F",
+  "#F8CB65",
+  "#086FB1"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Spatially heterogeneous nature of the mantle upwelling beneath Afar.a, The rifts across Afar and the mantle upwelling being channelized by the rift. The lines of section X–Y–Z are those shown in panel c. Volcanic segments are shown and labelled. b, The Afar upwelling showing the dimensions of channelized flow along the three rifts (dashed lines). c, Cross sections along the RSR (line section X–Y) and MER (Y–Z) showing the distribution of chemical heterogeneities within the upwelling and how those map to the clusters shown in Fig. 5. Note that the depths of distinct features, including the lithosphere–asthenosphere boundary (LAB), are not shown to scale.",
+ "w": 1800,
+ "h": 1941
+}

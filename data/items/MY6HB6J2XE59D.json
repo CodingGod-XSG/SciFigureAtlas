@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6J2XE59D",
+ "title": "The gene regulatory network (GRN) construction module and the driver regulator identification module",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Deciphering driver regulators of cell fate decisions from single-cell transcriptomics data with CEFCON",
+ "authors": "Wang P, Wen X, Li H, Lang P, Li S, Lei Y, Shu H, Gao L, Zhao D, Zeng J",
+ "url": "https://doi.org/10.1038/s41467-023-44103-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8CDAB",
+  "#B3C6E6",
+  "#394C92",
+  "#457AA7",
+  "#94B4D5",
+  "#A9D18F",
+  "#719DC0",
+  "#5B8C3A"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The gene regulatory network (GRN) construction module and the driver regulator identification module. a A two-layer graph neural network (GNN) with multi-head attention mechanism is used for GRN construction in CEFCON. In each layer, the network is divided into in-coming and out-going networks based on the directions of message-passing, which are used as two parallel channels to consider the importance of genes as regulators and targets, respectively. The outputs of both directional networks are then concatenated together. b A contrastive learning model used to train the GNN encoder by maximizing the mutual information (MI) between the gene embeddings and their corresponding summary. The corruption operation produces the negative samples by randomly shuffling the node features. The differential gene expression level (log2 fold change) is additionally considered as a learnable scalar encoding. After convergence, the attention coefficients are then used to construct the cell-lineage-specific GRN. c The cell fate dynamics characterized by a GRN from a control theory point of view. We use two network control-based methods, i.e., minimum feedback vertex set (MFVS) and minimum dominating set (MDS), to identify the driver gene candidates on the constructed GRN. d The most crucial driver regulators (shaded areas in the Venn diagram) are selected among the driver gene candidates according to the influence scores for further analyses. The influence scores are defined based on the attention coefficients derived from the GRN constructer to measure the importance of each potential regulator. More details can be found in Methods.",
+ "w": 1800,
+ "h": 1475
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5DB7WIIK28U",
+ "title": "The thermal responses of the Kuroshio to tropical cyclones (TCs) from observations and simulations",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Tropical Cyclone",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Oceanic memory of tropical cyclones moderates the Kuroshio current",
+ "authors": "Zhang D, Ma Z, Cheng L, Lin Y, Xu F, Zhang Z, Zheng Y, Fei J, Mann ME",
+ "url": "https://doi.org/10.1038/s41467-025-62239-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A0CBE2",
+  "#76ADD6",
+  "#F57D2C",
+  "#F7BCA6",
+  "#E6836E",
+  "#F5120F",
+  "#FDAF33",
+  "#FCEBAF"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The thermal responses of the Kuroshio to tropical cyclones (TCs) from observations and simulations. a Simulated upper (50 to 100 m) and b lower (300 to 400 m) averaged potential temperature anomalies (color shading) and velocity anomalies (black; vectors) from 1993 to 2016. The red arrows represent geostrophic anomalies calculated from potential temperature anomalies. The blue line indicates the location of the section used in (c) and (d). c Simulated climatology difference of velocity and potential temperature (contours and color shading) across the section. The red and blue lines represent the averaged velocity anomalies over the upper layer and lower layer, respectively. The color shading shows the potential temperature anomalies with the climatology of the TCWIND experiment (with TC embedded) displayed by the contours. d Similar to (c) but for observed TC-induced change from HYCOM reanalysis. The results are calculated as the mean change over 120–180 days following TC passage compared to the pre-storm state, with the linear trend and seasonal cycle removed, composed of TCs within 500 km of the section center during 1993–2016. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1148
+}

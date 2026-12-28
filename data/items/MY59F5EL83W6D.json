@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5EL83W6D",
+ "title": "Structural equation modeling describing the direct and indirect effects of nutrient enrichment on ecosystem multifunctionality",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Nutrient-induced acidification modulates soil biodiversity-function relationships",
+ "authors": "Hu Z, Delgado-Baquerizo M, Fanin N, Chen X, Zhou Y, Du G, Hu F, Jiang L, Hu S, Liu M",
+ "url": "https://doi.org/10.1038/s41467-024-47323-3",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F29A7F",
+  "#3B5387",
+  "#BF0101",
+  "#009F86",
+  "#F7D9C1",
+  "#4DBAD4",
+  "#DE4534"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Structural equation modeling describing the direct and indirect effects of nutrient enrichment on ecosystem multifunctionality. a Structural equation modeling showing the effects of soil abiotic and biotic properties on ecosystem multifunctionality (Fisher’s C = 14.87; P = 0.74; df = 20). Statistical significance is based on Fisher’s C tests (two-sided) with n = 40 independent soil samples. The red and blue arrows indicate significant positive and negative effects (P < 0.05), respectively, whereas dashed arrows indicate nonsignificant relationships. Values adjacent to arrows represent standardized path coefficients. The width of arrows is proportional to the strength of path coefficients. R2 donates the proportion of variance explained. Significant levels of each predictor are *P < 0.05, **P < 0.01, ***P < 0.001. b Standardized total effects of each individual drivers on ecosystem multifunctionality derived from the SEM depicted above. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1125
+}

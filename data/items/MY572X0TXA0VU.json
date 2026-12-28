@@ -1,0 +1,36 @@
+{
+ "id": "MY572X0TXA0VU",
+ "title": "Three-dimensional view of study area with stacked elevation profiles",
+ "types": [
+  "0705",
+  "0108"
+ ],
+ "topics": [],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Dichotomy retreat and aqueous alteration on Noachian Mars recorded in highland remnants",
+ "authors": "McNeil JD, Fawdon P, Balme MR, Coe AL, Cuadros J, Turner SMR",
+ "url": "https://doi.org/10.1038/s41561-024-01634-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#548288",
+  "#A3875F",
+  "#BAA886",
+  "#93752A",
+  "#F6DF7C",
+  "#75A7A1",
+  "#3D5C77",
+  "#E05034"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Three-dimensional view of study area with stacked elevation profiles. a, A perspective view of the Arabia–Chryse dichotomy region from merged HRSC67/MOLA68 DTM, (10× exaggeration) showing the southern highlands (brown) and northern lowlands (teal). A total of 10,168 mounds12 are shown in black. The −3,000 m contour (dashed burgundy) shows the relationship between the mounds and a line of constant elevation. Transect lines (number reduced for clarity) for b are shown. b, A histogram showing elevations from 118 topographic transects. Along-stack locations and elevation ranges of bright-toned mound exposures are shown in yellow. Elevation ranges of phyllosilicate minerals on the highland plateau are shown in cyan (Al smectites) and orange (Fe/Mg-smectites), graphically demonstrating the clay compositional stratigraphy common to Noachian-aged terrains5,7,41,69,70. A normalized version where vertical fault-derived displacements in the lowlands have been removed is shown in Extended Data Fig. 1.",
+ "w": 1800,
+ "h": 2188
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY572XBNU8BYQ",
+ "title": "Map of regions with similar climate change trajectories over the last 120 years",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Shifting growth-climate limitations in Canadian forests under recent climate change",
+ "authors": "Sang Z, Hamann A, Girardin MP, Manvailer V",
+ "url": "https://doi.org/10.1038/s43247-026-03713-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#34B6C0",
+  "#0394CD",
+  "#F09309",
+  "#EED606",
+  "#144493",
+  "#D5161A",
+  "#087F3D",
+  "#F1CB94"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Map of regions with similar climate change trajectories over the last 120 years. Climate change regions were derived by clustering chronologies by similarity of changes from 1901 to 2020 in three climate variables: mean annual temperature, mean annual precipitation, and climate moisture index.",
+ "w": 1520,
+ "h": 963
+}

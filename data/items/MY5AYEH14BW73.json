@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYEH14BW73",
+ "title": "The relative contributions of environmental and anthropogenic factors to N2O emission changes from global lakes and reservoirs over different time periods",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Increased nitrous oxide emissions from global lakes and reservoirs since the pre-industrial era",
+ "authors": "Li Y, Tian H, Yao Y, Shi H, Bian Z, Shi Y, Wang S, Maavara T, Lauerwald R, Pan S",
+ "url": "https://doi.org/10.1038/s41467-024-45061-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E19650",
+  "#EF9285",
+  "#7F97D2",
+  "#D42D04",
+  "#0A0AA3",
+  "#810381",
+  "#028002",
+  "#EEB698"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "The relative contributions of environmental and anthropogenic factors to N2O emission changes from global lakes and reservoirs over different time periods. The gray bars show mean decadal N2O emissions from global lakes and reservoirs induced by five forcing factors. The colored bars and their percentages represent the relative contribution of each forcing factor to the net change of total effect for the corresponding periods. Ag-N addition represents the agricultural nitrogen additions, which includes synthetic fertilizer and manure application.",
+ "w": 1800,
+ "h": 874
+}

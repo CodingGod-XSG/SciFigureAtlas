@@ -1,0 +1,37 @@
+{
+ "id": "MY572X2XN17DE",
+ "title": "Comparative Monte Carlo results for the life-cycle carbon footprint of passenger vehicle powertrains for four future scenarios",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Battery electric vehicles show the lowest carbon footprints among passenger cars across 1.5-3.0 °C energy decarbonisation pathways",
+ "authors": "Šimaitis J, Lupton R, Vagg C, Butnar I, Sacchi R, Allen S",
+ "url": "https://doi.org/10.1038/s43247-025-02447-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2E9F2F",
+  "#2377B1",
+  "#F3801E",
+  "#4DA848",
+  "#D1302E",
+  "#41769B",
+  "#F2BEAF",
+  "#D74F4C"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Comparative Monte Carlo results for the life-cycle carbon footprint of passenger vehicle powertrains for four future scenarios. The production year is 2025 to show present-day vehicles that will be used and reach their end-of-life in 2035–2045. Results represent 5000 unique configurations computed equivalently for BEV, PHEV, HEV, and FCEV. The mean points of each scenario are displayed in their respective colour and shape, defined in the legend as “Mean average for each future scenario”. For example, a represents comparable pairwise results for a BEV and HEV. Each point reflects a BEV vs. HEV result from the equivalent configuration of the same mileage, region, lifetime, future scenario, size etc. If a point is in the HEV area of the chart (shaded light yellow, represented in the “Greater impact area” legend), then the HEV had a higher carbon footprint than the BEV in that configuration. The opposite is true if a point is in the BEV area of the chart (shaded light green). b, c show the comparison for BEV vs. PHEV and FCEV, respectively; d, e compare PHEV vs. HEV and FCEV, respectively; and f compares HEV vs. FCEV.",
+ "w": 1800,
+ "h": 1376
+}

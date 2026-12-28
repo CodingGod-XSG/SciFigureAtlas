@@ -1,0 +1,40 @@
+{
+ "id": "MY572X325U4AJ",
+ "title": "Monthly average surface wind speed and wind vector anomalies during May, June, July and August 2023",
+ "types": [
+  "0102",
+  "0106"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Drivers of the extreme North Atlantic marine heatwave during 2023",
+ "authors": "England MH, Li Z, Huguenin MF, Kiss AE, Sen Gupta A, Holmes RM, Rahmstorf S",
+ "url": "https://doi.org/10.1038/s41586-025-08903-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B1D5E7",
+  "#6AABCF",
+  "#FDDBC7",
+  "#317AB3",
+  "#D7582B",
+  "#F2A381",
+  "#B72F35",
+  "#91C2DC"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Monthly average surface wind speed and wind vector anomalies during May, June, July and August 2023.a–d, Wind speed anomalies (m s−1) are shaded and calculated relative to the 1981–2010 mean. Wind vector anomaly scale is shown in panel a, 5 m s−1. Observed estimates of wind speed and wind vectors are taken from ERA5. The +1 °C and −1 °C SST anomaly contours from Fig. 1 are overlaid in red and blue, respectively. To avoid ambiguity, the regions of anomalous warm SST are indicated by the small red tick marks added to the inner side of the +1 °C anomaly contour.",
+ "w": 1800,
+ "h": 1289
+}

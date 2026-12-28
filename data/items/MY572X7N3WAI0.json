@@ -1,0 +1,40 @@
+{
+ "id": "MY572X7N3WAI0",
+ "title": "Mean glacier melt days and date when glacier melt extent exceeds the median glacier elevation across Alaska",
+ "types": [
+  "1001",
+  "0107"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "Seasonal progression of melt and snowlines in Alaska from SAR reveals impacts of warming",
+ "authors": "Wells A, Rounce DR, Fahnestock M",
+ "url": "https://doi.org/10.1038/s41612-026-01321-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ADD9E6",
+  "#194B5B",
+  "#197976",
+  "#662D41",
+  "#994E3E",
+  "#5AA587",
+  "#C27B4F",
+  "#4D4F8A"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Mean glacier melt days and date when glacier melt extent exceeds the median glacier elevation across Alaska. Hex bar heights indicate the number of glaciers in the area and are colored by the date when the melt extent exceeds 50% of the glacier area. Inset panels show the mean glacier melt days from 2017 to 2024 for each subregion. Data are shown for descending scenes to represent melt that does not refreeze overnight. Data for ascending scenes are shown in the supplementary materials (Supplementary Fig. 3).",
+ "w": 1800,
+ "h": 1313
+}

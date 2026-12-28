@@ -1,0 +1,38 @@
+{
+ "id": "MY572WXTG5K59",
+ "title": "ACC development since the Pliocene",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Five million years of Antarctic Circumpolar Current strength variability",
+ "authors": "Lamy F, Winckler G, Arz HW, Farmer JR, Gottschalk J, Lembke-Jene L, Middleton JL, van der Does M, Tiedemann R, Alvarez Zarikian C, Basak C, Brombacher A, Dumm L, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07143-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#800380",
+  "#0302E0",
+  "#F5EBAD",
+  "#FD0102",
+  "#038080",
+  "#9F83C4",
+  "#558B96",
+  "#5036DE"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "ACC development since the Pliocene. a, Benthic foraminifera oxygen isotope stack10. Black line shows the 1-million-year smoothed isotope record. b, Modelled Antarctic ice volume46 compared with the ANDRILL (AND-1B) ice-extent reconstruction (blue = advance; red = retreat; based on ref. 12), together with modelled sediment facies in the Ross Sea, close to AND-1B (yellow = open ocean; blue = floating ice; green = grounded ice)1. c, Pliocene to Pleistocene changes in meridional and zonal SST gradients. Negative values indicate gradient increase from the Pliocene to the Holocene9. d, Relative ACC strength variations (dashed line marks Holocene level) at Site U1540 and Site U1541. Black line shows the 1-million-year smoothed ACC strength record. Plio1, Plio2 and Plio3 mark long-term ACC maxima in the Pliocene. e, Magnetic susceptibility record from a loess–palaeosol sequence at the Chinese Loess Plateau36, indicating changes in the strength of the Asian monsoon. f, North Pacific record of carbonate mass accumulation rate (MAR) at Ocean Drilling Program (ODP) Site 882, indicating changes in the strength of the PMOC38. g, Changes in the ratio of biogenic opal to CaCO3 at Site U1540 and Site U1541. h, Changes in opal MAR at ODP Site 1096, indicating sea-ice extent and AZ ocean stratification41.",
+ "w": 1183,
+ "h": 2400
+}

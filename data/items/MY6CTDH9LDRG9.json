@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDH9LDRG9",
+ "title": "Study overview. a Ultra-long (UL) and Pore-C libraries were prepared from blood of 23 individuals from four continental",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
+ "authors": "Gross C, Potabattula R, Cheng F, Leuchtenberg S, Hartung HS, Kristmann B, Buena-Atienza E, Casadei N, Ossowski S, Riess O",
+ "url": "https://doi.org/10.1038/s41467-026-80297-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A8BDDE",
+  "#ECB5A4",
+  "#2E6CB5",
+  "#50AB8F",
+  "#4E79A7",
+  "#2A9D8F",
+  "#CB573B",
+  "#D7735E"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Study overview. a Ultra-long (UL) and Pore-C libraries were prepared from blood of 23 individuals from four continental groups, including two parent-child trios, and of the HG002 reference sample, and sequenced on four PromethION R10.4.1 flow cells per genome (three UL, one Pore-C). b Reads were basecalled with Dorado in super-accuracy (SUP) mode, including 5-methylcytosine (5mC). UL reads longer than 80 kb were error-corrected with HERRO to produce high-quality (HQ) reads. c HQ and UL reads were assembled with Verkko. Pore-C reads were used for haplotype phasing and scaffolding in Verkko, and methylation at imprinted loci for parent-of-origin assignment. The schematic assembly graph shows chromosome paths with haplotype-specific nodes (blue, hap1; red, hap2) and shared nodes (gray). d Assembly results across all 23 genomes: gapless telomere-to-telomere (T2T) chromosomes, near-complete T2T scaffolds, and consensus quality value (QV) of the HG002 assembly in non-repetitive regions and genome-wide. e Downstream analyses enabled by the haplotype-resolved assemblies. SNV single nucleotide variant, TAD topologically associating domain, HOR higher-order repeat, CDR centromere dip region. Icons are schematic.",
+ "w": 1800,
+ "h": 821
+}

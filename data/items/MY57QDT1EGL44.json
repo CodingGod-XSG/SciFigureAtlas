@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDT1EGL44",
+ "title": "Relationships between DIM occurrence and species-assemblage hydraulic metrics",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Drought"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2023,
+ "paper": "Increased hydraulic risk in assemblages of woody plant species predicts spatial patterns of drought-induced mortality",
+ "authors": "Sanchez-Martinez P, Mencuccini M, García-Valdés R, Hammond WM, Serra-Diaz JM, Guo WY, Segovia RA, Dexter KG, Svenning JC, Allen C, Martínez-Vilalta J",
+ "url": "https://doi.org/10.1038/s41559-023-02180-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D96005",
+  "#E6F598",
+  "#F68E5C",
+  "#1C9E77",
+  "#FFFFBE",
+  "#9AD494",
+  "#3388BC",
+  "#D6424C"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Relationships between DIM occurrence and species-assemblage hydraulic metrics. a–h, Represented are: mean HSM (a,b), minimum HSM (c,d), HSM variance (e,f) and the number of species with HSM < 0 (g,h) excluding (a,c,e,g) and including (b,d,f,h) their interaction with biome. Results summarize 100 iterations of generalized linear models in each case. In each iteration, a different random set of background points was sampled. a,c,e,g, Boxplots show species-assemblage metrics values for pixels with mortality compared to background locations. Boxplots represent first, second and third quartiles and whiskers represent maxima and minima. b,d,f,h, Mean response curves and the 95% coefficient interval for species-assemblage metrics for each biome. sqrt, square root.",
+ "w": 1800,
+ "h": 1296
+}

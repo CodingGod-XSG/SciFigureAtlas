@@ -1,0 +1,34 @@
+{
+ "id": "MY58KDFRUFOQ8",
+ "title": "Global biogeography and diversity patterns of potential phytopathogenic fungi",
+ "types": [
+  "1001",
+  "0202"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Global diversity and biogeography of potential phytopathogenic fungi in a changing world",
+ "authors": "Li P, Tedersoo L, Crowther TW, Wang B, Shi Y, Kuang L, Li T, Wu M, Liu M, Luan L, Liu J, Li D, Li Y, Wang S, Saleem M, Dumbrell AJ, Li Z, Jiang J",
+ "url": "https://doi.org/10.1038/s41467-023-42142-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5CB0F7",
+  "#C1D2FA",
+  "#EEB0C6",
+  "#97BDF7",
+  "#D46D9E",
+  "#FE0C0C"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Global biogeography and diversity patterns of potential phytopathogenic fungi. a Top ten most abundant (top) and frequently occurring (bottom) phytopathogenic fungal genera across 20,312 samples. b Latitudinal distribution of relative abundance of phytopathogenic fungi. Colours represent the annual mean air temperatures (MAT) of sampled locations. The line shows the second-order polynomial fit based on ordinary least squares regression. Shaded areas represent the 95% confidence intervals. The analysis was based on one-side F and two-side t tests (model parameters and P values are reported as inset panels). n represents the number of samples. c Global relative abundance of phytopathogenic fungi. The relative abundance of phytopathogenic fungi was predicted using GLMs incorporating 19 bioclimatic variables, with the prediction efficiency cross-validated (CV) by common Pearson correlation test using 2/3 samples as a model training dataset and 1/3 as a validation dataset (CV: Pearson r = 0.249, P < 2 × 10−16, Supplementary Fig. 2a). Climate variables are derived from WorldClim2 at a 5 min resolution (~10 km). The righthand panel shows the mean (with standard deviation envelope) relative abundance of phytopathogenic fungi across latitudes. d Latitudinal distribution of phytopathogenic fungal species richness. The line shows the second-order polynomial fit based on ordinary least squares regression, and shaded areas represent the 95% confidence intervals. The analysis was based on one-side F and two-side t tests (model parameters and P values are reported as inset panels). n represents the number of samples. e Global diversity of phytopathogenic fungi. The global distribution of phytopathogenic fungal species richness was also cross-validated (CV: Pearson r = 0.429, P < 2 × 10",
+ "w": 1800,
+ "h": 1260
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5D9CYLMB",
+ "title": "Regional circulation and thermodynamic responses to BSIA variations",
+ "types": [
+  "1002",
+  "0705"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Agriculture & Food",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Arctic forcing of European spring productivity and agricultural yields linked to Barents Sea ice loss",
+ "authors": "Huang Z, Wang J, Ciais P, Li X, Lau WKM, Zeng N, Yuan W, Dai H, Zhou H, Ding J, Wang M, Yan R, Zhong D, Duan A, Liu Y, Chen JM, Jiang F, Ju W",
+ "url": "https://doi.org/10.1126/sciadv.aei1858",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4CDAB",
+  "#9CC1F2",
+  "#F3AA75",
+  "#6FA7F6",
+  "#3780F2",
+  "#F0823C",
+  "#C5DFF9",
+  "#B04827"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Regional circulation and thermodynamic responses to BSIA variations. (A) Climatological GPH at 500 hPa (contours) and BSIA-induced GPH anomalies (shading) and wave activity flux anomalies (arrows). (B) Horizontal temperature advection (shading) and wind anomalies (arrows) at 850 hPa associated with BSIA variations. (C) Regression coefficients of net downward shortwave radiation onto BSIA. Dotted areas represent statistically significant regions (P < 0.05). BSIA values are multiplied by −1 to indicate the BSIA reduction. (D) Schematic diagram of the proposed dynamical and thermodynamic mechanisms.",
+ "w": 1616,
+ "h": 2400
+}

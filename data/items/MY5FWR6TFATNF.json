@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR6TFATNF",
+ "title": "Pesticide distribution in 373 EU soils",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Pesticide residues alter taxonomic and functional biodiversity in soils",
+ "authors": "Köninger J, Labouyrie M, Ballabio C, Dulya O, Mikryukov V, Romero F, Franco A, Bahram M, Panagos P, Jones A, Tedersoo L, Orgiazzi A, Briones MJI, van der Heijde, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09991-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1D05E",
+  "#F7E5A6",
+  "#EAACA6",
+  "#51A127",
+  "#E78F45",
+  "#977D42",
+  "#426722",
+  "#9EB10D"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Pesticide distribution in 373 EU soils. a, Map showing the 373 investigated sites where soil biodiversity and pesticide residues were measured in 5 ecosystem types (individual maps per ecosystem type are available in Extended Data Fig. 1). Map from Natural Earth (Creative Commons CC0). b,c, Type of pesticide (b) and box plot (c; individual data points, median (centre line), quartiles (box edges) and associated variation (whiskers, 1.5× interquartile range)) showing the number of detected pesticide residues at each ecosystem type: annual croplands (AC; n = 210), permanent croplands (PC; n = 34), former croplands recently converted to grasslands (FC; n = 19), extensive grasslands (EG; n = 97) and woodlands (WL; n = 13). Different letters indicate significant differences (two-sided pairwise Wilcoxon multiple comparison test with Benjamini–Hochberg correction). AC versus PC, P = 0.0048; AC versus FC, P = 0.0003; AC versus EG, P < 2 × 10−16; AC versus WL, P = 6.3 × 10−6; PC versus FC, P = 0.2781; PC versus EG, P = 0.0020; PC versus WL, P = 0.0059; FC versus EG, P = 0.0793; FC versus WL, P = 0.0249; EG versus WL, P = 0.0856.",
+ "w": 1800,
+ "h": 935
+}

@@ -1,0 +1,41 @@
+{
+ "id": "MY572XAC8UHS7",
+ "title": "Organic carbon distribution in coastal marine sediments during the PETM",
+ "types": [
+  "1001",
+  "0402"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Ocean",
+  "Carbon & Emissions",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Enhanced marine burial of terrestrial organic carbon through the Palaeocene-Eocene Thermal Maximum",
+ "authors": "Inglis GN, Hemingway JD, Stockey RG, Hollingsworth EH, Valdes PJ, Farnsworth A, Elling FJ, Badger MPS, Zhao X, Pancost RD, Pearson A, Gernon TM, Hilton RG",
+ "url": "https://doi.org/10.1038/s41561-026-02012-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DE8223",
+  "#35316E",
+  "#0672A9",
+  "#315A91",
+  "#9F1814",
+  "#E4EBBC",
+  "#4A5822",
+  "#338898"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Organic carbon distribution in coastal marine sediments during the PETM.Relative proportion of vascular plant, soil and marine OC in coastal marine sediments during the latest Palaeocene, PETM (onset, body and recovery combined) and/or early Eocene. The locations of each site are plotted on an early Eocene (55 million years ago; Ma) palaeographic map. Basemap adapted from ref. 52 under a Creative Commons license CC BY 4.0.Source data",
+ "w": 1800,
+ "h": 1501
+}

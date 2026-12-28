@@ -1,0 +1,35 @@
+{
+ "id": "MY54H8511IYC9",
+ "title": "The ice-shelf melt rate is strongly slope-dependent and steep slopes contribute up to 27% of the ice loss under the TEIS along only 9% of the ice base",
+ "types": [
+  "0201"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Heterogeneous melting near the Thwaites Glacier grounding line",
+ "authors": "Schmidt BE, Washam P, Davis PED, Nicholls KW, Holland DM, Lawrence JD, Riverman KL, Smith JA, Spears A, Dichek DJG, Mullen AD, Clyne E, Yeager B, Anker P, Meist, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05691-0",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#45307B",
+  "#2E6C8C",
+  "#3D0554",
+  "#CF6E5C",
+  "#5C72CD",
+  "#41BA71",
+  "#300493",
+  "#CFD825"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The ice-shelf melt rate is strongly slope-dependent and steep slopes contribute up to 27% of the ice loss under the TEIS along only 9% of the ice base. a, Estimated spatially varying ice-shelf melt rates along T1 and T2 show the strong influence of local slope. Here each curve consists of individual melt-rate data points that have been calculated using the regionally averaged ocean conditions (Methods) corresponding to the regions labelled in Fig. 5. Red curves are from T1 and blue curves are from T2. b, Sideways melting along slopes greater than 30° contributes an estimated 27% of the melting under the TEIS, whereas these slopes account for only 9% of the ice base. Upward melting along low slopes is still the most notable source of melting, in which slopes less than 30° account for 73% of melting, while representing 91% of the ice.",
+ "w": 1800,
+ "h": 899
+}

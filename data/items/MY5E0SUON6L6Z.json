@@ -1,0 +1,35 @@
+{
+ "id": "MY5E0SUON6L6Z",
+ "title": "Spatial distribution of hydrometeorological stations in the PMET-obs dataset",
+ "types": [
+  "0103"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "PatagoniaMet: A multi-source hydrometeorological dataset for Western Patagonia",
+ "authors": "Aguayo R, León-Muñoz J, Aguayo M, Baez-Villanueva OM, Zambrano-Bigiarini M, Fernández A, Jacques-Coper M",
+ "url": "https://doi.org/10.1038/s41597-023-02828-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8DBACD",
+  "#D88748",
+  "#61BA9E",
+  "#65A0B6",
+  "#30A481",
+  "#D46E1F",
+  "#DEB393",
+  "#CAE7D3"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of hydrometeorological stations in the PMET-obs dataset. (a) Stream gauges and lake level stations. (b) Precipitation. (c) Air temperature. The size of the circles is proportional to the number of years with records of each time series. The coloured areas in (a) indicate the catchments delimited by the stream gauges.",
+ "w": 1800,
+ "h": 1028
+}

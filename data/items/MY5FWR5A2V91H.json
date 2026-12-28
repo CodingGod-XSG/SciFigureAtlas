@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR5A2V91H",
+ "title": "Transformation of planktonic foraminifera assemblage composition in the North Atlantic since the last ice age",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2022,
+ "paper": "Plankton response to global warming is characterized by non-uniform shifts in assemblage composition since the last ice age",
+ "authors": "Strack T, Jonkers L, C Rillo M, Hillebrand H, Kucera M",
+ "url": "https://doi.org/10.1038/s41559-022-01888-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F95B52",
+  "#D98786",
+  "#518AF5",
+  "#50B31E",
+  "#278C11",
+  "#D9ACAD",
+  "#315C14",
+  "#20AC4C"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Transformation of planktonic foraminifera assemblage composition in the North Atlantic since the last ice age.a, Location of 25 analysed planktonic foraminifera assemblage time series (white circles). Background: modern annual mean sea-surface temperature (SST) from the WOA1879. b, Visualization of the spatio-temporal pattern of the overall assemblage change, with the first three PC of dissimilarity serving as RGB coordinates (see Methods) for each analysed assemblage (grey dots), gridded at 1 kyr by 2.5° latitude. Similar colours in the grid correspond to similar species compositions. The three circles on the right side show exemplary compositions of the three main assemblages visualized in b. We are aware that the RGB colour palette is not colour-blind friendly and provide another version of b in Extended Data Fig. 1.",
+ "w": 1800,
+ "h": 887
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY53MBUTY3E1D",
+ "title": "The physical processes driving MHWs and locations of LMEs",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Ocean",
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2022,
+ "paper": "Threat by marine heatwaves to adaptive large marine ecosystems in an eddy-resolving model",
+ "authors": "Guo X, Gao Y, Zhang S, Wu L, Chang P, Cai W, Zscheischler J, Leung LR, Small J, Danabasoglu G, Thompson L, Gao H",
+ "url": "https://doi.org/10.1038/s41558-021-01266-5",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E2D0AB",
+  "#B09466",
+  "#F6DB87",
+  "#D9BC71",
+  "#E46737",
+  "#0BB0ED",
+  "#587FC9",
+  "#307F57"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The physical processes driving MHWs and locations of LMEs.a, Schematic diagram of processes represented in high-resolution models that allow the impact on biodiversity to be evaluated. The red, purple and brown circles indicate local, regional and teleconnection processes, with arrows illustrating the interactions between these processes and the ocean environment. b, The groups of LMEs (See “Large Marine Ecosystems (LMEs)” in Methods) based on continent including North America, South America, Europe, Africa, Asia and Australia, with a total of 54 LMEs used in this study.",
+ "w": 1800,
+ "h": 2175
+}

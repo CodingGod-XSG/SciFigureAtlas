@@ -1,0 +1,32 @@
+{
+ "id": "MY6K1R2MR1HT9",
+ "title": "Differential responses to drought between infected and uninfected sugar pine hosts",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Nonlinear shifts in infectious rust disease due to climate change",
+ "authors": "Dudney J, Willing CE, Das AJ, Latimer AM, Nesmith JCB, Battles JJ",
+ "url": "https://doi.org/10.1038/s41467-021-25182-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8EAC7",
+  "#EAB847",
+  "#F3DBA3",
+  "#467471"
+ ],
+ "hues": [
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Differential responses to drought between infected and uninfected sugar pine hosts. a Differences in δ13C between infected (yellow) and uninfected (green) hosts across years (n = 212); showing 95% C.I. bands. Drought years = 2012–15, post-drought = 2016–17; points are jittered and bands reflect 95% C.I. for respective treatments. b Boxplots showing differences in δ15N between uninfected (green) and infected (yellow) hosts across the study period 2012–2017 (n = 212). c Boxplots showing difference in needle % N (n = 212). d Differences in needle shedding (fewer fascicles) (n = 216) and (e) needle protraction (needle length) (n = 213) between infected and uninfected hosts. All boxplots show the 25–75% quantile range and the 50% quantile center line. Whiskers depict data points within 1.5 times the interquartile range; includes outlier points in dark shades and jittered data points in light shades. Infected trees highlighted by yellow and uninfected by green. All panels show F- and p-values estimated from repeated measures analysis of variance (one-sided) models (see Supplementary Note 3).",
+ "w": 1800,
+ "h": 1078
+}

@@ -1,0 +1,32 @@
+{
+ "id": "MY6K1R268KE54",
+ "title": "Grassland management effects on dominant soil microbial taxa",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Land management shapes drought responses of dominant soil microbial taxa across grasslands",
+ "authors": "Lavallee JM, Chomel M, Alvarez Segura N, de Castro F, Goodall T, Magilton M, Rhymes JM, Delgado-Baquerizo M, Griffiths RI, Baggs EM, Caruso T, de Vries FT, Emme, et al",
+ "url": "https://doi.org/10.1038/s41467-023-43864-1",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E6DA9F",
+  "#7BC4B8",
+  "#B0A369",
+  "#53B1A0",
+  "#478F82",
+  "#C3B77F"
+ ],
+ "hues": [
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Grassland management effects on dominant soil microbial taxa. Ratios of the standardized relative abundances of opportunistic:sensitive dominant taxa (a) and resilient:not resilient dominant taxa (b) by grassland management, with bacteria on left and fungi on right. Boxplots show the median (centre line), first and third quartiles (box limits), and smallest and largest values within 1.5x interquartile range (whiskers), and all datapoints are shown (n = 90 experimental plots for all boxplots). Resilient taxa were defined as having similar relative abundances to those in control plots after the 60-day post-drought recovery period. Ratios were higher for bacteria but lower for fungi in intensively managed grasslands based on linear mixed models using data from control plots across both timepoints (P-value < 0.05 indicated by *). Output of linear mixed models of effects of intensive versus extensive management for each response variable: (a), left: t(14) = 5.61, P = 0.0001, effect size = 0.277, 95% Confidence Intervals = 0.267, 0.287; panel a, right: t(14) = −4.58, P = 0.0004, effect size = −0.382, 95% Confidence Intervals = −0.542, −0.222; (b), left: t(14) = 3.48, P = 0.0036, effect size = 0.134, 95% Confidence Intervals = 0.058, 0.21; panel b, right: t(14) = −2.20, P = 0.045, effect size = −0.377, 95% Confidence Intervals = −0.717, −0.037. Source data are provided on GitHub73.",
+ "w": 1800,
+ "h": 1635
+}

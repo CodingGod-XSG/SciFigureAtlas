@@ -1,0 +1,36 @@
+{
+ "id": "MY552EC9VOT9M",
+ "title": "Tropical cyclone exposure days",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Tropical cyclone exposure is associated with increased hospitalization rates in older adults",
+ "authors": "Parks RM, Anderson GB, Nethery RC, Navas-Acien A, Dominici F, Kioumourtzoglou MA",
+ "url": "https://doi.org/10.1038/s41467-021-21777-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D7B3EA",
+  "#BF92F0",
+  "#0000E6",
+  "#A471F4",
+  "#814EF7",
+  "#522AFC",
+  "#0101A9",
+  "#12085F"
+ ],
+ "hues": [
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Tropical cyclone exposure days. Number of days with tropical cyclone exposure by county for 1999–2014.",
+ "w": 1800,
+ "h": 1286
+}

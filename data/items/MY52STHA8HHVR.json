@@ -1,0 +1,36 @@
+{
+ "id": "MY52STHA8HHVR",
+ "title": "Relationship between thermal regions and other global patterns",
+ "types": [
+  "0602",
+  "0203"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Global lake thermal regions shift under climate change",
+ "authors": "Maberly SC, O'Donnell RA, Woolway RI, Cutler MEJ, Gong M, Jones ID, Merchant CJ, Miller CA, Politi E, Scott EM, Thackeray SJ, Tyler AN",
+ "url": "https://doi.org/10.1038/s41467-020-15108-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#73ACD1",
+  "#FFD82E",
+  "#E4191B",
+  "#9970AB",
+  "#FF7F01",
+  "#4574B3",
+  "#532687",
+  "#E68AC3"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Relationship between thermal regions and other global patterns. a Terrestrial ecoregions of the world (see ref. 24 Supplementary Table 2). b Koppen–Geiger binomial categories (see ref. 13 Supplementary Table 2). c Air temperature categories (see methods). d Data from small lakes (x-axis) compared to geographical location (y-axis) based on the global thermal regions identified from the lake model forced with ERA-Interim (Supplementary Table 3). The colours represent the lake thermal regions (as shown in Fig. 1) and the size of the circle the percent of lakes from a thermal region across the categories of the other characteristic.",
+ "w": 1800,
+ "h": 1869
+}

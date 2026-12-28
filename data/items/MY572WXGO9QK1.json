@@ -1,0 +1,37 @@
+{
+ "id": "MY572WXGO9QK1",
+ "title": "Terrestrial tetrapod richness in climate space",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "The geography of climate and the global patterns of species diversity",
+ "authors": "Coelho MTP, Barreto E, Rangel TF, Diniz-Filho JAF, Wüest RO, Bach W, Skeels A, McFadden IR, Roberts DW, Pellissier L, Zimmermann NE, Graham CH",
+ "url": "https://doi.org/10.1038/s41586-023-06577-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E82B28",
+  "#DEB01E",
+  "#BDC059",
+  "#47A2B6",
+  "#79ACA2",
+  "#E47222",
+  "#0F94AE",
+  "#DED17A"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Terrestrial tetrapod richness in climate space. a–d, Number of species that fall within a climatic condition counted for birds (n = 180 climate cells; a), mammals (n = 178 climate cells; b), amphibians (n = 174 climate cells; c) and reptiles (n = 165 climate cells; d). PC1 and PC2 represent the first and second axes of a principal component analysis of 12 global-scale climate variables (Supplementary Information).Source data",
+ "w": 1800,
+ "h": 1208
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYENF39427",
+ "title": "Local-scale studies of submarine groundwater discharges and seawater intrusion",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Groundwater",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Groundwater level observations in 250,000 coastal US wells reveal scope of potential seawater intrusion",
+ "authors": "Jasechko S, Perrone D, Seybold H, Fan Y, Kirchner JW",
+ "url": "https://doi.org/10.1038/s41467-020-17038-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#918F3C",
+  "#60A5A3",
+  "#6B6C2A",
+  "#62A5EB",
+  "#2583DA",
+  "#7EBDBF",
+  "#A0CDF4",
+  "#AFA928"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Local-scale studies of submarine groundwater discharges and seawater intrusion. These local-scale studies use a variety of approaches, including hydrological models, seepage meters, and solute concentration measurements (see review by Santos et al. 65). We show locations where local-scale studies have demonstrated or simulated the occurrence of submarine groundwater discharge (blue points), or a landward gradient or seawater intrusion (red points). For primary results and discussion of important local considerations see refs. 66–68. For reviews of studies of submarine groundwater discharge research and seawater intrusion prior to the year 2000 see refs. 9,69. For primary references see Supplementary Table 5), which reviews 108 studies. We present a series of conceptual models based on previous studies as cross sections. a In Puget Sound12–14 (Washington state), high relief, high recharge rates and modest groundwater use create seaward hydraulic gradients and concomitant submarine groundwater discharge. b In the Salinas Valley15–17 (California), decades of extensive groundwater pumping and limited local recharge (due to a shallow aquitard) have increased landward hydraulic gradients and induced seawater intrusion. Seawater has moved several kilometers inland in both the shallow (180-foot) aquifer and the deeper (400-foot) aquifer. c In the West Coast Basin18,19 (Los Angeles, California), high groundwater withdrawals have created landward hydraulic gradients and seawater intrusion, but the installation and operation of injection wells have increased hydraulic heads in the aquifer close to the coast. d In the Gulf Coast of Alabama20, hydraulic heads lie just above sea level yet some intrusion has occurred. e Near Miami39,40 (Florida), a shallow carbonate aquifer (Biscayne)",
+ "w": 1800,
+ "h": 940
+}

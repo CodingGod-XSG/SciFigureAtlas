@@ -1,0 +1,39 @@
+{
+ "id": "MY54H80RX611L",
+ "title": "Statistical metrics used to measure the performance of the CMIP6 models in simulating the climatological mean (1979–2014) of multiple variables",
+ "types": [
+  "0602",
+  "0906"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Scientific Data",
+ "year": 2021,
+ "paper": "Bias-corrected CMIP6 global dataset for dynamical downscaling of the historical and future climate (1979-2100)",
+ "authors": "Xu Z, Han Y, Tam CY, Yang ZL, Fu C",
+ "url": "https://doi.org/10.1038/s41597-021-01079-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C9EAF8",
+  "#FDC8BE",
+  "#FA9178",
+  "#6A8EEF",
+  "#2E66AE",
+  "#FAAD9C",
+  "#97D4F4",
+  "#F12A27"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Statistical metrics used to measure the performance of the CMIP6 models in simulating the climatological mean (1979–2014) of multiple variables. SST, sea surface temperature; T850, 850-hPa air temperature; UV850, 850-hPa vector wind; RH850, 850-hPa relative humidity; T200, 200-hPa air temperature; UV200, 200-hPa vector wind in the global model. ME is the mean error, SD is the spatial standard deviation and CORR is the correlation coefficient of the climatological mean field. uMISS is the uncentred multivariable integrated skill score that summarizes the overall performance of a model in simulating multiple variables. All the statistics are normalized by dividing the observed standard deviation of the corresponding variable. MPI-ESM1-2-HR_bc is the bias-corrected GCM data. All models are evaluated against the ERA5 data. Lighter colours represent a better model performance.",
+ "w": 1800,
+ "h": 1471
+}

@@ -1,0 +1,41 @@
+{
+ "id": "MY5AYEL6HT952",
+ "title": "Species geographic range exposure to drought severity exceeding historical extremes in biodiversity hotspots (BHs)",
+ "types": [
+  "1002",
+  "0601"
+ ],
+ "topics": [
+  "Drought",
+  "Vegetation & Ecosystem",
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Limiting future warming reduces drought exposure for terrestrial vertebrates",
+ "authors": "He Y, Sun J, Wei Y, Liu Y, Meadows ME, Peñuelas J",
+ "url": "https://doi.org/10.1038/s41467-026-73229-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8988C3",
+  "#6F6DB5",
+  "#F38C44",
+  "#D6320D",
+  "#00007F",
+  "#9BA3D1",
+  "#4492C7",
+  "#4444A1"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Species geographic range exposure to drought severity exceeding historical extremes in biodiversity hotspots (BHs).Distribution of percentage of exposure range to drought severity exceeding historical extremes for threatened terrestrial vertebrates (a), birds (b), mammals (c), reptiles (d), and amphibians (e) in BHs under recent and three future scenarios, with μ denoting the overall mean of the distribution. Black represents recent period, and blue, orange, and red represent future scenarios under Shared Socioeconomic Pathway 1–2.6 (SSP126), SSP245, and SSP585, respectively. f The percentage of species exposed to drought severity exceeding historical extremes in ≥ 50% of their geographic range for threatened terrestrial vertebrates, birds, mammals, reptiles, and amphibians in BHs under recent and three future scenarios. Data are presented as mean values +/– standard deviation, and the number of n represents the number of biodiversity hotspots (n = 36). g Average percentage of exposure range to drought severity exceeding historical extremes for threatened terrestrial vertebrates in each BH under three future scenarios, clustering all SSPs into greater and less drought exposure. Spatial patterns of average percentage of exposure range to drought severity exceeding historical extremes for threatened terrestrial vertebrates in BHs under recent (h) and three future scenarios (i). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1757
+}

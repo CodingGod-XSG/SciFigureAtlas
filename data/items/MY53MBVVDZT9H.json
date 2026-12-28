@@ -1,0 +1,36 @@
+{
+ "id": "MY53MBVVDZT9H",
+ "title": "Representation of our dataset in geographical, climatic and biotic space and its temporal resolution",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Plant diversity dynamics over space and time in a warming Arctic",
+ "authors": "García Criado M, Myers-Smith IH, Bjorkman AD, Elmendorf SC, Normand S, Aastrup P, Aerts R, Alatalo JM, Baeten L, Björk RG, Björkman MP, Boulanger-Lapointe N, Bu, et al",
+ "url": "https://doi.org/10.1038/s41586-025-08946-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B47BCE",
+  "#8E1CA6",
+  "#9C47B5",
+  "#6E09A5",
+  "#D596C9",
+  "#AF3393",
+  "#C667A2",
+  "#F0B5AB"
+ ],
+ "hues": [
+  "purple",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Representation of our dataset in geographical, climatic and biotic space and its temporal resolution. a, Distribution of study areas, coloured according to mean plot-level plant richness per study area (n = 45). This mean calculation is for visualization purposes only, with all analyses and estimates presented elsewhere using individual plot-level richness, unless stated otherwise. A few study areas are labelled for reference. Polar projection with a southern limit of 57° N. Map created in R with the ggOceanMapsData69 package v.1.4, which uses base layers from Natural Earth (https://www.naturalearthdata.com/). b, Subsites included in this study as a function of their climatic space, coloured according to their mean plot-level richness (n = 115). Background grey points represent a selection of 1,189 randomly extracted geographical coordinates from the Circumpolar Arctic Vegetation Map33. Subsites included in our study cover an extensive gradient of Arctic climatic conditions (Extended Data Fig. 4). c, Relationship between mean cover (calculated as average cover over the entire monitoring period) of the different functional groups per plot (n = 2,174). Species-rich plots had greater forb cover, whereas greater graminoid cover was associated with species-poor plots. Cover of all three functional groups were negatively correlated. Points represent plots and are coloured according to mean plot richness. Black points indicate mean plot cover for each functional group on each axis and the black point inside the ternary plot indicates the mean cover overall. d, Duration of monitoring for all plots in our dataset (n = 2,174). Only plots that were monitored for more than 5 years (in dark grey) were included in temporal analyses (n = 1,266 plots), while those monitored shorter than",
+ "w": 1800,
+ "h": 974
+}

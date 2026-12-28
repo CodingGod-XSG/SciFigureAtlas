@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5FPBG4G8",
+ "title": "Costs and benefits of NH3 mitigation during 2020–2050 in China",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Societal benefits of halving agricultural ammonia emissions in China far exceed the abatement costs",
+ "authors": "Zhang X, Gu B, van Grinsven H, Lam SK, Liang X, Bai M, Chen D",
+ "url": "https://doi.org/10.1038/s41467-020-18196-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EBBC47",
+  "#2EA3D2",
+  "#FE9BFF",
+  "#FF3467",
+  "#F8DDBC",
+  "#B3CEEE",
+  "#E77A96",
+  "#50A7D9"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Costs and benefits of NH3 mitigation during 2020–2050 in China. D, N, R, A refer to the DIET, NUE, REC and ALL scenarios, respectively; each scenario features different mitigation pathways and generates different mitigation costs and benefits. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 992
+}

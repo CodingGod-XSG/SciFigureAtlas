@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4UOOYL3K",
+ "title": "Spatial co-occurrence of water body loss and N surplus across China",
+ "types": [
+  "0104",
+  "0105"
+ ],
+ "topics": [
+  "River & Basin",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Restoring small water bodies to improve lake and river water quality in China",
+ "authors": "Shen W, Zhang L, Ury EA, Li S, Xia B, Basu NB",
+ "url": "https://doi.org/10.1038/s41467-024-55714-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FD8080",
+  "#FEB829",
+  "#FDDCD8",
+  "#FAD5A9",
+  "#FCC088",
+  "#D89E94",
+  "#FCAD67",
+  "#CBA56D"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Spatial co-occurrence of water body loss and N surplus across China. a Magnitudes of nitrogen surplus (kg ha−1 yr−1) across the third-order river basins in China (b) Relationship between 2015 N surplus and percent change in the area of small water bodies (SWB) between 1995 and 2015, highlighting current high-risk regions (orange region) with high N surplus (>17 kg ha−1 yr−1) and loss of SWB (c) Relationship between the percent change in N surplus and the percent change in SWB area, highlighting future high-risk regions where N surplus is increasing while water bodies are being lost (red region). d Regions that are both currently at high-risk and under risk in the future (red regions), are identified as the intersection of current and future high-risk regions. The numbers in the squares correspond to the number of third-order river basins matching the respective colors. The thick gray lines demarcate the boundaries for the first-order watersheds: Songhua River Basin (SRB), Liaohe River Basin (LRB), Haihe River Basin (HAB), Yellow River Basin (YRB), Huaihe River Basin (HUB), Yangtze River Basin (YTB), Southeast Basin (SEB), Pearl River Basin (PRB), Southwest Basin (SWE), Continental Basin (CTB). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1280
+}

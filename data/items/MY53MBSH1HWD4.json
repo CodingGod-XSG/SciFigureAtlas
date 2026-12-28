@@ -1,0 +1,39 @@
+{
+ "id": "MY53MBSH1HWD4",
+ "title": "Current building materials at risk of 100-year return period for riverine and coastal flooding events under current climatic conditions (reference year 2010)",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Flood",
+  "Carbon & Emissions",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Building materials and emissions from rebuilding under increasing climate-driven flood hazards",
+ "authors": "Zhong X, Fishman T, Tiggeloven T, Peled Y, Jin Y, Ward PJ, Behrens P",
+ "url": "https://doi.org/10.1038/s41467-026-79185-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEE090",
+  "#D63027",
+  "#F98C59",
+  "#90BCD7",
+  "#65021F",
+  "#D7C38A",
+  "#BF956F",
+  "#B6614E"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Current building materials at risk of 100-year return period for riverine and coastal flooding events under current climatic conditions (reference year 2010).a Riverine flooding, (b) coastal flooding, and (c) combined impacts. Spatial units are shown at the state and province level (GADM, 2024). Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 733
+}

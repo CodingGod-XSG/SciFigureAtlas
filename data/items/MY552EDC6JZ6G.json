@@ -1,0 +1,39 @@
+{
+ "id": "MY552EDC6JZ6G",
+ "title": "Biogeography of Phaeocystis spp",
+ "types": [
+  "0405",
+  "0106"
+ ],
+ "topics": [
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Genome-resolved biogeography of Phaeocystales, cosmopolitan bloom-forming algae",
+ "authors": "Füssy Z, Lampe RH, Arrigo KR, Barry K, Brisbin MM, Brussaard CPD, Decelle J, de Vargas C, DiTullio GR, Elbourne LDH, Frischer ME, Goodstein DM, Grigoriev IV, Ha, et al",
+ "url": "https://doi.org/10.1038/s41467-025-63565-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#112877",
+  "#872C8F",
+  "#1960A9",
+  "#DBB172",
+  "#2D9A7C",
+  "#7DC854",
+  "#BD1E2A",
+  "#C45D2A"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Biogeography of Phaeocystis spp. with respect to size fractions. a The isolation sites of CCMP accessions and their biogeography, based on genome-wide Tara Oceans metagenomic read mapping, normalized to library size, expressed as reads per million (RPM). Data includes numbers for Phaeocystales MAGs37. For each oceanic domain, multi-level pie charts are shown, with inner circles representing the contributions of each Phaeocystis spp. to the total read abundance, and outer circles representing the proportions of reads from different size fractions mapping to these species, clockwise according to the color legend. In most oceanic domains, Phaeocystis spp. occur as flagellates among nano- and picoplankton. b Copies per liter (CPL) abundance of 18S-V4 of Phaeocystis OTUs in the CalCOFI/NCOG data. c Loge of the ratio of mitochondria- and plastid-mapping reads for Phaeocystis spp. where both organellar genomes are available. Left panel plots globosa genotypes, right all other species. Thicker lines mark the three species with the highest number of mitochondrial-mapping reads, P. antarctica, P. cordata and P. globosa genotype 2. Note a somewhat bimodal distribution for P. cordata, suggesting higher mitochondrial activity is condition specific. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 714
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY572X46U0KRA",
+ "title": "Constraining Pacific SST trends improves coupled model tropical temperature trends",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Temperature & Heat"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "Robust impact of tropical Pacific SST trends on global and regional circulation in boreal winter",
+ "authors": "Kang JM, Thomas R, Dunstone N, Shaw TA, Woollings T",
+ "url": "https://doi.org/10.1038/s41612-025-01192-9",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7FDFDE",
+  "#C28D99",
+  "#07BDBA",
+  "#4AD0CB",
+  "#2AC4BF",
+  "#6FAFAE",
+  "#528E8D"
+ ],
+ "hues": [
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Constraining Pacific SST trends improves coupled model tropical temperature trends. a Vertical profile of zonal-mean DJF tropical temperature trends (1981/82–2018/19) in reanalyses (black lines), and the PacCond (cyan) and NonCond (pink) ensemble-means. The shadings represent 10–90% of the ensemble trend distributions. b Similar results for the PacPace (cyan) and NonPace (pink) ensembles. Tropical means are calculated over 20oS–20oN (see the blue vertical lines in Fig. 2a, b).",
+ "w": 1800,
+ "h": 885
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY54H87MWLU1T",
+ "title": "Illustration of the processes and the greenhouse gas fluxes that are accounted for in this study",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Climate warming from managed grasslands cancels the cooling effect of carbon sinks in sparsely grazed and natural grasslands",
+ "authors": "Chang J, Ciais P, Gasser T, Smith P, Herrero M, Havlík P, Obersteiner M, Guenet B, Goll DS, Li W, Naipal V, Peng S, Qiu C, Tian H, Viovy N, Yue C, Zhu D",
+ "url": "https://doi.org/10.1038/s41467-020-20406-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AC6C13",
+  "#7D4D0B",
+  "#E4BB91",
+  "#437FC4",
+  "#A28F55",
+  "#93AEDA",
+  "#E57B41",
+  "#EB110E"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Illustration of the processes and the greenhouse gas fluxes that are accounted for in this study. The box with an arrow in the top left of the figure presents the drivers that used as input to the ORCHIDEE-GM v3.2. The processes and the greenhouse gas fluxes that are related to grassland are shown as red and blue arrows, respectively. The red-to-blue layout at the bottom of the figure indicates management intensity from high (red; intensively managed grassland) to low (blue; sparsely grazed and natural grassland).",
+ "w": 1800,
+ "h": 723
+}

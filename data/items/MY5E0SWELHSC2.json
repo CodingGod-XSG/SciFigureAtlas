@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0SWELHSC2",
+ "title": "River widening caused by new dams (Type-R)",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Reservoir & Dam",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Satellites reveal hotspots of global river extent change",
+ "authors": "Wu Q, Ke L, Wang J, Pavelsky TM, Allen GH, Sheng Y, Duan X, Zhu Y, Wu J, Wang L, Liu K, Chen T, Zhang W, Fan C, Yong B, Song C",
+ "url": "https://doi.org/10.1038/s41467-023-37061-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1D7EB7",
+  "#9FD8B8",
+  "#56B3E8",
+  "#482D76",
+  "#46075A",
+  "#75AAC3",
+  "#093F7E",
+  "#376389"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "River widening caused by new dams (Type-R).a The ratio of expanded water extent (areas of significantly increased inundation frequency) to the basin-wide total river area reveals dam-related river widening across specific regions of the world. The bottom insets (from left to right) are four typical giant dams of the world, the Serra de Mesa Dam (Brazil), the Alqueva Dam (Portugal), the Upper Atbara and Setit Dams Complex (Sudan), and the Three Gorges Dam (China). b Statistics of the total expanded river area due to new dams in counties/regions. c Comparison of the increased river area due to dam construction with other types of expansions (Type-H) in each continent.",
+ "w": 1800,
+ "h": 934
+}

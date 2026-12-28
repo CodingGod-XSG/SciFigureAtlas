@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SWM75XNM",
+ "title": "Mean total nitrogen flux for watersheds in the continental United States for the historical period (1976–2005), averaged across 30 years and 21 CMIP5 models",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "River & Basin",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Societal decisions about climate mitigation will have dramatic impacts on eutrophication in the 21<sup>st</sup> century",
+ "authors": "Sinha E, Michalak AM, Calvin KV, Lawrence PJ",
+ "url": "https://doi.org/10.1038/s41467-019-08884-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4611C",
+  "#FBBB47",
+  "#FBDE84",
+  "#FFFFCA",
+  "#BC390B",
+  "#F68326",
+  "#C64F24",
+  "#6C230B"
+ ],
+ "hues": [
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Mean total nitrogen flux for watersheds in the continental United States for the historical period (1976–2005), averaged across 30 years and 21 CMIP5 models. The black outlines highlight the Mississippi Atchafalaya River Basin (MARB) and the Northeast region. Net anthropogenic nitrogen input used in these estimates was estimated based on the observational record",
+ "w": 1448,
+ "h": 1079
+}

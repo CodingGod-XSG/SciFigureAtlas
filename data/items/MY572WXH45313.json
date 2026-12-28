@@ -1,0 +1,34 @@
+{
+ "id": "MY572WXH45313",
+ "title": "Relative contribution of climate and the geography of climate",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "The geography of climate and the global patterns of species diversity",
+ "authors": "Coelho MTP, Barreto E, Rangel TF, Diniz-Filho JAF, Wüest RO, Bach W, Skeels A, McFadden IR, Roberts DW, Pellissier L, Zimmermann NE, Graham CH",
+ "url": "https://doi.org/10.1038/s41586-023-06577-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#099187",
+  "#307188",
+  "#975D50",
+  "#DD5532",
+  "#BC5840"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Relative contribution of climate and the geography of climate. For each tetrapod group, we separated how much of the variability in species richness on the climate space is explained exclusively by climate area and climate isolation (geography of climate) and principal components one and two (climate itself). We also computed the joint contribution within the geography of climate and climate itself and between the geography of climate and climate itself. Source data",
+ "w": 1800,
+ "h": 1028
+}

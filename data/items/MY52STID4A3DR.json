@@ -1,0 +1,39 @@
+{
+ "id": "MY52STID4A3DR",
+ "title": "Multi-model ensemble mean of projected global dryland area and saline soil area changes under four future scenarios (2025–2100)",
+ "types": [
+  "1001",
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Projected intensification of soil salinization in global drylands under future aridity increase",
+ "authors": "Yu D, Wang N, Hassani A, Perri S, Peng Y, Chen S, Peng J, Shangguan Y, Zhang C, Dong J, Zhang G, Shi Z",
+ "url": "https://doi.org/10.1038/s41467-026-78622-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#82B65D",
+  "#FCFDBE",
+  "#806BA2",
+  "#167A0D",
+  "#4E2294",
+  "#37166A",
+  "#F2453A",
+  "#546EAC"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Multi-model ensemble mean of projected global dryland area and saline soil area changes under four future scenarios (2025–2100).a 2004–2023 global average soil salinity in drylands. ECe represents the electrical conductivity of saturated soil paste extract. All non-drylands, tundra, and ice fields are masked in grey. b Future global dryland area changes relative to 2004–2023. c Future global dryland saline soil area changes relative to 2004–2023. Relative changes were calculated as (mean area in the predicted period − mean area in the baseline period)/mean area in the baseline period. The percentage changes reflect interannual variability relative to the baseline average. The area is expressed in km². The shaded area represents one standard deviation of the 12 models.",
+ "w": 1800,
+ "h": 1307
+}

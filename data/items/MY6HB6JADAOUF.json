@@ -1,0 +1,34 @@
+{
+ "id": "MY6HB6JADAOUF",
+ "title": "Architecture of UMedPT",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Computational Science",
+ "year": 2024,
+ "paper": "Overcoming data scarcity in biomedical imaging with a foundational multi-task model",
+ "authors": "Schäfer R, Nicke T, Höfener H, Lange A, Merhof D, Feuerhake F, Schulz V, Lotz J, Kiessling F",
+ "url": "https://doi.org/10.1038/s43588-024-00662-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#95B1CC",
+  "#FFE6CC",
+  "#9573A6",
+  "#D69B00",
+  "#81B165"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Architecture of UMedPT.a, Features are extracted from an image of size H × W through a shared encoder. b, Classification heads take the neural image representation of an image and apply a single linear layer. c, A shared pixel-wise decoder processes the multi-scale feature maps and returns an embedding per pixel. Segmentation heads employing the popular U-Net spatial decoding strategy for handling segmentation features generate the prediction. d, The multi-scale decoder uses the feature maps and transforms them into features for box regression and box classification. The FCOS-based detection head generates the final prediction.",
+ "w": 1800,
+ "h": 1399
+}

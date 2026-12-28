@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5DS98SB6",
+ "title": "Species ranking based on their median shift velocity across all survey time-series",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Marine fish ranges are expanding and shifting deeper across the European continental shelf",
+ "authors": "Auber A, Marzloff MP, Mouillot D, Ellingsen KE, MacKenzie KM, Leprieur F, Belloeil P, McLean MJ, Boyce DG, González Ortiz AA, Vasconcelos R, Keith DM, Maire E,, et al",
+ "url": "https://doi.org/10.1038/s41467-026-74371-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CFBCF8",
+  "#B29BF1",
+  "#436CB8",
+  "#8871EF",
+  "#593FE8",
+  "#F3A99C",
+  "#F9C6BC",
+  "#E6877C"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Species ranking based on their median shift velocity across all survey time-series. a Species ranking based on their median depth shift velocity. b Species ranking based on their median latitudinal shift velocity. All species are shown, whether they exhibit a significant or a non-significant temporal change in depth and latitudinal position of their centroid of geographic distribution. The blue and red color intensities correspond to the population’ shift velocity, where each dot represents a population (i.e., a species in a survey time-series). This analysis is conducted at the survey time-series scale. A black dashed line represents the median value of a given species (based on all survey time-series where that species was found).",
+ "w": 1800,
+ "h": 696
+}

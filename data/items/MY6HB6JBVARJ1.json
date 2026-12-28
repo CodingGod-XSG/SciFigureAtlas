@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6JBVARJ1",
+ "title": "Casanovo performs de novo peptide sequencing using a transformer architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Sequence-to-sequence translation from mass spectra to peptides with a transformer model",
+ "authors": "Yilmaz M, Fondrie WE, Bittremieux W, Melendez CF, Nelson R, Ananth V, Oh S, Noble WS",
+ "url": "https://doi.org/10.1038/s41467-024-49731-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C7EAFF",
+  "#FFE0A8",
+  "#BDAB80",
+  "#E0CB98",
+  "#9D8D69",
+  "#FFD1EA"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Casanovo performs de novo peptide sequencing using a transformer architecture. The peaks from each MS/MS spectrum are contextualized by the transformer encoder. The resulting peak encodings are then fed into the transformer decoder along with the observed precursor mass and charge to iteratively decode the peptide sequence. Casanovo uses a beam search decoding strategy, following the most promising sequence predictions until they terminate or exceed the precursor mass. The highest scoring peptide sequence is returned as the putative peptide that generated the MS/MS spectrum.",
+ "w": 1147,
+ "h": 1069
+}

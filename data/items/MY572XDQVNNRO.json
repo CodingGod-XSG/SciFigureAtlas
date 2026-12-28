@@ -1,0 +1,37 @@
+{
+ "id": "MY572XDQVNNRO",
+ "title": "Thermal bridging through shrub branches in winter and spring",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2022,
+ "paper": "Permafrost cooled in winter by thermal bridging through snow-covered shrub branches",
+ "authors": "Domine F, Fourteau K, Picard G, Lackner G, Sarrazin D, Poirier M",
+ "url": "https://doi.org/10.1038/s41561-022-00979-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1A3967",
+  "#2E78B5",
+  "#B24E60",
+  "#7EA3CC",
+  "#A4657C",
+  "#FDCC04",
+  "#A2212E",
+  "#6F3762"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Thermal bridging through shrub branches in winter and spring. a, In autumn and winter, in the absence of sunlight, thermal bridging through frozen shrub branches cools the ground. b, In spring, light absorption by shallow buried shrub branches heats up the branches. The resulting heat is transferred through the branches to the ground, whose warming is thus accelerated.",
+ "w": 1800,
+ "h": 662
+}

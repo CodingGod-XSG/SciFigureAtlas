@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBSJGGMNY",
+ "title": "Changes in return periods due to sea-level rise when using different extreme value analysis models",
+ "types": [
+  "0505",
+  "0103"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Understanding extreme sea levels for broad-scale coastal impact and adaptation analysis",
+ "authors": "Wahl T, Haigh ID, Nicholls RJ, Arns A, Dangendorf S, Hinkel J, Slangen ABA",
+ "url": "https://doi.org/10.1038/ncomms16075",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4256A2",
+  "#8383BC",
+  "#D03532",
+  "#528748",
+  "#C38584",
+  "#D25150",
+  "#7E2D8C",
+  "#985C5B"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Changes in return periods due to sea-level rise when using different extreme value analysis models. (a,b) Return period in 2050 (assuming regional relative sea-level rise (SLR) under Representative Concentration Pathway (RCP) 4.5 scenario) of present-day 100-year water level when using (a) Gumbel distribution with annual maxima (GUM-AMAX) and (b) Generalized Pareto Distribution with 99th percentile threshold exceedances (GPD99). (c) Changes in return period of present-day 100-year water levels through time (1900 to 2100; RCP4.5 scenario) at four selected sites: Fremantle (blue; past SLR trend 1.73 mm per year), Galveston (red; past SLR trend 6.31 mm per year), San Francisco (green; past SLR trend 1.87 mm per year), and Stockholm (brown; past SLR trend −3.78 mm per year). Results are shown for GUM-AMAX (dashed lines) and GPD99 (solid lines); horizontal grey line represents the 100-year return period. Locations of the four sites can be seen in the inset in Fig. 1b.",
+ "w": 1800,
+ "h": 2367
+}

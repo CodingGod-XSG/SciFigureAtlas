@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDEESK909",
+ "title": "Processes in the biological pump",
+ "types": [
+  "0703",
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "The importance of Antarctic krill in biogeochemical cycles",
+ "authors": "Cavan EL, Belcher A, Atkinson A, Hill SL, Kawaguchi S, McCormack S, Meyer B, Nicol S, Ratnarajah L, Schmidt K, Steinberg DK, Tarling GA, Boyd PW",
+ "url": "https://doi.org/10.1038/s41467-019-12668-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4794C0",
+  "#25516C",
+  "#397FA7",
+  "#C1DDFF",
+  "#A1CDF7",
+  "#4D798B",
+  "#75AB68",
+  "#5E9B9F"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Processes in the biological pump. Phytoplankton convert CO2, which has dissolved from the atmosphere into the surface oceans (90 Gt yr−1) into particulate organic carbon (POC) during primary production (~ 50 Gt C yr−1). Phytoplankton are then consumed by krill and small zooplankton grazers, which in turn are preyed upon by higher trophic levels. Any unconsumed phytoplankton form aggregates, and along with zooplankton faecal pellets, sink rapidly and are exported out of the mixed layer (< 12 Gt C yr−1 14). Krill, zooplankton and microbes intercept phytoplankton in the surface ocean and sinking detrital particles at depth, consuming and respiring this POC to CO2 (dissolved inorganic carbon, DIC), such that only a small proportion of surface-produced carbon sinks to the deep ocean (i.e., depths > 1000 m). As krill and smaller zooplankton feed, they also physically fragment particles into small, slower- or non-sinking pieces (via sloppy feeding, coprorhexy if fragmenting faeces), retarding POC export. This releases dissolved organic carbon (DOC) either directly from cells or indirectly via bacterial solubilisation (yellow circle around DOC). Bacteria can then remineralise the DOC to DIC (CO2, microbial gardening). Diel vertically migrating krill, smaller zooplankton and fish can actively transport carbon to depth by consuming POC in the surface layer at night, and metabolising it at their daytime, mesopelagic residence depths. Depending on species life history, active transport may occur on a seasonal basis as well. Numbers given are carbon fluxes (Gt C yr−1) in white boxes and carbon masses (Gt C) in dark boxes",
+ "w": 1800,
+ "h": 1372
+}

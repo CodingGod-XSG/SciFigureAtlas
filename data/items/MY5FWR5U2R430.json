@@ -1,0 +1,33 @@
+{
+ "id": "MY5FWR5U2R430",
+ "title": "On average, sites with low forest cover have microclimatic temperatures 4 °C warmer than sites with high forest cover, w",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat",
+  "Urban & Population"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2026,
+ "paper": "Temperature mediates variation in avian sensitivity to forest cover",
+ "authors": "Granville NR, Williams JJ, Groner VP, Barlow J, Betts MG, Daskalova GN, Ewers RM, Dos Anjos L, Arroyo-Rodriguez V, Barbaro L, Cerezo A, Develey PF, Hatfield JH,, et al",
+ "url": "https://doi.org/10.1038/s41559-026-03160-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#82BAC2",
+  "#9FCAD0",
+  "#882F3F"
+ ],
+ "hues": [
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "On average, sites with low forest cover have microclimatic temperatures 4 °C warmer than sites with high forest cover, which can have contrasting effects on species’ incidence probability. a, Lower forest cover was associated with a reduction in microTmax distance. Lower microTmax distances indicate microclimatic temperatures closer to a species’ warm limit. The thick black line shows the average relationship across all species, and thin blue lines show the relationships for each species. For a change in forest cover from 95% to 5%, there was a reduction of 4 °C in the average microTmax distance. b, Effect of microTmax distance on incidence. The thick black line shows the overall relationship, and thin blue lines show the relationships for each species. An example of how a decrease of 4 °C in microTmax distance can have contrasting effects on species’ incidence depending on the starting microTmax distance is shown. The microclimatic shift associated with lower forest cover tended to negatively affect populations in relatively warm regions of their species’ ranges but could benefit populations in regions that are cool relative to species’ optimal temperatures.",
+ "w": 1800,
+ "h": 753
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBW1QI49J",
+ "title": "Spatiotemporal dynamics of burned areas, fire CO and CO2 emissions, and CO2 emissions per unit of area burned",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2021,
+ "paper": "Increasing forest fire emissions despite the decline in global burned area",
+ "authors": "Zheng B, Ciais P, Chevallier F, Chuvieco E, Chen Y, Yang H",
+ "url": "https://doi.org/10.1126/sciadv.abh2646",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEFBBF",
+  "#FCC1BF",
+  "#A6A5FE",
+  "#8EBFDB",
+  "#FEE695",
+  "#FCA26D",
+  "#E886AD",
+  "#3036D5"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Spatiotemporal dynamics of burned areas, fire CO and CO2 emissions, and CO2 emissions per unit of area burned. Ternary plots are used to depict the spatial distribution patterns across tree, shrub, and grass cover fractions in the vegetated area within an inversion model grid cell. The plots of the first row (A to D) show the annual averages between 2000 and 2019, the plots of the second row (E to H) show the trends from 2000 to 2019 estimated by the Mann-Kendall test with the gray color representing a lack of statistically significant trends, and the plots of the third row (I to L) show the change in decadal averages between 2000 to 2009 and 2010 to 2019. The plots of the first column (A, E, and I) are for burned areas, the plots of the second column (B, F, and J) are for fire CO emissions, the plots of the third column (C, G, and K) are for fire CO2 emissions, and the plots of the fourth column (D, H, and L) are for fire CO2 emissions per unit of area burned.",
+ "w": 1800,
+ "h": 1446
+}

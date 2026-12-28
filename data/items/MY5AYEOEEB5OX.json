@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEOEEB5OX",
+ "title": "Southern Ocean sea-ice fraction [%], salinity [psu], and potential temperature [°C] sections along the 30° W meridian in",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Delayed Antarctic sea-ice decline in high-resolution climate change simulations",
+ "authors": "Rackow T, Danilov S, Goessling HF, Hellmer HH, Sein DV, Semmler T, Sidorenko D, Jung T",
+ "url": "https://doi.org/10.1038/s41467-022-28259-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8FAEDC",
+  "#79216A",
+  "#F07C57",
+  "#DD5250",
+  "#ABCEE6",
+  "#B52C58",
+  "#FDE4B0",
+  "#847DC5"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Southern Ocean sea-ice fraction [%], salinity [psu], and potential temperature [°C] sections along the 30° W meridian in present-day observations and in model simulations (1990–2019).a, d Observations (OBS) from the National Snow and Ice Data Centre NSIDC98 (September sea-ice fraction) and from the Polar science centre Hydrographic Climatology PHC 3.092 (salinity and potential temperature), overlaid with a schematic representation of the residual overturning circulation (arrows), b, e simulated water mass structure and sea-ice fraction for the high-resolution configuration (HR), and c, f same for the low-resolution (LR) simulation. Dashed vertical lines denote the latitude of September sea-ice edges. For better orientation between the different panels, relevant density contours (σ2-isopycnals) are highlighted (black and white lines). Black arrows depict the northward branch of the upper circulation cell of the residual overturning circulation that is connected to the prominent low-salinity layer of Antarctic Intermediate Water.",
+ "w": 1800,
+ "h": 1053
+}

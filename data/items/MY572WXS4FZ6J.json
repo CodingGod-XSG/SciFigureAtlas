@@ -1,0 +1,40 @@
+{
+ "id": "MY572WXS4FZ6J",
+ "title": "ACC strength changes over the past three glacial cycles (records along north–south transects from the SAZ to the AZ and",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Temperature & Heat",
+  "Carbon & Emissions",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Five million years of Antarctic Circumpolar Current strength variability",
+ "authors": "Lamy F, Winckler G, Arz HW, Farmer JR, Gottschalk J, Lembke-Jene L, Middleton JL, van der Does M, Tiedemann R, Alvarez Zarikian C, Basak C, Brombacher A, Dumm L, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07143-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2E694",
+  "#F6EDB6",
+  "#4E4999",
+  "#058281",
+  "#EB2126",
+  "#7AA1B4",
+  "#E49D8F",
+  "#E65C5B"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "ACC strength changes over the past three glacial cycles (records along north–south transects from the SAZ to the AZ and west–east across the EPR in the SAZ) compared with Antarctic ice-core temperature and atmospheric CO2 records. a, Antarctic temperature record (EPICA Dome C (EDC) ice core)52. b, Atmospheric CO2 record (composite Antarctic ice cores)53. c, Reconstructed absolute ACC strength variations (cm s−1) from a cross-ACC transect, including the SAZ (Site U1540 and Site U1541), PFZ (cores PS75/76 and PS75/79) and AZ (core PS75/83) and across the EPR (eastern Site U1540 and western Site U1541). d, Reconstructed relative ACC strength variations (compared with Holocene mean values (dashed line)). e, Benthic foraminiferal δ13C records from core PS75/56 (same location as Site U1540) and core PS75/59 (same location as Site U1541). All sediment records were recovered from water depths bathed in Lower Circumpolar Deep Water masses at present. Numbers at top indicate MIS according to ref. 10.",
+ "w": 1800,
+ "h": 2390
+}

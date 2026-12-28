@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEI6K75OH",
+ "title": "Relationships between monthly evapotranspiration and environmental drivers in South American wetlands",
+ "types": [
+  "0206"
+ ],
+ "topics": [
+  "Evapotranspiration",
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Patterns and drivers of evapotranspiration in South American wetlands",
+ "authors": "Fleischmann AS, Laipelt L, Papa F, Paiva RCD, de Andrade BC, Collischonn W, Biudes MS, Kayser R, Prigent C, Cosio E, Machado NG, Ruhoff A",
+ "url": "https://doi.org/10.1038/s41467-023-42467-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7294F1",
+  "#F8B39C",
+  "#B4CCF9",
+  "#F4C9B7",
+  "#91B2FC",
+  "#E86857",
+  "#F6967F",
+  "#4E6BD0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Relationships between monthly evapotranspiration and environmental drivers in South American wetlands. A The assessed evaporation-related variables are evapotranspiration (ET), ET anomalies (i.e., seasonal effects are removed), and actual evapotranspiration/evaporative demand ratio (ET/E0). The assessed environmental variables are land surface temperature (LST), flood fraction (Flooding), precipitation (P), leaf area index (LAI), net radiation (Rn), vapor pressure deficit (VPD) and wind speed (Ws). The table colors refer to Pearson correlation values. B Relationship between monthly LST and flooding. The colors refer to climate type (temperate, tropical and equatorial). *Significant correlations with P < 0.01.",
+ "w": 1800,
+ "h": 539
+}

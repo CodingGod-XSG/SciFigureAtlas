@@ -1,0 +1,35 @@
+{
+ "id": "MY54H83RD4BRV",
+ "title": "Important drivers of ARCH frequency",
+ "types": [
+  "0905",
+  "0204"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation",
+  "Streamflow",
+  "River & Basin"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Threefold increase in atmospheric-riverine compound heatwaves under climate change",
+ "authors": "Zhou Y, Shen Y, Zhi W, Zhou B, Zhu S, Yuan L, Wang Y, Wang C, Shi K, Aghakouchak A, van Vliet MTH, Lu C, Woolway RI",
+ "url": "https://doi.org/10.1038/s41561-026-02040-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAB4AD",
+  "#B3CDE2",
+  "#FBCFCA"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Important drivers of ARCH frequency. a, Gain importance of 12 predictors, including AT_min (°C), river area (km2), land surface runoff (mm), WT (°C), actual evapotranspiration (AET; mm), elevation (Elev; m), AT_max and AT_avg (°C), aridity index (ARI), precipitation (PRE; mm), soil water content (SWC; %) and climate moisture index (CMI). Predictors are grouped into climatic, topographic and hydrological categories. b–g, Individual conditional expectation (ICE) curves show site-level responses; partial dependence plots (PDPs) show the mean response across ICE curves and indicate marginal effects of the six leading predictors: AT_min (b), river area (c), land surface runoff (d), WT (e), AET (f) and elevation (g).",
+ "w": 1800,
+ "h": 1340
+}

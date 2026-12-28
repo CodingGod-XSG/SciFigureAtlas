@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SURE0O7D",
+ "title": "Map of the numerical model (a) with the model’s open boundaries in light blue and the focus area in a grey box (b)",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Ocean",
+  "Streamflow",
+  "Sea Level & Coast"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "A hydrographic dataset of the Wadden Sea as a foundation for a digital twin of the coastal ocean",
+ "authors": "Lepper R, Reinert M, Gundlach J, Weber J, Kösters F",
+ "url": "https://doi.org/10.1038/s41597-025-06211-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1A0D64",
+  "#E4C9B2",
+  "#34639A",
+  "#5183A3",
+  "#B2D2F2",
+  "#222C77",
+  "#84AEDA",
+  "#DEB358"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Map of the numerical model (a) with the model’s open boundaries in light blue and the focus area in a grey box (b). The focus area in (b) includes the Wadden Sea from the Netherlands in the Southwest to Germany and Denmark to the Northeast. Blue dots indicate wave measurements and orange markers indicate sea surface height, current velocity, sea water temperature, and sea water salinity gauges. Light grey patches represent land and the light blue shades in (a) and (b) are part of the EMODnet (2022) digital terrain model. NHN refers to German chart datum and NM denotes nautical miles.",
+ "w": 1800,
+ "h": 1334
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY572X8AA68FF",
+ "title": "GOFLOW velocity product and its gradients computed in the Gulf Stream region in the Atlantic Ocean",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "An unprecedented view of ocean currents from geostationary satellites",
+ "authors": "Lenain L, Srinivasan K, Barkan R, Pizzo N",
+ "url": "https://doi.org/10.1038/s41561-026-01943-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#047E92",
+  "#05A2AE",
+  "#EF7648",
+  "#F8CDB6",
+  "#0CCBC8",
+  "#F2AF65",
+  "#DE412E",
+  "#ABD5E7"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "GOFLOW velocity product and its gradients computed in the Gulf Stream region in the Atlantic Ocean. a, GOFLOW velocity field, overlaid on top of SST measured by GOES-East64 on 13 April 2023 at 18:30 UTC. The inset shows a time series of the velocity field over the course of 30 hours at the location indicated by the red diamond, revealing a pronounced modulation of the surface currents by inertial oscillations induced by Earth’s rotation. Land topography is from ETOPO 202263. b,c, The logarithm of the temperature gradient magnitude, log∣∇T∣ measured by GOES (b) and the GOFLOW vertical vorticity component ζ (normalized by the Coriolis parameter f), remarkably delineating the Gulf Stream and associated eddy field (c). d, The GOFLOW normalized horizontal divergence δ/f, a field that cannot be measured or inferred from traditional altimeters. Note the close correlation between the Gulf Stream velocities derived from GOFLOW and the GOES SST field.",
+ "w": 1800,
+ "h": 1183
+}

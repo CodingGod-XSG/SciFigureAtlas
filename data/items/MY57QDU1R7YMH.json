@@ -1,0 +1,40 @@
+{
+ "id": "MY57QDU1R7YMH",
+ "title": "Snowfall ratio per region in a 1.5 °C, 2 °C and 3 °C global warming scenarios",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Snow & Ice",
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "New climate models reveal faster and larger increases in Arctic precipitation than previously projected",
+ "authors": "McCrystall MR, Stroeve J, Serreze M, Forbes BC, Screen JA",
+ "url": "https://doi.org/10.1038/s41467-021-27031-y",
+ "fig": "Fig. 10",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#597DBF",
+  "#D98B5F",
+  "#2379B4",
+  "#E32788",
+  "#1A9C75",
+  "#D55E01",
+  "#4D6290",
+  "#7D3F32"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Snowfall ratio per region in a 1.5 °C, 2 °C and 3 °C global warming scenarios. The snowfall ratio for different regions (identified in Supplementary Fig. 4) across the Arctic following 1.5 °C, 2 °C and 3 °C global warming for CMIP6 (blue) and CMIP5 (orange) with the dashed black lines showing the 25th–75th and the solid black lines showing the multi-model mean. The solid blue line identifies when the snowfall ratio is at 0.5. The circles and x’s represent the multi-model ensemble mean snowfall ratio at 1.5 °C, 2 °C and 3 °C for CMIP6 (circles) and CMIP5 (x’s) for December–February (green), March–May (orange), June–August (purple) and September–November (pink).",
+ "w": 1800,
+ "h": 1221
+}

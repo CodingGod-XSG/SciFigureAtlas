@@ -1,0 +1,39 @@
+{
+ "id": "MY552EGRRN8C4",
+ "title": "Boundaries of our newly created United States Aquifer Database and documented occurrence of fossil groundwater in the US",
+ "types": [
+  "1001",
+  "0705"
+ ],
+ "topics": [
+  "Groundwater",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Widespread and increased drilling of wells into fossil aquifers in the USA",
+ "authors": "GebreEgziabher M, Jasechko S, Perrone D",
+ "url": "https://doi.org/10.1038/s41467-022-29678-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DDDD83",
+  "#B087BF",
+  "#B7AB58",
+  "#A1934C",
+  "#C6C27C",
+  "#E7E5A5",
+  "#847439",
+  "#432712"
+ ],
+ "hues": [
+  "yellow",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Boundaries of our newly created United States Aquifer Database and documented occurrence of fossil groundwater in the US.a Boundaries of our 440 locally relevant study areas delineated after reviewing hundreds of primary literature sources describing aquifer boundaries (see Supplementary Table 4 for references). Yellow polygons represent aquifer systems where fossil water has been identified by ref. 1 or in our meta-analysis. For a comparison of the spatial distribution of fossil aquifers identified by ref. 1 and those identified in our meta-analysis see Supplementary Figs. 9 and 10. Pink polygons represent aquifer systems included in our analyses but where we have not found documention of fossil groundwater. Gold circles represent wells where fossil groundwater has been identified in ref. 1. b The Milk River Aquifer System is dominated by clastic sedimentary aquitards and aquifers, with fossil groundwater reported in some wells with depths exceeding ~150 m58. c The Denver Basin is a multi-layered clastic sedimentary aquifer system, with fossil groundwater reported in some wells with depths exceeding ~150 m59. d The Dakota Aquifer System is comprised of carbonate and clastic sedimentary rocks overlying endogenous bedrock; fossil groundwater has been reported in some wells in southeastern South Dakota at depths exceeding ~60 m60 and also in some wells in Nebraska with depths exceeding ~170 m61. e The central portion of the High Plains Aquifer System consists of unconsolidated deposits overlying sedimentary rocks (mostly clastic rocks; e.g., sandstones and mudstones of the Dakota Formation), with fossil groundwater reported in some wells with depths exceeding ~150 m62. f The North Atlantic Coastal Plain is a multi-layered sedimentary aquifer system underlain by endogenous",
+ "w": 1800,
+ "h": 1471
+}

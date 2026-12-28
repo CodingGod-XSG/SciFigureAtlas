@@ -1,0 +1,38 @@
+{
+ "id": "MY572XC1WNX2J",
+ "title": "Distribution of sites analysed",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Global mangrove distribution on the open coast is controlled by waves",
+ "authors": "Wells S, Henderson B, Dansie A, Friess DA, Balke T, Glamore W",
+ "url": "https://doi.org/10.1038/s41586-026-11089-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6E6124",
+  "#6193AF",
+  "#5FB6BA",
+  "#8BE0AA",
+  "#BFE77D",
+  "#EE7805",
+  "#91C4E2",
+  "#E0E242"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Distribution of sites analysed. Size of and value in each marker denote the number of sites in the corresponding 15° × 15° grid cell. Blue markers represent sites with mangroves present; orange markers represent sites without mangroves. Oceanographic data include climatology data from 1993–2019 from the Copernicus Marine Service information 2026 WAVERYS48. Hs, offshore significant wave height.",
+ "w": 1607,
+ "h": 1151
+}

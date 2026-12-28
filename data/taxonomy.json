@@ -1,0 +1,278 @@
+{
+ "groups": {
+  "01": [
+   "Maps",
+   "地图"
+  ],
+  "02": [
+   "Relationships",
+   "变量关系"
+  ],
+  "03": [
+   "Time Series",
+   "时间序列"
+  ],
+  "04": [
+   "Comparison",
+   "对比"
+  ],
+  "05": [
+   "Distribution",
+   "分布"
+  ],
+  "06": [
+   "Matrix",
+   "矩阵"
+  ],
+  "07": [
+   "Schematics",
+   "流程与示意"
+  ],
+  "08": [
+   "Flow & Network",
+   "流向与网络"
+  ],
+  "09": [
+   "Geoscience",
+   "地学专用"
+  ],
+  "10": [
+   "Composite",
+   "组合图"
+  ]
+ },
+ "types": {
+  "0101": [
+   "Global Map",
+   "全球填色地图"
+  ],
+  "0102": [
+   "Change Map",
+   "变化差异地图(显著性打点)"
+  ],
+  "0103": [
+   "Station Map",
+   "站点散点地图"
+  ],
+  "0104": [
+   "Basin & Region Map",
+   "流域/区域填色地图"
+  ],
+  "0105": [
+   "Bivariate Map",
+   "双变量地图"
+  ],
+  "0106": [
+   "River Network & Vector Map",
+   "河网与流线矢量图"
+  ],
+  "0107": [
+   "Small-Multiple Maps",
+   "多子图地图组"
+  ],
+  "0108": [
+   "Satellite & Terrain",
+   "遥感影像与地形"
+  ],
+  "0201": [
+   "Scatter & Regression",
+   "散点图与回归"
+  ],
+  "0202": [
+   "Density Scatter & Hexbin",
+   "密度散点/六边形分箱"
+  ],
+  "0203": [
+   "Bubble Chart",
+   "气泡图"
+  ],
+  "0204": [
+   "Response Curve",
+   "响应曲线与偏依赖"
+  ],
+  "0205": [
+   "Emergent Constraint",
+   "涌现约束"
+  ],
+  "0206": [
+   "Correlation Matrix",
+   "相关矩阵"
+  ],
+  "0301": [
+   "Line Chart",
+   "折线图"
+  ],
+  "0302": [
+   "Line with Uncertainty Band",
+   "折线+不确定性带"
+  ],
+  "0303": [
+   "Stacked Area",
+   "堆叠面积图"
+  ],
+  "0304": [
+   "Anomaly Bars & Stripes",
+   "距平柱与暖化条纹"
+  ],
+  "0305": [
+   "Paleoclimate Records",
+   "古气候长序列"
+  ],
+  "0401": [
+   "Bar Chart",
+   "柱状图"
+  ],
+  "0402": [
+   "Stacked Bar",
+   "堆叠柱状图"
+  ],
+  "0403": [
+   "Dot-Whisker & Forest Plot",
+   "点误差棒/森林图"
+  ],
+  "0404": [
+   "Radar & Polar",
+   "雷达/极坐标图"
+  ],
+  "0405": [
+   "Pie & Donut",
+   "饼图与环形图"
+  ],
+  "0501": [
+   "Box Plot",
+   "箱线图"
+  ],
+  "0502": [
+   "Violin & Raincloud",
+   "小提琴图与雨云图"
+  ],
+  "0503": [
+   "Density & Histogram",
+   "概率密度与直方图"
+  ],
+  "0504": [
+   "Ridgeline",
+   "山脊图"
+  ],
+  "0505": [
+   "Return Period & Exceedance",
+   "重现期与超越概率曲线"
+  ],
+  "0601": [
+   "Heatmap",
+   "热图"
+  ],
+  "0602": [
+   "Assessment Matrix",
+   "气泡矩阵/评估矩阵"
+  ],
+  "0603": [
+   "Calendar Heatmap",
+   "季节-年份热图"
+  ],
+  "0701": [
+   "Flowchart",
+   "流程图与技术路线"
+  ],
+  "0702": [
+   "Concept Diagram",
+   "机理概念图"
+  ],
+  "0703": [
+   "Water Cycle & Budget",
+   "水循环与收支通量图"
+  ],
+  "0704": [
+   "Model Architecture",
+   "模型与神经网络结构"
+  ],
+  "0705": [
+   "Cross-Section & 3D Block",
+   "地质剖面与三维示意"
+  ],
+  "0801": [
+   "Sankey",
+   "桑基图"
+  ],
+  "0802": [
+   "Chord & Network",
+   "弦图与网络图"
+  ],
+  "0803": [
+   "Causal Path & SEM",
+   "因果路径与结构方程"
+  ],
+  "0804": [
+   "Treemap & Sunburst",
+   "树图与旭日图"
+  ],
+  "0901": [
+   "Hovmöller",
+   "时空剖面(Hovmöller)"
+  ],
+  "0902": [
+   "Zonal & Depth Section",
+   "纬高/深度剖面"
+  ],
+  "0903": [
+   "Hydrograph",
+   "洪水过程线"
+  ],
+  "0904": [
+   "Budyko & Phase Space",
+   "Budyko与相空间图"
+  ],
+  "0905": [
+   "SHAP & Importance",
+   "特征重要性与SHAP"
+  ],
+  "0906": [
+   "Taylor & Model Skill",
+   "泰勒图与模型评估"
+  ],
+  "1001": [
+   "Map + Statistics",
+   "地图+统计组合"
+  ],
+  "1002": [
+   "Multi-Panel Story",
+   "多面板综合叙事图"
+  ],
+  "1003": [
+   "Burning Embers & Scenarios",
+   "风险余烬图与情景图(IPCC)"
+  ],
+  "1004": [
+   "Infographic",
+   "信息图与图形摘要"
+  ]
+ },
+ "topics": {
+  "Flood": "洪水",
+  "Drought": "干旱",
+  "Precipitation": "降水",
+  "Streamflow": "径流",
+  "River & Basin": "河流与流域",
+  "Groundwater": "地下水",
+  "Soil Moisture": "土壤水",
+  "Evapotranspiration": "蒸散发",
+  "Reservoir & Dam": "水库大坝",
+  "Snow & Ice": "冰雪",
+  "Sea Level & Coast": "海平面与海岸",
+  "Ocean": "海洋",
+  "Temperature & Heat": "气温与热浪",
+  "Tropical Cyclone": "热带气旋",
+  "Carbon & Emissions": "碳与排放",
+  "Vegetation & Ecosystem": "植被与生态",
+  "Agriculture & Food": "农业与粮食",
+  "Water Resources": "水资源",
+  "Water Quality & Sediment": "水质与泥沙",
+  "Atmosphere & Circulation": "大气环流",
+  "Aerosol & Air Quality": "气溶胶与空气质量",
+  "Paleoclimate": "古气候",
+  "Geology & Tectonics": "地质构造",
+  "Urban & Population": "城市与人口",
+  "Machine Learning": "机器学习",
+  "Climate Projection": "气候预估"
+ }
+}

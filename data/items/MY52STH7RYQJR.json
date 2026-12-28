@@ -1,0 +1,33 @@
+{
+ "id": "MY52STH7RYQJR",
+ "title": "Sensitivity of PFAS treatment cost and GWP to system parameters across technologies and scales",
+ "types": [
+  "0602"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Nationwide sustainability assessment of PFAS treatment in U.S. water utilities",
+ "authors": "Tushar MMR, Pushan ZA, Page CS, Aich N, Rowles LS",
+ "url": "https://doi.org/10.1038/s41467-026-77509-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#557E4A",
+  "#A14B87",
+  "#D691C2",
+  "#5B0F50",
+  "#B67BA5",
+  "#032433"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Sensitivity of PFAS treatment cost and GWP to system parameters across technologies and scales. Spearman’s rank correlation coefficients indicate the influence of key parameters on treatment cost and global warming potential (GWP) for IX and GAC treatment of PFAS-contaminated water. Parameters are shown on the ordinate, with cost and GWP for each scenario on the abscissa. Bubble size reflects the strength of the correlation, with larger bubbles indicating greater influence; marks indicate parameters not applicable to a given scenario. PFOS and PFHpA results, which follow similar trends, are presented in Supplementary Fig. 6. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1644
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDHHDNJRV",
+ "title": "Overview of LEONARDO workflow",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Learning the diffusion of nanoparticles in liquid phase TEM via physics-informed generative AI",
+ "authors": "Shabeeb Z, Goyal N, Attah Nantogmah P, Jamali V",
+ "url": "https://doi.org/10.1038/s41467-025-61632-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D4D65B",
+  "#81B1D6",
+  "#5093BD",
+  "#A8CBE4",
+  "#ECDEAA",
+  "#1A8E7C",
+  "#B4B77A",
+  "#73A357"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Overview of LEONARDO workflow. a Schematic overview of our workflow for extracting single particle trajectories from LPTEM movies. By imaging the stochastic motion of single gold nanorods in water as they move and interact with the window of the liquid cell microfluidic chamber of LPTEM, we collect a large dataset of single-particle trajectories from LPTEM experiments. b Schematic of the LEONARDO model, a transformer-VAE with self-attention mechanisms in the encoder and decoder, mapping input trajectories to a low-dimensional latent space and reconstructing them with the aid of a physics-informed loss function. c Latent space representation of unseen trajectories encoded by the trained model, showing distinct clustering and overlaps indicative of different diffusion behaviors. d Demonstration of the generative power of LEONARDO in simulating new synthetic LPTEM trajectories by sampling from different regions of the latent space.",
+ "w": 1800,
+ "h": 1653
+}

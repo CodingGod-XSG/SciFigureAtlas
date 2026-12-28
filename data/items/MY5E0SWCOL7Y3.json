@@ -1,0 +1,33 @@
+{
+ "id": "MY5E0SWCOL7Y3",
+ "title": "Population distribution for deltas classified according to United Nations development categories for their respective countries",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Flood",
+  "River & Basin",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Coastal flooding will disproportionately impact people on river deltas",
+ "authors": "Edmonds DA, Caldwell RL, Brondizio ES, Siani SMO",
+ "url": "https://doi.org/10.1038/s41467-020-18531-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#669ECF",
+  "#33536C",
+  "#9AC9E5"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Population distribution for deltas classified according to United Nations development categories for their respective countries. The box and whisker plots show the distribution for all deltas with a given economic development category for each year. The median value is the horizonal line in the box, box width corresponds to the upper and lower quartiles. The whisker lengths represent the lower and upper 25% quartile distribution of all deltas within a category, and gray dots are outliers. Colored numbers refer to the total in each category.",
+ "w": 1476,
+ "h": 1744
+}

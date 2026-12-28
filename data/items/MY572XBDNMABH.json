@@ -1,0 +1,37 @@
+{
+ "id": "MY572XBDNMABH",
+ "title": "AMCEs of governance and technical attributes on public support for carbon removal projects across six countries",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Public support for novel carbon removal hinges on procedural and distributive fairness",
+ "authors": "Fritz L, Losi L, Merk C, Boldrini M, Bosetti V, Baum CM, Sovacool BK",
+ "url": "https://doi.org/10.1038/s41558-026-02741-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFBC01",
+  "#FF5401",
+  "#77D3DF",
+  "#FF0154",
+  "#D9062B",
+  "#0202F5",
+  "#F9B9BC",
+  "#B3D7EF"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "AMCEs of governance and technical attributes on public support for carbon removal projects across six countries. N = 10,852 respondents, with a total of 54,260 observations (five per participant). AMCE (unstandardized effect sizes) for the socio-technical attributes of the vignette experiments calculated using ordinary least squares regressions (one per country) with individual clustered standard errors. Y axis includes the levels of the four socio-technical attributes. X axis shows AMCEs on the support scale (1 = ‘strongly oppose’, 10 = ‘strongly support’). The dashed vertical line highlights the base level 0.0 (that is, for the base attribute levels: Government, No Consultation, Private Profits, Small Removal). The mean value of the AMCE is represented by the respective symbol for each country and lines represent the 95% confidence intervals. No adjustment for multiple comparisons was applied. Exact p-values and additional regression statistics are reported in Supplementary Table 8.",
+ "w": 1800,
+ "h": 1603
+}

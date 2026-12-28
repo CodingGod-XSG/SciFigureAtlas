@@ -1,0 +1,35 @@
+{
+ "id": "MY572X4GAK8SP",
+ "title": "Remote sensing predicts allochrony by allopatry across global hotspots of phenological asynchrony",
+ "types": [
+  "1002"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Global phenology maps reveal the drivers and effects of seasonal asynchrony",
+ "authors": "Terasaki Hart DE, Bùi TN, Di Maggio L, Wang IJ",
+ "url": "https://doi.org/10.1038/s41586-025-09410-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EB9F9B",
+  "#EDABC1",
+  "#EB7E8A",
+  "#FDF8BD",
+  "#7E90EF",
+  "#BFADF2",
+  "#E74E47",
+  "#CA80CB"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Remote sensing predicts allochrony by allopatry across global hotspots of phenological asynchrony. a, Example taxa (Menodora scabra, in southwestern North America; Satyrium parviflorum, in South Africa) display flowering asynchrony based on iNaturalist52 observations that is predicted by spatial variation in our LSP map. Maps of observation locations and line plots of the phenocycles at those locations are both coloured by k-means clustering of the phenocycles (k = 2), and the hash marks on the line plots indicate the day of year of each iNaturalist flowering observation. b, Data from R. granulosa25 and sympatric X. fuscus32 show congruent results, attributing genetic divergence to allochrony by allopatry across a region of precipitation-driven phenological asynchrony in eastern Brazil. Sampling-site maps and line plots of the phenocycles at those sites, coloured by k-means clustering (k = 2) of genetic data (left), display close agreement with results coloured by phenocycle clustering (right). c, Coffee (Coffea arabica) harvest seasons, mapped by Fedecafé54, exhibit a complex pattern of allochrony by allopatry. Sampling points, coloured by Fedecafé harvest season categories, are mapped over an RGB composite of LSP variability, derived from EOFs (left). This harvest season mapping shows broad agreement with geographical variation in our fitted phenocycles (right). Each harvest season category has a colour-matched plot, depicting the median line and 10th and 90th percentile ribbons across all sampling points and underlined by thick bars indicating the official harvest season months. Species images were derived from iNaturalist photos taken by M. Groeneveld (M. scabra; CC BY 4.0), J. Ponder (S. parviflorum; CC BY 4.0) and M. Podas (X. fuscus; CC BY-SA 4.0); adapted from re",
+ "w": 1800,
+ "h": 839
+}

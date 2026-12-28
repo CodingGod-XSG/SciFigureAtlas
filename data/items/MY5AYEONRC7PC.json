@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEONRC7PC",
+ "title": "Water temperature [°C] anomaly",
+ "types": [
+  "1001",
+  "0106"
+ ],
+ "topics": [
+  "Streamflow",
+  "Temperature & Heat",
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2022,
+ "paper": "FutureStreams, a global dataset of future streamflow and water temperature",
+ "authors": "Bosmans J, Wanders N, Bierkens MFP, Huijbregts MAJ, Schipper AM, Barbarossa V",
+ "url": "https://doi.org/10.1038/s41597-022-01410-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CE7A47",
+  "#DD6DED",
+  "#DABE85",
+  "#936635",
+  "#613A22",
+  "#B062BF",
+  "#CE9F62",
+  "#784383"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Water temperature [°C] anomaly. The maps show the difference between the mean water temperature over the period 2070–2099 (RCP8p5) and the historical period 1975–2005. The map shows values only for rivers with streamflow greater than 50 m3/s and the width of the rivers is scaled based on the streamflow values for clarity of representation. Insets below the map show the original gridded resolution at 5 arcminute for cells with streamflow values greater than 10 m3/s. The bottom insets show water temperature time series sampled at specific grid-cell locations (white crosses in the insets) for the Amazon (−57.2083° longitude, −2.625° latitude), Danube (20.125° lon, 45.2083° lat) and Ganges (88.375° lon, 24.375° lat). Time series are represented for each GCM and RCP available within FutureStreams; thin lines represent weekly values, thick lines represent 10 year rolling means.",
+ "w": 1800,
+ "h": 2312
+}

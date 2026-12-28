@@ -1,0 +1,39 @@
+{
+ "id": "MY552EE1QG18J",
+ "title": "Evidence of the record-breaking 2022 Po River drought",
+ "types": [
+  "0601",
+  "0505"
+ ],
+ "topics": [
+  "River & Basin",
+  "Drought",
+  "Streamflow"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Why the 2022 Po River drought is the worst in the past two centuries",
+ "authors": "Montanari A, Nguyen H, Rubinetti S, Ceola S, Galelli S, Rubino A, Zanchettin D",
+ "url": "https://doi.org/10.1126/sciadv.adg8304",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A1C8DB",
+  "#FBB070",
+  "#FC9C51",
+  "#FAC390",
+  "#E86213",
+  "#FDE2C6",
+  "#8F3209",
+  "#19548D"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Evidence of the record-breaking 2022 Po River drought. (A) Ten worst droughts according to each aggregation window: J, JJ, MJJ, and AMJJ. The numbers denote the years of drought, and the color shows the corresponding return period. (B to E) Mean river flow during the observation period according to each aggregation window. The light blue lines show the seasonal mean river flow, while the dark blue lines indicate the 10-year centered moving average. The river flows recorded in summer 2022 are reported in shades of red according to their return periods.",
+ "w": 1800,
+ "h": 1159
+}

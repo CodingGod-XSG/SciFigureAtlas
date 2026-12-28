@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR5VS6BQS",
+ "title": "Proposed explanation of variation in bird responses to forest cover across a climatic gradient in a hypothetical species’ range",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2026,
+ "paper": "Temperature mediates variation in avian sensitivity to forest cover",
+ "authors": "Granville NR, Williams JJ, Groner VP, Barlow J, Betts MG, Daskalova GN, Ewers RM, Dos Anjos L, Arroyo-Rodriguez V, Barbaro L, Cerezo A, Develey PF, Hatfield JH,, et al",
+ "url": "https://doi.org/10.1038/s41559-026-03160-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEC5C4",
+  "#B97788",
+  "#FD8585",
+  "#C75E69",
+  "#924E61",
+  "#2F3D6B",
+  "#55658F",
+  "#E3979F"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Proposed explanation of variation in bird responses to forest cover across a climatic gradient in a hypothetical species’ range. The colour hue shows the environmental temperature relative to the species’ realized warm tolerance limit; pink represents temperatures closer to the warm limit and blue represents temperatures further from the warm limit. Landscapes with low forest cover are on average 4 °C warmer than those with high forest cover (Fig. 3). The effect that this microclimatic temperature change has on bird populations depends on the climate, that is, the distance from the warm limit, in the region. The probability of incidence decreases in less forested areas close to the warm limit but is unaffected by forest cover at intermediate distances and can increase in less forested areas far from the warm limit (Fig. 3). Figure designed by Miranta Kouvari from Science Graphic Design.",
+ "w": 1800,
+ "h": 1908
+}

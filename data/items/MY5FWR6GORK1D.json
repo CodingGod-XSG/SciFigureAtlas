@@ -1,0 +1,33 @@
+{
+ "id": "MY5FWR6GORK1D",
+ "title": "Final oxygen atmospheric pressure for TRAPPIST-1 c after 7.5 Gyr of energy-limited escape",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "No thick carbon dioxide atmosphere on the rocky exoplanet TRAPPIST-1 c",
+ "authors": "Zieba S, Kreidberg L, Ducrot E, Gillon M, Morley C, Schaefer L, Tamburo P, Koll DDB, Lyu X, Acuña L, Agol E, Iyer AR, Hu R, Lincowski AP, Meadows VS, Selsis F,, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06232-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C17E7E",
+  "#D0A991",
+  "#9E6767",
+  "#DDCDA5"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Final oxygen atmospheric pressure for TRAPPIST-1 c after 7.5 Gyr of energy-limited escape. We explore different initial planetary water abundances and the amount of XUV the planet receives during the star’s saturated activity period6, described as a fraction of its total bolometric luminosity. The vertical lines represent the nominal XUV saturation fraction of log10LXUV/Lbol=−3.03−0.12+0.23 as estimated in ref. 25. We assume an escape efficiency of 0.1. The white numbers are the contour values for the logarithm of the atmospheric pressure in bar. Our upper limit on surface pressure of 10–100 bar implies an initial water abundance of approximately 4–10 Earth oceans.",
+ "w": 1564,
+ "h": 1339
+}

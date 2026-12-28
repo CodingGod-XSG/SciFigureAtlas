@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0SWA22LZB",
+ "title": "Global map of interpolated non-linear effects (TSIe) influences on extreme sea levels",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Non-linear interaction modulates global extreme sea levels, coastal flood exposure, and impacts",
+ "authors": "Arns A, Wahl T, Wolff C, Vafeidis AT, Haigh ID, Woodworth P, Niehüser S, Jensen J",
+ "url": "https://doi.org/10.1038/s41467-020-15752-5",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7C2A6",
+  "#FCDCC8",
+  "#F3A683",
+  "#D05247",
+  "#E68466",
+  "#134B88",
+  "#4A94C4",
+  "#A2CDE2"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Global map of interpolated non-linear effects (TSIe) influences on extreme sea levels. The figure indicates how changes in non-linear effects (TSIe) extreme sea levels at interpolated (small dots) and observational (bold dots) stations which have been derived using the regression model of Eq. (1). Sites with negative (i.e., reduced extreme sea levels shown red) and positive (i.e., increased extreme sea levels shown blue) non-linear effects are separated according to the colour gradient.",
+ "w": 1800,
+ "h": 823
+}

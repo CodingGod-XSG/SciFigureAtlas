@@ -1,0 +1,35 @@
+{
+ "id": "MY6K1R2ICXM2C",
+ "title": "Grassland management affects a range of environmental variables",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Land management shapes drought responses of dominant soil microbial taxa across grasslands",
+ "authors": "Lavallee JM, Chomel M, Alvarez Segura N, de Castro F, Goodall T, Magilton M, Rhymes JM, Delgado-Baquerizo M, Griffiths RI, Baggs EM, Caruso T, de Vries FT, Emme, et al",
+ "url": "https://doi.org/10.1038/s41467-023-43864-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7BC4B8",
+  "#C47BB8",
+  "#E6DA9F",
+  "#AE549E",
+  "#52AF9F",
+  "#87437B",
+  "#438A7E",
+  "#AEA166"
+ ],
+ "hues": [
+  "teal",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Grassland management affects a range of environmental variables. Log response ratio of key variables related to grassland intensification (C is carbon, N is nitrogen). Log response ratio is calculated as the natural log of the ratio of the value of a given variable in an intensively managed field to the corresponding value in the paired extensively managed field. Fifteen pairs of intensive and extensive grasslands, 5 per region, are shown here with each point representing the log ratio of within-field means for one pair (site). Boxplots show the median (centre line), first and third quartiles (box limits), and smallest and largest values within 1.5x interquartile range (whiskers), and all datapoints are shown. Source data are provided on GitHub73.",
+ "w": 1800,
+ "h": 1222
+}

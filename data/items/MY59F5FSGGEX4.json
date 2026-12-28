@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5FSGGEX4",
+ "title": "Building-material related emissions in the Baseline and High Efficiency (HE) scenarios compared with the 1.5/2 °C-compatible mitigation pathways",
+ "types": [
+  "1003",
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Global greenhouse gas emissions from residential and commercial building materials and mitigation strategies to 2060",
+ "authors": "Zhong X, Hu M, Deetman S, Steubing B, Lin HX, Hernandez GA, Harpprecht C, Zhang C, Tukker A, Behrens P",
+ "url": "https://doi.org/10.1038/s41467-021-26212-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#017F01",
+  "#8A2CE1",
+  "#9F52E6",
+  "#8BC299",
+  "#70B271",
+  "#D4B0F3",
+  "#1A8B1B",
+  "#52A553"
+ ],
+ "hues": [
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Building-material related emissions in the Baseline and High Efficiency (HE) scenarios compared with the 1.5/2 °C-compatible mitigation pathways. a Greenhouse gas (GHG) emissions compared with the 1.5/2 °C-compatible mitigation pathways where the building material sector shares a proportional global carbon budget at 7.5%. b CO2 emissions compared with the 1.5°C-compatible mitigation pathways where the building material sector sees a doubling share of the global carbon budget. The shaded bands in green represent the sensitivity intervals of CO2 emissions in the HE scenario (as defined by 20 percentage point variations for each strategy, for more details see Supplementary Table 13). Other shaded areas represent the assessed range for the GHG emission pathways of the building material sector that are consistent with the 2 and 1.5 °C climate targets according to the IPCC, respectively, for the 33–67th percentile of TCRE (the transient climate response to cumulative carbon emissions (see Methods for details).",
+ "w": 1800,
+ "h": 701
+}

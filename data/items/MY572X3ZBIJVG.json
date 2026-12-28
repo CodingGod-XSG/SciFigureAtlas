@@ -1,0 +1,38 @@
+{
+ "id": "MY572X3ZBIJVG",
+ "title": "Illustration of the calving process chain observed by fibre sensing",
+ "types": [
+  "0705",
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Calving-driven fjord dynamics resolved by seafloor fibre sensing",
+ "authors": "Gräff D, Lipovsky BP, Vieli A, Dachauer A, Jackson R, Farinotti D, Schmale J, Ampuero JP, Berg E, Dannowski A, Kneib-Walter A, Köpfli M, Kopp H, van der Loo E,, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09347-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#41BBD2",
+  "#0A7B91",
+  "#43A0AF",
+  "#AFEEFC",
+  "#AA551A",
+  "#915A32",
+  "#6DCEE6",
+  "#7FAEBD"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Illustration of the calving process chain observed by fibre sensing. Glacier fracturing is observed by fibre sensing through its acoustic signature travelling through the fjord waters (1). Fracturing events coalesce into iceberg detachments that emit interface waves propagating along the seafloor (2). These detachments excite calving-induced tsunamis at the water surface that cause pressure perturbations along the fibre-optic cable (3). Calving-induced IGWs in the stratified fjord waters cause temperature variations at a given depth (4). Calved-off icebergs drift away from the glacier terminus and drag internal wave wakes behind them, which cause seafloor cooling by vertically displacing the stratified fjord waters (5). The internal wave wakes cause transient enhanced seafloor currents that generate vibrations in the cable through vortex shedding (6). Finally, icebergs disintegrate by fracturing, again detected by fibre sensing through its acoustic signals (7).",
+ "w": 1598,
+ "h": 954
+}

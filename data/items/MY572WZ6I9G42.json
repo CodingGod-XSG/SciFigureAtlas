@@ -1,0 +1,37 @@
+{
+ "id": "MY572WZ6I9G42",
+ "title": "Adoption of agricultural CO2 sequestration options in the ‘agCO2’ scenario with a GHG price of 160 USD2022 tCO2e−1 by 2050",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2024,
+ "paper": "Enhanced agricultural carbon sinks provide benefits for farmers and the climate",
+ "authors": "Frank S, Lessa Derci Augustynczik A, Havlík P, Boere E, Ermolieva T, Fricko O, Di Fulvio F, Gusti M, Krisztin T, Lauri P, Palazzo A, Wögerer M",
+ "url": "https://doi.org/10.1038/s43016-024-01039-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBBC11",
+  "#A8CF48",
+  "#00AC4B",
+  "#00AAE1",
+  "#143F21",
+  "#00688A",
+  "#635A13"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Adoption of agricultural CO2 sequestration options in the ‘agCO2’ scenario with a GHG price of 160 USD2022 tCO2e−1 by 2050.a, The GHG mitigation potential of different CO2 sequestration options. b, The area under the different options required to meet these mitigation potentials across world regions. c, Mitigation efficiency across options. d, Mitigation potential across sensitivity scenarios. ‘C-SEQ +’, more sustained (additional 10 years) CO2 sequestration for SOC sequestration options and silvo-pastures; ‘C-SEQ −’, more limited (10 years less) CO2 sequestration for SOC sequestration options and silvo-pastures; ‘COST +’, doubling of adoption costs for all agricultural CO2 sequestration options; ‘DIET’, reduced livestock consumption in Western countries; ‘BIO +’, increased bioenergy demand compatible with 1.5 °C target; ‘TREE 20%’, 20% of silvo-pasture system covered with trees instead of 25%; ‘TREE 15%’, 15% of silvo-pasture system covered with trees instead of 25%; ‘MAX 75%’, limit maximum adoption potential of agricultural CO2 sequestration options to 75% of default; ‘MAX 50%’, limit maximum adoption potential of agricultural CO2 sequestration options to 50% of default; NAM, North America; SAM, South and Central America; CIS, former Soviet Union; EUR, Europe; EAS, East Asia; SAS, South Asia; SEA, Southeast Asia; OCE, Oceania; MAF, Middle East and Northern Africa; SSA, Southern Africa.",
+ "w": 1800,
+ "h": 1397
+}

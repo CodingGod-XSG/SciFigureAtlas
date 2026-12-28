@@ -1,0 +1,41 @@
+{
+ "id": "MY5E0SUVBBE1N",
+ "title": "Impact of the North Atlantic Sea Surface Height (SSH) tripole on coastal-flood risk",
+ "types": [
+  "0601",
+  "0603"
+ ],
+ "topics": [
+  "Flood",
+  "Sea Level & Coast",
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Atlantic meridional overturning circulation increases flood risk along the United States southeast coast",
+ "authors": "Volkov DL, Zhang K, Johns WE, Willis JK, Hobbs W, Goes M, Zhang H, Menemenlis D",
+ "url": "https://doi.org/10.1038/s41467-023-40848-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3D26A8",
+  "#3E69F9",
+  "#18ADD5",
+  "#453AD9",
+  "#D49C89",
+  "#E2D626",
+  "#52B994",
+  "#722A1C"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Impact of the North Atlantic Sea Surface Height (SSH) tripole on coastal-flood risk. a The number of flood days per year between 1993 and 2020 at each tide gauge used in this study (indicated on the vertical axis). A flood day is defined as the day when the water level exceeds the Minor flood threshold for 1 h or more. b The difference between the actual number of flood days and the number of flood days after subtracting the tripole-related sea level from tide gauge records. The positive/negative values indicate years and tide gauges, when and where the North Atlantic SSH tripole was increasing/decreasing the frequency of floods. The horizontal dashed lines show the approximate locations of Cape Hatteras and the boundary between the U.S. Atlantic and Gulf coasts.",
+ "w": 1800,
+ "h": 1830
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY572WXL891ZT",
+ "title": "The growing footprint of offshore development extends far beyond the fixed infrastructure",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Satellite mapping reveals extensive industrial activity at sea",
+ "authors": "Paolo FS, Kroodsma D, Raynor J, Hochberg T, Davis P, Cleary J, Marsaglia L, Orofino S, Thomas C, Halpin P",
+ "url": "https://doi.org/10.1038/s41586-023-06825-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#81C4BA",
+  "#807BB4",
+  "#55B6BF",
+  "#319EBE",
+  "#D1703D",
+  "#199E77",
+  "#2372AC",
+  "#53909A"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "The growing footprint of offshore development extends far beyond the fixed infrastructure. a, Global map of offshore development, showing oil infrastructure in major oil-producing areas, wind farms and other human-made structures (such as piers, power lines and aquaculture). Circles are proportional to the number of structures per square-degree grid cell at the end of 2021. b, One year of vessel traffic associated with offshore infrastructure in the North Sea. These vessels were all broadcasting and interacted with a detected oil or wind structure at some point during 2021 (the vessels were within 200 m of an offshore structure for at least 2 h at a speed of 0 knots). Globally, in 2021, nearly 4,140,000 h of vessel activity were associated with oil platforms and around 792,500 h with wind turbines. GER, Germany; DK, Denmark; NL, The Netherlands; NO, Norway; SE, Sweden. c, Evolution of the number of (fixed) oil and wind structures in the ocean and the leading nations in wind development. Extended Data Figure 9 shows the leading nations in oil development. Error bars define a lower bound considering only high-confidence detections of oil structures and an upper bound including detections with lower confidence (for example, potential oil structures outside oil-producing areas; Methods).",
+ "w": 1761,
+ "h": 2400
+}

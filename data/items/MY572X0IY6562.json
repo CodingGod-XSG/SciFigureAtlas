@@ -1,0 +1,39 @@
+{
+ "id": "MY572X0IY6562",
+ "title": "Map of the study areas and trends in the ground temperature over the period 2000–2019",
+ "types": [
+  "0102",
+  "0103"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "A transdisciplinary, comparative analysis reveals key risks from Arctic permafrost thaw",
+ "authors": "Gartler S, Scheer J, Meyer A, Abass K, Bartsch A, Doloisio N, Falardeau J, Hugelius G, Irrgang A, Haukur Ingimundarson J, Jungsberg L, Lantuit H, Nymand Larsen, et al",
+ "url": "https://doi.org/10.1038/s43247-024-01883-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ABD0E3",
+  "#F0A591",
+  "#E98274",
+  "#F5CBB9",
+  "#518DBB",
+  "#DD4F4F",
+  "#D52E39",
+  "#CA0816"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Map of the study areas and trends in the ground temperature over the period 2000–2019.Credits: Map by Sebastian Laboor. Arctic settlements are from the dataset Total Arctic population on settlemental level in 2017 (500+ inhab) by Nordregio122, which is used and licensed under CC-BY-SA-4.0, and available at 10.1594/PANGAEA.895745. The spellings of some settlement names were edited. The submarine permafrost extent is from the Submarine Permafrost Map (SuPerMAP), which was modeled with CryoGrid 2, Circum-Arctic by Overduin et al.123, and is used and licensed under CC-BY-4.0 and available at 10.1594/PANGAEA.910540. Trends in permafrost temperature were retrieved via the Center for Environmental Data Analysis from the ESA Permafrost Climate Change Initiative (Permafrost_cci): Permafrost Ground Temperature for the Northern Hemisphere, v3.0, 25 June 2021, by Obu, Westermann et al.121, which is used and licensed under https://artefacts.ceda.ac.uk/licenses/specific_licences/esacci_permafrost_terms_and_conditions.pdf and available at 10.5285/b25d4a6174de4ac78000d034f500a268. The country borders are from the dataset TM_WORLD_BORDERS by http://thematicmapping.org, which is used and licensed under CC-BY-SA-3.0. The administrative borders are from OpenStreetMap124, and are available and licensed under the Open Data Commons Open Database License (ODbL) (openstreetmap.org/copyright) by the OpenStreetMap Foundation (OSMF).",
+ "w": 1800,
+ "h": 1150
+}

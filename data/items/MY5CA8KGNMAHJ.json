@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8KGNMAHJ",
+ "title": "Relationships between population stability, species asynchrony, and community stability across life stages",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Urban & Population",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Soil phosphorus availability drives decade-scale stability across life stages in a subtropical forest",
+ "authors": "Feng G, Dai D, Zheng Y, Johnson D, Burslem DFRP, Yu S, Liu X, Liang M",
+ "url": "https://doi.org/10.1126/sciadv.aec5351",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D8AFE4",
+  "#B887CD",
+  "#DB8EB0",
+  "#F7CBB6",
+  "#EEA088",
+  "#F29554",
+  "#9E62BB",
+  "#DB6D72"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Relationships between population stability, species asynchrony, and community stability across life stages. (A) and (B) show relationships for the seedling stage: (A) population stability versus community stability; (B) species asynchrony versus community stability. (C) and (D) show the same relationships for the adult stage: (C) population stability versus community stability; (D) species asynchrony versus community stability. The solid lines represent significant relationships fitted by bivariate linear regression, and the shades are the corresponding 95% confidence intervals. Community stability and population stability were log-transformed using natural logarithm base e. Each cross represents one sampling unit: a 1 m–by–1 m seedling quadrat across the six 1-ha seedling plot (seedling stage) or a 20 m–by–20 m quadrat within the 50-ha plot (adult stage). Crosses are colored by cross density (top-right color legend), with warmer colors indicating higher cross densities. Detailed statistical parameters are provided in table S1.",
+ "w": 1800,
+ "h": 1775
+}

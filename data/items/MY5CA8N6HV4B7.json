@@ -1,0 +1,36 @@
+{
+ "id": "MY5CA8N6HV4B7",
+ "title": "Comparison of projected changes in global cropland exposure of different crops to climate extremes across farming regions for SSP5-8.5",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Multi-hazard exposure and vulnerability drive rising agricultural risk in global breadbasket regions",
+ "authors": "Tabari H, Hosseinzadehtalaei P",
+ "url": "https://doi.org/10.1038/s41467-026-74617-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F90302",
+  "#CD7680",
+  "#DB9BA3",
+  "#F52025",
+  "#FAC3BF",
+  "#F44D50",
+  "#F78483",
+  "#F46868"
+ ],
+ "hues": [
+  "red"
+ ],
+ "best": 0,
+ "caption": "Comparison of projected changes in global cropland exposure of different crops to climate extremes across farming regions for SSP5-8.5.Shown are differences in cropland exposure (× 10⁵ km²) between the late 20th century and the late 21st century for major crops under flood (a, e, i), heatwave (b, f, j), drought (c, g, k), and compound events (d, h, l) across limited farming (a–d), intermediate farming (e–h), and breadbasket regions (i–l). Values along the axes represent exposure changes for individual crops, and concentric circles indicate increasing levels of exposure change. Results for other scenarios are provided in Supplementary Figs. 3–6.",
+ "w": 1800,
+ "h": 959
+}

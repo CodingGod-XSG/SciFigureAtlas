@@ -1,0 +1,37 @@
+{
+ "id": "MY552EBW7RUDR",
+ "title": "Impact of factors on GWS recovery in Beijing for 2006‒2018",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "South-to-North Water Diversion stabilizing Beijing's groundwater levels",
+ "authors": "Long D, Yang W, Scanlon BR, Zhao J, Liu D, Burek P, Pan Y, You L, Wada Y",
+ "url": "https://doi.org/10.1038/s41467-020-17428-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F00808",
+  "#316496",
+  "#FAC114",
+  "#E9292D",
+  "#F1CE57",
+  "#E74E53",
+  "#DA7977",
+  "#EEE09E"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Impact of factors on GWS recovery in Beijing for 2006‒2018.GWS anomalies and decomposed time series using the STL (Seasonal and Trend decomposition using Loess) decomposition method from in situ measurements and GWS simulations from the CWatM-MODFLOW model during 2006‒2018 under three scenarios (S1‒S3). Shown also are linear GWD changing rates for each decomposed time series, with the significance of these rates listed at the 0.05 level (referring to the “Methods” section).",
+ "w": 1800,
+ "h": 869
+}

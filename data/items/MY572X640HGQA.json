@@ -1,0 +1,37 @@
+{
+ "id": "MY572X640HGQA",
+ "title": "Sulfur-cycle parameter-space heat maps",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Sedimentary conditions drive modern pyrite burial flux to exceed oxidation",
+ "authors": "Mertens C, Paradis S, Hemingway JD",
+ "url": "https://doi.org/10.1038/s41561-025-01855-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCFCCB",
+  "#4D9F9E",
+  "#66C0A2",
+  "#3E6E94",
+  "#8AD5AF",
+  "#C7EAB1",
+  "#404076",
+  "#EADF9D"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Sulfur-cycle parameter-space heat maps. a–d, Integrated non-dimensional pyrite content (a,c) and isotopic composition (b,d) exported from the sulfidic anoxic zone as functions of Γ0 and Da*. Panels a and b were calculated using the global averaged FeHR content, Ψ0 = 10, whereas panels c and d were calculating using Ψ0 = 1 as a low-iron endmember scenario. e, Example profiles showing predicted non-dimensional species contents/concentrations (OC, Γ; sulfate, Σ; sulfide, η; FeHR, Ψ; and pyrite, Π) and isotopic compositions (δ34SSO4, δ34SS-II and Δpyrite) as functions of non-dimensional depth, ζ, for three contrasting parameter-space conditions (marked as coloured circles in a–d). Stippled lines and lighter colours represent low Ψ0 whereas solid lines and darker colours represent high Ψ0 conditions. Vectors in panel a represent the expected change in global-average Γ0 and Da* for each bathymetric region when using the oxygen-penetration depth (vector base) vs the mixed-layer depth (vector tip) as model input. Boxes in panel b represent the 5th to 95th percentile range of Γ0 vs Da* extent observed for each bathymetric region in the modern ocean. Vectors in panel d represent global changes to various Earth-system evolution processes discussed in the main text. Sed. rate, sedimentation rate.",
+ "w": 1800,
+ "h": 1795
+}

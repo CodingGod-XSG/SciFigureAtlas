@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6JS05ZRB",
+ "title": "The hybrid learning architecture of HUST-19",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Biomedical Engineering",
+ "year": 2020,
+ "paper": "Open resource of clinical data from patients with pneumonia for the prediction of COVID-19 outcomes via deep learning",
+ "authors": "Ning W, Lei S, Yang J, Cao Y, Jiang P, Yang Q, Zhang J, Wang X, Chen F, Geng Z, Xiong L, Zhou H, Guo Y, Zeng Y, Shi H, Wang L, Xue Y, Wang Z",
+ "url": "https://doi.org/10.1038/s41551-020-00633-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A9D08E",
+  "#72B6DB",
+  "#4094CF",
+  "#02C4E5",
+  "#F4DF8C",
+  "#CA826C",
+  "#91C3E4",
+  "#DFA1A0"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "The hybrid learning architecture of HUST-19.HUST-19 includes a 13-layer CNN framework for predicting individual CT slices, a second 13-layer CNN framework to transform individual slice-based prediction into patient-based prediction of clinical outcomes, a 7-layer DNN framework to predict clinical outcomes of patients with COVID-19 from CFs, and the PLR algorithm used for integration of CT- and CF-based results to predict morbidity or mortality outcomes.",
+ "w": 1800,
+ "h": 1141
+}

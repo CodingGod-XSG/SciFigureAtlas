@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6J62MHGH",
+ "title": "Overview of the architecture of RoseTTAFoldNA",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Methods",
+ "year": 2024,
+ "paper": "Accurate prediction of protein-nucleic acid complexes using RoseTTAFoldNA",
+ "authors": "Baek M, McHugh R, Anishchenko I, Jiang H, Baker D, DiMaio F",
+ "url": "https://doi.org/10.1038/s41592-023-02086-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#25878A",
+  "#DC7D32",
+  "#354683",
+  "#7ECB68",
+  "#3EB77D",
+  "#4D74C1",
+  "#569550",
+  "#3BD339"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Overview of the architecture of RoseTTAFoldNA.The three-track architecture of RoseTTAFoldNA simultaneously updates sequence (1D), residue-pair (2D) and structural (3D) representations of protein–nucleic acid complexes. The areas in red highlight key changes necessary for the incorporation of nucleic acids: inputs to the 1D track include additional NA tokens, inputs to the 2D track represent template protein–NA and NA–NA distances (and orientations) and inputs to the 3D track represent template or recycled NA coordinates. Finally, the 3D track as well as the structure refinement module (upper right) can build all-atom nucleic acid models from a coordinate frame (representing the phosphate group) and a set of 10 torsion angles (six backbone, three ribose ring and one nucleoside). In this figure, dij are the template inter-residue distances, and SE(3) refers to the Special Euclidean Group in three dimensions.",
+ "w": 1800,
+ "h": 1018
+}

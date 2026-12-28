@@ -1,0 +1,32 @@
+{
+ "id": "MY6HB6LA0PXAV",
+ "title": "Schematic of the IT developed for stroke patients with dysarthria",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Wearable intelligent throat enables natural speech in stroke patients with dysarthria",
+ "authors": "Tang C, Gao S, Li C, Yi W, Jin Y, Zhai X, Lei S, Meng H, Zhang Z, Xu M, Wang S, Chen X, Wang C, Yang H, Wang N, Wang W, Cao J, Feng X, Smielewski P, Pan Y, Song, et al",
+ "url": "https://doi.org/10.1038/s41467-025-68228-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#91ACDF",
+  "#EF939E",
+  "#FEDE78",
+  "#B6807A",
+  "#F4BEC2"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Schematic of the IT developed for stroke patients with dysarthria. The system captures extrinsic laryngeal muscle vibrations and carotid pulse signals via textile strain sensors and transmits them to the server through a wireless module. Silent speech signals are processed through a token decoding network, which generates token labels for sentence synthesis. Simultaneously, pulse signals are processed by an emotion decoding network to identify emotional states. The system intelligently integrates both emotional states and contextual objective information (e.g., time, environment) to expand the initial decoded sentences. Through a sentence expansion agent, the decoded output is transformed into personalized, fluent, and emotionally expressive sentences, enabling patients to communicate with a fluency and naturalness comparable to healthy individuals. (Note: Due to grammatical differences between Chinese and English, “We go hospital” is a word-for-word translation of the Chinese expression for “Let’s go to the hospital”).",
+ "w": 1800,
+ "h": 687
+}

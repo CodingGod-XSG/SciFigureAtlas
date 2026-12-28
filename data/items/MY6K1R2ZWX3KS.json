@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R2ZWX3KS",
+ "title": "The number of individuals encountered per 100 km in protected versus unprotected areas, as an index of each species’ dependence on PAs",
+ "types": [
+  "0501",
+  "0201"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2024,
+ "paper": "African savanna raptors show evidence of widespread population collapse and a growing dependence on protected areas",
+ "authors": "Shaw P, Ogada D, Dunn L, Buij R, Amar A, Garbett R, Herremans M, Virani MZ, Kendall CJ, Croes BM, Odino M, Kapila S, Wairasho P, Rutz C, Botha A, Gallo-Orsi U,, et al",
+ "url": "https://doi.org/10.1038/s41559-023-02236-0",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#52858A",
+  "#2D8A56",
+  "#766DA7",
+  "#5353EB",
+  "#7FB49A",
+  "#7A7AE3",
+  "#A2A2DA"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "The number of individuals encountered per 100 km in protected versus unprotected areas, as an index of each species’ dependence on PAs.Index values potentially ranged from +1.0 (recorded only within PAs) to −1.0 (recorded only in UPAs). a, Boxplot showing PA dependency scores in relation to survey period (green, 1969–1995; blue, 2000–2020) and body size class. In each period, large raptors were significantly more dependent on PAs than small–medium species. Notably, for species in both size classes, PA dependency increased significantly between 1969–1995 and 2000–2020. Boxplots show the median, first and third quartiles. Whiskers extend to ±1.5× the interquartile range. Each point represents one species; n = 15 large, 27 small–medium. b, Scatterplot showing annual change in abundance vs change in dependency on protected areas. The extent to which a species’ dependence on PAs changed between the two periods was significantly correlated with change in abundance. Species whose encounter rates had declined sharply had become more dependent on PAs than those showing a moderate decline or increase. Each point represents one species (n = 42); the fitted line and shading show modelled change rates ±1 s.e.m. (model 16 in Extended Data Table 1).Source data",
+ "w": 1800,
+ "h": 862
+}

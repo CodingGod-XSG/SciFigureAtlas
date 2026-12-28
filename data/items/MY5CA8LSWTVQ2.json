@@ -1,0 +1,40 @@
+{
+ "id": "MY5CA8LSWTVQ2",
+ "title": "Relationships between soil biodiversity and soil functions or ecosystem multifunctionality as influenced by nutrient enrichment",
+ "types": [
+  "0206",
+  "0602"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Water Quality & Sediment",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Nutrient-induced acidification modulates soil biodiversity-function relationships",
+ "authors": "Hu Z, Delgado-Baquerizo M, Fanin N, Chen X, Zhou Y, Du G, Hu F, Jiang L, Hu S, Liu M",
+ "url": "https://doi.org/10.1038/s41467-024-47323-3",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2971B1",
+  "#CA423D",
+  "#3E8CBF",
+  "#B21928",
+  "#E07A5A",
+  "#6DACCE",
+  "#89BFDA",
+  "#ADD1E4"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Relationships between soil biodiversity and soil functions or ecosystem multifunctionality as influenced by nutrient enrichment. a Correlations between the diversity of single groups of soil biota and single ecosystem functions. The heatmap shows significant correlations (calculated by two-sided Spearman’s correlation, P < 0.05). Color of the circle indicates a positive (blue) or negative (red) correlation, and color intensity indicates the strength of the correlation. b The fitted linear relationships between average multifunctionality and biodiversity of selected groups of soil biota and multidiversity. c The fitted linear relationships between multidiversity and the number of functions beyond the threshold of 30% (EMF 30%), 50% (EMF 50%) and 70% (EMF %). In (b, c), linear regression model with two-sided test was used for the statistical analysis, and multiple R-squared was used. Numbers in the parentheses are R2 for the regression and significance levels of each predictor are *P < 0.05, **P < 0.01, ***P < 0.001. n = 40 independent soil samples for each regression model. TC total soil carbon, TN total soil nitrogen, MBC microbial biomass carbon, MBN microbial biomass nitrogen, MBP microbial biomass phosphorus. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1474
+}

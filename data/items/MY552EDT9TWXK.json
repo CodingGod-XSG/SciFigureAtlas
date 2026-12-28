@@ -1,0 +1,29 @@
+{
+ "id": "MY552EDT9TWXK",
+ "title": "Percent change in TL for clown anemonefish with different shrinking response patterns",
+ "types": [
+  "0504",
+  "0502"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Individual clown anemonefish shrink to survive heat stress and social conflict",
+ "authors": "Versteeg MA, MacDonald C, Bennett-Smith MF, Buston PM, Rueger T",
+ "url": "https://doi.org/10.1126/sciadv.adt7079",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B95FBC",
+  "#BA83BC",
+  "#D49ED6"
+ ],
+ "hues": [
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Percent change in TL for clown anemonefish with different shrinking response patterns. Bayesian models of the repeated measures of percent change in TL of clown anemonefish were run to estimate distributions of percent change in TL while considering individual response patterns. Groups are multiple shrinking individuals (dark purple), single shrinking individuals (light purple), or individuals displaying positive growth only (mauve), based on the observed frequency of shrinking. The estimated percent change in TL was modeled using this grouping predictor for all growth responses (n = 640) (top row), positive growth responses only (n = 489) (middle row), and shrinking responses only (n = 151) (bottom row). Predicted growth response estimates are displayed using density ridges of percent change in TL with 89 and 95% CIs. The dashed black line marks no change in percent TL on the x axis (x intercept = 0).",
+ "w": 1594,
+ "h": 1189
+}

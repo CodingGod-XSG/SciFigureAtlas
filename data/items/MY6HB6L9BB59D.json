@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6L9BB59D",
+ "title": "In our work, we advocate for a triadic safeguarding framework that includes human regulation, agent alignment, and agent regulation",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Risks of AI scientists: prioritizing safeguarding over autonomy",
+ "authors": "Tang X, Jin Q, Zhu K, Yuan T, Zhang Y, Zhou W, Qu M, Zhao Y, Tang J, Zhang Z, Cohan A, Greenbaum D, Lu Z, Gerstein M",
+ "url": "https://doi.org/10.1038/s41467-025-63913-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5DEBF",
+  "#6777B2",
+  "#325997",
+  "#C77F0B",
+  "#213365",
+  "#0685D9",
+  "#92D27C",
+  "#D6B680"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "In our work, we advocate for a triadic safeguarding framework that includes human regulation, agent alignment, and agent regulation. The components of user, agent, and environment are intertwined.",
+ "w": 1516,
+ "h": 1039
+}

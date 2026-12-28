@@ -1,0 +1,35 @@
+{
+ "id": "MY6K1R253ZYAR",
+ "title": "Distributions of mean Tmax values for aerobic layer and anaerobic layer peat samples from different climatic regions",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Tropical peat composition may provide a negative feedback on fire occurrence and severity",
+ "authors": "Crawford AJ, Belcher CM, New S, Gallego-Sala A, Swindles GT, Page S, Blyakharchuk TA, Cadillo-Quiroz H, Charman DJ, Gałka M, Hughes PDM, Lähteenoja O, Mauquoy D, et al",
+ "url": "https://doi.org/10.1038/s41467-024-50916-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E2AB87",
+  "#7ED7A6",
+  "#7EB5DD",
+  "#D2804A",
+  "#41C07A",
+  "#438ABE",
+  "#ABDAD7",
+  "#56524B"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Distributions of mean Tmax values for aerobic layer and anaerobic layer peat samples from different climatic regions. Box plots display minima, 1st, 2nd and 3rd quartiles, and maxima. Different letters above the box plots indicate statistically significant differences at p < 0.001 (1-way ANOVA, Tukey’s pairwise, n = 152).",
+ "w": 1800,
+ "h": 1159
+}

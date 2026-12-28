@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDTGA0ZXB",
+ "title": "Environmental factors included in the ecological niche modelling (ENM) analyses of Mastomys natalensis and Lassa virus, and their corresponding ENM response curves",
+ "types": [
+  "0204",
+  "0107"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Predicting the evolution of the Lassa virus endemic area and population at risk over the next decades",
+ "authors": "Klitting R, Kafetzopoulou LE, Thiery W, Dudas G, Gryseels S, Kotamarthi A, Vrancken B, Gangavarapu K, Momoh M, Sandi JD, Goba A, Alhasan F, Grant DS, Okogbenin, et al",
+ "url": "https://doi.org/10.1038/s41467-022-33112-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#95ACD1",
+  "#FD9D43",
+  "#FB5E34",
+  "#D3EEB0",
+  "#F2F8BD",
+  "#E0B89E",
+  "#A8DB73",
+  "#FD7A7A"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Environmental factors included in the ecological niche modelling (ENM) analyses of Mastomys natalensis and Lassa virus, and their corresponding ENM response curves. Response curves and relative importance (RI) obtained for the ENM analyses of M. natalensis and Lassa virus are coloured in red and green, respectively. The ten response curves reported for each ENM analysis correspond to ten independent repetitions of the boosted regression trees (BRT) analysis. These response curves indicate the relationship between the environmental values and the response (i.e., the ecological suitability of M. natalensis or Lassa virus). In addition to the seven environmental factors displayed in this figure, two additional factors were also included in the ENM analyses, the non-forested primary land, and non-forested secondary land.",
+ "w": 1800,
+ "h": 676
+}

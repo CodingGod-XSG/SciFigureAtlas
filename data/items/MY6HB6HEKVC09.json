@@ -1,0 +1,39 @@
+{
+ "id": "MY6HB6HEKVC09",
+ "title": "Overview of the MAgPIE-SEALS modelling framework",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Vegetation & Ecosystem",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Projected landscape-scale repercussions of global action for climate and biodiversity protection",
+ "authors": "von Jeetze PJ, Weindl I, Johnson JA, Borrelli P, Panagos P, Molina Bacca EJ, Karstens K, Humpenöder F, Dietrich JP, Minoli S, Müller C, Lotze-Campen H, Popp A, et al",
+ "url": "https://doi.org/10.1038/s41467-023-38043-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D35400",
+  "#9F2C59",
+  "#E99B00",
+  "#0277C0",
+  "#1D3657",
+  "#BAB55F",
+  "#4D7D97",
+  "#7A8037"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Overview of the MAgPIE-SEALS modelling framework. SEALS is coupled to the MAgPIE model during post processing of scenario model runs. SEALS receives spatially explicit land cover information from MAgPIE to spatially allocate projected land cover changes at 0.5 degrees to a resolution of 10 arc seconds (300 m × 300 m at the equator). NCP-related indicators pollination sufficiency and soil loss are then derived from the high resolution land cover maps. In GloSEM, C-factor values for cropland are estimated based on spatially explicit crop patterns at 0.5 degrees (see Methods).",
+ "w": 1519,
+ "h": 1298
+}

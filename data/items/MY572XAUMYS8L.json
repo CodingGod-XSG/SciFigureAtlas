@@ -1,0 +1,29 @@
+{
+ "id": "MY572XAUMYS8L",
+ "title": "Actors and their roles in adapting to climate change",
+ "types": [
+  "0602"
+ ],
+ "topics": [],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "A global assessment of actors and their roles in climate change adaptation",
+ "authors": "Petzold J, Hawxwell T, Jantke K, Gonçalves Gresse E, Mirbach C, Ajibade I, Bhadwal S, Bowen K, Fischer AP, Joe ET, Kirchhoff CJ, Mach KJ, Reckien D, Segnon AC,, et al",
+ "url": "https://doi.org/10.1038/s41558-023-01824-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#19633B",
+  "#689D7B",
+  "#B16BA5"
+ ],
+ "hues": [
+  "green",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Actors and their roles in adapting to climate change. Results of the chi-square test calculating the residuals, that is, the difference between the observed and the expected frequency of each combination of actor and adaptation role, are shown. Residuals below −2 and above 2 can be considered as contributing most to the significant result (P < 0.001) of the chi-square test. Positive residuals (green) indicate a higher observed frequency of an actor–role combination, and negative residuals (purple) indicate a lower-than-expected frequency. The size of the circles corresponds to the value of the residuals. χ2 = 610.77, d.f. = 70, P < 0.001. See Supplementary Table 2 for a detailed overview of the results. Source data",
+ "w": 1800,
+ "h": 907
+}

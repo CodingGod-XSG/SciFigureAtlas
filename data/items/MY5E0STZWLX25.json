@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0STZWLX25",
+ "title": "Three illustrative examples of carbon density maps derived from the dataset28 are presented, showcasing the lateral exte",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "River & Basin",
+  "Carbon & Emissions",
+  "Flood",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "A global dataset of carbon pumping by the world's largest tropical rivers",
+ "authors": "Salerno L, Giulio Tonolo F, Camporeale C",
+ "url": "https://doi.org/10.1038/s41597-024-03201-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0D431E",
+  "#078543",
+  "#2D9E54",
+  "#54AD5D",
+  "#83BD68",
+  "#D62734",
+  "#C1E0A6",
+  "#894836"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Three illustrative examples of carbon density maps derived from the dataset28 are presented, showcasing the lateral extension of Regions of Interest (ROIs) demarcated by red solid lines. These maps vividly emphasize the recurrent fluvial disturbances affecting floodplain vegetation, which in turn promote the continuous rejuvenation of riparian corridors. This process involves the removal of mature vegetation and subsequent colonization by seedlings and young trees along bare riverbanks. Consequently, it leads to an immature stage with diminished carbon stocks compared to non-flooded mature forests38,56. The discernible transition in carbon distribution between the disturbed floodplains and the adjacent terra firma is clearly depicted in the carbon map28. This distinct edge serves as the basis for defining the lateral boundaries of the ROIs, demarcated by the red lines. The specific locations shown in the figure are: (a) Jurua River; (b) Amazon river; and Putamaio River.",
+ "w": 1448,
+ "h": 1914
+}

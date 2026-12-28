@@ -1,0 +1,38 @@
+{
+ "id": "MY54H80B5ZT01",
+ "title": "Illustration of the transition and the time scales involved",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Warning of a forthcoming collapse of the Atlantic meridional overturning circulation",
+ "authors": "Ditlevsen P, Ditlevsen S",
+ "url": "https://doi.org/10.1038/s41467-023-39810-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D85218",
+  "#ECB120",
+  "#7F2F8E",
+  "#A1132E",
+  "#0273BE",
+  "#E0794C",
+  "#F2CBAD",
+  "#ECAD7B"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Illustration of the transition and the time scales involved. a Bifurcation diagram, the blue curve is the stable state (mean), μ, and the dashed red curve is the unstable branch representing the edge state, xe, both as functions of the control parameter λ. At λc the system has a saddle-node bifurcation. b Linear ramping (Eq. (2)), where the system resides in a stationary state with λ = λ0 until time t0, from where λ increases linearly with time and reach the critical value λc at time tc. c Effective dynamics (Eq. (1)) for λ = λ0 indicated by the potential U(x) = A(x−m)3/3 + λx (yellow) along the same color dashed line in (a). The red parabola is the quadratic potential corresponding to the approximating linear Ornstein–Uhlenbeck (OU) process (Eq. (3)). The curve in gray is a realization of the OU process. The vertical short red bar shows the autocorrelation time, tac, for the process. The long vertical red bar symbolizes the time window, Tw for calculating the early-warning signals (EWS). d As (c) for λ1 close to λc (purple dashed line in (a)). It can be seen directly that the gray realization has an increased autocorrelation and increased variance compared to the situation in (c).",
+ "w": 1800,
+ "h": 1281
+}

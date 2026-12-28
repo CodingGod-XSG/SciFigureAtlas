@@ -1,0 +1,39 @@
+{
+ "id": "MY552EEUDU134",
+ "title": "The three steps to calculate a standardised precipitation index (SPI): first, a time series of precipitation is extracted and precipitation is accumulated over, e",
+ "types": [
+  "0702",
+  "0503"
+ ],
+ "topics": [
+  "Drought",
+  "Precipitation"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "ERA5-Drought: Global drought indices based on ECMWF reanalysis",
+ "authors": "Keune J, Di Giuseppe F, Barnard C, Damasio da Costa E, Wetterhall F",
+ "url": "https://doi.org/10.1038/s41597-025-04896-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#005286",
+  "#AB927B",
+  "#886643",
+  "#F0A41D",
+  "#633605",
+  "#8BB0C8",
+  "#F4D398",
+  "#3777A0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "The three steps to calculate a standardised precipitation index (SPI): first, a time series of precipitation is extracted and precipitation is accumulated over, e.g., 1, 3, 6, 12, 24, 36, 48 months using a moving window. Second, a parametric statistical distribution is fitted to the time series for each calendar month (e.g., the Gamma distribution), and the probabilities from this fitted distribution are transformed to the standard normal distribution. Third, the resulting index values indicate the number of standard deviations from the long-term mean and make it comparable in time and space.",
+ "w": 1800,
+ "h": 401
+}

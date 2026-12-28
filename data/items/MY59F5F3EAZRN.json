@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5F3EAZRN",
+ "title": "Cumulative CH4 release and its temperature sensitivity (Q10) of thermokarst lakes",
+ "types": [
+  "0405",
+  "0401"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Thermokarst lake drainage halves the temperature sensitivity of CH<sub>4</sub> release on the Qinghai-Tibet Plateau",
+ "authors": "Mu M, Mu C, Liu H, Lei P, Ge Y, Zhou Z, Peng X, Ma T",
+ "url": "https://doi.org/10.1038/s41467-025-57356-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CC536C",
+  "#E36403",
+  "#ECB6B2",
+  "#D72430",
+  "#D47085",
+  "#FD8D31",
+  "#FBAD66"
+ ],
+ "hues": [
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Cumulative CH4 release and its temperature sensitivity (Q10) of thermokarst lakes. A, B The bar charts show the cumulative CH4 release with different sediment depths at thermokarst lakes of BLH-A and BLH-B. The columns with different colours represent the CH4 release at the incubation temperatures of 5, 15, and 25 °C, respectively. Values are means ± standard errors (SE) (n = 4). The doughnut charts indicate the proportions of CH4 release from sediments at depths of 0–10 cm, 10–30 cm, and >30 cm. C The diagram shows the changes of Q10 with sediment depth in two thermokarst lakes affected by drainage. D The distribution of Q10 values of CH4 release at depths of 0–30 cm, 30–100 cm, 100–300 cm, and >300 cm from the drainage-affected thermokarst lakes. E The comparison of Q10 values of CH4 release in 0–30 cm layer between the drainage-affected thermokarst lakes and non-drainage thermokarst lakes on the QTP. The data from a publication23 and our unpublished data are shown in the supplementary materials. Values represent means ± SE. The solid line and black dots in the box represent the median and mean of each dataset, respectively. The upper and lower ends of boxes denote the 0.25 and 0.75 percentiles, respectively. The upper and lower whisker caps indicate the 1.5 interquartile range of upper and lower quartile, respectively. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1801
+}

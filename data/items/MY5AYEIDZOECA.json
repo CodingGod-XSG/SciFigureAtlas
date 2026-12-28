@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEIDZOECA",
+ "title": "Mechanisms of the Interdecadal Pacific Oscillation (IPO) and Atlantic Multidecadal Oscillation (AMO) in driving Arctic atmospheric river (AR) trends",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "The role of interdecadal climate oscillations in driving Arctic atmospheric river trends",
+ "authors": "Ma W, Wang H, Chen G, Leung LR, Lu J, Rasch PJ, Fu Q, Kravitz B, Zou Y, Cassano JJ, Maslowski W",
+ "url": "https://doi.org/10.1038/s41467-024-45159-5",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EBD6A3",
+  "#B4E2DB",
+  "#92D4CA",
+  "#6DBDB2",
+  "#0D5D52",
+  "#4BA299",
+  "#2A877F",
+  "#BB904A"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Mechanisms of the Interdecadal Pacific Oscillation (IPO) and Atlantic Multidecadal Oscillation (AMO) in driving Arctic atmospheric river (AR) trends. a Ensemble mean pattern of the regression of Arctic AR frequency time series onto the standardized IPO index, which represents the total effect of IPO on AR frequency trend. b Similar to (a), but obtained by regressing the Arctic AR frequency time series associated with circulation variability onto the standardized IPO index, which represents the dynamical contribution of IPO to the total AR frequency trend. c Obtained by taking the difference between (a) and (b), representing the thermodynamical contribution of the IPO to the total AR frequency trend. d–f Same as (a)–(c), but for the AMO. These regression patterns are based on the historical + SSP370 data in LENS2 from 1979 to 2100. Stippled areas indicate the regression is significant at the 0.05 level based on the Student’s t-test.",
+ "w": 1800,
+ "h": 1332
+}

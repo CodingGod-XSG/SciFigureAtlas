@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6JVUKARK",
+ "title": "Standard autoencoder architecture (left) and an example DiffNet architecture (right)",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Deep learning the structural determinants of protein biochemical properties by comparing structural ensembles with DiffNets",
+ "authors": "Ward MD, Zimmerman MI, Meller A, Chung M, Swamidass SJ, Bowman GR",
+ "url": "https://doi.org/10.1038/s41467-021-23246-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0779F1",
+  "#0FB2C3",
+  "#96D0F0",
+  "#6FD1DB",
+  "#BCE0F6",
+  "#507CA9",
+  "#71B2F7",
+  "#4E9FF5"
+ ],
+ "hues": [
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Standard autoencoder architecture (left) and an example DiffNet architecture (right).Autoencoders have an encoder that compress the input data to a bottleneck, or latent, layer and a decoder that expands the latent representation to reconstruct the original input. The DiffNet adds a classification task to the latent space. In the example shown, the input is split into two encoders. One is a supervised encoder that operates on atoms near the mutation (cyan) and must predict the biochemical property associated with a structure. The second encoder is unsupervised and operates on the rest of the protein (blue). The latent layers from these two encoders are concatenated and trained to reconstruct the original input.",
+ "w": 1800,
+ "h": 894
+}

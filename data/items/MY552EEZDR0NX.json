@@ -1,0 +1,36 @@
+{
+ "id": "MY552EEZDR0NX",
+ "title": "Observed and model climatologies and biases",
+ "types": [
+  "0603",
+  "0601"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Standard assessments of climate forecast skill can be misleading",
+ "authors": "Risbey JS, Squire DT, Black AS, DelSole T, Lepore C, Matear RJ, Monselesan DP, Moore TS, Richardson D, Schepen A, Tippett MK, Tozer CR",
+ "url": "https://doi.org/10.1038/s41467-021-23771-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#209C88",
+  "#2B6F8E",
+  "#37B778",
+  "#F8BEA2",
+  "#FBD6C1",
+  "#B72D35",
+  "#A4CEE3",
+  "#5FC864"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Observed and model climatologies and biases. Row a is the observed climatology, ⟨Otrain⟩m,τ, and set of model forecast climatologies, ⟨Ftrain⟩m,τ, for the training period (as functions of calendar month and lead time). Row b shows the training period biases, Btrainm,τ, which are the differences between the model and observed climatologies in the training period, ⟨Ftrain⟩m,τ−⟨Otrain⟩m,τ. Row c is the observed climatology, ⟨Otest⟩m,τ, and set of model climatologies, ⟨Ftest⟩m,τ, for the testing period. Row d shows the testing period biases, Btestm,τ, which are the differences between the model and observed climatologies in the testing period, ⟨Ftest⟩m,τ−⟨Otest⟩m,τ. Row e is the difference in climatologies between the training and testing periods for observations, Δ⟨O⟩m,τ=⟨Otest⟩m,τ−⟨Otrain⟩m,τ (first column) and models, Δ⟨F⟩m,τ=⟨Ftest⟩m,τ−⟨Ftrain⟩m,τ (remaining columns). Row f is the difference between the model biases in the training and testing periods, ΔBm,τ=Btestm,τ−Btrainm,τ. Row g is a bar plot for the month of March (month 3 above) of the observed change in climate, Δ〈O〉March,τ, (blue bars), the change in model biases, ΔBMarch,τ, (red bars), and the sum of these, which is the change in model climatology, Δ〈F〉March,τ, (black outlines).",
+ "w": 1800,
+ "h": 1780
+}

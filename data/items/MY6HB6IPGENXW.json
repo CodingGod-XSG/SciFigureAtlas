@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6IPGENXW",
+ "title": "Flowchart representing the core steps used to generate the CLIMBra’s products",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2023,
+ "paper": "CLIMBra - Climate Change Dataset for Brazil",
+ "authors": "Ballarin AS, Sone JS, Gesualdo GC, Schwamback D, Reis A, Almagro A, Wendland EC",
+ "url": "https://doi.org/10.1038/s41597-023-01956-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1BAA9",
+  "#D1E070",
+  "#FECA66",
+  "#7B321C",
+  "#D18562",
+  "#A15F43",
+  "#134431",
+  "#485194"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Flowchart representing the core steps used to generate the CLIMBra’s products. Step 1 and 2 represent the regrid and bias-correction tasks, respectively. Step 3 represents the framework required to rescaled the gridded dataset to the CABra’s catchments.",
+ "w": 1800,
+ "h": 1429
+}

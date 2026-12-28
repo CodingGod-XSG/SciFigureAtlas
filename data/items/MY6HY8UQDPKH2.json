@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8UQDPKH2",
+ "title": "Overall design of Transolver layer, which replaces the standard attention with Physics-Attention",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2024,
+ "paper": "Transolver: A Fast Transformer Solver for PDEs on General Geometries",
+ "authors": "Haixu Wu, Huakun Luo, Haowen Wang, Jianmin Wang, Mingsheng Long",
+ "url": "https://arxiv.org/abs/2402.02366",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#051C94",
+  "#8690CA",
+  "#8A320B",
+  "#A3ACD9",
+  "#616FB6",
+  "#3547A6",
+  "#395925",
+  "#DCEB7C"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Figure 3. Overall design of Transolver layer, which replaces the standard attention with Physics-Attention. Each head encodes the input domain into a series of physics-aware tokens and then captures physical correlations under intricate geometrics by attention among tokens.",
+ "w": 1800,
+ "h": 489
+}

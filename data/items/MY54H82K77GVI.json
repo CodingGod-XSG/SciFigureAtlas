@@ -1,0 +1,38 @@
+{
+ "id": "MY54H82K77GVI",
+ "title": "For every reported heatwave, the contribution of climate change to the event is assessed using statistical models and multiple lines of evidence",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Systematic attribution of heatwaves to the emissions of carbon majors",
+ "authors": "Quilcaille Y, Gudmundsson L, Schumacher DL, Gasser T, Heede R, Heri C, Lejeune Q, Nath S, Naveau P, Thiery W, Schleussner CF, Seneviratne SI",
+ "url": "https://doi.org/10.1038/s41586-025-09450-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C9C0F4",
+  "#FF9898",
+  "#FC4B47",
+  "#773BA5",
+  "#A190EA",
+  "#CE1B1C",
+  "#8D090F",
+  "#34CA32"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "For every reported heatwave, the contribution of climate change to the event is assessed using statistical models and multiple lines of evidence. a, The number of heatwaves reported per country in EM-DAT (www.emdat.be) over 2000–2023. An EEA is performed for each of them, as shown for four examples with ERA5 (ref. 28) data. b, The 2021 Pacific Northwest heat dome. c, The 2003 heatwave in France. d, The 2022 Indian heatwave. e, The 2013 eastern China heatwave. For each example, the average temperatures during the event are mapped, with the outlines of the reported region (lime green contours). Moreover, the intensity (average temperature T (°C) during the period and the region of the event) and change in GMST (°C) are represented over 1950–2023 (black dots), with their conditional distribution represented through the median (red line) and ranges of the distribution (red shading). Finally, the change in intensity and change in return period (year) compared with the preindustrial reference period are shown for each example. Uncertainties inferred using bootstrapping are not shown here for the sake of clarity. Further details are provided in the Methods.",
+ "w": 1800,
+ "h": 1750
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8V7W931I",
+ "title": "Model architecture of SATLASNET",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICCV",
+ "year": 2023,
+ "paper": "SatlasPretrain: A Large-Scale Dataset for Remote Sensing Image Understanding",
+ "authors": "Favyen Bastani, Piper Wolters, Ritwik Gupta, Joe Ferdinando, Aniruddha Kembhavi",
+ "url": "https://arxiv.org/abs/2211.15660",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE0000",
+  "#0000FE",
+  "#F47371",
+  "#68A8A5",
+  "#4C8D89",
+  "#9DB3D7",
+  "#759764",
+  "#E8C4AC"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Figure 4: Model architecture of SATLASNET. A separate head is used to predict outputs for each label type. We visualize example outputs from two such heads (segmentation and polygon).",
+ "w": 1800,
+ "h": 368
+}

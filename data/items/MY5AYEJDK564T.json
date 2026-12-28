@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYEJDK564T",
+ "title": "Summary plots for the effects of the predictors on the four different outcomes",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "npj Climate Action",
+ "year": 2025,
+ "paper": "Machine learning identifies key individual and nation-level factors predicting climate-relevant beliefs and behaviors",
+ "authors": "Todorova B, Steyrl D, Hornsey MJ, Pearson S, Brick C, Lange F, Van Bavel JJ, Vlasceanu M, Lamm C, Doell KC",
+ "url": "https://doi.org/10.1038/s44168-025-00251-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0384F7",
+  "#FA025A",
+  "#CE058D",
+  "#B013A0",
+  "#952DB1",
+  "#7D45C4",
+  "#5F56D3",
+  "#3D64DF"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Summary plots for the effects of the predictors on the four different outcomes. A climate change belief, B policy support, C willingness to share on social media, and D pro-environmental behavior task. Each subplot depicts the predictors, ranked from highest to lowest importance for the model output. Each dot corresponds to the SHAP value of an individual prediction example. Pink color indicates higher predictor values, blue lower ones, and gray corresponds to missing values. SHAP values indicate how much the current output of the model deviates from the average model output due to a specific predictor value. A negative SHAP value (extending to the left of the vertical line) indicates a decrease in the outcome measure (or its log odds), while a positive one (extending to the right) indicates an increase in the outcome measure (or its log odds). The absolute mean SHAP value is indicated next to the predictor names on the left of each plot. Significance marked as follows: *** p < 0.001, ** p < 0.01, * p < 0.05. Significance is compared to null hypothesis data obtained from models trained and tested on shuffled data. No multiple comparison corrections were applied. Note: Gender was coded such that male = 0, female = 1; political orientation high scores = more conservative, low scores = more liberal; + climate risk index high scores indicate lower risk, and low scores higher risk. CC = climate change, ID = identity, HDI = human development index, GINI = income inequality coefficient.",
+ "w": 1800,
+ "h": 1891
+}

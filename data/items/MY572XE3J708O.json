@@ -1,0 +1,35 @@
+{
+ "id": "MY572XE3J708O",
+ "title": "The distribution of Pteropus alecto roosts during winter",
+ "types": [
+  "0904"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Pathogen spillover driven by rapid changes in bat ecology",
+ "authors": "Eby P, Peel AJ, Hoegh A, Madden W, Giles JR, Hudson PJ, Plowright RK",
+ "url": "https://doi.org/10.1038/s41586-022-05506-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBE700",
+  "#A2781F",
+  "#E42F2D",
+  "#DAA991",
+  "#DE8B76",
+  "#E5C1AC",
+  "#C19E6F",
+  "#5F5510"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The distribution of Pteropus alecto roosts during winter. a, Expansion of the number and distribution of roosts occupied by Pteropus alecto during winter from 1998 to 2019. The base-map was obtained from the Australian Bureau of Statistics digital boundary files (www.abs.gov.au). b, Proportion of the foraging area surrounding roosts that was classified as built, forested or agricultural (Supplementary Information 13). The red circles indicate roosts that were the sources of winter spillovers.",
+ "w": 1585,
+ "h": 1613
+}

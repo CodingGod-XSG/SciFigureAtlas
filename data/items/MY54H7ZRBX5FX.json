@@ -1,0 +1,34 @@
+{
+ "id": "MY54H7ZRBX5FX",
+ "title": "Overall vertebrate diversity derived from bulk-bone metabarcoding (BBM)",
+ "types": [
+  "0804"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Rapid range shifts and megafaunal extinctions associated with late Pleistocene climate change",
+ "authors": "Seersholm FV, Werndly DJ, Grealy A, Johnson T, Keenan Early EM, Lundelius EL, Winsborough B, Farr GE, Toomey R, Hansen AJ, Shapiro B, Waters MR, McDonald G, Lin, et al",
+ "url": "https://doi.org/10.1038/s41467-020-16502-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B86C5B",
+  "#F1D278",
+  "#D0A342",
+  "#DABD93",
+  "#8E5F4D",
+  "#BF8A80",
+  "#714338"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Overall vertebrate diversity derived from bulk-bone metabarcoding (BBM).Dendrogram of genera detected by BBM at Hall’s Cave (Texas), with silhouettes illustrative of some of the detected taxa. Bar heights represent the number of bulk-bone layers (n = 36) in which each genus was detected. See Supplementary Tables 6–8 for a complete list of taxa detected. Daggers highlight extinct species.",
+ "w": 1800,
+ "h": 1242
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SW0RUO7H",
+ "title": "Forest carbon time series",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2025,
+ "paper": "Amazon rainforest adjusts to long-term experimental drought",
+ "authors": "Sanchez-Martinez P, Martius LR, Bittencourt P, Silva M, Binks O, Coughlin I, Negrão-Rodrigues V, Athaydes Silva J, Da Costa ACL, Selman R, Rifai S, Rowland L, M, et al",
+ "url": "https://doi.org/10.1038/s41559-025-02702-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8DDB6",
+  "#D5CFA5",
+  "#25A17B",
+  "#D96004",
+  "#8DCDAF",
+  "#E4743B",
+  "#EFB680",
+  "#D6A068"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Forest carbon time series. a–c, Estimated aboveground wood biomass (a), biomass-relative water availability (b) and annual change in biomass (∆Biomass) (c) for the control and TFE plots during the entire drought experiment period (2002–2023). General additive models were used to derive the tendency lines, which are shown as solid lines; the error bands represent the 95% confidence interval (CI) for biomass (estimated from the variability in species wood density), ∆Biomass and soil WC per unit biomass are shown. The red dashed line represents the approximate time at which the TFE plot changed from transition to stabilization phase (that is, stabilization of biomass). The two phases are also represented by the background colour. Soil water content is reported separately in Supplementary Fig. 9.",
+ "w": 1514,
+ "h": 2400
+}

@@ -1,0 +1,33 @@
+{
+ "id": "MY54H82GJVV4H",
+ "title": "Conceptual model of the Harder subglacial lake drainage and surface outburst",
+ "types": [
+  "0705"
+ ],
+ "topics": [],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Outburst of a subglacial flood from the surface of the Greenland Ice Sheet",
+ "authors": "Bowling JS, McMillan M, Leeson AA, Livingstone SJ, Sole AJ, Ng FSL, Karlsson NB, Nienow P, Boxall K, Noël B, van den Broeke MR, Slater T, Maddalena J, Sandberg, et al",
+ "url": "https://doi.org/10.1038/s41561-025-01746-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0101B9",
+  "#020281",
+  "#8DA4C2",
+  "#020257",
+  "#1111F6",
+  "#6A8DB3",
+  "#41458A",
+  "#565F9B"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Conceptual model of the Harder subglacial lake drainage and surface outburst. The texts associated with blue arrows indicate tentative hypotheses. Note that the graphic is not to scale and the precise angle of flood propagation upwards to the surface remains unknown. Landsat-8 surface imagery data from https://earthexplorer.usgs.gov.",
+ "w": 1800,
+ "h": 1135
+}

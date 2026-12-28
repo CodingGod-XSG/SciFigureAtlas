@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEJBS6RL5",
+ "title": "Early Cretaceous Valanginian global palaeogeography and location and age of sampling areas",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Snow & Ice",
+  "Ocean",
+  "Paleoclimate"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Back to an ice-free future: Early Cretaceous seasonal cycles of sea surface temperature and glacier ice",
+ "authors": "He S, Wang T, Spicer RA, Farnsworth A, Mulch A, Widdowson M, Zhang Q, Cai F, Valdes PJ, Wang C, Randrianaly HN, Xie J, Ding L",
+ "url": "https://doi.org/10.1126/sciadv.adr9417",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6FB8FF",
+  "#84C66E",
+  "#CDF0BD",
+  "#F8B8B8",
+  "#A9DC91",
+  "#B4D4F2",
+  "#E20314",
+  "#0786CF"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Early Cretaceous Valanginian global palaeogeography and location and age of sampling areas. (A) Valanginian palaeogeographic reconstruction, polar orthographic projection illustrating the actual size of (~4 million km2) south polar icecap, and sampling location (Mahajanga Basin, red five-pointed star). G. Projector (https://www.giss.nasa.gov/tools/gprojector/) was used to produce this polar orthographic projection (more details can be found in fig. S1). (B) Global SSTs for Weissert warm and cold intevals during the Valanginian. Circles show mean δ18O-derived seawater temperatures, squares show mean Δ47-derived seawater temperatures, triangles show mean belemnite Mg/Ca-derived seawater temperatures, and hexagons show mean TEX86-derived seawater temperatures. (C) Mahajanga Basin Valanginian stratigraphic column showing oyster fossil (fig. S2) sampling beds and calcite U-Pb age constraints. A previous composite global δ13C curve from bulk carbonate records (δ13Cbulk), along with the δ13C variation curve from belemnite rostra (δ13Cbel) indicated by a red line (15). Also included are measured δ13C values from oyster shells (δ13Coys). These are displayed adjacent to the colored bar representing Δ47-derived seawater temperature reconstructions, where pink signifies warming intervals and blue denotes cooling intervals. Rm, Rastellum (Rastellum) sp. cf. R. macroptera (J. de C. Sowerby, 1825); Rr, Rastellum (Arctostrea) rectangularis (Roemer, 1839); RsA, Rastellum sp. A; RsB, Rastellum sp. B.",
+ "w": 1800,
+ "h": 1617
+}

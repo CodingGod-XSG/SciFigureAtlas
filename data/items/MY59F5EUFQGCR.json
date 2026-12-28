@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5EUFQGCR",
+ "title": "Soil organic matter stability, as regulated by plant C input and community composition, determines the priming effect",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Regulation of priming effect by soil organic matter stability over a broad geographic scale",
+ "authors": "Chen L, Liu L, Qin S, Yang G, Fang K, Zhu B, Kuzyakov Y, Chen P, Xu Y, Yang Y",
+ "url": "https://doi.org/10.1038/s41467-019-13119-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7DB347",
+  "#BE0505",
+  "#C33232",
+  "#CC6060",
+  "#E5AF00",
+  "#DD9291",
+  "#DCC4C6",
+  "#FDE59B"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Soil organic matter stability, as regulated by plant C input and community composition, determines the priming effect. With the increase of plant productivity and forb cover, more plant-derived recalcitrant SOM fractions (e.g. cutins and suberins) accumulated in the soil. The proportion of C occluded in macroaggregates increased at the expense of C associated with microaggregates and clay + silt fractions, and the physico-chemical protection by aggregations and minerals became weaken. Consequently, either (a) the increased chemical recalcitrance or (b) the reduced physico-chemical protection (increased C accessibility) could lead to the stronger priming intensity. Notably, this conceptual diagram mainly focused on the most important direct (i.e. soil organic matter stability) and indirect factors (i.e. plant properties) derived from the structural equation modelling analysis",
+ "w": 1800,
+ "h": 1040
+}

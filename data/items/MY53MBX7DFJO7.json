@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBX7DFJO7",
+ "title": "Identifying the local exceedance of heat risk thresholds associated with the “Reasons for Concern” framework",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Quantifying uncertainty in aggregated climate change risk assessments",
+ "authors": "Harrington LJ, Schleussner CF, Otto FEL",
+ "url": "https://doi.org/10.1038/s41467-021-27491-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFB2B2",
+  "#5CA27F",
+  "#FFFFA7",
+  "#195698",
+  "#4E8356",
+  "#90B6C5",
+  "#4A64A8",
+  "#767AB4"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Identifying the local exceedance of heat risk thresholds associated with the “Reasons for Concern” framework. Heat maps here show the range of country-level governance index (x axis) and the signal-to-noise ratio of changes in the hottest day of the year (TXx, y axis) experienced by different fractions of the global population under one future scenario of warming and socioeconomic change. Population and governance index data are presented for the year 2050 under a middle-of-the-road socioeconomic scenario (SSP2) while the multimodel median exposure to extreme heat (y axis) is shown in response to a global temperature rise of +2 °C above early industrial levels. Coloured numbers above the panel denote the total number of people within each of the four risk designations, which are represented by shaded regions in the background of the main figure: purple represents “very high” risks; red represents “high” risks; yellow denotes “moderate” risks and grey denotes “low” risks.",
+ "w": 1523,
+ "h": 1257
+}

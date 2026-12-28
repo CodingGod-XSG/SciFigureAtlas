@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8L481E1L",
+ "title": "Large differences in intra-seasonal, inter-annual, and inter-site FCH4 emergent temperature dependencies are found for all examined ecosystem types",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Substantial hysteresis in emergent temperature sensitivity of global wetland CH<sub>4</sub> emissions",
+ "authors": "Chang KY, Riley WJ, Knox SH, Jackson RB, McNicol G, Poulter B, Aurela M, Baldocchi D, Bansal S, Bohrer G, Campbell DI, Cescatti A, Chu H, Delwiche KB, Desai AR,, et al",
+ "url": "https://doi.org/10.1038/s41467-021-22452-1",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CBC8FB",
+  "#FBC7C9",
+  "#CCA1D4",
+  "#A29CF6",
+  "#F8A5A9",
+  "#A879CD",
+  "#D283AD",
+  "#8277F1"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Large differences in intra-seasonal, inter-annual, and inter-site FCH4 emergent temperature dependencies are found for all examined ecosystem types. Thin lines represent the site- and time-specific emergent dependencies of CH4 emissions on air temperature inferred from daily measurements collected at bog (a), fen (b), marsh (c), peat plateau (d), rice paddy (e), salt marsh (f), swamp (g), and wet tundra (h) sites. Thick black lines represent ecosystem-type specific emergent dependencies of CH4 emission on air temperature inferred from the Boltzmann–Arrhenius function that do not recognize spatial heterogeneity and temporal variability. The results inferred from earlier and later parts of the frost-free season, and full frost-free season are colored in red, blue, and black, respectively.",
+ "w": 1800,
+ "h": 1435
+}

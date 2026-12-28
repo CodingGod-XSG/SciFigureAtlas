@@ -1,0 +1,40 @@
+{
+ "id": "MY5ELZOVAOVGI",
+ "title": "Location of main Antarctic ice core drilling sites and the marine sediment core at Site U1361",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Ocean",
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Wilkes subglacial basin ice sheet response to Southern Ocean warming during late Pleistocene interglacials",
+ "authors": "Crotti I, Quiquet A, Landais A, Stenni B, Wilson DJ, Severi M, Mulvaney R, Wilhelms F, Barbante C, Frezzotti M",
+ "url": "https://doi.org/10.1038/s41467-022-32847-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0E5690",
+  "#D8B99D",
+  "#CF9E7F",
+  "#A3CDE1",
+  "#6C9BB9",
+  "#D62F22",
+  "#B27667",
+  "#3C6C9F"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Location of main Antarctic ice core drilling sites and the marine sediment core at Site U1361.The map shows the subglacial bedrock elevation above sea level (colour scale, m) and the Antarctic ice sheet present-day surface elevation above sea level (contours, m)6. The ice core drilling sites of Talos Dome (TD), Dome C (DC), Vostok (VK), and Dome F (DF) and the marine sediment core at Site U1361 are indicated with blue dots. The studied area of the Wilkes Subglacial Basin is delimited by the red dashed contour. Map created using the Quantarctica GIS package69 developed by the Norwegian Polar Institute and published under the Creative Commons Attribution 4.0 International License.",
+ "w": 1513,
+ "h": 1354
+}

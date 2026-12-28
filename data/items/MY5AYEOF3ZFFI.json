@@ -1,0 +1,36 @@
+{
+ "id": "MY5AYEOF3ZFFI",
+ "title": "Conceptual model of potential fluvial N and/or N2O processes and pathways with deeper thaw in a warmer climate",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "River & Basin",
+  "Snow & Ice",
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Unexpectedly minor nitrous oxide emissions from fluvial networks draining permafrost catchments of the East Qinghai-Tibet Plateau",
+ "authors": "Zhang L, Zhang S, Xia X, Battin TJ, Liu S, Wang Q, Liu R, Yang Z, Ni J, Stanley EH",
+ "url": "https://doi.org/10.1038/s41467-022-28651-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C1DFF3",
+  "#7F5D26",
+  "#BF9E7A",
+  "#CBB295",
+  "#F17D24"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Conceptual model of potential fluvial N and/or N2O processes and pathways with deeper thaw in a warmer climate. Future warming and associated permafrost thaw, together with enhanced human perturbations will increase terrestrial N input into surrounding river networks. Warming also raises water temperatures (highlighted in orange), promoting N2O production via denitrification with suppressing the reduction of N2O to N2, eventually resulting in elevated N2O emissions.",
+ "w": 1800,
+ "h": 725
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY54H85KX8DV2",
+ "title": "Observed and simulated spatial trends in FP≥99",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Record-setting heavy precipitation occurrence in 2024",
+ "authors": "Thackeray CW, Norris J, Hall A, Zelinka MD, Po-Chedley S",
+ "url": "https://doi.org/10.1126/sciadv.aeb1692",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9ED8D1",
+  "#F4E5BD",
+  "#6BB1A5",
+  "#D7BD84",
+  "#499588",
+  "#C89B64",
+  "#A07938",
+  "#227265"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Observed and simulated spatial trends in FP≥99.(A) Global map of observed FP≥99 trends from MSWEP. Black hatching overlays areas where the trend is significant (P < 0.05). The hatching density is decreased for visualization purposes. (B) Zonal mean trends in FP≥99 according to observations (black line) and a collection of GCM LENS means (colored lines as in Fig. 1).",
+ "w": 1800,
+ "h": 763
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572X6K0CV2U",
+ "title": "Eccentricity-paced cycles in bottom water temperature",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Ocean"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Oligocene deep ocean oxygen isotope variations primarily driven by temperature",
+ "authors": "Boscolo-Galazzo F, Taylor VE, Galaasen EV, Liebrand D, Gasson E, Dallanave E, Fernandez-Bremer A, Witkowski J, Bohaty SM, Meckler AN",
+ "url": "https://doi.org/10.1038/s41561-025-01878-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCA38B",
+  "#8694EE",
+  "#FED7CD",
+  "#6667CB",
+  "#98B4E2",
+  "#073595",
+  "#9602C7",
+  "#CAC7FD"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Eccentricity-paced cycles in bottom water temperature. a–c, Eccentricity-paced cycles in bottom water temperature (a), together with δ18Ocalcite (‰VPDB) records from Site 699 (b), the Atlantic (Site 1264)10 and Pacific Ocean (Site 1218)9 (c). In b, δ18Ocalcite is shown both for all samples (continuous purple line) and averaged in the same way as the Δ47 record (purple dots) to obtain the Site 699 record of δ18Osw (‰VSMOW) (d). In a and d, the data are presented as mean values with light and dark envelopes in a and stippled and continuous error bars in d representing the 95% and 68% confidence intervals, respectively, derived from 20–46 measurements sourced from two to five individual sediment samples (Methods; Supplementary Table 2). e, The cycles in Earth’s orbital eccentricity57 with higher values indicating the times of greater southern hemisphere summer insolation during precession maxima. Black and white bars indicate the magnetic polarity stratigraphy at Site 699 (ref. 58). The yellow bands mark the 110-kyr eccentricity cycles captured at Site 699. The horizontal bars in a, b and d reflect the age ranges of the adjoining two to five samples combined for calculating the mean temperature and δ18Osw values (Main and Methods). The inset map shows the modern location of ODP Sites 699, 1264 and 1218. Map generated with Ocean Data View59.",
+ "w": 1629,
+ "h": 2400
+}

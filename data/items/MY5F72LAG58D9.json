@@ -1,0 +1,30 @@
+{
+ "id": "MY5F72LAG58D9",
+ "title": "Schematic of some of the processes that may influence vertical distributions of modern groundwater",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Modern groundwater reaches deeper depths in heavily pumped aquifer systems",
+ "authors": "Thaw M, GebreEgziabher M, Villafañe-Pagán JY, Jasechko S",
+ "url": "https://doi.org/10.1038/s41467-022-32954-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#628396",
+  "#97A882"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Schematic of some of the processes that may influence vertical distributions of modern groundwater. Artificial groundwater recharge (left side of schematic) can increase the magnitude of downward-oriented vertical hydraulic gradients and potentially drive modern groundwater to deeper depths. Artificial recharge can derive from urban waters (e.g., Tucson Basin63), spreading basins associated with managed aquifer recharge projects (e.g., Upper Santa Ana Basin64), excess irrigation waters (e.g., San Joaquin Basin65), or leaky surface water conveyance infrastructure such as canals (e.g., Utah Lake Valley66). The construction of groundwater wells and their use via pumping (right side of schematic) may help modern waters enter deeper wells. For example, deep wells that have long perforated intervals may draw both shallow (disproportionately modern) and deep (disproportionately pre-modern) groundwater (e.g., Tulare Basin67). Further, pumping from wells can alter vertical hydraulic gradients, potentially drawing shallow modern groundwater to deeper depths (e.g., Salt Lake Valley68). The modern groundwater may move downward to deeper depths in the aquifer system via natural pore spaces (e.g., discontinuities in aquitards; e.g., Eastern Mississippi Embayment34) or via conduits created by constructed wells themselves (e.g., Northern High Plains69). For further discussion and schematics of modern groundwater distributions, see refs. 48, 70, 71. For a review of some of the studies that have posited one or more of these mechanisms as potential explanations for the distribution of modern groundwater, see Supplementary Note 6. For a more expansive version of this figure, see Supplementary Fig. 243.",
+ "w": 1800,
+ "h": 1502
+}

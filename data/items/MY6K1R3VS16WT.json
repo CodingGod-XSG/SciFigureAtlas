@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R3VS16WT",
+ "title": "Allocation of studied lakes to thermal regions",
+ "types": [
+  "1001",
+  "0501"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Global lake thermal regions shift under climate change",
+ "authors": "Maberly SC, O'Donnell RA, Woolway RI, Cutler MEJ, Gong M, Jones ID, Merchant CJ, Miller CA, Politi E, Scott EM, Thackeray SJ, Tyler AN",
+ "url": "https://doi.org/10.1038/s41467-020-15108-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#74ACD1",
+  "#4574B3",
+  "#E41B1D",
+  "#E68BC1",
+  "#FFD82F",
+  "#FF8002",
+  "#9970AB",
+  "#532786"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Allocation of studied lakes to thermal regions. a Mean seasonal satellite-derived lake surface water temperature. b Annual range vs. annual mean for the individual lakes. c Boxplots of temperature in each lake group, the box is the interquartile range, the horizontal line is the median and the whiskers are 1.5 times the interquartile range. d Boxplots of latitude in each lake group. e Map of studied lakes by thermal regions.",
+ "w": 1699,
+ "h": 2400
+}

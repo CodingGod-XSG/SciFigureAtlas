@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7ZUJ94GN",
+ "title": "Microbial alpha- and beta-diversity in deep-sea sponges, seawater, and sediment; as well as expeditions overview",
+ "types": [
+  "0804"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Biodiversity, environmental drivers, and sustainability of the global deep-sea sponge microbiome",
+ "authors": "Busch K, Slaby BM, Bach W, Boetius A, Clefsen I, Colaço A, Creemers M, Cristobo J, Federwisch L, Franke A, Gavriilidou A, Hethke A, Kenchington E, Mienis F, Mil, et al",
+ "url": "https://doi.org/10.1038/s41467-022-32684-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4C8AA3",
+  "#3B6888",
+  "#5EAECB",
+  "#782052",
+  "#F7E1B1",
+  "#F7BA70",
+  "#9BBBF1",
+  "#C8665E"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Microbial alpha- and beta-diversity in deep-sea sponges, seawater, and sediment; as well as expeditions overview. a Cruise tracks of 21 deep-sea expeditions conducted in the years of 2012–2019. Yellow labels mark cruise tracks, while exact sampling locations can be viewed here: 10.1594/PANGAEA.923033. b Similarity of microbial communities (beta-diversity) as illustrated by a circular clustering dendrogram based on weighted UniFrac distances. The outer coloured rings indicate sponge HMA-LMA status (Supplementary Figs. 1 and 2), as well as sponge taxonomy (Supplementary Data 1), and sample type. The relative abundances of the 30 most prominent microbial phyla are shown by a heatmap that is sorted with increasing average abundance from the inside to the outside. c Microbial richness (alpha-diversity), as expressed by Shannon indices of sample types (top) and sponge types (bottom). The following elements are shown in the box-plots: lower and upper box hinges = 25th and 75th percentiles; whiskers = 1.5× inter-quartile range extending from hinges; points = outliers; centre lines = median. The underlying numbers of independent biological samples (n) are: sponge = 931, seawater = 355, sediment = 108 for the top panel, and HMA = 359, LMA_demo = 311, LMA_glass = 243 for the bottom panel. Source data are provided as a Source Data file. Asterisks indicate statistical significance. Black asterisks show a significant pair-wise Dunn’s test (alpha-diversity) and grey asterisks a significant pair-wise PERMANOVA (beta-diversity). Both types of statistical tests were run two-sided, (p-values: Supplementary Tables 2, 3). The clustering dendrogram (weighted UniFrac distances) indicates overall similarity between sample types or between sponge types, respectively. d Microbial taxon richness o",
+ "w": 1800,
+ "h": 1292
+}

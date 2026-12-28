@@ -1,0 +1,32 @@
+{
+ "id": "MY6CTDIXSPRZ1",
+ "title": "The ‘LLM + skill acquisition’ paradigm and the CASCADE architecture",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Machine Intelligence",
+ "year": 2026,
+ "paper": "Cumulative agentic skill creation through autonomous development and evolution",
+ "authors": "Huang X, Chen J, Fei Y, Li Z, Schwaller P, Ceder G",
+ "url": "https://doi.org/10.1038/s42256-026-01350-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2D7C31",
+  "#81C684",
+  "#1F6EB1",
+  "#1B4D1E",
+  "#143C57",
+  "#5A975D"
+ ],
+ "hues": [
+  "green",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "The ‘LLM + skill acquisition’ paradigm and the CASCADE architecture. a, Comparison of the ‘LLM + tool use’ and ‘LLM + skill acquisition’ paradigms. Left: agents depend on human experts to curate task-specific tools and prompts, limiting adaptability and scalability. Right: CASCADE autonomously acquires and accumulates skills that are reusable by both human scientists and other LLM agents. b, The architecture of CASCADE. CASCADE facilitates multiturn dialogues with human scientists through an interactive web interface, with persistent session management and consolidated memory in vector and graph databases. The Orchestrator agent within CASCADE selects between two solution pathways, the SimpleSolver or the DeepSolver, based on adaptable memory and task difficulty. c, DeepSolver architecture. DeepSolver coordinates four specialized agents that collaboratively solve complex tasks while autonomously acquiring new tools and skills. It follows a sequential workflow: the Solution Researcher generates the initial code solution; the Code Agent executes the code; if debugging is required, the Debug Agents intervene; and finally, the Output Processor Agent processes the results.",
+ "w": 1800,
+ "h": 1975
+}

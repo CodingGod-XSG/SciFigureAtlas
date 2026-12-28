@@ -1,0 +1,39 @@
+{
+ "id": "MY572X5419Q3S",
+ "title": "Integrated hydrological framework for assessing climate-driven streamflow extremes in the Nile Basin",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Precipitation",
+  "Streamflow"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Nile basin flow regimes under 21&lt;sup&gt;st&lt;/sup&gt; century climate variability",
+ "authors": "Elhaddad H, Sultan M, Yan E, Tran D, Torres-Uribe HE, Karimi H",
+ "url": "https://doi.org/10.1038/s43247-025-02813-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#96C8D6",
+  "#D29B75",
+  "#597A94",
+  "#00A4BD",
+  "#F2B382",
+  "#D77B3B",
+  "#559AC5",
+  "#AB1C44"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Integrated hydrological framework for assessing climate-driven streamflow extremes in the Nile Basin. a The Nile Basin and its three main sub-basins: the White Nile, Blue Nile, and the Atbara. Also shown are the four gauging stations (Sennar, Khartoum, Tamaniat, and Dongola) and their respective subbasins. b, c Construction, simulation (using QSWAT+ and SWAT+), calibration, and validation (using RSWAT) of the continuous rainfall-runoff model; digital elevation model (DEM), land use, soil, and slope data were used as model inputs to define watershed, stream networks, and hydrological response units (HRUs), and meteorological inputs (CHIRPS precipitation, CHIRTS temperature, and CFSR wind speed, solar radiation and relative humidity) were used to simulate runoff. d Future climate projections using bias-corrected precipitation from 30 climate models under SSP2-4.5 and SSP5-8.5 scenarios (CMIP6 data). The climate variables projected from three selected models, representing the highest, median, and lowest annual maximum series (AMS) precipitation values for each scenario, were used as inputs for the calibrated SWAT+ model to simulate future streamflow. e Extreme event analysis applied to the AMS streamflows (1984–2016 and 2026–2100) to estimate intensity of extreme streamflows at return periods of 5, 10, 25, 50, 100, and 200 years in the 20th (observed) and 21st centuries (SSP2-4.5 and SSP5-8.5).",
+ "w": 1800,
+ "h": 1023
+}

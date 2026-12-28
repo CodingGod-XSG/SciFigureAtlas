@@ -1,0 +1,40 @@
+{
+ "id": "MY53MBWWVBU0O",
+ "title": "Threshold-activated Z500-SM-T interactions vary across climate zone, with strongest effects in mid-latitude humid regions",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Drought",
+  "Soil Moisture",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Three-way circulation-soil moisture-temperature feedbacks amplify the most extreme mid-latitudinal heat waves",
+ "authors": "Tian Y, Liu J, Huang Y, Gentine P, Kornhuber K",
+ "url": "https://doi.org/10.1126/sciadv.aeh9111",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#047C7B",
+  "#CA6F53",
+  "#8A995D",
+  "#B84839",
+  "#CC978B",
+  "#DEAEA1",
+  "#7BBBBC",
+  "#BB7E70"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Threshold-activated Z500-SM-T interactions vary across climate zone, with strongest effects in mid-latitude humid regions. (A) Changes in the 99.5th-percentile summer temperature (Tx,99.5th) between 2003–2023 and 1979–1999 across Northern mid-latitude (40°N to 60°N), stratified by aridity zone and shown as violin plots. (B) Nonlinearity of the Z500-SM-T interaction (∆AICinteract), during summer heat-wave periods over 1979–2023, stratified by aridity zone and shown as violin plots. In (A) and (B), gray points indicate all land grid points; violins represent probability density, with solid lines denoting the median, minimum, and maximum and with colored circles indicating the 95th/5th percentile. (C to E) Spatially composited relationships by aridity zone for summers over 1979–2023: (C) segmented regression between the interactive contribution (CInteract) and local temperature (Tx) anomaly during heat-wave periods; (D) changes of standardized soil-moisture anomalies following heat-wave onsets; (E) linear regression between the upper tail width of temperature distribution (Tx,99.5th−Tx,75th) and the exceedance probability of the critical temperature threshold (probability of Tx>Tc), calculated using a 5-year-moving window. In (C) to (E), shading represents the spatial extent from the 10th to 90th percentiles for the most humid and the most arid zones, with spatial spread for other zones provided in fig. S21. 3d-mean, 3-day mean. (F) Linear regression between the upper tail width of temperature distribution (Tx,99.5th−Tx,75th) and the mean CInteract during heat-wave periods in mid-latitude humid regions [aridity index (AI), 0.65 to 1.0]. Both axes are calculated using a 5-year moving window and subsequently detrended and normalized; shaded envelope indicates the 99% CI of th",
+ "w": 1800,
+ "h": 1347
+}

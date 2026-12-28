@@ -1,0 +1,32 @@
+{
+ "id": "MY6K1R24Q0T7N",
+ "title": "Expected annual damages per hazard",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "A global multi-hazard risk analysis of road and railway infrastructure assets",
+ "authors": "Koks EE, Rozenberg J, Zorn C, Tariverdi M, Vousdoukas M, Fraser SA, Hall JW, Hallegatte S",
+ "url": "https://doi.org/10.1038/s41467-019-10442-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#70C0B2",
+  "#247A9F",
+  "#F2FFBD",
+  "#427168",
+  "#174E66"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Expected annual damages per hazard. The upper row of boxplots presents the absolute EAD for each individual hazard and, in the right-most boxplot, the total multi-hazard EAD. The lower row of boxplots presents the EAD per kilometer of infrastructure for each individual hazard and, in the right-most boxplot, the total multi-hazard EAD per kilometer. The lower and upper whiskers represent, respectively, the lowest 25% of the calculated EAD’s and the highest 25% of the calculated EAD’s for each income level",
+ "w": 1800,
+ "h": 1059
+}

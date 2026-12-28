@@ -1,0 +1,33 @@
+{
+ "id": "MY5AYEHWZ416H",
+ "title": "Attribution of the variance of the Narrabeen-Collaroy results to their sources of uncertainty",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Flood",
+  "Sea Level & Coast",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Demonstrating the value of beaches for adaptation to future coastal flood risk",
+ "authors": "Toimil A, Losada IJ, Álvarez-Cuesta M, Le Cozannet G",
+ "url": "https://doi.org/10.1038/s41467-023-39168-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0D6A0",
+  "#DDAFBC",
+  "#BFAC86"
+ ],
+ "hues": [
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Attribution of the variance of the Narrabeen-Collaroy results to their sources of uncertainty. Break-down of uncertainty (%) in the total water level (a), the flooded area for the beach in storm conditions (b), the flood damage for the beach in storm conditions (c), the flooded area for the beach in poststorm conditions (d), and the flood damage for the beach in poststorm conditions (e). Variance fractions are attributed to the approach (dynamic or static), the emissions scenario denoted here for simplicity as SSP (SSP2-4.5 or SSP5-8.5), the sea-level rise (SLR) percentile (trajectory associated with the 5th, 50th or 95th percentiles), and interactions (excluding interactions between SLR components due to their dependency). Results are shown for 2020, 2050 and 2100 for two SLR confidence scenarios (medium and low confidence, M and L, respectively). The plots were created using MATLAB R2022a.",
+ "w": 1800,
+ "h": 941
+}

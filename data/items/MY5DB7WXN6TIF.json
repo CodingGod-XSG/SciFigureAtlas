@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7WXN6TIF",
+ "title": "Study domain, sediment monitoring, and sand mining pressure in the VMD",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Water Quality & Sediment"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Counterfactual modeling isolates sand mining impacts, revealing it as a key driver of Mekong Delta destabilization",
+ "authors": "Kumar S, Park E, Tran DD, Vo TQ, Kästner K, Kantoush S, Van Binh D, Huang J, Wang J, Switzer AD",
+ "url": "https://doi.org/10.1126/sciadv.aef0558",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99D9FF",
+  "#C33E2D",
+  "#2286E6",
+  "#F4D0B7",
+  "#FA9469",
+  "#7EADEE",
+  "#6DABA6",
+  "#BEE5F6"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Study domain, sediment monitoring, and sand mining pressure in the VMD.(A) Spatial distribution of sand mining pressure and geomorphic instability across the VMD. Red circles show the density of barge-with-crane (BC) sand mining boats (boat/km2-day) derived from satellite observations (11), black squares indicate reported bank-collapse locations, and colored circles in the inset map show the status of upstream dams (operational, under construction, and planned) across the Mekong Basin. Major distributary channels and upstream boundary stations (Tan Chau and Chau Doc) are labeled. (B) Interannual trend in total sand mining boats [BC and sand transport boats (STB)] from 2015 to 2022, with boxplots showing annual variability and the fitted linear trend. (C) Mean monthly suspended sediment concentration (SSC; orange) and discharge (Q; blue) at the Tan Chau and Chau Doc upstream stations, showing the seasonal hydro-sediment regime used to define model boundary conditions. (D) Comparison between annual net sediment budget (natural sediment supply minus distributary outflow; blue bars) and reported sand extraction volumes (red bars) for 2017 to 2021, with error bars indicating ±10% uncertainty.",
+ "w": 1800,
+ "h": 1346
+}

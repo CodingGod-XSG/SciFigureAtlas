@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDFB5SNZM",
+ "title": "Conceptual diagram of the systemic impacts of sand mining in the VMD based on counterfactual modeling that isolates the effects of sand extraction from other drivers",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Counterfactual modeling isolates sand mining impacts, revealing it as a key driver of Mekong Delta destabilization",
+ "authors": "Kumar S, Park E, Tran DD, Vo TQ, Kästner K, Kantoush S, Van Binh D, Huang J, Wang J, Switzer AD",
+ "url": "https://doi.org/10.1126/sciadv.aef0558",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BEAA8E",
+  "#91BED7",
+  "#56A4C2",
+  "#B54D36",
+  "#F28252",
+  "#F5C78F",
+  "#B18E5B",
+  "#214271"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Conceptual diagram of the systemic impacts of sand mining in the VMD based on counterfactual modeling that isolates the effects of sand extraction from other drivers. The results reveal a cascading degradation of the river system: Intensive sand mining (~48 Mm3/year) directly drives mean riverbed incision (~0.10 m/year) and subsequent bank widening (up to 15 m wide). These morphological changes alter hydrodynamics by reducing flow velocity and shear stress, thereby decreasing sediment transport capacity, promoting deposition, and amplifying tidal penetration, ultimately enhancing salinity intrusion (up to ~1.5 km further inland). These interconnected feedback loops threaten geomorphic stability and freshwater security.",
+ "w": 1800,
+ "h": 747
+}

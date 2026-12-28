@@ -1,0 +1,38 @@
+{
+ "id": "MY54H825G7UUN",
+ "title": "Contrast between the geographical locations at which experimental data were collected and patterns in species richness",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Vulnerability of amphibians to global warming",
+ "authors": "Pottier P, Kearney MR, Wu NC, Gunderson AR, Rej JE, Rivera-Villanueva AN, Pollo P, Burke S, Drobniak SM, Nakagawa S",
+ "url": "https://doi.org/10.1038/s41586-025-08665-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#32648C",
+  "#462674",
+  "#90C8C4",
+  "#E7ADCB",
+  "#218F8C",
+  "#3DB974",
+  "#C65B93",
+  "#60C860"
+ ],
+ "hues": [
+  "purple",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Contrast between the geographical locations at which experimental data were collected and patterns in species richness. The pink points denote experimental data (n = 587 species), and the colour gradients refer to species richness calculated in 1° × 1° grid cells in the imputed data (n = 5,203 species). The density plots on the right represent the distribution of experimental data (pink) and the number of species inhabiting these areas (blue) across latitudes. The black shading indicates areas with no data. The dashed lines represent the equator and tropics.",
+ "w": 1800,
+ "h": 538
+}

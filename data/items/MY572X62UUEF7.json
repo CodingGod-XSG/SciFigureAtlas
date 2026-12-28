@@ -1,0 +1,38 @@
+{
+ "id": "MY572X62UUEF7",
+ "title": "The temperature effect of a CH4 emission, offset by 25 100-year CO2 removals and by 80 30-year CO2 removals",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Temporary carbon dioxide removals to offset methane emissions",
+ "authors": "Venmans F, Rickels W, Groom B",
+ "url": "https://doi.org/10.1038/s41558-025-02487-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B3F5B3",
+  "#FB0404",
+  "#B3B3F5",
+  "#4E804F",
+  "#0506F7",
+  "#E27673",
+  "#070878",
+  "#7878D0"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The temperature effect of a CH4 emission, offset by 25 100-year CO2 removals and by 80 30-year CO2 removals. The effects on temperature are estimated using the FAIR 2.0.0 model50. a shows the effect on temperature of a CH4 emission offset by 25 100-year CO2 removals. b shows the same for 80 30-year CO2 removals. In each panel the blue line is the impulse response function for 1 Mt of CH4 emission. The green line reflects the effect of the temporary CO2 removals. The red line charts the temperature change when the CH4 emission is offset by 25 100-year CO2 removals or 80 30-year CO2 removals (GWP equivalence ratio for RCP 2.6, including forcing effects after the end of the offset). Deciles represent physical uncertainty regarding gas forcing, absorption and decay dynamics (Supplementary Section 1 provides details of the temperature impulse response functions, while Supplementary Section 3 provides details of the physical uncertainty).",
+ "w": 1598,
+ "h": 1376
+}

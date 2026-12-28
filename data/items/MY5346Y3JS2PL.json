@@ -1,0 +1,28 @@
+{
+ "id": "MY5346Y3JS2PL",
+ "title": "Averages and distributions of trends in taxonomic and functional diversity metrics",
+ "types": [
+  "0503"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "The recovery of European freshwater biodiversity has come to a halt",
+ "authors": "Haase P, Bowler DE, Baker NJ, Bonada N, Domisch S, Garcia Marquez JR, Heino J, Hering D, Jähnig SC, Schmidt-Kloiber A, Stubbington R, Altermatt F, Álvarez-Cabri, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06400-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6394EC",
+  "#FF7155"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Averages and distributions of trends in taxonomic and functional diversity metrics. a–h, Overall meta-analysis estimates and distributions of site-level trends for taxonomic metrics of taxon richness (a), abundance (b), Shannon’s evenness (c) and turnover (d), and functional metrics of richness (e), redundancy (f), evenness (g) and turnover (h) across all 1,816 sites. The black error bars and text on each panel show the mean estimates (percentage change per year). The error bars indicate the 80%, 90% and 95% CIs.",
+ "w": 1616,
+ "h": 1188
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEMWFIMO6",
+ "title": "‘Length–Area’ dataset from ca",
+ "types": [
+  "0202",
+  "0201"
+ ],
+ "topics": [
+  "River & Basin",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "The shape of watersheds",
+ "authors": "Sassolas-Serrayet T, Cattin R, Ferry M",
+ "url": "https://doi.org/10.1038/s41467-018-06210-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2556A0",
+  "#851A1A",
+  "#E3D313",
+  "#73C3CD",
+  "#3A74B0",
+  "#79BD9C",
+  "#D62E24",
+  "#9BBE79"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "green"
+ ],
+ "best": 1,
+ "caption": "‘Length–Area’ dataset from ca. 22,000 river basins in Bhutan Himalaya as a function of basin shape. Colour code is for the Gravelius compacity coefficient19 (GC, see Fig. 2). Inset is a blow-up for basins between 1 and 2 km². Black lines a–d represent the best fit obtained for subsets based on class intervals of GC [1.25–1.35], [1.45–1.55], [1.65–1.75] and [1.85–195], respectively",
+ "w": 1800,
+ "h": 965
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MY5CA8LY18N7F",
+ "title": "Non-metric multidimensional scaling of detrital geochemical data",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "West Antarctic ice retreat and paleoceanography in the Amundsen Sea in the warm early Pliocene",
+ "authors": "Passchier S, Hillenbrand CD, Hemming S, Ehrmann W, Frederichs T, Bohaty SM, Leon R, Libman-Roshal O, Mino-Moreira L, Gohl K, Wellner J",
+ "url": "https://doi.org/10.1038/s41467-025-60772-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFFCCC",
+  "#003333",
+  "#346567",
+  "#013466"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Non-metric multidimensional scaling of detrital geochemical data. Data from lithofacies at sites U1532 (colored line circles) and U1533 (solid colored circles), and seafloor surface mud fractions ( < 63 µm) of sediments from the West Antarctic continental shelf54,55 (black symbols) (AP: Antarctic Peninsula). Relative distance between data points reflects geochemical similarity, which is used to determine the provenance of the Amundsen Sea continental rise sediments. The elemental ratios used in the statistical analysis were GdN/YbN, La/Th, Sm/Zr, Th/Sc, Zr/Hf and the Eu/Eu*. Line ellipses represent 95% confidence limits with solid lines engulfing data for U1533 and dashed lines data for U1532. Colored ellipses without lines span 95% confidence limits for the continental shelf data of Simões Pereira et al.54,55 Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1836
+}

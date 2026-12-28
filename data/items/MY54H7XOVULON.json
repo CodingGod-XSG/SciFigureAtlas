@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7XOVULON",
+ "title": "Relationships between environmental variables and telomere gene expression",
+ "types": [
+  "0601"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Telomere DNA length regulation is influenced by seasonal temperature differences in short-lived but not in long-lived reef-building corals",
+ "authors": "Rouan A, Pousse M, Djerbi N, Porro B, Bourdin G, Carradec Q, Hume BC, Poulain J, Lê-Hoang J, Armstrong E, Agostini S, Salazar G, Ruscheweyh HJ, Aury JM, Paz-Gar, et al",
+ "url": "https://doi.org/10.1038/s41467-023-38499-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E35549",
+  "#5AADAE",
+  "#8ACFA3",
+  "#FA9655",
+  "#F7F9B0",
+  "#4C6DB2",
+  "#FDD584",
+  "#3A98A7"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Relationships between environmental variables and telomere gene expression. Results of a two-dimensions sparse partial least squares (sPLS) regression of telomere gene expression (measured as TPM) and environmental variables (contextual at the time and sampling and historical as recorded from 2002 to the sampling date). Clustered image map of the two sPLS dimensions, displaying pairwise correlations between genes (bottom) and environmental variables (right). Red and blue indicate positive and negative correlations, respectively. Hierarchical clustering was performed within the mixOmics cim function based on the sPLS regression model. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1166
+}

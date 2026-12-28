@@ -1,0 +1,37 @@
+{
+ "id": "MY52STGKCLXTY",
+ "title": "Local example of lake changes, retrogressive thaw slumps, and wildfire burn scars along the Lena River in northeastern Siberia",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Remote sensing quantifies widespread abundance of permafrost region disturbances across the Arctic and Subarctic",
+ "authors": "Nitze I, Grosse G, Jones BM, Romanovsky VE, Boike J",
+ "url": "https://doi.org/10.1038/s41467-018-07663-3",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBF8C7",
+  "#EAC296",
+  "#D93231",
+  "#86B99D",
+  "#B955A3",
+  "#517B9B",
+  "#975847",
+  "#E1E9B4"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Local example of lake changes, retrogressive thaw slumps, and wildfire burn scars along the Lena River in northeastern Siberia. a Lake perimeters with net change direction and location of retrogressive thaw slumps (RTS) and wildfire burn scars, b Detailed view of Landsat trend images with RTS perimeters indicated along lake shores. Magenta color indicates strong increase in suspended sediments within the lake, c Location of example within East Siberian Transect. Approximate Location: 69.13°N, 124.45°E. Background image a Sentinel-2 image acquired on July 2, 2018. Background image b Landsat Trend Analysis Tasseled Cap Visual Product64. Background image c GTOPO30 DEM overlain by MapSurfer ASTER GDEM-SRTM Hillshade layer accessed through QGIS QuickMapServices plugin",
+ "w": 1800,
+ "h": 1171
+}

@@ -1,0 +1,28 @@
+{
+ "id": "MY6HY8VGMNXP6",
+ "title": "(a) The architecture of a Swin Transformer (Swin-T); (b) two successive Swin Transformer Blocks (notation presented with Eq",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICCV",
+ "year": 2021,
+ "paper": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+ "authors": "Ze Liu, Yutong Lin, Yue Cao, Han Hu, Yixuan Wei, Zheng Zhang, Stephen Lin, Baining Guo",
+ "url": "https://arxiv.org/abs/2103.14030",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A8C3EB"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Figure 3. (a) The architecture of a Swin Transformer (Swin-T); (b) two successive Swin Transformer Blocks (notation presented with Eq. (3)). W-MSA and SW-MSA are multi-head self attention modules with regular and shifted windowing configurations, respectively.",
+ "w": 1800,
+ "h": 525
+}

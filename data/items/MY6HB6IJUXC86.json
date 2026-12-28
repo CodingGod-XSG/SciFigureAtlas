@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6IJUXC86",
+ "title": "Flowchart illustrates the sequential workflow for data collection, processing, and output within the FEWS NET and HarvestStat Africa frameworks",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "HarvestStat Africa - Harmonized Subnational Crop Statistics for Sub-Saharan Africa",
+ "authors": "Lee D, Anderson W, Chen X, Davenport F, Shukla S, Sahajpal R, Budde M, Rowland J, Verdin J, You L, Ahouangbenon M, Davis KF, Kebede E, Ehrmann S, Justice C, Mey, et al",
+ "url": "https://doi.org/10.1038/s41597-025-05001-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BDD7EE",
+  "#FDE798",
+  "#C5DFAE",
+  "#0E65B6",
+  "#27AF7C",
+  "#669ED1",
+  "#6CCAA1",
+  "#9BDCC3"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Flowchart illustrates the sequential workflow for data collection, processing, and output within the FEWS NET and HarvestStat Africa frameworks.",
+ "w": 1800,
+ "h": 874
+}

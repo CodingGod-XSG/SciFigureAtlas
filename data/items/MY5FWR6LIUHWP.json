@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR6LIUHWP",
+ "title": "The future role of indirect fluxes in national climate targets",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Aligning climate scenarios to emissions inventories shifts global benchmarks",
+ "authors": "Gidden MJ, Gasser T, Grassi G, Forsell N, Janssens I, Lamb WF, Minx J, Nicholls Z, Steinhauser J, Riahi K",
+ "url": "https://doi.org/10.1038/s41586-023-06724-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E18E4D",
+  "#AAD9F4",
+  "#4DBB9D",
+  "#76CAB7",
+  "#56B4E9",
+  "#3BAA37",
+  "#E7352C",
+  "#019E73"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "The future role of indirect fluxes in national climate targets. In a future with strong mitigation action in line with the goals of the Paris Agreement (bottom row), stabilizing or even decreasing atmospheric CO2 will result in a weakening of the indirect sink (blue arrows), whereas a future with weak mitigation action will see the indirect sink increase (as long as CO2 fertilization dominates over climate feedbacks, top row). The direct component of LULUCF fluxes (red arrows) is due entirely to land-use management decisions (columns). Future estimates of net LULUCF emissions (green arrows) will differ between conventions depending on how much overall mitigation occurs and how much land-based mitigation occurs, which can have unexpected consequences on national climate target achievement.",
+ "w": 1800,
+ "h": 1287
+}

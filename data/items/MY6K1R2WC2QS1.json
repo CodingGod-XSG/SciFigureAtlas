@@ -1,0 +1,36 @@
+{
+ "id": "MY6K1R2WC2QS1",
+ "title": "Performance distribution for prompting strategies across datasets (F1-score)",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "NPJ artificial intelligence",
+ "year": 2026,
+ "paper": "Improving few-shot named entity recognition for large language models using structured dynamic prompting with retrieval augmented generation",
+ "authors": "Ge Y, Guo Y, Das S, Sarker A",
+ "url": "https://doi.org/10.1038/s44387-025-00062-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6E85D5",
+  "#E1967F",
+  "#B5CAF3",
+  "#ECBCA7",
+  "#91ACEC",
+  "#C6665A",
+  "#6A7BB0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Performance distribution for prompting strategies across datasets (F1-score).The box plots depict the performance of various prompting strategies applied to five biomedical datasets, highlighting the range, median, and distribution of F1-scores for each strategy.",
+ "w": 1800,
+ "h": 889
+}

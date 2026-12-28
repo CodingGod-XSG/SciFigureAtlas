@@ -1,0 +1,36 @@
+{
+ "id": "MY6HY8U7OSRK7",
+ "title": "Overall architecture of MOIRAI",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2024,
+ "paper": "Unified Training of Universal Time Series Forecasting Transformers",
+ "authors": "Gerald Woo, Chenghao Liu, Akshat Kumar, Caiming Xiong, Silvio Savarese, Doyen Sahoo",
+ "url": "https://arxiv.org/abs/2402.02592",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BAE0FA",
+  "#019D74",
+  "#9DB9D4",
+  "#D55E00",
+  "#0272B1",
+  "#3F91A7",
+  "#6EA9B4"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Figure 2. Overall architecture of MOIRAI. Visualized is a 3-variate time series, where variates 0 and 1 are target variables (i.e. to be forecasted, and variate 2 is a dynamic covariate (values in forecast horizon known). Based on a patch size of 64, each variate is patchified into 3 tokens. The patch embeddings along with sequence and variate id are fed into the Transformer. The shaded patches represent the forecast horizon to be forecasted, whose corresponding output representations are mapped into the mixture distribution parameters.",
+ "w": 1800,
+ "h": 686
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY552EDOYT8BT",
+ "title": "Enhanced wind-driven heat fluxes in winter 2015",
+ "types": [
+  "1002",
+  "0304"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Wind-triggered Antarctic sea-ice decline preconditioned by thinning Winter Water",
+ "authors": "Spira T, du Plessis M, Haumann FA, Giddy I, Narayanan A, Silvano A, Swart S",
+ "url": "https://doi.org/10.1038/s41558-026-02601-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4874B0",
+  "#E79075",
+  "#A5CEE3",
+  "#86B7DD",
+  "#739ADB",
+  "#F7C1A8",
+  "#CC584C",
+  "#AA1A2B"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Enhanced wind-driven heat fluxes in winter 2015.a, The monthly Southern Ocean SIA anomaly. b, The spatially weighted mean of the wintertime wind-driven heat flux (Q). c, The spatially weighted mean of friction velocity monthly anomalies, with the interquartile range indicated by the shaded region. The line denotes the wintertime average, the markers denote the wintertime (JJA) monthly weighted means and the shaded region denotes the wintertime range. d,e, Climatological wintertime friction velocity (d) and winter 2015 friction velocity anomaly (e), respectively. The dashed white line denotes the 15% SIC line for the mean wintertime and winter 2015, respectively. The vertical dashed black lines in a–c denote the transition from high SIA to low SIA (August 2015). Basemaps in d and e generated with Cartopy using data from Natural Earth and Openstreetmap under an Open Data Commons Open Database License (https://opendatacommons.org/licenses/odbl).",
+ "w": 1800,
+ "h": 1845
+}

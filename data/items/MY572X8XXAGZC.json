@@ -1,0 +1,37 @@
+{
+ "id": "MY572X8XXAGZC",
+ "title": "Estimated estuarine regime shifts based on a simplified analytical model",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Human footprint on estuarine tidal hydrodynamics",
+ "authors": "Beemster JGW, Talke SA, Van Maren DS, Giloy N, Wünsche A, Zhang W, Grasso F, Hoitink AJF",
+ "url": "https://doi.org/10.1038/s41561-026-01969-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#570F13",
+  "#95BED2",
+  "#1A3D74",
+  "#4B8EB1",
+  "#8B2B1B",
+  "#E5BD7C",
+  "#AC4C25",
+  "#C26F3A"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Estimated estuarine regime shifts based on a simplified analytical model. Background shading shows the amplification factor (κi), with the grey dashed line marking the transition from tidal damping to tidal amplification. Arrows indicate the estimated shift in regime for 22 estuaries based on a simplified analytical model74, from the earliest available data (hollow circle at the base) to present-day conditions (arrowhead). Contributions from channel deepening, intertidal area loss and sea-level rise are separated along each arrow. Further details on the analytical model and assumptions are provided in Methods. The sensitivity of the amplification factor to changes in different parameters is highlighted in Extended Data Fig. 4. Model parameters are listed in Extended Data Tables 3 and 4.",
+ "w": 1800,
+ "h": 1414
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6IM6AWK9",
+ "title": "Workflow of the karst spring discharge observation database development",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Global karst springs hydrograph dataset for research and management of the world's fastest-flowing groundwater",
+ "authors": "Olarinoye T, Gleeson T, Marx V, Seeger S, Adinehvand R, Allocca V, Andreo B, Apaéstegui J, Apolit C, Arfib B, Auler A, Bailly-Comte V, Barberá JA, Batiot-Guilhe, et al",
+ "url": "https://doi.org/10.1038/s41597-019-0346-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#01A2D1",
+  "#6168AF",
+  "#DD2A2A",
+  "#92A53C",
+  "#68449C",
+  "#EA5C2C",
+  "#7AC7DE",
+  "#8F85BA"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Workflow of the karst spring discharge observation database development.",
+ "w": 1800,
+ "h": 1221
+}

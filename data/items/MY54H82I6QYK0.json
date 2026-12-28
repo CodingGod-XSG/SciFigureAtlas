@@ -1,0 +1,38 @@
+{
+ "id": "MY54H82I6QYK0",
+ "title": "Simulated flow conditions and observed erosion in the river reach with deep scours during the 2021 flood",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Extreme river flood exposes latent erosion risk",
+ "authors": "Barneveld HJ, Frings RM, Mosselman E, Venditti JG, Kleinhans MG, Blom A, Schielen RMJ, Toonen WHJ, Meijer D, Paarlberg AJ, van Denderen RP, de Jong JS, Beemster, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09305-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9CC9EB",
+  "#EA6D0A",
+  "#F4D987",
+  "#EF8F8D",
+  "#9DABD3",
+  "#52F102",
+  "#834818",
+  "#ECA6A8"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Simulated flow conditions and observed erosion in the river reach with deep scours during the 2021 flood. a, Simulated peak flow velocities and bounds of the area where 90% of the flow passes, revealing bottlenecks between km 35 and 39 (location indicated in Fig. 1c) due to uneven widening (Extended Data Fig. 2c). Scale bar, 1.3 km. b, Scour holes (red contours), bank erosion and floodplain deposits in the Common Meuse. Bed and bank scour appear to alternate (for example, along km 34.5–35.5, 36–37 and 38.5–39.2). Locations A–C refer to Fig. 3. Extended Data Figs. 4–6 provide erosion and deposition volumes and composition for the entire Dutch Meuse. c, Simulated maximum flow velocities and differences in the main channel, averaged over depth and 50 m of width, for the river geometries in 1995 and 2021, showing acceleration in the bottleneck section (km 35–39), and velocity reduction in widened sections (upstream km 34, at km 38.7 and downstream km 40). d, Bed levels (Z), erosion and water levels (H) at the peak discharge (Q) of 3.310 m3 s−1 in the reach of the Campine Horst. Levels relative to the Dutch reference level NAP. The deepest points (thalweg) in July 2021 are compared to the cross-section-averaged bed levels every 250 m in February 2021. Lithology with formations (F.) from Extended Data Fig. 2b. Despite the thin gravel layer at km 40–41, erosion is limited owing to reduced flow velocities in the widened section. D50, median grain diameter. Source data",
+ "w": 1706,
+ "h": 2400
+}

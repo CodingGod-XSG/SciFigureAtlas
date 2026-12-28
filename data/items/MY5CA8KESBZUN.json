@@ -1,0 +1,41 @@
+{
+ "id": "MY5CA8KESBZUN",
+ "title": "Schematic diagram illustrating the influence of the Tropical-leaning Atlantic Oscillation (TAO) on Northwest Pacific typhoons",
+ "types": [
+  "0702",
+  "0106"
+ ],
+ "topics": [
+  "Tropical Cyclone",
+  "Atmosphere & Circulation",
+  "Urban & Population",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Tropical-leaning Atlantic Oscillation favors more typhoons toward Asian high-latitude cities",
+ "authors": "Wu Z, Hu C, Cai W, Zhang C, Lian T, Huang G, Wu R, Lin L, Chen D",
+ "url": "https://doi.org/10.1038/s41467-025-67946-4",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EDC25D",
+  "#CF9F1D",
+  "#F1CE99",
+  "#F5463E",
+  "#5C9CCE",
+  "#98CAE0",
+  "#F6E5C0",
+  "#77BA52"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Schematic diagram illustrating the influence of the Tropical-leaning Atlantic Oscillation (TAO) on Northwest Pacific typhoons. During spring (March–May; MAM), the TAO weakens trade winds over the subtropical northeastern Pacific, leading to local surface seawater temperature (SST) warming and subsequent (e.g., April–June; AMJ) development of the Pacific Meridional Mode (PMM) through the seasonal footprint mechanism. Concurrently, TAO strengthens the trade winds over the tropical North Atlantic (TNA), resulting in SST cooling that persists into summer (July–September; JAS) via local air-sea coupling. The cold TNA SST anomalies can continuously induce Rossby wave anticyclone to its west, thereby further promoting PMM development. The Atlantic-eastern Pacific Rossby wave anticyclone has been demonstrated to directly favor the Northwest Pacific cyclone via Pacific convection, a phenomenon that is explained by the Pacific–Atlantic subtropical oscillation (PASO)42. Consequently, the presence of a lower-level cyclone and an upper-level anticyclone in the Northwest Pacific leads to an eastward shift in the tropical upper-tropospheric trough (TUTT) and monsoon trough (MT) (solid line for positive TAO and dashed line for negative TAO), promoting more (less) frequent typhoon genesis in the eastern (western) Northwest Pacific. The altered steering flow favors (inhibits) typhoon movement towards higher (lower) latitudes of East Asia.",
+ "w": 1800,
+ "h": 846
+}

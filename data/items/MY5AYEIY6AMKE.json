@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEIY6AMKE",
+ "title": "Scaling of extreme precipitation with temperature in observation",
+ "types": [
+  "1001",
+  "0202"
+ ],
+ "topics": [
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Thermodynamically inconsistent extreme precipitation sensitivities across continents driven by cloud-radiative effects",
+ "authors": "Ghausi SA, Zehe E, Ghosh S, Tian Y, Kleidon A",
+ "url": "https://doi.org/10.1038/s41467-024-55143-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#82B0D2",
+  "#E46327",
+  "#F7D3C5",
+  "#EB8759",
+  "#E56102",
+  "#EFB292",
+  "#FA8986",
+  "#82190A"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Scaling of extreme precipitation with temperature in observation. A Global map of extreme precipitation (P95) – observed temperature (EP-T) sensitivities estimated from quantile regression method, (B) zonal variation of estimated EP-T sensitivities. Scaling curves between daily extreme rainfall intensity and temperature for (C) tropics, (D) mid-latitudes, and (E) high-latitudes. The light orange lines show the scaling curves for each grid while the dark orange line indicates the mean response of all the grid cells. The black dotted line indicates the CC rate (7%/°C). Note the logarithmic y-axes in (C–E).",
+ "w": 1800,
+ "h": 1246
+}

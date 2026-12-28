@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6K1LDMPC",
+ "title": "Architecture of CenterNet detector in EPicker",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "EPicker is an exemplar-based continual learning approach for knowledge accumulation in cryoEM particle picking",
+ "authors": "Zhang X, Zhao T, Chen J, Shen Y, Li X",
+ "url": "https://doi.org/10.1038/s41467-022-29994-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#548135",
+  "#C55911",
+  "#203965",
+  "#2F5597",
+  "#7AAA59",
+  "#395723",
+  "#D07334",
+  "#EBC4A7"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Architecture of CenterNet detector in EPicker. The feature extraction sub-network is a cascade of a convolutional network (green) and a deconvolutional network (red) to extract features. Both the convolutional and the deconvolutional networks are a combination of Convolution-Batch Normalization46-ReLU(Rectified Linear Unit)47 blocks. The object location sub-network (blue) of the detector generates the heatmaps of particle center and size. The heatmap regression network is a combination of Convolution-ReLU-Convolution blocks.",
+ "w": 1800,
+ "h": 864
+}

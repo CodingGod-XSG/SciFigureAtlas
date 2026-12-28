@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4PK2D3GO",
+ "title": "Spatial pattern of the sensitivity of river reaches to changing flood event magnitudes",
+ "types": [
+  "1002",
+  "0101"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Flood hazard potential reveals global floodplain settlement patterns",
+ "authors": "Devitt L, Neal J, Coxon G, Savage J, Wagener T",
+ "url": "https://doi.org/10.1038/s41467-023-38297-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D19681",
+  "#8CB0C1",
+  "#E8B6A2",
+  "#F3CEBB",
+  "#C6645C",
+  "#BF1429",
+  "#0D6DAF",
+  "#9BC7DE"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Fig. 1 | Spatial pattern of the sensitivity of river reaches to changing flood event magnitudes. a Sensitivity of flood extents to increasing exceedance probability for the global river network (excluding river reaches beyond 56°N). b parameters <1 indicate a sensitivity of flood extents to short return periods (100-year flood event and less). b parameters >1 indicate a sensitivity of flood extents to long return periods (100-year flood event and greater). b Shape of the flood extent growth",
+ "w": 1800,
+ "h": 1372
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5GCKX4JBSVH",
+ "title": "Precipitation forecasting accuracy scores for 24-hour accumulated precipitation, evaluated against IMERG",
+ "types": [
+  "0906"
+ ],
+ "topics": [
+  "Precipitation",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Neural general circulation models for modeling precipitation",
+ "authors": "Yuval J, Langmore I, Kochkov D, Hoyer S",
+ "url": "https://doi.org/10.1126/sciadv.adv6891",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D0CAE7",
+  "#8EC0DE",
+  "#428FC2",
+  "#68ACD5",
+  "#DB7CAF",
+  "#0B4E91",
+  "#B5DB85",
+  "#BE237A"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Precipitation forecasting accuracy scores for 24-hour accumulated precipitation, evaluated against IMERG.Area-weighted mean, calculated over all longitudes and latitudes between −60° and 60° for (A) CRPS, (E) ensemble mean RMSE, (I) spread-skill ratio, (M) RMSB, and (Q) Brier score (0.95 quantile). Comparisons are shown for NeuralGCM, the ECMWF ensemble, and probabilistic climatology (see Materials and Methods). Spatial distributions of (B to D) CRPS, (F to H) RMSE, (J to L) spread-skill ratio, (N to P) RMSB, and (R to T) Brier score (0.95 quantile) for NeuralGCM, the ECMWF ensemble, and probabilistic climatology on the second day of forecasting.",
+ "w": 1800,
+ "h": 1179
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572X9NB9M4T",
+ "title": "Conceptual framework for the response of young riverine fish to hydropeaking",
+ "types": [
+  "0705",
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Hydropeaking strands and displaces larval and juvenile fish across species",
+ "authors": "Schmutz S, Hayes DS, Führer S, Greimel F, Zeiringer B, Jungwirth M, Auer S",
+ "url": "https://doi.org/10.1038/s43247-026-03580-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#95BBC4",
+  "#5C8644",
+  "#6691BD",
+  "#436C32",
+  "#769B5D",
+  "#C56349",
+  "#DCB66A",
+  "#5B7F9F"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Conceptual framework for the response of young riverine fish to hydropeaking. Larval and juvenile fish prefer shallow, slow-flowing habitats along shorelines. During up-ramping (rising water level), fish (1) follow the shoreline toward the bank to avoid high flow velocities, (2) are displaced downstream, or (3) seek refuge in hydraulic shelters (e.g., bays). During down-ramping (falling water level), fish (4) may find their way back to the permanently wetted area, (5) strand, (6) accumulate in depressions with delayed dewatering and/or increased predation risk, or (7) persist in permanently wetted hydraulic shelters. The response of fish to hydropeaking can depend, in addition to ramping rate, on species, fish length, light conditions, morphology of the dewatered zone, water temperature, and the number of peaks experienced4,5,10,44.",
+ "w": 1800,
+ "h": 1255
+}

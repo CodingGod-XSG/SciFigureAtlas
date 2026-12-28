@@ -1,0 +1,39 @@
+{
+ "id": "MY5FWR6MU2MXE",
+ "title": "Coastal hazards across the USA",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Disappearing cities on US coasts",
+ "authors": "Ohenhen LO, Shirzaei M, Ojha C, Sherpa SF, Nicholls RJ",
+ "url": "https://doi.org/10.1038/s41586-024-07038-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9D5E9",
+  "#3DAC71",
+  "#EFC53B",
+  "#5095CF",
+  "#F07720",
+  "#C2EB3A",
+  "#A0240D",
+  "#0F7747"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Coastal hazards across the USA.a, Spatial distribution of VLM across the US coast (background image: Google, Earthstar). Positive VLM rates indicate uplift and negative VLM rates indicate subsidence. Individual VLM maps for the US Atlantic, Gulf and Pacific coasts are shown in Extended Data Figs. 2–4. National and state boundaries in a are based on public-domain vector data by the World Bank DataBank (https://data.worldbank.org/) generated in MATLAB. Projections of geocentric SLR with a baseline for the year 2020 based on SSP2-4.5 (refs. 17,34) on the Pacific coast (North Spit, Humboldt Bay, CA) (b), Atlantic coast (Sewell’s Point, VA) (c) and Gulf coast (Galveston II, TX) (d). The bold lines represent the median (50th percentile) projected geocentric SLR and the shaded regions represent the 17th and 83rd percentiles. e, Box plot representing the distribution of VLM for 32 US coastal cities evaluated in this study. The 32 coastal cities evaluated in this study are highlighted in a. The cities include: US Atlantic coast: 1. Boston, MA; 2. New York City, NY; 3. Jersey City, NJ; 4. Atlantic City, NJ; 5. Virginia Beach, VA; 6. Wilmington, NC; 7. Myrtle Beach, SC; 8. Charleston, SC; 9. Savannah, GA; 10. Jacksonville, FL; 11. Miami, FL; US Gulf coast: 12. Naples, FL; 13. Mobile, AL; 14. Biloxi, MS; 15. New Orleans, LA; 16. Slidell, LA; 17. Lake Charles, LA; 18. Port Arthur, TX; 19. Texas City, TX; 20. Galveston, TX; 21. Freeport, TX; 22. Corpus Christi, TX; US Pacific coast: 23. Richmond, CA; 24. Oakland, CA; 25. San Francisco, CA; 26. South San Francisco, CA; 27. Foster City, CA; 28. Santa Cruz, CA; 29. Long Beach, CA; 30. Huntington Beach, CA; 31. Newport Beach, CA; 32. San Diego, CA.",
+ "w": 1800,
+ "h": 1408
+}

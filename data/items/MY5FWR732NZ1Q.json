@@ -1,0 +1,39 @@
+{
+ "id": "MY5FWR732NZ1Q",
+ "title": "Ecological interactions that underpin human nutrient intake",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Water Quality & Sediment",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Pollinators support the nutrition and income of vulnerable communities",
+ "authors": "Timberlake TP, Sapkota S, Saville NM, Cirtwill AR, Baral SC, Bhusal DR, Devkota K, Giri S, Harris-Fry HA, Joshi D, Kortsch S, Myers SS, Roslin T, Smith MR, Smit, et al",
+ "url": "https://doi.org/10.1038/s41586-026-10421-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A87298",
+  "#F4EF86",
+  "#A2C5E6",
+  "#5E92C1",
+  "#7B4D3C",
+  "#87507E",
+  "#3C6DA3",
+  "#EC8C4B"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "Ecological interactions that underpin human nutrient intake. The micronutrient intake of smallholder families relies on a range of pollinator-dependent crops (orange), a community of insects that pollinate them (red) and a range of supporting wild plants that sustain the insect populations with food (green). Non-pollinator-dependent foods are shown in grey. The coloured flows show the proportion of total micronutrient intake provided by each crop, and the width of each crop bar shows its summed contribution to all six micronutrients. The width of pollinator bars (red) and wild-plant bars (green) represent their relative contribution to human nutrition via their pollination of key crops and their support of key pollinators, respectively.",
+ "w": 1800,
+ "h": 1398
+}

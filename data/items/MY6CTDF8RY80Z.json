@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDF8RY80Z",
+ "title": "Conceptual diagram illustrating how stream network side-branching structures respond to climatic and topographic conditions",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Climate's influence on topography encoded in stream network topology and geometry",
+ "authors": "Li M, Seybold H, Fu X, Wu B, Raymond PA, Kirchner JW",
+ "url": "https://doi.org/10.1038/s41467-026-70200-0",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A2DD86",
+  "#479ABE",
+  "#B9E6A8",
+  "#2782A7",
+  "#BD9A78",
+  "#1C6582",
+  "#6EBBDE",
+  "#C0D547"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Conceptual diagram illustrating how stream network side-branching structures respond to climatic and topographic conditions. All else equal, networks with more side-branching and wider side-branching angles are associated with more humid climates, steeper channel gradients, and larger contrasts in channel slopes between pairs of tributaries. Conversely, networks with fewer side-branches and narrower side-branching angles are associated with more arid climates, shallower channel gradients, and smaller contrasts in channel slopes between pairs of tributaries.",
+ "w": 1800,
+ "h": 865
+}

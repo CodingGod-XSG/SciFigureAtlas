@@ -1,0 +1,39 @@
+{
+ "id": "MY572X06MZWMI",
+ "title": "Substantial shifts in the timing of 2023 peak ocean heat loss and sea-ice concentration, and atypical pre-winter warm-air incursions",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Ocean",
+  "Snow & Ice",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Record-low Antarctic sea ice in 2023 increased ocean heat loss and storms",
+ "authors": "Josey SA, Meijers AJS, Blaker AT, Grist JP, Mecking J, Ayres HC",
+ "url": "https://doi.org/10.1038/s41586-024-08368-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9CBB3",
+  "#F3A987",
+  "#E47F65",
+  "#DE1218",
+  "#4973CF",
+  "#9EC6E5",
+  "#CE5247",
+  "#891324"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Substantial shifts in the timing of 2023 peak ocean heat loss and sea-ice concentration, and atypical pre-winter warm-air incursions. a, Daily mean turbulent heat flux averaged over the four boxes in Fig. 1b: 1990–2015 (black), 2016–2022 (blue) and 2023 (red). All values smoothed with a 31-day running mean. Shading: ±1 standard deviation of individual daily values for 1990–2015 (grey) and 2016–2022 (blue). b, As a but for sea-ice concentration. c, Anomaly fields for April 2023 sea-level pressure (contours, zero and positive values solid, negative values dashed, interval 2 mb), 2 m air temperature (coloured field, °C) and wind speed (vectors, reference horizontal wind vector shows a 2 m s−1 anomaly). All data are from the ERA5 reanalysis. Anomalies taken relative to April 1991–2020.",
+ "w": 1594,
+ "h": 1161
+}

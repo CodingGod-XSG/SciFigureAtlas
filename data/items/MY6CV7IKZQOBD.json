@@ -1,0 +1,35 @@
+{
+ "id": "MY6CV7IKZQOBD",
+ "title": "Median intervention effectiveness estimates across a suite of 206 analyses with different epidemiological parameters, data, and modeling assumptions",
+ "types": [
+  "0502"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "Inferring the effectiveness of government interventions against COVID-19",
+ "authors": "Brauner JM, Mindermann S, Sharma M, Johnston D, Salvatier J, Gavenčiak T, Stephenson AB, Leech G, Altman G, Mikulik V, Norman AJ, Monrad JT, Besiroglu T, Ge H,, et al",
+ "url": "https://doi.org/10.1126/science.abd9338",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AC4B58",
+  "#EB919D",
+  "#508C76",
+  "#CC5F26",
+  "#631B24",
+  "#1B5E93",
+  "#0A2B46",
+  "#8E471F"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Median intervention effectiveness estimates across a suite of 206 analyses with different epidemiological parameters, data, and modeling assumptions. Bayesian inference using a semimechanistic hierarchical model with observed national case and death data across 41 countries between January and May 2020 is used to infer the effectiveness of several nonpharmaceutical interventions. Although precise effectiveness estimates depend on the assumed data and parameters, there are clear trends across the experimental conditions. Violins show kernel density estimates of the posterior median effectiveness across the sensitivity analysis. Rt, instantaneous reproduction number.",
+ "w": 1800,
+ "h": 895
+}

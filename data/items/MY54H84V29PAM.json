@@ -1,0 +1,38 @@
+{
+ "id": "MY54H84V29PAM",
+ "title": "Location of flood and drought paired events coloured according to changes in impact and their indicators of change",
+ "types": [
+  "0602"
+ ],
+ "topics": [
+  "Flood",
+  "Drought"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "The challenge of unprecedented floods and droughts in risk management",
+ "authors": "Kreibich H, Van Loon AF, Schröter K, Ward PJ, Mazzoleni M, Sairam N, Abeshu GW, Agafonova S, AghaKouchak A, Aksoy H, Alvarez-Garreton C, Aznar B, Balkhi L, Bare, et al",
+ "url": "https://doi.org/10.1038/s41586-022-04917-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#88C9E0",
+  "#FC942C",
+  "#2C7BB6",
+  "#D71A1D",
+  "#F0CE0E",
+  "#F5E1A4",
+  "#B0D8E9",
+  "#F2A84F"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Location of flood and drought paired events coloured according to changes in impact and their indicators of change. a, Location of flood and drought paired events (n = 45). Numbers are paired-event IDs. b, Indicators of change, sorted by impact change. Impact is considered to be controlled by hazard, exposure and vulnerability, which are exacerbated by risk management shortcomings. Maps of the paired events coloured according to drivers and management shortcomings are shown in Extended Data Fig. 1.Source data",
+ "w": 1800,
+ "h": 1706
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8MT3UULW",
+ "title": "Causal analysis results",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Aerosol & Air Quality",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "Decreasing aerosols increase the European summer diurnal temperature range",
+ "authors": "Roesch CM, Fons E, Ballinger AP, Runge J, Hegerl GC",
+ "url": "https://doi.org/10.1038/s41612-025-00922-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8C0A6",
+  "#A1CCE1",
+  "#D72A26",
+  "#F3A583",
+  "#9568BD",
+  "#30A130",
+  "#ED5943",
+  "#FAD8C5"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Causal analysis results. a Displays the discovered causal graph of aerosol effects on the DTR using PCMCI+ (significance level pcalpha = 0.01, maximum lag τmax=1, partial correlation test ParCorr, link assumptions as in graph C in Supplementary Table S1) on the standardised ECA& D multi-dataset. Nodes depict climate variables; arrows the direction of the causal links and curved arrows represent lagged links (outlined numbers, in days). Arrow colours depict the correlation sign and strength (MCI), node colour the autocorrelation (auto-MCI) of significant links. b Shows observed (Obs., black) and model (colour) non-standardised linear direct causal effect estimates (90% spatial variability) of mediated aerosol effects on DTR for the discovered graph in a. Effects are estimated using Wright’s method53 – 55 on individual gridboxes in the gridded E-OBS/CERES datasets. In c, heatmaps of causal effects in gridboxes in the E-OBS/CERES datasets are plotted (colourbars depict causal effect strength). Bold numbers (1 to 9) refer to climate effects in Table 1.",
+ "w": 1800,
+ "h": 1412
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4S13Z1KG",
+ "title": "Empirical snowpack reconstructions reveal the countervailing effects of human-forced temperature and precipitation trends on basin- scale snow changes",
+ "types": [
+  "0107",
+  "0104"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Evidence of human influence on Northern Hemisphere snow loss",
+ "authors": "Gottlieb AR, Mankin JS",
+ "url": "https://doi.org/10.1038/s41586-023-06794-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8AC0DB",
+  "#F9C6AB",
+  "#E58D71",
+  "#9A202C",
+  "#428EC1",
+  "#FDDDCB",
+  "#CD604F",
+  "#14477C"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Fig. 3 | Empirical snowpack reconstructions reveal the countervailing effects of human-forced temperature and precipitation trends on basin- scale snow changes. a, Average observed 1981–2020 March SWE trends from 5 long-term SWE data products in 169 major Northern Hemisphere river basins. b, As in a but for our observation-based reconstructions. c, Effect of anthropogenically forced temperature changes on March SWE trends, given by the ensemble mean difference between the statistically reconstructed historical",
+ "w": 1800,
+ "h": 1521
+}

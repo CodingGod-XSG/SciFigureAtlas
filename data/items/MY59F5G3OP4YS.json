@@ -1,0 +1,36 @@
+{
+ "id": "MY59F5G3OP4YS",
+ "title": "Relative changes in annual mean rainfall runoff, snowmelt runoff, and glacier runoff at the warming levels of 1.5 °C, 2.0 °C, and 3.0 °C for the seven basins",
+ "types": [
+  "1001",
+  "0402"
+ ],
+ "topics": [
+  "Streamflow",
+  "Temperature & Heat",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Non-monotonic changes in Asian Water Towers' streamflow at increasing warming levels",
+ "authors": "Cui T, Li Y, Yang L, Nan Y, Li K, Tudaji M, Hu H, Long D, Shahid M, Mubeen A, He Z, Yong B, Lu H, Li C, Ni G, Hu C, Tian F",
+ "url": "https://doi.org/10.1038/s41467-023-36804-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4B76A",
+  "#8CAFDA",
+  "#6489C2",
+  "#ABCAE9",
+  "#839DBD"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Relative changes in annual mean rainfall runoff, snowmelt runoff, and glacier runoff at the warming levels of 1.5 °C, 2.0 °C, and 3.0 °C for the seven basins. The first to third bars show the changes at the warming level of 1.5 °C, 2.0 °C, and 3.0 °C, respectively. Red triangles show basin outlets. Gray shading represents elevation (in meters), while the blue shading shows the basin boundary. The Tibetan Plateau boundary is defined by the elevation contour of 2500 m65.",
+ "w": 1800,
+ "h": 1061
+}

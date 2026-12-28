@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDFXVM3PN",
+ "title": "Validation of the ML-TWiX TWSA against GRACE TWSA using three performance metrics: NSE, NRMSE, and correlation (calculated on residuals, i",
+ "types": [
+  "1001",
+  "0906"
+ ],
+ "topics": [
+  "Water Resources",
+  "Machine Learning"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A Machine Learning approach for Total Water storage anomaly eXtension back to 1980 (ML-TWiX)",
+ "authors": "Saemian P, Tourian MJ, Douch K, Foster J, Gou J, Wiese D, AghaKouchak A, Sneeuw N",
+ "url": "https://doi.org/10.1038/s41597-026-06604-w",
+ "fig": "Fig. 10",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1C3C99",
+  "#8F3228",
+  "#EC8749",
+  "#E8BD82",
+  "#387B85",
+  "#0EC2F2",
+  "#B0E495",
+  "#957FBC"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Validation of the ML-TWiX TWSA against GRACE TWSA using three performance metrics: NSE, NRMSE, and correlation (calculated on residuals, i.e., detrended and deseasonalized). Panels (a)–(c) show grid-scale results for NSE, NRMSE, and correlation, respectively. Panels (d)–(f) show the same metrics at the basin scale for 79 large basins (>200,000 km2). Panels (g)–(i) present empirical CDFs of ML-TWiX and other reconstructed datasets for NSE, NRMSE, and correlation at the grid scale; panels (j)–(l) show the corresponding results at the basin scale.",
+ "w": 1800,
+ "h": 1662
+}

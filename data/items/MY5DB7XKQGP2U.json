@@ -1,0 +1,35 @@
+{
+ "id": "MY5DB7XKQGP2U",
+ "title": "Quake neural operator (QNO)",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Microseismic monitoring with the quake neural operator",
+ "authors": "Sun H",
+ "url": "https://doi.org/10.1038/s41467-026-73965-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#78D1F1",
+  "#2F538E",
+  "#BDD5ED",
+  "#3B60F9",
+  "#4B6EA4",
+  "#99AAD3",
+  "#6D8AB8",
+  "#76B4D4"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Quake neural operator (QNO).a Overview of the QNO architecture. An example with five stations (n = 5) is illustrated. b Operations in the second (k = 2) Fourier Neural Operator (FNO) layer. c Operations in the second Graph Neural Operator (GNO) layer. Only the feature updates at one station (i = 1) are shown. The architecture uses a multi-task learning framework consisting of a classification task Qclass for earthquake detection and a regression task Qreg for earthquake location. The seismic wavefield f(t; x, y, z), recorded by multiple stations together with their arbitrary locations (xi, yi, zi), is encoded as the input. The outputs of Qclass are earthquake and noise probabilities at each station, while the outputs of Qreg are the earthquake location and origin time (x^,y^,z^,t^). P: up-projection, F: Fourier transform, F−1: inverse Fourier transform, Rθ: learnable spectral kernel, W: point-wise linear transformation, σ: nonlinear activation function, φ: message generation function, ψ: node feature update function, vi: input feature at station i to a layer, ui: output feature at station i from a layer, mij: edge feature between stations i and j, mi: message at station i obtained by mean aggregation. See Methods and Supplementary Note 1 for full technical descriptions.",
+ "w": 1800,
+ "h": 1257
+}

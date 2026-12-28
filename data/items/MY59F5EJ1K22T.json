@@ -1,0 +1,33 @@
+{
+ "id": "MY59F5EJ1K22T",
+ "title": "Structural equation model relating tree species richness, structural complexity, mortality rate, and mycorrhizal associations to AWP of tree communities",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Tree diversity increases productivity through enhancing structural complexity across mycorrhizal types",
+ "authors": "Ray T, Delory BM, Beugnon R, Bruelheide H, Cesarz S, Eisenhauer N, Ferlian O, Quosh J, von Oheimb G, Fichtner A",
+ "url": "https://doi.org/10.1126/sciadv.adi2362",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#305495",
+  "#C10104",
+  "#EB9C9E",
+  "#506897",
+  "#90A5C7"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Structural equation model relating tree species richness, structural complexity, mortality rate, and mycorrhizal associations to AWP of tree communities. The blue and red arrows indicate significant (*P < 0.05, **P < 0.01, and ***P < 0.001) positive and negative relationships, respectively. Arrow width is proportional to standardized path coefficients. Dotted gray arrows indicate nonsignificant (P > 0.10) paths. Numbers next to arrows are standardized path coefficients. Percentage values are proportions of variance explained by fixed effects; proportions of variance explained by fixed and random effects are in parentheses. Note that communities with both AM and EM tree species were coded as a reference in the SEM. This SEM fitted our data well (Fisher’s C = 9.41, df = 8, P = 0.309).",
+ "w": 1597,
+ "h": 1291
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6KDHZO2I",
+ "title": "Workflow of the self-supervised multimodal model",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Connecting metal-organic framework synthesis to applications using multimodal machine learning",
+ "authors": "Khan ST, Moosavi SM",
+ "url": "https://doi.org/10.1038/s41467-025-60796-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BD4019",
+  "#257632",
+  "#E46311",
+  "#02689A",
+  "#B61A17",
+  "#71255D",
+  "#4E2D78",
+  "#8C94BB"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Workflow of the self-supervised multimodal model. The model takes a precursor string and powder x-ray diffraction (PXRD) spectrum as inputs, embedding them via a transformer and convolutional neural network (CNN), respectively. These embeddings are concatenated and passed through a regression head for fine-tuning. Prior to this, the model is pretrained using unlabeled crystal structures via a crystal graph convolutional neural network (CGCNN)25. The CGCNN and our model generate embeddings (ZA, ZB), which are used to construct a cross-correlation matrix. The Barlow-Twin loss (LossBT) minimizes the differences between the cross-correlation matrix and the identity matrix23,52,53. to align representations. The pretrained model is then fine-tuned on labeled data for property prediction and metal-organic framework (MOF) application recommendation. The crystal structure is visualized using iRASPA55.",
+ "w": 1800,
+ "h": 919
+}

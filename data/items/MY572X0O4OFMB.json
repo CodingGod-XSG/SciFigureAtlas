@@ -1,0 +1,34 @@
+{
+ "id": "MY572X0O4OFMB",
+ "title": "Comparing jackknife resampled trends of net primary production from different remote sensing algorithms",
+ "types": [
+  "0102"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Global decline in net primary production underestimated by climate models",
+ "authors": "Ryan-Keogh TJ, Tagliabue A, Thomalla SJ",
+ "url": "https://doi.org/10.1038/s43247-025-02051-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A9D0E4",
+  "#F9D1BC",
+  "#7DB6D5",
+  "#073366",
+  "#468EBE",
+  "#EFA98E",
+  "#2E73AC",
+  "#1A538C"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Comparing jackknife resampled trends of net primary production from different remote sensing algorithms. Global distribution of the mean jackknife resampled trends (1998–2023) of annual mean net primary production (NPP; Gg C year−1) from a Eppley-VGPM, b Behrenfeld-VGPM, c Behrenfeld-CbPM, d Westberry-CbPM, e Lee-AbPM and f Silsbe-CAFE. Inset text reports the area weighted mean ±1σ jackknife resampled (80% of the 26-year time series) NPP trend (% year−1) as displayed in Supplementary Fig. S1b.",
+ "w": 1800,
+ "h": 1408
+}

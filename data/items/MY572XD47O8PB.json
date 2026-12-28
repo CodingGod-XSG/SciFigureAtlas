@@ -1,0 +1,32 @@
+{
+ "id": "MY572XD47O8PB",
+ "title": "Proportion of the study population at baseline (1997) and at follow-up (2016) exclusively using solid fuel (blue), using",
+ "types": [
+  "0801"
+ ],
+ "topics": [],
+ "venue": "Nature Sustainability",
+ "year": 2019,
+ "paper": "Household Transitions to Clean Energy in a Multi-Provincial Cohort Study in China",
+ "authors": "Carter E, Yan L, Fu Y, Robinson B, Kelly F, Elliott P, Wu Y, Zhao L, Ezzati M, Yang X, Chan Q, Baumgartner J",
+ "url": "https://doi.org/10.1038/s41893-019-0432-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#59957C",
+  "#98CB32",
+  "#236AB8",
+  "#133861",
+  "#4C6519"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Proportion of the study population at baseline (1997) and at follow-up (2016) exclusively using solid fuel (blue), using both solid and clean fuel (teal), and exclusively using clean fuel (green) for cooking (a) and heating (b). The heating fuel transition also includes a category at baseline and at present for study participants who did not report use of any fuels or device for space heating (dark blue).",
+ "w": 1800,
+ "h": 1114
+}

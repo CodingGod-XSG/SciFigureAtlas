@@ -1,0 +1,38 @@
+{
+ "id": "MY6HB6HPY30PJ",
+ "title": "Schematic illustration of sampling sites and depths",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Photosynthetic light requirement near the theoretical minimum detected in Arctic microalgae",
+ "authors": "Hoppe CJM, Fuchs N, Notz D, Anderson P, Assmy P, Berge J, Bratbak G, Guillou G, Kraberg A, Larsen A, Lebreton B, Leu E, Lucassen M, Müller O, Oziel L, Rost B, S, et al",
+ "url": "https://doi.org/10.1038/s41467-024-51636-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#299E91",
+  "#1A737D",
+  "#0F4F60",
+  "#E06C30",
+  "#2F8E34",
+  "#7AB2A5",
+  "#23895D",
+  "#D6C7AD"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Schematic illustration of sampling sites and depths. MOSAiC sampling sites and depths around RV Polarstern during spring 2020 relevant to this study are illustrated in a schematic way. Biological parameters from the upper mixed layer (circular arrows) were collected from 20 m depth via rosettes deployed through holes in the ice at Ocean City and next to RV Polarstern (see refs. 13,24), as well as the ship’s underway system at 11 m depth. Sea ice cores for sea ice Chlorophyll a and Net Primary Production P were collected at the first-year ice coring site. Light measurements were collected with OptiCALs (Optical Chain And Logger) gg, hh, and ee down to 50 m water depth as well as the lightharp, the latter inside the ice column only. Exact locations of the different sampling sites are illustrated in Fig. S2. Please note that the ice was drifting about six times faster than the underlying water column23 so that specific locations on the pack ice do not represent different sampling locations in the ocean.",
+ "w": 1800,
+ "h": 1030
+}

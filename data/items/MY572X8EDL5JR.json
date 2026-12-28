@@ -1,0 +1,35 @@
+{
+ "id": "MY572X8EDL5JR",
+ "title": "Dynamics of V. cholerae sublineages in the Ganges Basin and international transmission",
+ "types": [
+  "0303"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Evolution of pandemic cholera at its global source",
+ "authors": "Barton A, Afrad MH, Taylor-Brown A, Singh N, Thakur C, Islam T, Rahman SIA, Akhtar M, Begum YA, Bhuiyan TR, Khan AI, Taneja N, Thomson NR, Qadri F",
+ "url": "https://doi.org/10.1038/s41586-026-10340-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#56AEC2",
+  "#EE599D",
+  "#0D65A4",
+  "#4E006B",
+  "#7D0176",
+  "#CF268F",
+  "#F9C4BF",
+  "#F67FA8"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Dynamics of V. cholerae sublineages in the Ganges Basin and international transmission. a, Abundance of each sublineage within Bangladesh, North India and Kolkata over time, including both samples collected in this study and previously published contextual samples. Only sublineages with ten or more samples are shown. b, Inferred transmission events and key gene/MGE gain events within South Asia. Arrows are coloured by sublineage and sized according to the number of samples in our global collection that descended from this transmission event. c, Inferred transmission events from South Asia to other regions from 2003 to 2023. Arrows are coloured by sublineage and sized according to the number of samples in our global collection that descended from this transmission event, including not only the country indicated but also onward transmission to other countries. Base maps in b and c from Natural Earth (https://www.naturalearthdata.com/) under a Universal Public Domain CC0 licence.",
+ "w": 1800,
+ "h": 1776
+}

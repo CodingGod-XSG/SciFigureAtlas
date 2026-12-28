@@ -1,0 +1,28 @@
+{
+ "id": "MY6HB6J4DFFSP",
+ "title": "Neural network architecture of xDeepH",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Computational Science",
+ "year": 2023,
+ "paper": "Deep-learning electronic-structure calculation of magnetic superstructures",
+ "authors": "Li H, Tang Z, Gong X, Zou N, Duan W, Xu Y",
+ "url": "https://doi.org/10.1038/s43588-023-00424-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AFFFCC",
+  "#E89F88"
+ ],
+ "hues": [
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Neural network architecture of xDeepH.a, Workflow of the xDeepH model. Initial vertex and edge features are embedded by one-hot encoding and Gaussian expansion, respectively. Features are updated alternately by vertex layer and edge layer with interatomic distance vectors rij equipped with spherical harmonics Ylm. Subsequently, a magnetic moment layer with strict locality is used to include the magnetic moments mi of atoms as input. Finally, a Hamiltonian construction layer is employed to build the DFT Hamiltonian matrix block Hij. b, Details of the vertex layer (top), edge layer (middle) and magnetic moment layer (bottom), containing the ‘Interaction’ block. c, Details of the ‘Interaction’ block. The superscript (L) refers to the Lth layer. ∥ denotes vector concatenation and ⋅ denotes element-wise multiplication. ∑N denotes the summation of neighbors for features, which is only valid for the vertex layer.",
+ "w": 1800,
+ "h": 1324
+}

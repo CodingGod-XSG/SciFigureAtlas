@@ -1,0 +1,37 @@
+{
+ "id": "MY572XB09M5KO",
+ "title": "Conceptual model for syntaxis formation and evolution",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Eastern Himalayan syntaxis formation controlled by slab flattening and crustal shear localization",
+ "authors": "van Agtmaal L, Balázs A, Willett S, May D, Gerya T",
+ "url": "https://doi.org/10.1038/s41561-026-02045-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EF9821",
+  "#706AAE",
+  "#F6E971",
+  "#83360A",
+  "#938CC2",
+  "#454399",
+  "#AA6D14",
+  "#4F5914"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Conceptual model for syntaxis formation and evolution. Stage 1: development of a proto-syntaxis and high, narrow topography in front of collision zone. Stage 2: thickened crust of the plateau flows east and southward in a localized channel in response to differential advance (both vertically and along strike), while the syntaxis indents northward and becomes elongated. Stage 3: slab flattening governs the subsequent evolution, causing orogenic collapse and widening of the syntaxis, which results in a more complex and diverse faulting pattern. IND: Indian indenter, EUR: Eurasian Plate, TB: Tarim Basin, SB: Sichuan Basin, PP: proto-plateau.",
+ "w": 1531,
+ "h": 2400
+}

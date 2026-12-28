@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDHKV67NO",
+ "title": "Overview of the Noise-Aware Dynamic Optimization framework",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Noise-aware training of neuromorphic dynamic device networks",
+ "authors": "Manneschi L, Vidamour IT, Stenning KD, Swindells C, Venkat G, Griffin D, Gui L, Sonawala D, Donskikh D, Hariga D, Donati E, Stepney S, Branford WR, Gartside JC,, et al",
+ "url": "https://doi.org/10.1038/s41467-025-64232-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0F606B",
+  "#91CCC4",
+  "#ECB694",
+  "#27949C",
+  "#6FB6B1",
+  "#CB7E7F",
+  "#579D96",
+  "#4C8081"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Overview of the Noise-Aware Dynamic Optimization framework. a Model Generation: Experimental devices (green squares) are driven under random inputs, their observable states are recorded, and these data are used to fit models of device dynamics (shaded circles). b Network Simulation: A neural network is constructed where each node replicates the dynamics of the original device, using the trained model. Parameters controlling device interactions (network weights) are optimized for a task via backpropagation through time (BPTT) or truncated-BPTT on the interacting digital twins. c Experimental Transfer: The parameters optimized in simulation are transferred like-for-like to experimental networks where each node is a real device, and task performance evaluated.",
+ "w": 1800,
+ "h": 969
+}

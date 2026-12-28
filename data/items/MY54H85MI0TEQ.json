@@ -1,0 +1,37 @@
+{
+ "id": "MY54H85MI0TEQ",
+ "title": "Distribution of anomalous DJF mean SSTs in 2024",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Record-setting heavy precipitation occurrence in 2024",
+ "authors": "Thackeray CW, Norris J, Hall A, Zelinka MD, Po-Chedley S",
+ "url": "https://doi.org/10.1126/sciadv.aeb1692",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCB9B9",
+  "#B9B8FA",
+  "#A25AD0",
+  "#509F50",
+  "#FB898A",
+  "#F79927",
+  "#FB6464",
+  "#2E6D29"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Distribution of anomalous DJF mean SSTs in 2024.(A) Map of 2024 DJF SST anomalies (detrended) from ERA5. Colored boxes roughly denote major tropical (20°S to 20°N) basins for the Pacific, Atlantic, and Indian Oceans. (B) Stacked bar chart of historical tropical SST anomalies for the three basins from 1979 to 2025. Darker or blended shading (e.g., darker orange or purple) occurs during years with opposing positive and negative anomalies across the basins due to the stacked bar structure. The black line denotes the global mean detrended SST anomaly to help illustrate extratropical SST changes.",
+ "w": 1800,
+ "h": 1425
+}

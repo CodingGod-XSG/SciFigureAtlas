@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R3DG7RJE",
+ "title": "Impact of model differences, climate targets and other scenario assumptions on the projections of energy sources in the transport sector",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Spread in climate policy scenarios unravelled",
+ "authors": "Dekker MM, Hof AF, van den Berg M, Daioglou V, van Heerden R, van der Wijst KI, van Vuuren DP",
+ "url": "https://doi.org/10.1038/s41586-023-06738-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D35E01",
+  "#019E74",
+  "#E69F00",
+  "#0172B1",
+  "#EDD6B8",
+  "#EAB67D",
+  "#6FBDBE",
+  "#E7AE2D"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Impact of model differences, climate targets and other scenario assumptions on the projections of energy sources in the transport sector. a, Scenario spread of energy sources in the transport sector is attributed to three drivers, shown in the three corners: model differences, climate targets and other scenario assumptions. Spread in late-century oil (red) use in transport is mostly driven by climate targets (top corner), whereas other sources of energy in the transport sector (electricity in yellow, hydrogen in blue and liquid biofuel in green) are driven by model differences (bottom left corner), indicating the weak impact of other scenario assumptions (bottom right corner). Dashed lines mark the 50% values in each of these three axes. b–e, Projected 2050 values of the use of oil (b), electricity (c), hydrogen (d) and liquid biofuels (e) in the transport sector, split by climate target or model (for abbreviations, see Extended Data Table 2). In box plots, centre line is the median, boxes the interquartile range, and whiskers the minimum and maximum values within ±1.5 times the interquartile range; a total of 1,152 individual scenario entries are shown in dots.",
+ "w": 1800,
+ "h": 1425
+}

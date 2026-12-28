@@ -1,0 +1,38 @@
+{
+ "id": "MY572XC7I35VY",
+ "title": "Overview of the 2024–2025 Fentale Volcano seismic crisis",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Methane outburst driven by magma-sediment interactions at Fentale Volcano detected by satellite",
+ "authors": "Dualeh EW, Biggs J, Sharma S, Stix J, Hutchison W, Etiope G, Jervis D, Way L, Dogniaux M, Maasakkers JD, Aveni S, Cusworth D, Ireland B, Grandin R, Girard M, Ra, et al",
+ "url": "https://doi.org/10.1038/s41561-026-02137-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CAE7B2",
+  "#B0E8CE",
+  "#4172B6",
+  "#469CBE",
+  "#C5A846",
+  "#CFC972",
+  "#AA6D24",
+  "#8DD6DB"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Overview of the 2024–2025 Fentale Volcano seismic crisis. a, Three-dimensional displacement map showing dyke emplacement between Fentale and Dofen and subsidence under Fentale (16 December 2024 to 31 January 2025) constructed from Sentinel-1 and CSK data (Methods). Inset shows the location within the EAR (red triangles denote Holocene volcanoes; black triangle represents Fentale Volcano). Volcano data from ref. 50 and fault data from ref. 51 by permission of the Natural Environment Research Council. b, Timeline of Fentale–Dofen unrest showing cumulative seismic moment (black; area in a) and mean methane emissions (red). Vertical dashed lines represent the start of the dyke intrusion and crater activity. c, Global compilation of continuous and transient methane emission rates (volcanic, natural, anthropogenic). d, Volcanic CO2 emissions for active emissions (plume or vent emissions) and diffuse emissions (from active and dormant volcanic areas). Compilations (dark blue) and individual systems (light blue; Extended Data Fig. 3). Fentale emissions are shown in red. e, High-resolution GHGSat methane plume observation showing methane enhancement above background levels overlaid on Sentinel-2 optical imagery (28 December 2024). Basemap data in a (inset) from Natural Earth (https://www.naturalearthdata.com). Panel e generated with QGIS. Country abbreviation in panel c and d correspond to ITA, Italy; USA, United States of America; ETH, Ethiopia; KEN, Kenya; IND, Indonesia; TKM, Turkmenistan; KAZ, Kazakhstan; SPA, Spain. Panel a credit: Pléiades images, ©CNES2025, distribution AIRBUS DS under a Creative Commons license CC BY-NC 4.0.",
+ "w": 1800,
+ "h": 1673
+}

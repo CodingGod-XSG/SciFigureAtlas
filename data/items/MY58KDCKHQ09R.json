@@ -1,0 +1,25 @@
+{
+ "id": "MY58KDCKHQ09R",
+ "title": "Temporal variation of phenological and climate variables",
+ "types": [
+  "0301"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Resource acquisition and reproductive strategies of tropical forest in response to the El Niño-Southern Oscillation",
+ "authors": "Detto M, Wright SJ, Calderón O, Muller-Landau HC",
+ "url": "https://doi.org/10.1038/s41467-018-03306-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [],
+ "hues": [],
+ "best": 0,
+ "caption": "Temporal variation of phenological and climate variables. Weekly series of a seed fall (200 traps, 250 species), b leaf fall (59 traps, 397 species), and c, d, e climate variables measured in the tropical forest on Barro Colorado Island between 1987 and 2016 in relation to El Niño events (red shading) and La Niña events (blue). All series are seasonally detrended and normalized to zero mean and unit variance to facilitate visual comparison. The dark lines show 3-month running means; the thin gray lines show the weekly time series. X-axis ticks indicate January 1st. El Niño and La Niña events are identified based on Oceanic Niño Index values >0.5 °C and less than −0.5 °C, respectively, for at least five consecutive months. Note the major El Niño event in 1997–1998",
+ "w": 1800,
+ "h": 906
+}

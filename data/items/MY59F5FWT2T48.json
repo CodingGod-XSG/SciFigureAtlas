@@ -1,0 +1,35 @@
+{
+ "id": "MY59F5FWT2T48",
+ "title": "Arctic rainfall changes per season relative to global warming scenarios",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Precipitation",
+  "Climate Projection",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "New climate models reveal faster and larger increases in Arctic precipitation than previously projected",
+ "authors": "McCrystall MR, Stroeve J, Serreze M, Forbes BC, Screen JA",
+ "url": "https://doi.org/10.1038/s41467-021-27031-y",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#597DBF",
+  "#D98B5F",
+  "#B57957",
+  "#7C4F36",
+  "#3E5685"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Arctic rainfall changes per season relative to global warming scenarios. The Arctic rainfall change in mm day−1 with respect to 1.5 °C, 2 °C and 3 °C global warming for CMIP6 (blue) and CMIP5 (orange) in December–February (DJF), March–May (MAM), June–August (JJA) and September–November (SON). Dashed black lines show the 25–75th percentiles and the solid black lines show the multi-model mean.",
+ "w": 1800,
+ "h": 1157
+}

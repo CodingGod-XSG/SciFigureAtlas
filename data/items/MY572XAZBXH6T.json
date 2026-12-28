@@ -1,0 +1,37 @@
+{
+ "id": "MY572XAZBXH6T",
+ "title": "Key stages of model evolution part 1",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Eastern Himalayan syntaxis formation controlled by slab flattening and crustal shear localization",
+ "authors": "van Agtmaal L, Balázs A, Willett S, May D, Gerya T",
+ "url": "https://doi.org/10.1038/s41561-026-02045-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3B55A3",
+  "#B29332",
+  "#9F5B19",
+  "#7C6A2F",
+  "#D3DC89",
+  "#804B07",
+  "#B6BB6F",
+  "#6B5185"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Key stages of model evolution part 1.a–d, Panels on the left consist of an oblique three-dimensional rock compositional view. The locations of convergence-parallel and moving convergence-perpendicular slices through the corner area (Fig. 3) are indicated with black dashed lines. e–h, Panels on the right show horizontal slices of rock composition at y = 35 km depth with the main structures highlighted in white. Rock composition: (2) sediments, (5) and (6) Eurasian and Indian upper crust, respectively, (7) and (8) Eurasian and Indian lower crust, respectively, (9) lithospheric mantle, (10) asthenosphere, (12) weak suture zone.",
+ "w": 1689,
+ "h": 2400
+}

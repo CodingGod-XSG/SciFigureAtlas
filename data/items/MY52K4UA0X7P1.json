@@ -1,0 +1,36 @@
+{
+ "id": "MY52K4UA0X7P1",
+ "title": "Location of diversity comparisons and their distribution across biomes, pressures, organisms and scale",
+ "types": [
+  "0103",
+  "0401"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "The global human impact on biodiversity",
+ "authors": "Keck F, Peller T, Alther R, Barouillet C, Blackman R, Capo E, Chonova T, Couton M, Fehlinger L, Kirschner D, Knüsel M, Muneret L, Oester R, Tapolczai K, Zhang H, et al",
+ "url": "https://doi.org/10.1038/s41586-025-08752-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#01374F",
+  "#A00928",
+  "#5D35A7",
+  "#F88115",
+  "#03B8FE",
+  "#30B771",
+  "#DFCA9D",
+  "#C66105"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Location of diversity comparisons and their distribution across biomes, pressures, organisms and scale. a, Global map of the 3,667 comparisons of diversity included in this study. b–e, Distribution of comparisons of diversity by type of biome (b), human pressures (c), groups of organisms (d) and spatial scale (e). These variables correspond to the four main factors tested in this study.",
+ "w": 1800,
+ "h": 1870
+}

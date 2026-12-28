@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72L5V5LSJ",
+ "title": "Rivers, aquifer types, reservoirs, and regions in the conterminous US",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "River & Basin",
+  "Groundwater",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "The evolution of human population distance to water in the USA from 1790 to 2010",
+ "authors": "Fang Y, Jawitz JW",
+ "url": "https://doi.org/10.1038/s41467-019-08366-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CBB46C",
+  "#052472",
+  "#D9F6B2",
+  "#899CD7",
+  "#B1630E",
+  "#5B78BB",
+  "#608946",
+  "#E49B0F"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Rivers, aquifer types, reservoirs, and regions in the conterminous US. a Calculated distance to major rivers (stream order ≥ 4) for each pixel (1 km × 1 km) considering river width. b Aquifer types based on geologic structure and groundwater recharge rate. c Selected major rivers (stream order ≥ 6) and the modified boundaries for Hydrologic Unit regions. Yellow indicates rivers wider than 1 km according to the GWRL database. d Large river reservoirs over time",
+ "w": 1800,
+ "h": 1367
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDDJF9UFU",
+ "title": "Spatial distributions of global lake evaporation volume",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Evapotranspiration"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Evaporative water loss of 1.42 million global lakes",
+ "authors": "Zhao G, Li Y, Zhou L, Gao H",
+ "url": "https://doi.org/10.1038/s41467-022-31125-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2791C7",
+  "#F9F964",
+  "#80B7A4",
+  "#C3D687",
+  "#5CA6C2",
+  "#EE7231",
+  "#F1AA54",
+  "#F4DBAE"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Spatial distributions of global lake evaporation volume. a Gridded annual evaporation volume (VE) averaged from 1985 to 2018. b Latitudinal distribution and seasonal variability of VE. c Distribution of lake surface area (As) and open water area (Ao). d Statistical distribution of VE at different evaporation rate (Elake) ranges. The original results for 1.42 million lakes and reservoirs were aggregated to equal-area grids in panel a under the World Eckert IV projection for purposes of better illustration. The areas of gray in the maps indicate no data. Seasons in panel b are represented by DJF (December, January, and February), MAM (March, April, and May), JJA (June, July, and August), and SON (September, October, and November). Box plots in panel d show upper quartile, median, and lower quartile, and the whiskers show the extreme value ranges.",
+ "w": 1800,
+ "h": 1277
+}

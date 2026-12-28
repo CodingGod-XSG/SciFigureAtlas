@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR6IW6PN4",
+ "title": "Warm and cool niche filling vary with the absolute latitude of a species’ range, realm and acclimatization",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2023,
+ "paper": "Temperate species underfill their tropical thermal potentials on land",
+ "authors": "Moore NA, Morales-Castilla I, Hargreaves AL, Olalla-Tárraga MÁ, Villalobos F, Calosi P, Clusella-Trullas S, Rubalcaba JG, Algar AC, Martínez B, Rodríguez L, Gra, et al",
+ "url": "https://doi.org/10.1038/s41559-023-02239-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A0092A",
+  "#5E5FA2",
+  "#31328D",
+  "#FCD9C4",
+  "#EDA6B7",
+  "#7C7EBA",
+  "#A5C8E0",
+  "#7EB6C8"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Warm and cool niche filling vary with the absolute latitude of a species’ range, realm and acclimatization. a–f, Warm (warm shades, a,c,e) and cool (cool shades, b,d,f) filling of the potential thermal niche versus the absolute latitudinal midpoint of a species’ realized range, showing model fitted relationships (lines) and associated confidence intervals (shaded areas) from separate models of warm and cool niche filling as a function of variables in Extended Data Table 1. Each point represents the shortfall (negative, underfilling) or excess (positive, underprediction) of temperatures occupied beyond the potential niche limit at either the warm or cool edge of a species’ potential thermal niche (difference between potential and realized niche limit). Warm niche underfilling and cool niche underprediction increase with latitude in terrestrial species (a,b), while only cool niche underprediction increases with latitude in intertidal marine species (c). In subtidal species, neither warm nor cool niche filling changes with latitude (e,f). Predictions are shown for a species with the median body and range size within each realm and with the mode thermal limit metric type and dispersal distance. (g,h). Distribution of warm (g) and cool (h) thermal niche niche filling measurements (i.e., the difference between realized and potential thermal niche limits in °C) across ecological realms with (grey) and without (coloured) simulating acclimatization to the local thermal environment (sample sizes for acclimatized distributions from left to right, top to bottom are n = 163, 8, 41, 117, 5 and 12; see Extended Data Fig. 4 for distributions of comparable data subsets).",
+ "w": 1800,
+ "h": 792
+}

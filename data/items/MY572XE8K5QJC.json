@@ -1,0 +1,38 @@
+{
+ "id": "MY572XE8K5QJC",
+ "title": "Emissions peaks and economic crises",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Urban & Population"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Most industrialised countries have peaked carbon dioxide emissions during economic crises through strengthened structural change",
+ "authors": "Bersalli G, Tröndle T, Lilliestam J",
+ "url": "https://doi.org/10.1038/s43247-023-00687-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A01915",
+  "#4F6DB9",
+  "#D9A3A1",
+  "#D33226",
+  "#BB5856",
+  "#1A4A96",
+  "#7F97C8",
+  "#ADAF28"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Emissions peaks and economic crises. Number of countries that have and have not peaked CO2 emissions (the year with the highest rolling average of the five past years). OECD and G20 countries. The flag indicates the peak year of the respective country. Flags designed by OpenMoji. Source:31.",
+ "w": 1800,
+ "h": 591
+}

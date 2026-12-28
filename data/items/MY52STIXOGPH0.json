@@ -1,0 +1,40 @@
+{
+ "id": "MY52STIXOGPH0",
+ "title": "Projected turnover-affected areas and favorability shifts of environmental variables at the species level under SSP370 for the mid-century period (2041–2070)",
+ "types": [
+  "0905",
+  "0401"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Machine Learning",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Explainable artificial intelligence reveals spatially divergent effects of global change on mammals",
+ "authors": "Song L, Frazier AE, Kedron P, Araujo DSA, Cui D, Enquist BJ, Hinojo-Hinojo C, Krieger JM, Maitner BS, Merow C, Moulatlet GM, Nikolopoulos EI, Roehrdanz PR",
+ "url": "https://doi.org/10.1038/s41467-026-78677-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#038470",
+  "#A5611B",
+  "#99CDC5",
+  "#DABFA1",
+  "#E56004",
+  "#122EBC",
+  "#EC8666",
+  "#F3D0B7"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Projected turnover-affected areas and favorability shifts of environmental variables at the species level under SSP370 for the mid-century period (2041–2070).a Workflow for calculating turnovers and favorability shifts from species-level results to all mammals combined (Fig. 1, Eqs. 1 and 4 in methods). Analyses were conducted within each species’ accessible habitat, defined as habitat range plus potential dispersal distance. Turnovers represent directional changes in favorability of individual environmental variables: disfavoring turnover (when an area changes from favorable to unfavorable) and favoring turnover (when an area changes from unfavorable to favorable), based on changes in SHAP values (Fig. 1). Turnover-affected areas are quantified as percentages (%) of each species’ accessible habitat. Favorability shifts (∆SHAP, a measure of the change in how much a variable contributes to species suitability) represent median grid-wise changes in SHAP values, separately computed for areas favorable (SHAP ≥ 0≥0) and unfavorable (SHAP < 0<0) during the baseline period (1981–2010). b Distribution of turnover-affected area (%) for all 16 variables, comparing all mammals with specialist species. c Distribution of favorability shifts (∆SHAP) for the same variables across all mammals and specialist species. For panels b and c, the unit of analysis is the species-level summary for each environmental variable. Because species distribution models retained different environmental variables for different species, sample sizes of the boxplots vary among variables, ranging from 208 to 1752 species for all mammals and from 29 to 454 species for specialist species (Suppl. Tables S3–4). Boxplots show species-level distributions for all mammals, with the median as the centre line, the 25",
+ "w": 1800,
+ "h": 2081
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY58KDCWA37S9",
+ "title": "Modeled melt δ18O distributions influenced by natural water reservoirs",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Latitude-constrained low-&lt;sup&gt;18&lt;/sup&gt;O magmatism links plate motion to Earth's hydrosphere-lithosphere cycle",
+ "authors": "Huang Y, Wang XL, Bindeman IN, Spencer CJ, Mitchell RN, Xu ZQ",
+ "url": "https://doi.org/10.1126/sciadv.aeg2420",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0862A4",
+  "#2585BA",
+  "#8DD1BD",
+  "#58B7CF",
+  "#094A8A",
+  "#EF4D72"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Modeled melt δ18O distributions influenced by natural water reservoirs. Melt δ18O distributions in (A) meteoric water- and (B) seawater-dominated systems. Density distributions of melt δ18O values are based on Monte Carlo simulations constrained by boundary conditions for water-rock interaction and crustal assimilation under modern climate conditions (Materials and Methods).",
+ "w": 1582,
+ "h": 2120
+}

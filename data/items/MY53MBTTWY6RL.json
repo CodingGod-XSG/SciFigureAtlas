@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBTTWY6RL",
+ "title": "NowcastNet for extreme-precipitation nowcasting",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Precipitation",
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Skilful nowcasting of extreme precipitation with NowcastNet",
+ "authors": "Zhang Y, Long M, Chen K, Xing L, Jin R, Jordan MI, Wang J",
+ "url": "https://doi.org/10.1038/s41586-023-06184-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#492875",
+  "#7899C4",
+  "#395D88",
+  "#8476A5",
+  "#A6BDE2",
+  "#1374DD",
+  "#6E4A86",
+  "#439479"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 2,
+ "caption": "NowcastNet for extreme-precipitation nowcasting. a, Architecture of NowcastNet, a physics-conditional deep generative model. The nowcast encoder learns contextual representations. The nowcast decoder conditions on the physics-informed evolutions x1:T″ and transforms draws from a latent Gaussian vector z into mesoscale and convective-scale predictions x^1:T. b, Evolution network, a neural implementation of the advection schemes informed by the 2D continuity equation, which imposes compliance with the precipitation physics and outputs mesoscale predictions x1:T″. c, Evolution operator, a neural operator that iteratively advects x0 by motion fields v1:T to get x1:T′ and adds by intensity residuals s1:T to get x1:T″. Precipitation data obtained from the MRMS26 dataset and maps produced with cartopy and Natural Earth.",
+ "w": 1800,
+ "h": 1410
+}

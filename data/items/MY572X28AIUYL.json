@@ -1,0 +1,38 @@
+{
+ "id": "MY572X28AIUYL",
+ "title": "Present and future frequency of atmospheric rivers",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "River & Basin"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Rising atmospheric moisture escalates the future impact of atmospheric rivers in the Antarctic climate system",
+ "authors": "Maclennan ML, Winters AC, Shields CA, Thaker R, Barthelemy L, Codron F, Wille JD",
+ "url": "https://doi.org/10.1038/s43247-025-02333-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ADD3E6",
+  "#59A0C8",
+  "#7A06A6",
+  "#3982B7",
+  "#77B2D2",
+  "#F49045",
+  "#B3308D",
+  "#E37261"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Present and future frequency of atmospheric rivers. a Present-day average annual AR frequency among all 40 ensemble members in CESM2 (1980–2014). b Model AR frequency bias (CESM2 minus MERRA-2 reanalysis) in the present (1980–2014). c Future AR frequency difference in CESM2 (2066–2100 minus 1980–2014) when future AR detection is solely based on the present-day vIVT threshold. d Future AR frequency difference in CESM2 (2066–2100 minus 1980–2014) when the present-day threshold for AR detection is scaled by the ensemble mean relative increase in IWV. In b, c, d, stippling indicates regions where the mean difference in AR frequency exceeds the standard deviation among the 40 CESM2 ensemble members.",
+ "w": 1800,
+ "h": 1576
+}

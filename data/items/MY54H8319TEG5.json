@@ -1,0 +1,38 @@
+{
+ "id": "MY54H8319TEG5",
+ "title": "Critical temperature thresholds for Antarctic ice basins",
+ "types": [
+  "1003"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Mapping tipping risks from Antarctic ice basins under global warming",
+ "authors": "Winkelmann R, Garbe J, Donges JF, Albrecht T",
+ "url": "https://doi.org/10.1038/s41558-025-02554-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#870202",
+  "#015C95",
+  "#FA0606",
+  "#FDD497",
+  "#FEE6BE",
+  "#FEC96D",
+  "#D81431",
+  "#FEBB41"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Critical temperature thresholds for Antarctic ice basins. Bottom panel: burning embers show—for each of the 18 Antarctic ice basins—the percentage of long-term (equilibrium) sea-level relevant ice volume loss compared with the respective initial ice volume, at different levels of global warming (in °C above pre-industrial temperature levels, interpolated between full degrees). White diamonds mark the one-degree temperature interval of the strongest decline (ice loss per degree of warming, see also Fig. 2). In some basins, two critical temperatures yielding peak volume loss are found—this can be interpreted as the respective basin having two tipping points. Top panel: sea-level potential for each basin, given by the initial modelled sea-level relevant ice volume in metres sea-level equivalent.",
+ "w": 1607,
+ "h": 1554
+}

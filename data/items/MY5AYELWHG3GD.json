@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYELWHG3GD",
+ "title": "Overview of the flood detection pipeline",
+ "types": [
+  "0701",
+  "1004"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Improving flood detection with large-scale dashboard camera data",
+ "authors": "Franchi M, Garg N, Ju W, Pierson E",
+ "url": "https://doi.org/10.1038/s41467-026-75938-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8BB3CE",
+  "#F4C5BA",
+  "#7B273D",
+  "#EFA28E",
+  "#2D76B6",
+  "#FBC648",
+  "#FDD16B",
+  "#BF4444"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Overview of the flood detection pipeline. Dashcam images (layer 1, from bottom) are classified by a computer vision model (layer 2) as flooded (purple) or non-flooded (green). These image classifications are then validated against external data (layer 3) --- including ground-truth human annotations of the images, stormwater predictions, flood sensor locations, and resident complaints of flooding. All data sources are combined to produce the final estimates of flooded fraction within each Census tract (layer 4).",
+ "w": 1800,
+ "h": 1113
+}

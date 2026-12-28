@@ -1,0 +1,39 @@
+{
+ "id": "MY54H7XXDVCES",
+ "title": "Correlation matrix displaying Spearman’s rank correlation values used to test for correlation between socioeconomic and",
+ "types": [
+  "0206"
+ ],
+ "topics": [
+  "Ocean",
+  "Urban & Population",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Racial and economic disparities in coastal access and engagement mediate the ocean's contribution to human wellbeing",
+ "authors": "Frawley TH, Selgrath JC, Gee EKC, Triviño TA, Díaz M, Lyles JM, Seary R, Crowder LB, Garza C, Hazen EL, Romero T, Seto KL",
+ "url": "https://doi.org/10.1038/s41467-026-75034-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#846BB4",
+  "#A792CB",
+  "#ED7E63",
+  "#FBBCAC",
+  "#FCD3C7",
+  "#E66347",
+  "#D09080",
+  "#402B7C"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Correlation matrix displaying Spearman’s rank correlation values used to test for correlation between socioeconomic and geographic variables, gender, race-ethnicity, and frequency of ocean usage. Circles are sized and colored according to the magnitude and direction of the correlation; larger circles indicate stronger associations with purple circles representing positive correlations and red circles representing negative correlations. All correlation tests were two-sided. Only correlations significant at p < 0.05 following a Bonferroni correction to control for the family-wise error rate are displayed, with correlations within racial-ethnic, gender, and geographical categories (where variables contained redundant information, i.e., Male: Female) omitted to reduce the total number of comparisons. Geographic variables (distance to ocean access, region) and Community Vulnerability (as inferred by CalEnviroScreen score) were derived from the self-reported zip code of primary residence, while all other information was obtained using the survey instrument. Household income, frequency of ocean usage, community vulnerability, and distance to ocean access variables were each transformed into a 5-point, ordinal scale before analysis (see Methods).",
+ "w": 1800,
+ "h": 1745
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY572XDM06N8R",
+ "title": "Hominin species succession in Europe and southern Africa",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Climate effects on archaic human habitats and species successions",
+ "authors": "Timmermann A, Yun KS, Raia P, Ruan J, Mondanaro A, Zeller E, Zollikofer C, Ponce de León M, Lemmon D, Willeit M, Ganopolski A",
+ "url": "https://doi.org/10.1038/s41586-022-04600-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AA0000",
+  "#FFAA01",
+  "#FF0303",
+  "#C03A39",
+  "#6B8AFE",
+  "#039AFF",
+  "#B11919",
+  "#F6C8A8"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Hominin species succession in Europe and southern Africa. a, Eccentricity (orange) and precession (blue) indices from Fig. 1f. b, Habitat suitability calculated from the CEM for H. heidelbergensis (dark red curves) and H. neanderthalensis (red curves) in Europe (4° × 4° average centred around 45° N, 6° E). c, Same as b but for H. heidelbergensis (dark red) and H. sapiens (orange) in eastern–central Africa (4° × 4° average centred near 5° S, 36° E). d, Same as c but for southern Africa (4° × 4° average centred near 24° S, 24° E). The shaded curves represent probability estimates of the occurrence of respective fossil and/or archaeological data obtained from the ages and age uncertainties of the fossils in the respective broader regions. The thick black curves in d represent the probability of the coalescence times32 of the mitochondrial DNA lineages L0, L0d′k, L0a′b′f′g, and L0k as a genetic manifestation of deep-rooted modern human ancestry in southern Africa. Light-blue shaded bars indicate key periods of reduced habitat suitability in southern Africa. The robustness of these calculations against uncertainties in species attribution and dating of archaeological layers (Methods) is further documented in Extended Data Fig. 10.",
+ "w": 1800,
+ "h": 1472
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4V9CANBI",
+ "title": "Further assessment of the Dd patterns",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2021,
+ "paper": "A new vector-based global river network dataset accounting for variable drainage density",
+ "authors": "Lin P, Pan M, Wood EF, Yamazaki D, Allen GH",
+ "url": "https://doi.org/10.1038/s41597-021-00819-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2865AD",
+  "#D7837E",
+  "#D42733",
+  "#3C9B49",
+  "#476D9E",
+  "#CA5056",
+  "#2C4491",
+  "#A5CCD2"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Further assessment of the Dd patterns. (a) shows Dd as a function of mean elevation, water table depth, and mean annual runoff in different datasets. (b–d) shows examples where the newly delineated global river network data are compared against field-informed river network data (i.e., “Reference” in grey). (b) is the Coweeta Creek in Tennessee; the reference field-based river network is obtained from Benstead and Leigh;12 (c) shows the Konza Prairie Field Station in Kansas; the reference is obtained from http://lter.konza.ksu.edu/data/gis; and (d) shows the Pedler creek in South Australia; the reference is obtained by the field work from Shanafield et al.36 V17 is derived from 3 s HydroSHEDS data with a channelization threshold of 250 km2. G19 is derived from 15 s HydroSHEDS data with a channelization threshold of 0.1m3/s or 10 km2. The dataset of this study is derived from 3 s MERIT data with a channelization threshold defined by machine learning estimates, topped at 1 km2.",
+ "w": 1800,
+ "h": 1490
+}

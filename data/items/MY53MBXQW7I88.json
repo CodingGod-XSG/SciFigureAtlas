@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBXQW7I88",
+ "title": "Spatiotemporal distribution of ARCH frequency",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Threefold increase in atmospheric-riverine compound heatwaves under climate change",
+ "authors": "Zhou Y, Shen Y, Zhi W, Zhou B, Zhu S, Yuan L, Wang Y, Wang C, Shi K, Aghakouchak A, van Vliet MTH, Lu C, Woolway RI",
+ "url": "https://doi.org/10.1038/s41561-026-02040-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#491385",
+  "#756BAF",
+  "#1A8744",
+  "#90CB8B",
+  "#5E3B99",
+  "#4D4779",
+  "#9F8EC4",
+  "#230E43"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Spatiotemporal distribution of ARCH frequency. a, Mean annual ARCH frequency. Dashed boxes mark the Rocky Mountains (mean terrain elevation: 2,037 m) and the Alpine region (2,484 m). b, River site proportions in four frequency classes by period. c, ARCH frequency by elevation. Boxplots indicate the median, interquartile range (IQR) and 1.5 × IQR whiskers. Groups were compared using two-sided Dunn’s post-hoc test with Benjamini–Hochberg correction. d, Annual trends and significance from Theil–Sen analysis; the solid purple line shows the fitted trend, and the shaded area indicates ± s.d. Significance (two-sided test): *P < 0.05, **P < 0.01, ***P < 0.001. Maps in a generated with US boundaries data from the US Census Bureau and Central European country boundaries data from Eurostat/GISCO Countries 2020, EuroGeographics.",
+ "w": 1800,
+ "h": 1092
+}

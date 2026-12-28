@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEO7GDW5L",
+ "title": "Role of salt marshes and mangroves for areas characterized by various population densities",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Flood",
+  "Sea Level & Coast",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Cutting the costs of coastal protection by integrating vegetation in flood defences",
+ "authors": "van Zelst VTM, Dijkstra JT, van Wesenbeeck BK, Eilander D, Morris EP, Winsemius HC, Ward PJ, de Vries MB",
+ "url": "https://doi.org/10.1038/s41467-021-26887-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFDEAC",
+  "#FFA500",
+  "#3BB271",
+  "#90ED90",
+  "#2D8A57",
+  "#016200"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Role of salt marshes and mangroves for areas characterized by various population densities. Salt marsh (a) and mangrove (b) width of vegetation belt for four classes of population density. Wave attenuation on foreshores vegetated by salt marshes (c) and mangroves (d) in comparison to bare foreshores. The bars represent the upper 85%-ile and the 15%-ile. Levee cost reduction for three levee unit cost scenarios, three standards of protection and four classes of population density for both salt marshes (e) and mangroves (f).",
+ "w": 1800,
+ "h": 996
+}

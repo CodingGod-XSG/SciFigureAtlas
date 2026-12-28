@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDT4ZIWG9",
+ "title": "B. glabrata habitat suitability is most sensitive to climate and urbanization variables",
+ "types": [
+  "0905",
+  "0204"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Climate and urbanization drive changes in the habitat suitability of Schistosoma mansoni competent snails in Brazil",
+ "authors": "Glidden CK, Singleton AL, Chamberlin A, Tuan R, Palasio RGS, Caldeira RL, Monteiro AMV, Lwiza KMM, Liu P, Silva V, Athni TS, Sokolow SH, Mordecai EA, De Leo GA, et al",
+ "url": "https://doi.org/10.1038/s41467-024-48335-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFA500",
+  "#218B21",
+  "#1E90FF",
+  "#FDE3B3",
+  "#E8CA92",
+  "#F0C16B",
+  "#85BC85",
+  "#F8B12F"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "B. glabrata habitat suitability is most sensitive to climate and urbanization variables. a Feature contribution for each feature. Points are the absolute value of the mean contribution to predictions (mean |SHAP Value|) for the covariate across all data points (i.e., global feature contribution), bars represent the 95% confidence interval across 25 bootstrapping iterations. b Response of snail habitat suitability (partial dependence plots) to top six contributing variables. For each univariate plot, light gray lines represent the probability of occurrence after controlling for all other covariates for each bootstrapping iteration and green (land-use variable) or orange (climate variable) represent the average across 25 bootstrapping iterations. *height above nearest drainage (vertical distance to nearest stream surface or bed).",
+ "w": 1800,
+ "h": 1172
+}

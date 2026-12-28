@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEIN651LD",
+ "title": "Time series of selected variables simulated by the coupled ice sheet-climate model in a variety of scenarios",
+ "types": [
+  "0301"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Competing climate feedbacks of ice sheet freshwater discharge in a warming world",
+ "authors": "Li D, DeConto RM, Pollard D, Hu Y",
+ "url": "https://doi.org/10.1038/s41467-024-49604-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3C3B9D",
+  "#C05656",
+  "#733B9D",
+  "#E2B559",
+  "#F6A53E",
+  "#F89513",
+  "#E2BA9A",
+  "#671777"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Time series of selected variables simulated by the coupled ice sheet-climate model in a variety of scenarios. a Freshwater flux (FWF) from the Greenland Ice Sheet (GIS) in the FWAG configuration (FWF of both ice sheets interacts with the climate). b Same as (a) but for the Antarctic Ice Sheet (AIS). c, e, g, i Results from the FWAG configuration. d, f, h, j Difference in results between the FWAG and the FWC (constant ice sheet FWF) configurations, showing the effects of interactive ice sheet FWF. Atmospheric CO2 concentration is specified according to the historical (1850–2014) and six SSP scenarios (2015–2500), which are color-coded. Simulations with ECS of 3.0 °C, 4.0 °C, and 5.6 °C are shown in dashed, solid, and dash-dot lines, respectively.",
+ "w": 1800,
+ "h": 2059
+}

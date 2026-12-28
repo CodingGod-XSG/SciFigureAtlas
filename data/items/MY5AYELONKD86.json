@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYELONKD86",
+ "title": "Future water gap drivers at the end of the century (2081–2100)",
+ "types": [
+  "1001",
+  "0107"
+ ],
+ "topics": [
+  "Water Resources",
+  "Water Quality & Sediment",
+  "Climate Projection"
+ ],
+ "venue": "npj Clean Water",
+ "year": 2026,
+ "paper": "Sector-specific clean water scarcity and competition under global change",
+ "authors": "Cárdenas Belleza GA, van Beek LPHR, Bierkens MFP, Jones ER, van Vliet MTH",
+ "url": "https://doi.org/10.1038/s41545-026-00608-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DC22BE",
+  "#E8C144",
+  "#DFCC90",
+  "#F8CF0D",
+  "#5E78B4",
+  "#2677B3",
+  "#E1886B",
+  "#9544B4"
+ ],
+ "hues": [
+  "yellow",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Future water gap drivers at the end of the century (2081–2100).a Total water gap (i.e., sum of all sectoral water gaps), where pie chart indicates percentage of inhabited areas affected by a specific driver; b per sector (i.e., domestic, irrigation, livestock, manufacturing, and thermoelectric). Quantity driven indicates insufficient water availability to meet sectoral water quantity demands (no water quality constraints), quality driven indicates exceedance of water quality thresholds for sectoral use (sufficient water availability), and their combined effect indicates that both water quantity and quality issues drive the water gap. Data employed correspond to the ensemble mean of the simulations performed using bias-corrected output of five GCMs for the global change scenario SSP3-RCP7.0. Displayed drivers are the most recurrent annual water gap driver over the period 2081–2100 over each grid-cell.",
+ "w": 1800,
+ "h": 1746
+}

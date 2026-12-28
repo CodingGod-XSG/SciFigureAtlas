@@ -1,0 +1,35 @@
+{
+ "id": "MY6HY8V25FQWZ",
+ "title": "Architecture of AnySat",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "CVPR",
+ "year": 2025,
+ "paper": "AnySat: One Earth Observation Model for Many Resolutions, Scales, and Modalities",
+ "authors": "Guillaume Astruc, Nicolas Gonthier, Clement Mallet, Loic Landrieu",
+ "url": "https://arxiv.org/abs/2412.14123",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBA2A4",
+  "#8FCBFD",
+  "#50A24A",
+  "#FDDAA6",
+  "#8A38FB",
+  "#A6FED7",
+  "#96D793",
+  "#DFE443"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Figure 3. Architecture of AnySat. We begin each iteration by randomly selecting a dataset among GeoPlex and sampling a tile. Each available modality is divided into spatially aligned patches of size P. The student network’s patch encoder ϕpatch",
+ "w": 1800,
+ "h": 881
+}

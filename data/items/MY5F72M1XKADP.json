@@ -1,0 +1,35 @@
+{
+ "id": "MY5F72M1XKADP",
+ "title": "Distribution of GLOFs in the Third Pole",
+ "types": [
+  "1001"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Enhanced glacial lake activity threatens numerous communities and infrastructure in the Third Pole",
+ "authors": "Zhang T, Wang W, An B, Wei L",
+ "url": "https://doi.org/10.1038/s41467-023-44123-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#72A1B7",
+  "#3B748C",
+  "#558AA5",
+  "#9EC1D7",
+  "#F3320F",
+  "#E6D110",
+  "#71B228",
+  "#B4EBF8"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Distribution of GLOFs in the Third Pole.a Map depicting the spatial and temporal distributions of 145 GLOFs in the Third Pole since 1900. The sizes of the hollow circles represent the drainage volumes of the GLOFs, which were reconstructed based on observed or estimated values (Tables S2 and S3). The colors of the circles denote the outburst years of the GLOFs. b A relatively complete subset of GLOFs occurring during 1981–2020, which was used to analyze the GLOF frequency and trends. c The regional abundance and area changes of the glacial lakes, except for those in the Altai, Tianshan, and Qilian mountains, were normalized and summarized within 0.1° longitude intervals. The regional GLOF number was counted at 1°. The glacial lake number and expanded area factors were employed to depict the regional abundance and area changes of the glacial lakes, respectively. Their values were normalized to a range of 0–1.",
+ "w": 1800,
+ "h": 1405
+}

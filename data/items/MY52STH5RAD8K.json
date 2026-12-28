@@ -1,0 +1,38 @@
+{
+ "id": "MY52STH5RAD8K",
+ "title": "Distribution and comparison of annual global soil respiration (RS) and gross primary productivity (GPP)",
+ "types": [
+  "0202",
+  "0503"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Historically inconsistent productivity and respiration fluxes in the global terrestrial carbon cycle",
+ "authors": "Jian J, Bailey V, Dorheim K, Konings AG, Hao D, Hao D, Shiklomanov AN, Snyder A, Steele M, Teramoto M, Vargas R, Bond-Lamberty B",
+ "url": "https://doi.org/10.1038/s41467-022-29391-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ED696B",
+  "#B0DFF1",
+  "#E8282A",
+  "#E9484A",
+  "#F6BABB",
+  "#F09395",
+  "#0B0CFE",
+  "#8CCEE9"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Distribution and comparison of annual global soil respiration (RS) and gross primary productivity (GPP).a Distributions of global gross primary productivity (GPPlit and GPPRs); b Joint distribution of annual global soil respiration (RS) and gross primary productivity (GPP); c Distribution of global soil respiration (Rslit and RsGPP) estimates. Two distributions are shown: literature-reported GPP (GPPlit) versus GPP implied by those RS estimates (GPPRs); or literature-reported RS (Rslit) versus RS implied by those GPP estimates (RsGPP); Distributions are based on 10,000 random draws of the underlying estimates from published literature (summarized in supplementary Fig. 8). The red arrow represents from GPPlit to calculate RsGPP, the light-blue arrow represents from Rslit to calculate GPPRs, and the blue dots and line represent RS from the random forest model developed in this study and based on that to calculate the GPPRs. The arrows and direction corresponding to the arrows in supplementary Fig. 1.",
+ "w": 1800,
+ "h": 1795
+}

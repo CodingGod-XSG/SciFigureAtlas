@@ -1,0 +1,40 @@
+{
+ "id": "MY5F72NYQTS2M",
+ "title": "Schematic diagram of plant-centric irrigation scheme based on water supply-demand dynamics at an example site- GD",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Soil Moisture",
+  "Agriculture & Food",
+  "Atmosphere & Circulation",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Sustainable irrigation based on co-regulation of soil water supply and atmospheric evaporative demand",
+ "authors": "Zhang J, Guan K, Peng B, Pan M, Zhou W, Jiang C, Kimm H, Franz TE, Grant RF, Yang Y, Rudnick DR, Heeren DM, Suyker AE, Bauerle WL, Miner GL",
+ "url": "https://doi.org/10.1038/s41467-021-25254-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EE7BEE",
+  "#3982B8",
+  "#A8D0E5",
+  "#83B9D9",
+  "#549DC7",
+  "#CF564B",
+  "#E68F74",
+  "#FAD2BD"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Schematic diagram of plant-centric irrigation scheme based on water supply-demand dynamics at an example site- GD. SDD denotes the proposed plant-centric irrigation scheme based on water supply-demand dynamics (SDD).a Scatters of soil moisture, VPD, and canopy-level stomatal conductance (Gs) at site-GD were simulations from the ecosys model without irrigation impacts to reproduce the co-regulation pattern. The SDD soil moisture thresholds (blue curve including part 1, i.e. contour of critical Gs = 0.007 m/s, and part 2, i.e. the constant blue MAD threshold with 35%), which were the transition points between water supply (light green region) and demand (light blue region) limitations, varied with VPD. b the scatters of soil moisture and Gs when VPD equaled 3 kPa with the transition point 3; c the scatters of soil moisture and Gs when VPD equaled 2 kPa with the transition point 2; and d the scatters of soil moisture and Gs when VPD equaled 1 kPa with the transition point 1. MAD-55% (olive line), performed as the benchmark, denoted the traditional soilmoisture-based management allowable depletion (MAD) irrigation scheme with constant soil moisture threshold (45% of soil available water holding capacity).",
+ "w": 1800,
+ "h": 1125
+}

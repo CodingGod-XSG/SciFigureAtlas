@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYELZCC7IB",
+ "title": "Threatened species found in saline lakes and the key drivers of their occurrence",
+ "types": [
+  "0804"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "The overlooked conservation values of saline lakes",
+ "authors": "Burian A, Wilson R, Kratina P, Ábrám Ö, Afonina E, Alcocer J, Alfonso MB, Anderson T, Anufriieva E, Balci N, Barbosa LG, Baxter BK, Bazarova B, Bazhenov Y, Beck, et al",
+ "url": "https://doi.org/10.1038/s41467-026-76684-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C7D8F8",
+  "#F9E4C6",
+  "#DC8882",
+  "#A2221E",
+  "#D3E693",
+  "#EBBDAB",
+  "#9EE2C5",
+  "#5A7CF0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Threatened species found in saline lakes and the key drivers of their occurrence. A Phylogenetic tree showing the taxa that have been reported to live in or to be strongly dependent on saline lakes. Their taxonomic affiliation, their geographical occurrence and their conservation status are also displayed. Lengths of bars show species counts in the dataset. B The impact of salinity, the most important predictor of threatened species richness per lake. C The total number of endangered species as a function of lake sample size (i.e., the number of considered lakes). The solid line represents the mean of 5000 random draws from the lake database of this study. The red-shaded area represents the 95% confidence interval band. The lack of a strongly saturating response curve demonstrates the often very distinctive species composition of individual lakes, resulting in high beta-diversity of saline inland waters. Attribution links for icon-artwork are tick icon https://www.flaticon.com/authors/vector-stall for tick, https://www.flaticon.com/authors/freepik for the crab and for the bird, for the snail https://www.flaticon.com/authors/mayor-icons for the snail, https://www.flaticon.com/authors/park-jisun for the beetle, https://www.flaticon.com/authors/planbstudio for the fish, https://www.flaticon.com/authors/anditii-creative for the frog, https://www.flaticon.com/authors/delwar018 for the antelope and https://www.flaticon.com/authors/unknown-depths for the snake.",
+ "w": 1800,
+ "h": 1283
+}

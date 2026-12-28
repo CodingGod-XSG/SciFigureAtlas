@@ -1,0 +1,39 @@
+{
+ "id": "MY5ELZPHC9C4I",
+ "title": "Trends of anthropogenic emissions, annual PM2.5 concentration, energy consumption and GDP in China between 2013 and 2020",
+ "types": [
+  "0301"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Aerosol & Air Quality",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Co-benefits of CO<sub>2</sub> emission reduction from China's clean air actions between 2013-2020",
+ "authors": "Shi Q, Zheng B, Zheng Y, Tong D, Liu Y, Ma H, Hong C, Geng G, Guan D, He K, Zhang Q",
+ "url": "https://doi.org/10.1038/s41467-022-32656-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0173B2",
+  "#02B7EB",
+  "#CD7BA8",
+  "#019E73",
+  "#FFA601",
+  "#D45E01",
+  "#F1E244",
+  "#6DC6DD"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Trends of anthropogenic emissions, annual PM2.5 concentration, energy consumption and GDP in China between 2013 and 2020.The annual PM2.5 concentration was calculated based on ground-based observations data in 74 key cities.",
+ "w": 1516,
+ "h": 1241
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY552EES0M8CL",
+ "title": "Seasonal change at the Arctic Ocean’s surface",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Ocean",
+  "Atmosphere & Circulation",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Future sea ice weakening amplifies wind-driven trends in surface stress and Arctic Ocean spin-up",
+ "authors": "Muilwijk M, Hattermann T, Martin T, Granskog MA",
+ "url": "https://doi.org/10.1038/s41467-024-50874-0",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCE6CE",
+  "#F3811E",
+  "#0E8384",
+  "#327F68",
+  "#53A4A2",
+  "#98D0D2",
+  "#EFCA9C",
+  "#ECA65D"
+ ],
+ "hues": [
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Seasonal change at the Arctic Ocean’s surface. Monthly averages of Arctic Ocean properties in the early 21st century (teal lines), mid-21st century (dashed orange lines), and late 21st century (solid orange lines) based on the CMIP6 multimodel mean. Panels include a sea ice concentration, b surface wind speed, c sea ice internal stress, and d surface stress. Shading in panels a–d represents the standard deviation of the CMIP6 model spread, while panel c exclusively shows NorESM2-MM and the shading represents the interannual spread for each month. Arrows indicate the timing and amplitude of the seasonal maximum and minimum, and percentages depict the change in seasonal amplitude from 2015–2030 to 2085–2100. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1818
+}

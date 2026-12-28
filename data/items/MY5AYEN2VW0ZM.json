@@ -1,0 +1,41 @@
+{
+ "id": "MY5AYEN2VW0ZM",
+ "title": "Schematic diagram of floods and demonstration of the effects of floods, random damage, and localized damage on a road system",
+ "types": [
+  "0802",
+  "0702"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Precipitation",
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Local floods induce large-scale abrupt failures of road networks",
+ "authors": "Wang W, Yang S, Stanley HE, Gao J",
+ "url": "https://doi.org/10.1038/s41467-019-10063-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9AF3FF",
+  "#72AFFC",
+  "#EF9354",
+  "#D3DFA4",
+  "#2EC4C1",
+  "#B4D5FA",
+  "#C0F6FE",
+  "#6CEEFC"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Schematic diagram of floods and demonstration of the effects of floods, random damage, and localized damage on a road system. a River and road network without flooding. b River and road network when rainfall-induced flooding inundates some road segments. c Sectional view of the boxed region in a. d Sectional view of the boxed region in b. The rainfall forms runoff on the ground. A large amount of runoff converges into a flood and inundates some road segments. The flood follows the river channel and damages infrastructure (e.g., roads) in a river basin. The flood-induced failures have a distinct trajectory. Schematic demonstrations of (e) random damage and (g) localized damage in a sketched network respectively. f 2D and h 3D views of flood disturbance in the sketched network",
+ "w": 1800,
+ "h": 2244
+}

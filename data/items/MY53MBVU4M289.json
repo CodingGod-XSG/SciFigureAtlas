@@ -1,0 +1,40 @@
+{
+ "id": "MY53MBVU4M289",
+ "title": "Discharge characteristics of the Brahmaputra at Bahadurabad, Bangladesh between 1956 and 2011 C",
+ "types": [
+  "0903",
+  "0201"
+ ],
+ "topics": [
+  "Flood",
+  "Streamflow",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Seven centuries of reconstructed Brahmaputra River discharge demonstrate underestimated high discharge and flood hazard frequency",
+ "authors": "Rao MP, Cook ER, Cook BI, D'Arrigo RD, Palmer JG, Lall U, Woodhouse CA, Buckley BM, Uriarte M, Bishop DA, Jian J, Webster PJ",
+ "url": "https://doi.org/10.1038/s41467-020-19795-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99CDC5",
+  "#DABFA3",
+  "#DD2C26",
+  "#3282BD",
+  "#188B79",
+  "#C58069",
+  "#A66532",
+  "#D04B45"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Discharge characteristics of the Brahmaputra at Bahadurabad, Bangladesh between 1956 and 2011 C.E.a Annual 10-day mean discharge hydrograph. The brown and green envelopes represent the 5th, 50th, and 95th percentiles of 10-day mean discharge, respectively. The 5 grey and 1 red line represent 10-day mean discharge during instrumental period flood years in 1966, 1987, 1988, 1998 (in red), 2007, and 2010 C.E. b Scatter plot of mean JAS discharge against maximum 10-day mean daily discharge. The six flood years are highlighted in red. The vertical dashed line highlights mean JAS discharge in 2007 (48,800 m3/s), the lowest discharge of the 6 instrumental period documented flood years. The bootstrapped Pearson and Spearman rank correlations are calculated as the median and 5th and 95th percentile of 1000 draws with replacement. The grey uncertainty envelope (±2σ) is derived from the best-fit linear regression (blue line).",
+ "w": 1800,
+ "h": 698
+}

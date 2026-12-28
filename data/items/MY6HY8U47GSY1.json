@@ -1,0 +1,35 @@
+{
+ "id": "MY6HY8U47GSY1",
+ "title": "Overall architecture of TimeMixer, which consists of Past-Decomposable Mixing and Future-Multipredictor-Mixing for past observations and future predictions respectively",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "ICLR",
+ "year": 2024,
+ "paper": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+ "authors": "Shiyu Wang, Haixu Wu, Xiaoming Shi, Tengge Hu, Huakun Luo, Lintao Ma, James Y. Zhang, Jun Zhou",
+ "url": "https://arxiv.org/abs/2405.14616",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#914E05",
+  "#028F51",
+  "#041993",
+  "#941201",
+  "#5AAA87",
+  "#B7816C",
+  "#3944A4",
+  "#A36437"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Figure 1: Overall architecture of TimeMixer, which consists of Past-Decomposable Mixing and Future-Multipredictor-Mixing for past observations and future predictions respectively.",
+ "w": 1800,
+ "h": 510
+}

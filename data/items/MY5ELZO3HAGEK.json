@@ -1,0 +1,39 @@
+{
+ "id": "MY5ELZO3HAGEK",
+ "title": "Slowdown and acceleration of the Atlantic meridional overturning circulation",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global forestation and deforestation affect remote climate via adjusted atmosphere and ocean circulation",
+ "authors": "Portmann R, Beyerle U, Davin E, Fischer EM, De Hertog S, Schemm S",
+ "url": "https://doi.org/10.1038/s41467-022-33279-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ADA8E9",
+  "#D6563E",
+  "#E17A63",
+  "#F0BDB0",
+  "#EB9C88",
+  "#C42114",
+  "#8D8BE3",
+  "#3446D3"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Slowdown and acceleration of the Atlantic meridional overturning circulation. Shown is the annual mean meridional mass stream function in the Atlantic, i.e., the AMOC (contours, in Sv, only values above 4 Sv shown with a 4 Sv interval) for a forest (black) and control (gray) and b grass (black) and control (gray), as well as differences of experiments relative to control (shading, in Sv). Statistically insignificant differences are shown in white, see Methods section. Insets in the bottom right of each panel show standard box plots of the annual mean AMOC index (in Sv) for a forest and control and b grass and control.",
+ "w": 1800,
+ "h": 806
+}

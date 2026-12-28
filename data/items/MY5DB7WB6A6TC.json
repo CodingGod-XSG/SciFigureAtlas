@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7WB6A6TC",
+ "title": "Density of seeds m−2 in the soil seed bank across ecosystems",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Divergent patterns of richness and density in the global soil seed bank",
+ "authors": "Auffret AG, Ladouceur E, Haussmann NS, Keil P, Daouti E, Elumeeva TG, Kačergytė I, Knape J, Kotowska D, Low M, Onipchenko VG, Paquet M, Rubene D, Plue J",
+ "url": "https://doi.org/10.1038/s41467-026-77079-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F1D9A7",
+  "#7EB1D7",
+  "#CBA782",
+  "#DBA861",
+  "#A4B07F",
+  "#ECBB7D",
+  "#72A877",
+  "#548846"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Density of seeds m−2 in the soil seed bank across ecosystems. Panels a–d represent realms, with the terrestrial realm separated into arable and non-arable systems. Each ecosystem is represented by two density curves and point-and-whiskers, showing soil seed bank density in undisturbed (coloured curves and circular points) and degraded (grey curves and triangular points) ecosystems. Note that arable systems are not separated into disturbed and undisturbed and have only two curves per ecosystem and a square point. Large points show the mean densities, surrounded by 50% (thick) and 90% (thin) credible intervals. Density curves represent 24,000 predictive draws of fitted (population-level) seed density, within each ecosystem and degradation group. Background jittered points represent empirical estimates of seeds density within sampled soil banks. Thick vertical lines in each panel represent the mean fixed effect value across a Terrestrial (non-arable records), b Terrestrial (arable records), c Transitional and d Aquatic realms. Sample sizes can be found in Table 1. Values of modelled slope estimates and credible intervals are shown in Table S5.",
+ "w": 1800,
+ "h": 1612
+}

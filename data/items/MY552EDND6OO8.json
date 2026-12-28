@@ -1,0 +1,38 @@
+{
+ "id": "MY552EDND6OO8",
+ "title": "Antarctic WW changes",
+ "types": [
+  "1002",
+  "0304"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Wind-triggered Antarctic sea-ice decline preconditioned by thinning Winter Water",
+ "authors": "Spira T, du Plessis M, Haumann FA, Giddy I, Narayanan A, Silvano A, Swart S",
+ "url": "https://doi.org/10.1038/s41558-026-02601-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4B72AF",
+  "#C85251",
+  "#FAD3BE",
+  "#86AFD2",
+  "#F2B095",
+  "#6294C2",
+  "#A6CBE2",
+  "#E2856E"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Antarctic WW changes. a, The monthly Southern Ocean SIA anomaly. b, The mean WW thickness. c, The mean temperature gradient across the WW–CDW interface. In b and c, the background blue and red stripes represent austral winter (JJA) and summer (DJF), respectively, and the horizontal dashed black lines are linear regressions computed before and after August 2015, with the trends from January 2005 to August 2015 annotated. The vertical dashed black line denotes the start of the transition from high SIA to low SIA (August 2015). d, Linear trend of the WW–CDW interface depth (zWW–CDW) between January 2005 and August 2015, smoothed with a centred rolling mean (10° in longitude, 5°C in latitude). e, The meridional mean of the smoothed linear trend of the WW–CDW interface depth (black) and of the time-averaged SIA anomaly for the periods January 2005 to August 2015 (blue) and September 2015 to December 2021 (red). We correlate the two periods of mean SIA anomalies with the January 2005 to August 2015 trend of the WW–CDW interface depth, and present the Pearson’s r correlation for each period in their respective colours. The P value for each correlation, with adjusted degrees of freedom based on the 10° rolling mean, is ~10−3. Basemap in d generated with Cartopy using data from Natural Earth and Openstreetmap under an Open Data Commons Open Database License (https://opendatacommons.org/licenses/odbl).",
+ "w": 1800,
+ "h": 1445
+}

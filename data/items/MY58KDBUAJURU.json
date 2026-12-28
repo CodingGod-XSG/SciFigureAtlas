@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDBUAJURU",
+ "title": "Example of impact of field of view shifts on camera imagery and derived GCC time series for a site with mixed vegetation",
+ "types": [
+  "0301",
+  "0108"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Scientific Data",
+ "year": 2018,
+ "paper": "Tracking vegetation phenology across diverse North American biomes using PhenoCam imagery",
+ "authors": "Richardson AD, Hufkens K, Milliman T, Aubrecht DM, Chen M, Gray JM, Johnston MR, Keenan TF, Klosterman ST, Kosmala M, Melaas EK, Friedl MA, Frolking S",
+ "url": "https://doi.org/10.1038/sdata.2018.28",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7998B6",
+  "#B4DAEF",
+  "#3B5992",
+  "#93CEEE",
+  "#B5A27A",
+  "#919559",
+  "#6A7F47",
+  "#6082A2"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Example of impact of field of view shifts on camera imagery and derived GCC time series for a site with mixed vegetation. Field of view shifts in imagery (site: “monture”, Lolo National Forest, Ovando, Montana, year: 2004) were detected on April 20 (day 111), September 8 (day 252), October 5 (day 278), November 3 (day 308), and November 23 (day 327). (a-c) Sample images are from April 16, May 6, and October 23. Note the changing position of the small, evergreen conifer right of centre. (d) Composite image, in which field of view shifts are easily identified. Asterisks along the bottom of the image denote the dates of the 5 shifts that were detected. (e) Time series of GCC, the green chromatic coordinate, showing the difference in the inferred grassland seasonality when the region of interest (ROI) mask is corrected for shifts in the field of view. The corrected mask includes only grassland vegetation, while the uncorrected mask includes a mix of grassland as well as deciduous or evergreen tree foliage. Artifacts are visually apparent in the data derived from the uncorrected ROI mask. The y-axis ticks and labels have been omitted from (e) to facilitate alignment with (d). The y-axis range is approximately 0.32 to 0.44 GCC units.",
+ "w": 1800,
+ "h": 1542
+}

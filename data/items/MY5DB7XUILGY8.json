@@ -1,0 +1,36 @@
+{
+ "id": "MY5DB7XUILGY8",
+ "title": "Schematic representation of our model, underlying first principles and notation",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Plants",
+ "year": 2022,
+ "paper": "Towards a unified theory of plant photosynthesis and hydraulics",
+ "authors": "Joshi J, Stocker BD, Hofhansl F, Zhou S, Dieckmann U, Prentice IC",
+ "url": "https://doi.org/10.1038/s41477-022-01244-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EFE6B2",
+  "#ACD69D",
+  "#6FB55D",
+  "#8BC77C",
+  "#589B48",
+  "#216322",
+  "#745C1F",
+  "#329438"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Schematic representation of our model, underlying first principles and notation. a, Water-transport pathway. Purple labels indicate the three hydraulic traits that determine the conductance to water flow of each of the three segments of the water-transport pathway. Water potentials are shown at various points along the pathway: ψs in soil, ψr in roots at the beginning of the xylem segment, ψx at the end of the xylem segment and ψl in leaves near the stomata. The soil-to-leaf water potential difference Δψ = ψs − ψl thus comprises the successive pressure drops along the three segments, that is, Δψr = ψs − ψr along the radial outside-xylem segment within the roots, Δψx=ψr−ψx along the xylem and Δψl=ψx−ψl along the outside-xylem segment within the leaves. b, Model-calibration pathway. The model takes as inputs three effective whole-plant hydraulic traits (Kp, ψ50 and b) together with two cost parameters (the unit costs of photosynthetic and hydraulic capacities, α and γ, respectively). It predicts as outputs the optimal values (denoted by asterisks) of stomatal conductance gs*, assimilation rate A*, transpiration E*, acclimated photosynthetic capacities Vcmax* and Jmax*, soil-to-leaf water-potential difference Δψ* and leaf internal-to-external CO2 ratio χ*. Each variable is first calculated as a function of Δψ and χ, as shown by the four light-green arrows, from which the optimal combination (Δψ*, χ*) is then calculated by maximizing profit F according to equation (1). Blue arrows and boxes indicate the process through which the best-fit traits and unit costs for each species are calculated by minimizing the model error. Orange labels indicate the three principles and hypotheses underlying the model, displayed next to the processes they affect.",
+ "w": 1800,
+ "h": 968
+}

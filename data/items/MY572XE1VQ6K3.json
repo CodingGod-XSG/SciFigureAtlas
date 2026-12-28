@@ -1,0 +1,36 @@
+{
+ "id": "MY572XE1VQ6K3",
+ "title": "Ice speed and location names",
+ "types": [
+  "0108",
+  "0106"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Extensive inland thinning and speed-up of Northeast Greenland Ice Stream",
+ "authors": "Khan SA, Choi Y, Morlighem M, Rignot E, Helm V, Humbert A, Mouginot J, Millan R, Kjær KH, Bjørk AA",
+ "url": "https://doi.org/10.1038/s41586-022-05301-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BFF8FE",
+  "#F62F38",
+  "#FDB87F",
+  "#9AE8FA",
+  "#FEF4C3",
+  "#FB9E62",
+  "#FC6B50",
+  "#8A9DBA"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Ice speed and location names. a, Map of ice speed in 2007. The dashed black line denotes the combined ZI and NG drainage area. The blue box denotes the area shown in c. b, Photo of the NEG2 station setup, which consists of an antenna, receiver (in the orange box) and solar panel (on top of the box) (source and permission: Shfaqat Abbas Khan). All are situated on a platform about 2 m above the ice surface. c, A Landsat-8 image from 2017 is used as the background. The colour denotes the satellite-derived surface speed. The locations of GNSS stations, NEG1, NEG2 and NEG3, are marked by yellow squares. The thick yellow curve denotes the grounding line. The image was prepared using MATLAB R2021a software.",
+ "w": 1800,
+ "h": 1704
+}

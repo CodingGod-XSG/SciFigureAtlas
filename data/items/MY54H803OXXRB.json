@@ -1,0 +1,37 @@
+{
+ "id": "MY54H803OXXRB",
+ "title": "Discharge and environmental flows of selected river stretches",
+ "types": [
+  "0903"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Reconciling irrigated food production with environmental flows for Sustainable Development Goals implementation",
+ "authors": "Jägermeyr J, Pastor A, Biemans H, Gerten D",
+ "url": "https://doi.org/10.1038/ncomms15900",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE735F",
+  "#E3D89E",
+  "#D0BF86",
+  "#C19C62",
+  "#F6E914",
+  "#E6E85B",
+  "#F1B259",
+  "#E49782"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Discharge and environmental flows of selected river stretches. The map (a) illustrates the mean annual EFR deficit (EFR minus current discharge, if >0) relative to mean annual discharge. Hydrographs (b–m, locations indicated on the map) highlight seasonal flow alterations (pristine versus current discharge) together with EFR estimates (mean, Tessmannadapted, VMF, Smakhtinadapted, Methods section) and, if unmet, the mean EFR deficit. All estimates are in m3 s−1 and for the time period 1980–2009.",
+ "w": 1800,
+ "h": 1936
+}

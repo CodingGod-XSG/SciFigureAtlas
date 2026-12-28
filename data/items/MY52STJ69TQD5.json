@@ -1,0 +1,38 @@
+{
+ "id": "MY52STJ69TQD5",
+ "title": "Causal pathways linking natural and anthropogenic drivers to soil salinity",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Drought",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Projected intensification of soil salinization in global drylands under future aridity increase",
+ "authors": "Yu D, Wang N, Hassani A, Perri S, Peng Y, Chen S, Peng J, Shangguan Y, Zhang C, Dong J, Zhang G, Shi Z",
+ "url": "https://doi.org/10.1038/s41467-026-78622-6",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2A4D6D",
+  "#4472C4",
+  "#F0B1B0",
+  "#FFE599",
+  "#BF0101",
+  "#6B99C6",
+  "#88A6D9",
+  "#D45B5A"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Causal pathways linking natural and anthropogenic drivers to soil salinity. a Structural equation modeling (SEM) of terrain, climate, soil, socioeconomics, and irrigation indices on soil salinity. [n = 12,226, χ2 = 295.39, df = 4, P < 0.001, CFI = 0.96, GFI = 0.96, RMSEA = 0.08]. ***P < 0.001. b Standardized direct, indirect, and total effects of the driving indices on soil salinity.",
+ "w": 1507,
+ "h": 1532
+}

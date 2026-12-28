@@ -1,0 +1,36 @@
+{
+ "id": "MY5AYEO4WD09E",
+ "title": "The added value of SMAP L3 Enhanced brightness temperature",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Soil Moisture"
+ ],
+ "venue": "Scientific Data",
+ "year": 2021,
+ "paper": "SMAP-HydroBlocks, a 30-m satellite-based soil moisture dataset for the conterminous US",
+ "authors": "Vergopolan N, Chaney NW, Pan M, Sheffield J, Beck HE, Ferguson CR, Torres-Rojas L, Sadri S, Wood EF",
+ "url": "https://doi.org/10.1038/s41597-021-01050-2",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6A3B6",
+  "#A4D88B",
+  "#84C97D",
+  "#F27EA7",
+  "#C2E599",
+  "#63B96C",
+  "#3D9F56",
+  "#E0F2AC"
+ ],
+ "hues": [
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The added value of SMAP L3 Enhanced brightness temperature. The top row (a) shows the SMAP added value identified at 958 in-situ sites. The added value represents how much SMAP contributed to obtaining merged soil moisture with the highest KGE score. Values close to one indicate that SMAP fully contributed to improving soil moisture accuracy, while values close to zero shows that the soil moisture accuracy was not impacted by merging SMAP, and thus the added value is minimal. The bottom row (b) shows the spatial distribution of SMAP added value predicted using a random forest model. This model was trained on the added value of the 958 in-situ sites (a), SMAP ancillary data, and landscape characteristics (Table S2). The added value of SMAP seasonal means and anomalies were quantified jointly, but their contributions are shown separately. The SMAP added value was applied to parameterize the SMAP-HB merging scheme in Eq. 1 via the wshort and wlong parameters.",
+ "w": 1800,
+ "h": 1304
+}

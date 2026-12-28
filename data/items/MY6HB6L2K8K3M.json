@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6L2K8K3M",
+ "title": "Architecture of machine learning-enabled mHealth platforms for POCT",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Smartphone-based platforms implementing microfluidic detection with image-based artificial intelligence",
+ "authors": "Wang B, Li Y, Zhou M, Han Y, Zhang M, Gao Z, Liu Z, Chen P, Du W, Zhang X, Feng X, Liu BF",
+ "url": "https://doi.org/10.1038/s41467-023-36017-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9D4BA",
+  "#C2E7FE",
+  "#99D7FB",
+  "#2A4B78",
+  "#5382C0",
+  "#DDB288",
+  "#088CD6",
+  "#5C7832"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Architecture of machine learning-enabled mHealth platforms for POCT.The microfluidic chip is responsible for biosample processing and testing. The resulting signal is acquired by the mobile machine and preprocessed by software installed on the smartphone. After data is transmitted to the cloud server, it can be stored and further analyzed by machine intelligence. IoTs and AI denote internet of things and artificial intelligence, respectively.",
+ "w": 1448,
+ "h": 1626
+}

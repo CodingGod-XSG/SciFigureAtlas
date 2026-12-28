@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBVRHK2E2",
+ "title": "Changes in return levels of extreme winter-spring floods at Vicksburg",
+ "types": [
+  "0903",
+  "0505"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Increasing flood hazard in the Lower Mississippi River due to extreme storm clustering",
+ "authors": "Liu Y, Wright DB, Quintero F, Michalek A, Villarini G, Smith JA",
+ "url": "https://doi.org/10.1126/sciadv.adt1868",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3E3686",
+  "#9FCAE6",
+  "#5196C8",
+  "#87B5D6",
+  "#BADDF2",
+  "#1375B4",
+  "#104F8A",
+  "#D93E32"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Changes in return levels of extreme winter-spring floods at Vicksburg. (A) Winter-spring peak discharge for return periods of 2 to 10,000 years (blue solid lines), with 95% prediction intervals (shaded areas). Purple diamonds represent peak discharge observations, with the three largest flood events marked by red triangles. Gray dots represent simulated peak discharges from 1901 to 2100. The gray horizontal line denotes the 1955 design flood peak discharge. kyr, thousand years; yr, years. (B) Return periods of flood peaks exceeding the design flood (red), 2011 (blue), 1927 (aqua), and 1937 (gray) Mississippi floods from 2020 to 2100, with 95% prediction intervals (shaded areas).",
+ "w": 1800,
+ "h": 663
+}

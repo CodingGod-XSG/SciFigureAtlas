@@ -1,0 +1,39 @@
+{
+ "id": "MY5GCKWCNG2JF",
+ "title": "Maximum amplitude and time of pre-industrial exceedance of global mean sea level (GMSL) and Antarctic ice volume minimum for global ice-sheet scenarios",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Paleoclimate",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Global mean sea level likely higher than present during the holocene",
+ "authors": "Creel RC, Austermann J, Kopp RE, Khan NS, Albrecht T, Kingslake J",
+ "url": "https://doi.org/10.1038/s41467-024-54535-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2A37E",
+  "#F8D5BD",
+  "#43B2AF",
+  "#3491A6",
+  "#AAE1BE",
+  "#65CAB0",
+  "#E47255",
+  "#CB3740"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Maximum amplitude and time of pre-industrial exceedance of global mean sea level (GMSL) and Antarctic ice volume minimum for global ice-sheet scenarios. Top row (A): prior probability distribution of model maxima and time each model first exceeds present levels, i.e. distribution without weighting by relative sea level (RSL) observations and Antarctic constraints. B Posterior distribution of (A). P(GMSLmax) denotes that probability that prior (A) or posterior (B) GMSL exceeded present levels. C Likelihood ratio, calculated as the ratio of (B) to (A), which represents the degree to which the data constraints have increased the likelihood of a given maximum GMSL. Bottom row (D/E/F): Prior distribution, posterior distribution, and likelihood ratio for Antarctic ice volumes. P(vol)min denotes that probability that prior (C) or posterior (D) Antarctic Ice Sheet volume was smaller than at present. Black line on colorbars for (C) and (F) denotes a likelihood ratio of 1, which indicates no increase in likelihood; Purple line on colorbars denotes the likelihood ratio of the probability that GMSL exceeded present levels or the Antarctic Ice Sheet was smaller than today; values higher than one indicate that exceedence or smaller-than-present volume are more likely in the posterior than the prior. Ice volumes are shown in GMSL equivalent units.",
+ "w": 1800,
+ "h": 1025
+}

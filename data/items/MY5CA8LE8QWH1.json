@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8LE8QWH1",
+ "title": "SO SST response under CO2 mitigation",
+ "types": [
+  "1001",
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Ocean"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Enhanced carbon loss in the Southern Ocean under mitigation scenarios",
+ "authors": "Lee H, Kug JS, Shin Y, Lee DG, Goris N, Fröb F, Tjiputra JF, Bourgeois T, Schwinger J",
+ "url": "https://doi.org/10.1126/sciadv.aee9228",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DC5D32",
+  "#67011E",
+  "#FDE3CC",
+  "#AA172B",
+  "#EA9271",
+  "#FBC9A0",
+  "#1E9E7F",
+  "#96C6DD"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "SO SST response under CO2 mitigation. (A and B) SST changes in the past 100-year average of each experiment (RS period), relative to the mean over the initial 5 years. The green dashed lines indicate the SO boundaries. (C) Temporal evolution of SST anomaly in the SO relative to the global mean in the NEG (solid line) and ZEC (dashed line) experiments. Lines represent the ensemble mean, and shading shows the interensemble spread (±1 std). A zero SO anomaly of SST changes (black line) indicates that the SO experiences the same SST change as the global ocean. Gray lines (right y axis) indicate the atmospheric CO2 concentration in NEGs (solid line) and ZECs (dashed line), respectively.",
+ "w": 1800,
+ "h": 1300
+}

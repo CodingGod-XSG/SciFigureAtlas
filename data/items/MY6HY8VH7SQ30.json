@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8VH7SQ30",
+ "title": "Our MAE architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "CVPR",
+ "year": 2022,
+ "paper": "Masked Autoencoders Are Scalable Vision Learners",
+ "authors": "Kaiming He, Xinlei Chen, Saining Xie, Yanghao Li, Piotr Dollár, Ross Girshick",
+ "url": "https://arxiv.org/abs/2111.06377",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A4DCDF",
+  "#EA7E73",
+  "#8E2F20",
+  "#CB3B2A",
+  "#EC5028",
+  "#5A120F",
+  "#B76F64",
+  "#904F47"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Figure 1. Our MAE architecture. During pre-training, a large random subset of image patches (e.g., 75%) is masked out. The encoder is applied to the small subset of visible patches. Mask tokens are introduced after the encoder, and the full set of encoded patches and mask tokens is processed by a small decoder that reconstructs the original image in pixels. After pre-training, the decoder is discarded and the encoder is applied to uncorrupted images (full sets of patches) for recognition tasks.",
+ "w": 1529,
+ "h": 856
+}

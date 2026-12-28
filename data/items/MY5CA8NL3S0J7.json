@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8NL3S0J7",
+ "title": "Schematic summary of potential upper-ocean and lower-atmosphere interaction processes near offshore wind farms",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Sea surface warming and ocean-to-atmosphere feedback driven by large-scale offshore wind farms under seasonally stratified conditions",
+ "authors": "Seo H, Sauvage C, Renkl C, Lundquist JK, Kirincich A",
+ "url": "https://doi.org/10.1126/sciadv.adw7603",
+ "fig": "Fig. 10",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#79D4E7",
+  "#D87374",
+  "#CC928C",
+  "#08A454",
+  "#95CAD0",
+  "#40368A",
+  "#1173B9",
+  "#C2F2F4"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Schematic summary of potential upper-ocean and lower-atmosphere interaction processes near offshore wind farms. (A) Without wind farms, stronger winds aloft and weaker near-surface winds generate vertical wind shear and atmospheric turbulent kinetic energy (TKE). In the ocean, downward surface heat flux warms the ocean, and vertical mixing redistributes heat by mixing warm near-surface waters with cooler subsurface waters entrained from below the mixed layer. (B) With wind farms in place, wake-induced turbulence enhances atmospheric TKE and raises the planetary boundary layer height (PBLH), while wind speeds at both hub height and near the surface are reduced. Weakened wind stress suppresses surface wave activity and wave-driven mixing, resulting in a shallower mixed layer and reduced entrainment cooling. This leads to warming of both the mixed layer temperature and the sea surface temperature. As the sea surface warming exceeds the near-surface air temperature warming, the surface heat flux becomes weakly and anomalously upward into the atmosphere. The resulting unstable stratification further enhances atmospheric TKE and PBLH. These destabilized atmospheric boundary layer conditions promote downward momentum transport, accelerating near-surface winds and partially offsetting wake-induced wind speed reductions.",
+ "w": 1800,
+ "h": 1852
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY572WYGBG55X",
+ "title": "Landscape forest gradient classes of the North American boreal",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2024,
+ "paper": "A shift in transitional forests of the North American boreal will persist through 2100",
+ "authors": "Montesano PM, Frost M, Li J, Carroll M, Neigh CSR, Macander MJ, Sexton JO, Frost GV",
+ "url": "https://doi.org/10.1038/s43247-024-01454-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#084520",
+  "#E87853",
+  "#130D82",
+  "#961F96",
+  "#BA6E5F",
+  "#E6EB28",
+  "#503487",
+  "#846741"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Landscape forest gradient classes of the North American boreal. Forest gradient classes shown for landscapes derived from level 8 hydrobasins intersecting the study domain (n = 16,559). These landscapes combine those associated with the taiga-tundra transition zone (TTE)22, with those of the boreal forest and a small set associated with adjacent tundra.",
+ "w": 1800,
+ "h": 1002
+}

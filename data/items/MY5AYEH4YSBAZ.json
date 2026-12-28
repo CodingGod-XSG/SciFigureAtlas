@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEH4YSBAZ",
+ "title": "JJAS precipitation anomalies from flat-continent sensitivity experiments",
+ "types": [
+  "0102",
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Precipitation"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "The role of the North American continent in strengthening the Asian summer monsoon",
+ "authors": "Chen L, Valdes PJ, Farnsworth A",
+ "url": "https://doi.org/10.1126/sciadv.adu8589",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B8E1E6",
+  "#FBEAC7",
+  "#77BDCF",
+  "#FFD279",
+  "#42639D",
+  "#ED834D",
+  "#A2552A"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "JJAS precipitation anomalies from flat-continent sensitivity experiments. Precipitation anomalies (millimeters per day, shading) show the effects of adding individual continents to the EuraIndAfr baseline: (A) North America (EuraIndAfrNA-EuraIndAfr), (B) South America (EuraIndAfrSA-EuraIndAfr), (C) Australia (EuraIndAfrAus-EuraIndAfr), (D) Antarctica (EuraIndAfrAnt-EuraIndAfr). Inset maps show global land-sea-mountain masks, where white shading highlights the landmass added in each sensitivity experiment.",
+ "w": 1800,
+ "h": 1850
+}

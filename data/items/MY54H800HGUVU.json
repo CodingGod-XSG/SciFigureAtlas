@@ -1,0 +1,37 @@
+{
+ "id": "MY54H800HGUVU",
+ "title": "Variability in bankfull discharge and daily streamflow across four climate regions: tropical, temperate, cold, and arid",
+ "types": [
+  "0505"
+ ],
+ "topics": [
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global estimation of bankfull river discharge reveals distinct flood recurrences across climate zones",
+ "authors": "Liu Y, Wortmann M, Hawker L, Neal J, Yin J, Santos MS, Anderson B, Boothroyd R, Nicholas A, Smith GS, Ashworth PJ, Cloke H, Gebrechorkos S, Leyland J, Zhang B,, et al",
+ "url": "https://doi.org/10.1038/s41467-026-76433-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8B2222",
+  "#68C1A6",
+  "#1F90FF",
+  "#F7D24A",
+  "#B8DFF2",
+  "#F6E1A2",
+  "#FF0202",
+  "#97D2C4"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Variability in bankfull discharge and daily streamflow across four climate regions: tropical, temperate, cold, and arid. a Probability density of the ratio between Mean Annual Flood (MAF) and bankfull discharge, shown for both observed (QBFobs) and estimated (QBFest) values across climate regions. b Cumulative flow duration curves showing daily discharge versus exceedance probability in four climate regions, based on 8519 gauges. Solid lines indicate the median; transparent ribbons show the 25–75th percentiles across all stations within each climate. The number of stations and coefficient of variation (CV) of streamflow are shown in the legend.",
+ "w": 1800,
+ "h": 820
+}

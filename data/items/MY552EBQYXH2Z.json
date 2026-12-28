@@ -1,0 +1,38 @@
+{
+ "id": "MY552EBQYXH2Z",
+ "title": "Classification of the precipitation regimes",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Precipitation",
+  "Evapotranspiration"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Climate change will affect global water availability through compounding changes in seasonal precipitation and evaporation",
+ "authors": "Konapala G, Mishra AK, Wada Y, Mann ME",
+ "url": "https://doi.org/10.1038/s41467-020-16757-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D73027",
+  "#FFFFBF",
+  "#ABD9E9",
+  "#4473B5",
+  "#FEE08B",
+  "#74ACD0",
+  "#FCAD62",
+  "#F36D44"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Classification of the precipitation regimes. a Spatial distribution of precipitation regimes based on the percentile (Pri) thresholds concept using mean apportionment entropy (AE) and annual precipitation P during the 1971–2000 reference period. b Percentage of land occupied by each regime. c Precipitation climatology of the spatially aggregated monthly rainfall climatology for regimes HPLAE, HPHAE, LPHAE, LPLAE. These regimes are selected as they represent boundary case scenarios. H, M, and L represent high moderate and low values, respectively.",
+ "w": 1800,
+ "h": 1724
+}

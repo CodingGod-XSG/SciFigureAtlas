@@ -1,0 +1,36 @@
+{
+ "id": "MY572X0DD4JZF",
+ "title": "The behaviour of TabPFN and a set of baselines on simple functions",
+ "types": [
+  "0906"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Accurate predictions on small data with a tabular foundation model",
+ "authors": "Hollmann N, Müller S, Purucker L, Krishnakumar A, Körfer M, Hoo SB, Schirrmeister RT, Hutter F",
+ "url": "https://doi.org/10.1038/s41586-024-08328-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B2D0E6",
+  "#FF7F10",
+  "#2178B4",
+  "#FEE2C8",
+  "#FECDA2",
+  "#7AAED2",
+  "#FDB26F",
+  "#F58E33"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The behaviour of TabPFN and a set of baselines on simple functions. In all plots, we use orange for the ground truth and blue for model predictions. a, Each column represents a different toy function, each having a single feature (along the x-axis) and a target (along the y-axis). TabPFN can model a lot of different functions, including noisy functions. b, TabPFN can model distributions over outputs out of the box, which is exemplified by predicting the light intensity pattern in a double-slit experiment after observing the positions of 1,000 photons.",
+ "w": 1800,
+ "h": 843
+}

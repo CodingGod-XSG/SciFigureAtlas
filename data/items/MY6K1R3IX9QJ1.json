@@ -1,0 +1,35 @@
+{
+ "id": "MY6K1R3IX9QJ1",
+ "title": "The strength of adaptative signals associated with host jumps decreases with broader viral host ranges",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2024,
+ "paper": "The evolutionary drivers and correlates of viral host jumps",
+ "authors": "Tan CCS, van Dorp L, Balloux F",
+ "url": "https://doi.org/10.1038/s41559-024-02353-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CD5454",
+  "#4F93CD",
+  "#A8C9E6",
+  "#80B1DA",
+  "#E6ACAC",
+  "#DA8383",
+  "#305270",
+  "#964343"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The strength of adaptative signals associated with host jumps decreases with broader viral host ranges. a,b, Distributions (Gaussian kernel densities and boxplots) of (a) minimum mutational distance and (b) minimum dN/dS for inferred host jump events and non-host jump controls on the logarithmic scale. Differences in distributions were assessed using two-sided Mann–Whitney U-tests. c,d, Scatterplots of the (c) minimum mutational distance and (d) minimum dN/dS for host jump and non-host jumps. Lines represent univariate linear regression smooths fitted on the data. We corrected for the effects of sequencing effort and viral family membership using Poisson regression models. The parameter estimates in these Poisson models and their statistical significance, as assessed using two-tailed Z-tests, after performing these corrections are annotated. For all panels, each data point represents the minimum distance or minimum dN/dS across all host jump or randomly selected non-host jump lineages in a single clique. Boxplot elements are defined as follows: centre line, median; box limits, upper and lower quartiles; whiskers, 1.5× interquartile range.",
+ "w": 1800,
+ "h": 1356
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY52K4TTTPS3I",
+ "title": "Examples of functional relationships",
+ "types": [
+  "0202"
+ ],
+ "topics": [],
+ "venue": "Nature Water",
+ "year": 2023,
+ "paper": "Functional relationships reveal differences in the water cycle representation of global water models",
+ "authors": "Gnann, Reinecke, Stein, Wada, Thiery, Müller Schmied",
+ "url": "https://doi.org/10.1038/s44221-023-00160-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A3611C",
+  "#DCC282",
+  "#82CDC1",
+  "#05846F",
+  "#369382",
+  "#59AA9B",
+  "#B2E3D8",
+  "#816A32"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Fig. 2 | Examples of functional relationships. a, Scatter plots between precipitation and groundwater recharge for PCR-GLOBWB and WaterGAP2. Owing to space constraints, we focus on a few examples with differing relationships. Scatter plots for all variable pairs are shown in Supplementary Figs. 15–20. Each dot represents one grid cell and is based on the 30-year average of each flux. Spearman rank correlations ρs measure the strength of the",
+ "w": 1800,
+ "h": 1959
+}

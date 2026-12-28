@@ -1,0 +1,37 @@
+{
+ "id": "MY552EH273BC9",
+ "title": "Maximum-likelihood phylogenetic tree of prokaryotic metagenome-assembled genomes (MAGs)",
+ "types": [
+  "0804"
+ ],
+ "topics": [
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Diversity and potential host-interactions of viruses inhabiting deep-sea seamount sediments",
+ "authors": "Yu M, Zhang M, Zeng R, Cheng R, Zhang R, Hou Y, Kuang F, Feng X, Dong X, Li Y, Shao Z, Jin M",
+ "url": "https://doi.org/10.1038/s41467-024-47600-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F89286",
+  "#FAD379",
+  "#FFFBB9",
+  "#B1DD69",
+  "#6ADDCA",
+  "#AA82C4",
+  "#F478D7",
+  "#7CA7D6"
+ ],
+ "hues": [
+  "yellow",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Maximum-likelihood phylogenetic tree of prokaryotic metagenome-assembled genomes (MAGs).The phylogenetic tree was inferred from the concatenated alignment of 120 bacterial or 122 archaeal single-copy marker genes. In the inter ring, clades are colored according to their annotated phylum, and the names of reference genomes and seamount sediment MAGs are presented in red and black text color, respectively. In the middle ring, MAGs from bacteria and archaea are in presented green or yellow, respectively. The numbers in the center ring and the size of triangles underneath indicate the number of seamount viral operational taxonomic units (vOTUs) predicted to infect corresponding MAGs. In the next outer ring, the stacked columns indicate the relative abundance of MAGs at different sampling sites. The outermost two rings show the completeness and contaminations of MAGs. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1361
+}

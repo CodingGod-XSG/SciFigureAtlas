@@ -1,0 +1,37 @@
+{
+ "id": "MY572X7JUVLN9",
+ "title": "Satellite-observed OLR tightly constrains present-day LW IRF of WMGHGs",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "A strong constraint on radiative forcing of well-mixed greenhouse gases",
+ "authors": "Feng J, Paynter D, Menzel R, Kramer R",
+ "url": "https://doi.org/10.1038/s41586-026-10289-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#002E49",
+  "#B85641",
+  "#009284",
+  "#AC8462",
+  "#FF0101",
+  "#7EC7C0",
+  "#E0A79E",
+  "#C88B7A"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Satellite-observed OLR tightly constrains present-day LW IRF of WMGHGs.OLR-constrained LW IRF owing to increases in the main WMGHG concentrations relative to 1850 is estimated using clear-sky-derived linear coefficients from GRTcode–ERA5 (ref. 47), global mean time series of OLR from CERES EBAF v4.2 (ref. 48) and global mean time series of WMGHG concentrations. LW IRF from all-sky GRTcode–ERA5 is shown as a dashed red curve. Error bars denote the uncertainty range (95% confidence interval) of the constrained LW IRF, arising from regression uncertainty, gas spectroscopy and CERES radiative flux uncertainty (Methods).",
+ "w": 1800,
+ "h": 759
+}

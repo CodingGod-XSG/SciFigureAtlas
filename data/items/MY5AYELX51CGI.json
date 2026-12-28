@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYELX51CGI",
+ "title": "Conceptual diagram of aerial rivers",
+ "types": [
+  "0703",
+  "0702"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Hydrological regimes and drainage systems of aerial rivers across South America",
+ "authors": "Weng W, Fu P, Hung HT, Tseng KC, Wang LP, Hsu YM, Lo MH, Costa L, Dubreuil V",
+ "url": "https://doi.org/10.1038/s41467-026-76303-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8EC197",
+  "#41A2CD",
+  "#BDD6F0",
+  "#50769C",
+  "#6DA6C0",
+  "#67A77E",
+  "#84B4D7",
+  "#20575E"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Conceptual diagram of aerial rivers. Aerial rivers are preferential pathways of moisture flow in the atmosphere. They are recharged by the evapotranspiration process in upwind regions and discharged by the precipitation process in downwind regions. Their integration into land-water management has traditionally been limited.",
+ "w": 1800,
+ "h": 965
+}

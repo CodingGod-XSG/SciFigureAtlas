@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0SWFRV04G",
+ "title": "Water extent changes from 1984–1999 to 2000–2018 on Type-H rivers (excluding Type-M (morphological dynamics) and Type-R (new reservoir-type rivers)",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Satellites reveal hotspots of global river extent change",
+ "authors": "Wu Q, Ke L, Wang J, Pavelsky TM, Allen GH, Sheng Y, Duan X, Zhu Y, Wu J, Wang L, Liu K, Chen T, Zhang W, Fan C, Yong B, Song C",
+ "url": "https://doi.org/10.1038/s41467-023-37061-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7FBC5F",
+  "#627DA6",
+  "#AD6B82",
+  "#5057C1",
+  "#79EB4A",
+  "#C04181",
+  "#2D3FD9",
+  "#68A287"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Water extent changes from 1984–1999 to 2000–2018 on Type-H rivers (excluding Type-M (morphological dynamics) and Type-R (new reservoir-type rivers).a The global map of water extent changes composited from the percentage of increase (PI, blue), the percentage of decrease (PD, red), and the percentage of generally stable (PGS, green) at the level-6 basin scale, with transparency of each color ranging from 0% to 100%. b The percentages of different classes (PGS, PD, and PI) aggregated in each continent.",
+ "w": 1800,
+ "h": 834
+}

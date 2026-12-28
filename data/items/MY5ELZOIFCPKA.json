@@ -1,0 +1,32 @@
+{
+ "id": "MY5ELZOIFCPKA",
+ "title": "Conceptual figure outlining the abiotic and biotic controls on forest structural complexity",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Global patterns and climatic controls of forest structural complexity",
+ "authors": "Ehbrecht M, Seidel D, Annighöfer P, Kreft H, Köhler M, Zemp DC, Puettmann K, Nilus R, Babweteera F, Willim K, Stiers M, Soto D, Boehmer HJ, Fisichelli N, Burnet, et al",
+ "url": "https://doi.org/10.1038/s41467-020-20767-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#72B97F",
+  "#52A861",
+  "#40864D",
+  "#877419"
+ ],
+ "hues": [
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Conceptual figure outlining the abiotic and biotic controls on forest structural complexity. Forest structural complexity increases with greater diversity of tree sizes and complementarity in crown architectures.",
+ "w": 1800,
+ "h": 1260
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEHX6JIJP",
+ "title": "Chemical properties of photo-produced (PP), photo-degraded (PD), and bio-degraded (BD) compounds",
+ "types": [
+  "0504",
+  "0503"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Photo-produced aromatic compounds stimulate microbial degradation of dissolved organic carbon in thermokarst lakes",
+ "authors": "Hu J, Kang L, Li Z, Feng X, Liang C, Wu Z, Zhou W, Liu X, Yang Y, Chen L",
+ "url": "https://doi.org/10.1038/s41467-023-39432-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A7D2E0",
+  "#47AAC7",
+  "#F48080",
+  "#6FA1B5",
+  "#E67362",
+  "#0381A6",
+  "#F8C9BA",
+  "#7BBCD0"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Chemical properties of photo-produced (PP), photo-degraded (PD), and bio-degraded (BD) compounds. The average modified aromaticity index (AImod) of PP, PD, and BD compounds of 10 lakes (a) and the AImod of each lake (b). The sampling sites of the ten lakes are Maqên County (MQ), Golog Tibetan Autonomous Prefecture (GL), Nyainrong County (NR), Seni District (SN), Madoi County (MD), Nagqu (NQ), Golmud (GM), Amdo County (AD), Yushu (YS) and Heihe River (HH). Insert box plots in panel (a) display the relative abundance of four types of BD compounds (i.e., Ali., aliphatic compounds, 2.0 ≥ H/C ≥ 1.5; Uns., highly unsaturated and phenolic compounds, AImod ≤ 0.50, H/C < 1.5; Pol., vascular plant-derived polyphenols, 0.66 ≥ AImod > 0.50; CA, combustion-derived polycyclic aromatics, AImod > 0.66). The whiskers illustrate the 1st and 99th percentiles, and the ends of the boxes represent the 25th and 75th quartiles (interquartile range). The horizontal lines inside each box show the mean (n = 10). Statistical significance was assessed using a two-tailed one-way ANOVA with significant effects indicated as *P < 0.05, **P < 0.01. Different lowercase letters indicate significant differences among respective groups based on two-sided tests for multiple comparisons by FDR corrections (P < 0.05). The black, blue, and pink number in panel (b) represents the median of the AImod of BD, PD, and PP compounds, respectively. A two-tailed Wilcoxon rank-sum test was used to assess the statistical significance in panel (b) with different letters indicating significant differences among the respective groups (P < 0.05).",
+ "w": 1800,
+ "h": 753
+}

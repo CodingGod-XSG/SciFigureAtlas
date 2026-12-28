@@ -1,0 +1,38 @@
+{
+ "id": "MY552EHYQ5FUU",
+ "title": "Hydrological energy budgets for small High Arctic streams",
+ "types": [
+  "0903"
+ ],
+ "topics": [
+  "Precipitation",
+  "Streamflow",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Emerging dominance of summer rainfall driving High Arctic terrestrial-aquatic connectivity",
+ "authors": "Beel CR, Heslop JK, Orwin JF, Pope MA, Schevers AJ, Hung JKY, Lafrenière MJ, Lamoureux SF",
+ "url": "https://doi.org/10.1038/s41467-021-21759-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5DA5C4",
+  "#3396B8",
+  "#0C71B8",
+  "#ED3236",
+  "#ED9A99",
+  "#3C6E9F",
+  "#A2C2DC",
+  "#7FABD2"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Hydrological energy budgets for small High Arctic streams. a Daily stream power records for a small, non-glacial High Arctic stream at the CBAWO (West river; 8 km2; 2003–2017) normalized to the first day of nival runoff and separated into annual hydrological regimes; (1) nival-dominated regime with little-to-no hydrological response to summer/fall rainfall inputs (skewed distribution; black/gray; n = 8); and (2) nival- and pluvial-dominated hydrological regime (multimodal distribution; blue; n = 4). b Cumulative mean daily stream power (% of the total annual stream power) for the same annual hydrological regimes. In all years, 49 ± 15% of the annual available stream power is expended in the first ten days of freshet and 74 ± 13 % is expended during the full nival period (22 ± 5 days). In warmer wetter years with proportionately more pluvial discharge (blue) we observe a transition in the timing and magnitude of fluvial energy to later in the summer thaw season. In these years, pluvial runoff expended 25 ± 12% of the annual stream power budget during the summer and fall shoulder seasons. Baseflow periods had the lowest stream powers expending <5% of the annual stream power budget.",
+ "w": 1472,
+ "h": 1313
+}

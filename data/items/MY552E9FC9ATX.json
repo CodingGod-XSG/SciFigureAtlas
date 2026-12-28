@@ -1,0 +1,33 @@
+{
+ "id": "MY552E9FC9ATX",
+ "title": "Distribution of glacier area by terminus type across RGI 6.0 world regions",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global-scale variability of glacier velocity and mass loss across terminus environments",
+ "authors": "Mallalieu J, Carrivick JL, Huss M, Barr ID, Barrand NE, Raby CL",
+ "url": "https://doi.org/10.1038/s41467-026-78654-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E78B66",
+  "#78ADD2",
+  "#9D79C1",
+  "#97D8C4"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Distribution of glacier area by terminus type across RGI 6.0 world regions. Discs illustrate the proportion of glacier area draining to land-, lake-, marine- and shelf-termini. Disc area is scaled to represent the total glacier area in each corresponding region. Glacier locations are shown in black. Values in square brackets correspond to RGI region numbers. Glacier areas from the RGI Consortium20.",
+ "w": 1800,
+ "h": 1137
+}

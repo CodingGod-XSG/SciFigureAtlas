@@ -1,0 +1,38 @@
+{
+ "id": "MY572X84SNEHV",
+ "title": "Southern Ocean sea ice anomalies from 2005 to 2022",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Ocean"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Wind-triggered Antarctic sea-ice decline preconditioned by thinning Winter Water",
+ "authors": "Spira T, du Plessis M, Haumann FA, Giddy I, Narayanan A, Silvano A, Swart S",
+ "url": "https://doi.org/10.1038/s41558-026-02601-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ACD2E5",
+  "#86BBD7",
+  "#F2B396",
+  "#FBDAC7",
+  "#579CC5",
+  "#3075AF",
+  "#E08068",
+  "#CC5A4D"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Southern Ocean sea ice anomalies from 2005 to 2022.a, Southern Ocean zonal mean of monthly SIA anomalies relative to the period 2005–2022. The thin dashed curve shows the mean 15% SIC and the vertical dashed black line denotes the transition from high SIA to low SIA (August 2015). b–d, The mean SIC anomaly from January 2005 to December 2011 (b), January 2012 to August 2015 (c) and September 2015 to December 2021 (d), respectively. Basemaps in b–d generated with Cartopy using data from Natural Earth and Openstreetmap under an Open Data Commons Open Database License (https://opendatacommons.org/licenses/odbl).",
+ "w": 1800,
+ "h": 1112
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY6HY8V1FU9HG",
+ "title": "Multi-Dataset Training",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "CVPR",
+ "year": 2025,
+ "paper": "AnySat: One Earth Observation Model for Many Resolutions, Scales, and Modalities",
+ "authors": "Guillaume Astruc, Nicolas Gonthier, Clement Mallet, Loic Landrieu",
+ "url": "https://arxiv.org/abs/2412.14123",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEDC7D",
+  "#6C8B44",
+  "#85E279",
+  "#06CB02",
+  "#A434F7",
+  "#F30732",
+  "#A2AFFD",
+  "#FB8C03"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Figure 1. Multi-Dataset Training. For the first time, a single model can be pretrained simultaneously on a collection of Earth Observation datasets with heterogeneous resolutions, scales, and modalities. The resulting model can be fine-tuned to achieve state-of-the-art results for a wide variety of data types and tasks.",
+ "w": 1506,
+ "h": 1583
+}

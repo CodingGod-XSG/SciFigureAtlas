@@ -1,0 +1,38 @@
+{
+ "id": "MY572WYY4S5PO",
+ "title": "Scatterplot of self versus peer perceptions of four future climate outcomes",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2024,
+ "paper": "Perceptions of carbon dioxide emission reductions and future warming among climate experts",
+ "authors": "Wynes S, Davis SJ, Dickau M, Ly S, Maibach E, Rogelj J, Zickfeld K, Matthews HD",
+ "url": "https://doi.org/10.1038/s43247-024-01661-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F99584",
+  "#F9AEA0",
+  "#5287B4",
+  "#7EA7C1",
+  "#37648B",
+  "#8B4789",
+  "#CD4F3A",
+  "#E0A5DE"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Scatterplot of self versus peer perceptions of four future climate outcomes. a Estimates of maximum warming by 2100 (°C). b Estimates of likelihood of 3 °C as a percentage. c Estimates of year of net zero CO2. d Estimates of CO2 removal in 2050 (GtCO2/year). One value in (a) with maximum warming of 10 °C not visible.",
+ "w": 1800,
+ "h": 1544
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4TURG47V",
+ "title": "Average functional relationships among precipitation and three key water fluxes",
+ "types": [
+  "0904",
+  "0204"
+ ],
+ "topics": [
+  "Precipitation",
+  "Groundwater"
+ ],
+ "venue": "Nature Water",
+ "year": 2023,
+ "paper": "Functional relationships reveal differences in the water cycle representation of global water models",
+ "authors": "Gnann, Reinecke, Stein, Wada, Thiery, Müller Schmied",
+ "url": "https://doi.org/10.1038/s44221-023-00160-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#319988",
+  "#99D4C9",
+  "#E1CC99",
+  "#B27D47",
+  "#118572",
+  "#A56523",
+  "#BC9771",
+  "#6FB2A7"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Fig. 3 | Average functional relationships among precipitation and three key water fluxes. Average functional relationships based on models and benchmark datasets among precipitation P and actual evapotranspiration Ea, groundwater recharge R and total runoff Q, respectively. The coloured lines represent one model each, the grey-black lines represent different observational datasets, labelled on the outer-right panels. The MacDonald groundwater recharge dataset 250 500 750 P (mm yr–1) 0 1,000 P (mm yr–1)",
+ "w": 1800,
+ "h": 1132
+}

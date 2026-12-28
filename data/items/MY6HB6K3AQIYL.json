@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6K3AQIYL",
+ "title": "Architecture of the GLUE framework",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Biotechnology",
+ "year": 2022,
+ "paper": "Multi-omics single-cell data integration and regulatory inference with graph-linked embedding",
+ "authors": "Cao ZJ, Gao G",
+ "url": "https://doi.org/10.1038/s41587-022-01284-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#84AD6A",
+  "#C0D6A7",
+  "#D7B784",
+  "#8A71A3",
+  "#A0C287",
+  "#E59033",
+  "#7B518E",
+  "#A47642"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Architecture of the GLUE framework. Denoting unpaired data from three omics layer as X1∈RN1×V1,X2∈RN2×V2,X3∈RN3×V3, where N1, N2, N3 are cell numbers, and V1,V2,V3 are sets of omics features in each layer, GLUE uses omics-specific variational autoencoders to learn low-dimensional cell embeddings U1, U2, U3 from each omics layer. The data dimensionality and generative distribution can differ across layers, but the embedding dimension m is shared. To link the omics-specific data spaces, GLUE makes use of prior knowledge about regulatory interactions in the form of a guidance graph G=V,E, where vertices V=V1∪V2∪V3 are omics features. A graph variational autoencoder is used to learn feature embeddings V=V1⊤,V2⊤,V3⊤⊤ from the prior knowledge-based guidance graph, which are then used in data decoders to reconstruct omics data via inner product with cell embeddings, effectively linking the omics-specific data spaces to ensure a consistent embedding orientation. Last, an omics discriminator D is used to align the cell embeddings of different omics layers via adversarial learning. ϕ1,ϕ2,ϕ3,ϕG represent learnable parameters in data and graph encoders. θ1,θ2,θ3,θG represent learnable parameters in data and graph decoders. ψ represents learnable parameters in the omics discriminator.",
+ "w": 1800,
+ "h": 1261
+}

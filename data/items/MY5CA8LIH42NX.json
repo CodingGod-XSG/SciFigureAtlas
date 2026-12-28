@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8LIH42NX",
+ "title": "The Standardized Runoff Index (SRI) as an indicator of (a) short-term hydrological drought using 1-month (April 2016) ag",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Water Resources",
+  "Drought"
+ ],
+ "venue": "Scientific Data",
+ "year": 2017,
+ "paper": "A land data assimilation system for sub-Saharan Africa food and water security applications",
+ "authors": "McNally A, Arsenault K, Kumar S, Shukla S, Peterson P, Wang S, Funk C, Peters-Lidard CD, Verdin JP",
+ "url": "https://doi.org/10.1038/sdata.2017.12",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBCBB8",
+  "#F38368",
+  "#B4DDEC",
+  "#2DABD1",
+  "#BF2127",
+  "#04688E",
+  "#76C3DB",
+  "#EDA592"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The Standardized Runoff Index (SRI) as an indicator of (a) short-term hydrological drought using 1-month (April 2016) aggregation, and (b) long-term hydrological drought using 24-month aggregation. Much of Southern Africa has been experiencing below average moisture conditions for at least 2 years, which is impacting reservoir water supplies.",
+ "w": 1800,
+ "h": 1042
+}

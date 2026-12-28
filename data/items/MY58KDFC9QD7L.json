@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDFC9QD7L",
+ "title": "Seasonal dynamics of CH4 emissions and wetland inundation across the Lake Chad region",
+ "types": [
+  "0903",
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Flood",
+  "Precipitation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Unveiling cascading lag effects of wetland methane emissions: Evidence from Lake Chad in Africa",
+ "authors": "Liu R, Zhang G, Liu M, Peng S, van der A R, van Weele M, Schneising O, Yang J, Wu Y, Huijnen V, Buchwitz M, Fan C, Zhao Z, Zuo X, Dong J, Xiao X",
+ "url": "https://doi.org/10.1126/sciadv.adx9866",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9D7B0",
+  "#5C989C",
+  "#FBBD85",
+  "#F9994F",
+  "#AFDBB2",
+  "#1D8340",
+  "#A33809",
+  "#87C791"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Seasonal dynamics of CH4 emissions and wetland inundation across the Lake Chad region. (A) Time series of monthly CH4 emissions (teragrams per month) derived from TROPOMI, ORCHIDEE-MICT, LPJ-wsl, the ensemble of WetCHARTs v1.3.3, and McNorton et al. (61). (B) Time series of monthly inundation extent from this study, process-based models (LPJ-wsl and ORCHIDEE-MICT), and precipitation from the Global Precipitation Measurement IMERG Final version 07. (C) Time series of monthly water levels measured at site 1 (14.71°E, 12.72°N), site 2 (14.45°E, 13.03°N) from DAHITI, and site 3 (13.33°E, 14.17°N) from Hydroweb (https://hydroweb.next.theia-land.fr/). Site locations are denoted in the first panel of (D). (D and E) Spatial patterns of bimonthly average CH4 emissions and wetland inundation fractions in 2019 at a 0.2° resolution. The wetland inundation area represents the sum of open water and inundated vegetation, aggregated from 10 m to the 0.2° grid scale. In (B) and (C), circles indicate the timing of peak methane emissions, precipitation, and local water level. The gray arrow represents the time lag between the peak in local water level and the peak in upstream river water level.",
+ "w": 1800,
+ "h": 1314
+}

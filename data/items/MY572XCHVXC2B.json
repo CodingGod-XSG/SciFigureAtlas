@@ -1,0 +1,37 @@
+{
+ "id": "MY572XCHVXC2B",
+ "title": "Comparison of leakage emissions reduction potentials under different policy scenarios",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Neglected carbon leakage across global metal recycling supply chains",
+ "authors": "Xia Q, Chepeliev M, Sun X, Wang P, Ma S, Zheng H, Guan D, Meng J",
+ "url": "https://doi.org/10.1038/s41586-026-11371-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B79BD3",
+  "#966BBD",
+  "#D42D2B",
+  "#EDA785",
+  "#F88017",
+  "#FDD8B8",
+  "#DF7BBF",
+  "#DA815E"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Comparison of leakage emissions reduction potentials under different policy scenarios. a–d, Global leakage emissions associated with metal recycling over time under Baseline and 3,500 unique policy pathways. Thin lines represent 500 sampled scenarios for each policy category, except for Baseline. Thick lines show median values. e–h, Distributions of global leakage emissions in 2035 by policy category. The shaded areas show kernel density estimates. The box plots display interquartile ranges, with whiskers extending to the 90% uncertainty range (5th–95th percentiles). The horizontal lines within boxes indicate medians. The leakage emissions index is defined as absolute leakage emissions in a given year divided by the corresponding value in 2025, such that 2025 is normalized to 1. Values greater than 1 indicate higher absolute leakage emissions than in 2025, whereas values below 1 indicate lower leakage emissions. Baseline is shown as a single reference trajectory so that the spread across policy ensembles reflects uncertainty associated with alternative policy settings. Policy scenarios are defined as follows: EffiRecycle, improved recycling process efficiency; DecarbRecycle, cleaner energy supply for recycling processes; SupplyBundle, combined EffiRecycle and DecarbRecycle; FirmBehaviour, smarter product design and extended metal lifetimes; ConsumerBehaviour, reduced metal and metal-intensive consumption; DemandBundle, combined FirmBehaviour and ConsumerBehaviour; FullBundle, all supply- and demand-side measures. See Supplementary Table 18 for detailed scenario description and assumptions.",
+ "w": 1800,
+ "h": 2349
+}

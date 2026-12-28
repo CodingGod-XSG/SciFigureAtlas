@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0SVTLCXZH",
+ "title": "Correlation relationship between Palmer Drought Severity Index (PDSI) and various rainfall-related variables in the upst",
+ "types": [
+  "0206"
+ ],
+ "topics": [
+  "Precipitation",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Rising rainfall intensity induces spatially divergent hydrological changes within a large river basin",
+ "authors": "Wu Y, Yin X, Zhou G, Bruijnzeel LA, Dai A, Wang F, Gentine P, Zhang G, Song Y, Zhou D",
+ "url": "https://doi.org/10.1038/s41467-023-44562-8",
+ "fig": "Fig. 10",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F67A48",
+  "#F8CBAD",
+  "#2F3A94",
+  "#80B6D5",
+  "#D9362A",
+  "#AD0119",
+  "#BBE0EC",
+  "#FBBA70"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Correlation relationship between Palmer Drought Severity Index (PDSI) and various rainfall-related variables in the upstream (upper right-hand panel) and downstream (lower left-hand panel) parts of the West River Basin. Blue upward arrows refer to an upward trend for a specific variable, while the opposite is indicated by red downward arrows. Filled triangles indicate a statistically significant trend. The color and size of a circle refer to the correlation coefficient between PDSI and a specific variable, with red and blue indicating positive and negative significant correlations, respectively, and a black cross for non-significance. Source data are provided as a Source Data file.",
+ "w": 1523,
+ "h": 1547
+}

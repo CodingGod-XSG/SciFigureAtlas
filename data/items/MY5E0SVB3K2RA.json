@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0SVB3K2RA",
+ "title": "Attribution of future groundwater recharge",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Groundwater",
+  "Precipitation",
+  "Snow & Ice",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Divergent effects of climate change on future groundwater availability in key mid-latitude aquifers",
+ "authors": "Wu WY, Lo MH, Wada Y, Famiglietti JS, Reager JT, Yeh PJ, Ducharne A, Yang ZL",
+ "url": "https://doi.org/10.1038/s41467-020-17581-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#038FB4",
+  "#04AB97",
+  "#0940E2",
+  "#0618F0",
+  "#056AD4",
+  "#296398",
+  "#5929B2",
+  "#902382"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Attribution of future groundwater recharge. Attribution of future groundwater recharge to three climate-driven factors (rainfall, snowmelt, and evapotranspiration (ET)), as derived from the regression based on CESM-LE projections (2006−2010) under the business-as-usual scenario (RCP8.5). The color in the triangle quantifies the relative contribution of each factor based on relative hue in red (snowmelt), green (ET), and blue (rainfall). Aquifer-averaged results are labeled on the triangle using the aquifer index shown in Fig. 2. For example, the results of Guarani (6) is snowmelt: 0.0, ET: 0.4, rainfall:0.6. Three contributions are separated and shown in Supplementary Fig. 11 in a single-color scale.",
+ "w": 1800,
+ "h": 776
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY572WYQTK0TW",
+ "title": "Structure of the NeuralGCM model",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Neural general circulation models for weather and climate",
+ "authors": "Kochkov D, Yuval J, Langmore I, Norgaard P, Smith J, Mooers G, Klöwer M, Lottes J, Rasp S, Düben P, Hatfield S, Battaglia P, Sanchez-Gonzalez A, Willson M, Bren, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07744-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF1CD",
+  "#97B9DE",
+  "#9A1C22",
+  "#BE776D",
+  "#7B97BB",
+  "#B5D1F7",
+  "#D44E2E",
+  "#F0A295"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Structure of the NeuralGCM model. a, Overall model structure, showing how forcings Ft, noise zt (for stochastic models) and inputs yt are encoded into the model state xt. The model state is fed into the dynamical core, and alongside forcings and noise into the learned physics module. This produces tendencies (rates of change) used by an implicit–explicit ordinary differential equation (ODE) solver to advance the state in time. The new model state xt+1 can then be fed back into another time step, or decoded into model predictions. b, The learned physics module, which feeds data for individual columns of the atmosphere into a neural network used to produce physics tendencies in that vertical column.",
+ "w": 1800,
+ "h": 829
+}

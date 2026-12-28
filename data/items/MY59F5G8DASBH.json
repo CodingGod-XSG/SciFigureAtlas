@@ -1,0 +1,36 @@
+{
+ "id": "MY59F5G8DASBH",
+ "title": "Differences between the 2010 harmonized global maps of above and belowground biomass carbon density and those of the IPCC Tier-1 product by Ruesch and Gibbs for 2000",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Harmonized global maps of above and belowground biomass carbon density in the year 2010",
+ "authors": "Spawn SA, Sullivan CC, Lark TJ, Gibbs HK",
+ "url": "https://doi.org/10.1038/s41597-020-0444-4",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C5E3A0",
+  "#C3237C",
+  "#F3BAD6",
+  "#E69AC0",
+  "#A6D07A",
+  "#DCF1BD",
+  "#C3508C",
+  "#CD86A9"
+ ],
+ "hues": [
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Differences between the 2010 harmonized global maps of above and belowground biomass carbon density and those of the IPCC Tier-1 product by Ruesch and Gibbs for 2000. Comparisons of AGBC (a) and BGBC (b) maps are shown separately. Negative values indicate that the circa 2010 estimates are comparatively lower while positive values indicate higher estimates.",
+ "w": 1800,
+ "h": 2328
+}

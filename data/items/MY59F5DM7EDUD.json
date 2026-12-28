@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5DM7EDUD",
+ "title": "Probability density distribution of promising technologies in different periods",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Assessing the energy transition in China towards carbon neutrality with a probabilistic framework",
+ "authors": "Zhang S, Chen W",
+ "url": "https://doi.org/10.1038/s41467-021-27671-0",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EC7867",
+  "#6C7EA5",
+  "#79CCDF",
+  "#3FB7A5",
+  "#F5B49F",
+  "#95C7C3",
+  "#20A296",
+  "#346277"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Probability density distribution of promising technologies in different periods. Figure shows the kernel density estimation results for the PV power installed capacity (unit: TW), wind power installed capacity (unit: TW), annual energy storage technology usage (unit: PWh), BECCS power installed capacity (unit: GW), thermal power with CCS installed capacity (unit: GW) and nuclear power installed capacity (unit: GW). The black line in the graph represents the first quantile, intermediate range (IQR), and third quantile for all the cases. PV photovoltaic, BECCS bioenergy with carbon capture and storage, CCS carbon capture and storage.",
+ "w": 1800,
+ "h": 1196
+}

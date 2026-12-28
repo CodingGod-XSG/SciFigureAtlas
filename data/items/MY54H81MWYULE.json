@@ -1,0 +1,37 @@
+{
+ "id": "MY54H81MWYULE",
+ "title": "Global GDE map.a, Global map shows GDE area density at 30 arcsecond resolution (roughly 1 km grids)",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Groundwater-dependent ecosystem map exposes global dryland protection needs",
+ "authors": "Rohde MM, Albano CM, Huggins X, Klausmeyer KR, Morton C, Sharman A, Zaveri E, Saito L, Freed Z, Howard JK, Job N, Richter H, Toderich K, Rodella AS, Gleeson T,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07702-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6BE67",
+  "#1F950B",
+  "#CBB359",
+  "#569A25",
+  "#85814A",
+  "#93A841",
+  "#667038",
+  "#A6955D"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Global GDE map.a, Global map shows GDE area density at 30 arcsecond resolution (roughly 1 km grids). Call-out circles show binary GDE classification at the full 1 arcsecond resolution (roughly 30 m grids). Bar plot (bottom left) shows GDE surface area distribution across continents. AS, Asia; AF, Africa; OC, Oceania; SA, South America; NA, North America; EU, Europe. b–g, Regional maps shown at the full 1 arc second resolution for the western USA (b), central Argentina and Chile (c), the central Sahel region (d), southern Africa (e), central Asia (f) and eastern Australia (g). The global map is shown in the Robinson projection whereas all panel insets are shown in geographic projection (latitude and longitude) referenced to the World Geodetic System (WGS) 1984 datum. An interactive version of the full resolution map is available at https://codefornature.projects.earthengine.app/view/global-gde.",
+ "w": 1800,
+ "h": 1190
+}

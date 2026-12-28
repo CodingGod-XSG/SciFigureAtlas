@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R2XFBBAH",
+ "title": "Benefit-cost analysis of the buyout program",
+ "types": [
+  "0501",
+  "0702"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Does government-assisted relocation help households",
+ "authors": "Young R",
+ "url": "https://doi.org/10.1126/sciadv.aef4602",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A6CEE0",
+  "#1A75BB",
+  "#F8E4B0",
+  "#F6921C",
+  "#50B44E",
+  "#2B8442",
+  "#E51C22",
+  "#EDB423"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Benefit-cost analysis of the buyout program. (A) Illustration of the three alternative assumptions regarding realized reductions in flood-risk exposure. Scenario 1 (“Full program-induced relocation”) attributes all observed relocation to buyout participation. Scenario 2 (“Estimated move effect”) scales benefits using the estimated cumulative treatment effect on residential mobility. Scenario 3 (“Estimated SFHA exit effect”), the preferred specification, scales benefits using the estimated cumulative treatment effect on no longer residing in an SFHA, allowing incomplete reductions in realized flood-risk exposure. Gray arrows and houses indicate background mobility not attributed to buyout participation. (B) Monte Carlo distributions of benefit-cost ratios under each scenario, with deterministic point estimates under preferred assumptions shown for comparison. Boxes represent interquartile ranges, whiskers represent 5th to 95th percentile intervals, filled points denote median simulated benefit-cost ratios, and open diamonds denote deterministic benefit-cost ratios. Simulations incorporate uncertainty in treatment effects, acquisition and implementation costs, discount rates, disaster assistance expenditures, and other model assumptions. The dashed vertical line indicates a benefit-cost ratio of 1.",
+ "w": 1595,
+ "h": 2045
+}

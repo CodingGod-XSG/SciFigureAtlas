@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEIOK62ZV",
+ "title": "Riverine TN loads across the CONUS calculated by the LOADEST program",
+ "types": [
+  "0103",
+  "0106"
+ ],
+ "topics": [
+  "River & Basin",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "A dataset of riverine nitrogen yield across watersheds in the Conterminous United States",
+ "authors": "Wang Y, Zhang X, Zhao K",
+ "url": "https://doi.org/10.1038/s41597-024-03552-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6B066",
+  "#F47C45",
+  "#E8B794",
+  "#84A3C4",
+  "#F5D2B9",
+  "#A6C3E0",
+  "#D73B2D",
+  "#D29382"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Riverine TN loads across the CONUS calculated by the LOADEST program. Points represent the average TN loads at USGS stations, which are further linearly interpolated along the mainstem of the flowlines (i.e., the longest flow path in each HUC8) to show the changes in TN loads along river networks. Due to the skewness of the data toward high values, we applied a logarithmic transformation (ln1+x,where x is the TN load) for visualization purpose.",
+ "w": 1800,
+ "h": 1100
+}

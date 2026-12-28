@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDGDX0LLX",
+ "title": "Taylor plots for comparisons between CHELSA_EarthEnv (CHELSA), PRISM, CHIRPS, MSWEP, and WorldClim with GHCN-D observati",
+ "types": [
+  "0906"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Scientific Data",
+ "year": 2021,
+ "paper": "Global daily 1 km land surface precipitation based on cloud cover-informed downscaling",
+ "authors": "Karger DN, Wilson AM, Mahony C, Zimmermann NE, Jetz W",
+ "url": "https://doi.org/10.1038/s41597-021-01084-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#21918C",
+  "#3B538A",
+  "#FFA401",
+  "#440253",
+  "#CDAC02",
+  "#7AAEB6",
+  "#F7DD9E",
+  "#7173A0"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Taylor plots for comparisons between CHELSA_EarthEnv (CHELSA), PRISM, CHIRPS, MSWEP, and WorldClim with GHCN-D observations for the continental United States from 2003–2016. The left plot is based on the comparison of daily values. Each dot represents a month. Here PRISM performs best, with MSWEP, CHELSA and CHIRPS following in that order. The plot on the right shows the performance of monthly climatological means (2003–2016). Here the aggregation of precipitation values leads to an increase in performance of all models with PRISM still showing the highest performance, with CHELSA, MSWEP, and CHIRPS performing equally well. The WorldClim monthly timeseries does not perform well with low correlation and a high standard deviation.",
+ "w": 1800,
+ "h": 983
+}

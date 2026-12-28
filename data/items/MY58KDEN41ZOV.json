@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDEN41ZOV",
+ "title": "Emission curves, literature and database carbon footprint values and 2022 supply chain for lithium carbonate, nickel sulfate and cobalt sulfate equivalent",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Carbon footprint distributions of lithium-ion batteries and their materials",
+ "authors": "Peiseler L, Schenker V, Schatzmann K, Pfister S, Wood V, Schmidt T",
+ "url": "https://doi.org/10.1038/s41467-024-54634-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DE7975",
+  "#F4AF20",
+  "#0197A1",
+  "#B81824",
+  "#097C3C",
+  "#F0E377",
+  "#3F3E8A",
+  "#73ADA9"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Emission curves, literature and database carbon footprint values and 2022 supply chain for lithium carbonate, nickel sulfate and cobalt sulfate equivalent. a, d, g Emission curves for lithium, nickel, and cobalt. Coloured bar segments correspond to modelled data sources, solid grey to literature-based data sources, and dotted grey to imputation-based data sources. Production volumes on the x axis are indicated in chemical equivalents, i.e., encompassing all intermediate products that could be refined to battery-grade chemicals. All sulfate products are in their anhydrous form. Whiskers indicate the minimum and maximum values. b, e, h Literature, report and database (ecoinvent 3.9.1 and GREET 2021) values. Horizontal lines indicate respective medians. See Supplementary Note 4 for the underlying review work. c, f, i Doughnut charts of global 2022 battery-specific supply curves, i.e., encompassing all intermediate products that could be refined to battery-grade chemicals. Inner rings refer to country mining shares, while outer rings indicate deposit types and data coverage. Dotted bar segments refer to imputed data, and chequered segments indicate no data availability. Country acronyms: AR Argentina, AU Australia, BR Brazil, CA Canada, CL Chile, CN China, DRC Democratic Republic of the Congo, ID Indonesia, NC New Caledonia (sui generis collectivity of France), PH Philippines, RU Russia, US United States of America, ZA South Africa, ZW Zimbabwe. Other acronyms: SSH Stratiform sediment-hosted Cu-Co deposits. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 2055
+}

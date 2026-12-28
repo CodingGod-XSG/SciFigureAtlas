@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8MW4KZSY",
+ "title": "Conceptual scheme of pressure-induced leakage of DOC",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Ocean",
+  "Carbon & Emissions",
+  "Snow & Ice"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Hydrostatic pressure induces strong leakage of dissolved organic matter from \"marine snow\" particles",
+ "authors": "Stief P, Niggemann J, Bligh M, Buck-Wiese H, Wünsch U, Steinke M, Hehemann JH, Glud RN",
+ "url": "https://doi.org/10.1126/sciadv.aec5677",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BA8721",
+  "#5997D2",
+  "#092C6C",
+  "#A7CF8E",
+  "#4075B1",
+  "#2D5B98",
+  "#9DC3DE",
+  "#625D22"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Conceptual scheme of pressure-induced leakage of DOC.At the ocean surface, primary producers (e.g., diatoms) fix carbon dioxide (CO2) into organic carbon that sustains the marine food web. Living and dead organisms represent particulate organic carbon (POC), some of which sinks down the water column as marine snow particles. The vertical POC export via the gravitational biological carbon pump is strongly attenuated because of microbial degradation and metazoan grazing, which produces CO2. If this process occurs close to the ocean surface, then CO2 is fixed again by primary producers or diffuses back into the atmosphere. POC degradation in the deep ocean proceeds at lower rates, and the CO2 produced is trapped below the sequestration depth (dashed line) for >100 years. Only a minor fraction of the sinking POC feeds the benthic POC pool and is sequestered in the seabed. At the high-pressure levels prevailing in the deep ocean, primary producers (e.g., diatoms) associated with fast-sinking “marine snow” particles leak DOC, some of which is metabolized by the pelagic microbiome of the deep ocean to form CO2 and/or diverse new DOC compounds (DOCxyz), the latter ones feeding the persistent pelagic DOC pool. Leaked DOC may thus be trapped as CO2 and/or DOCxyz below the sequestration depth for >100 years.",
+ "w": 1595,
+ "h": 1132
+}

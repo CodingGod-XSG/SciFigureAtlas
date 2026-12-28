@@ -1,0 +1,30 @@
+{
+ "id": "MY6CTDFLYG69M",
+ "title": "Study Overview. a The proposed approach combines open-source components, commercially available tools, and infrastructur",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "End-to-end reproducible AI pipelines in radiology using the cloud",
+ "authors": "Bontempi D, Nuernberg L, Pai S, Krishnaswamy D, Thiriveedhi V, Hosny A, Mak RH, Farahani K, Kikinis R, Fedorov A, Aerts HJWL",
+ "url": "https://doi.org/10.1038/s41467-024-51202-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B18292",
+  "#81A3B1",
+  "#95B180"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Study Overview. a The proposed approach combines open-source components, commercially available tools, and infrastructure being established by the US National Cancer Institute to implement reproducible image analysis workflows. b We implemented two cloud-based pipelines from the AI in radiology literature (Hosny et al. for Use Case I and Pai et al. for Use Case II), showcasing how the proposed workflow can be used to validate and extend previous studies. For both use cases, we used cloud-hosted data cohorts from the Imaging Data Commons (IDC), and components from the Google Cloud Platform to provision preconfigured GPU-enabled resources for the execution of AI pipelines and their evaluation, including performance, statistical, and survival analysis. The combination of these different tools ensures easily accessible end-to-end pipelines that can be run, inspected, and easily referenced in all of their components. Credit (icons): FlatIcon.",
+ "w": 1800,
+ "h": 1679
+}

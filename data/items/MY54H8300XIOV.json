@@ -1,0 +1,40 @@
+{
+ "id": "MY54H8300XIOV",
+ "title": "Risk map of Antarctic ice catchment basins",
+ "types": [
+  "1001",
+  "0203"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Temperature & Heat",
+  "River & Basin"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Mapping tipping risks from Antarctic ice basins under global warming",
+ "authors": "Winkelmann R, Garbe J, Donges JF, Albrecht T",
+ "url": "https://doi.org/10.1038/s41558-025-02554-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1B629E",
+  "#2A82A5",
+  "#E7D3A4",
+  "#253984",
+  "#D4B97C",
+  "#C59A4F",
+  "#459FAC",
+  "#F8E4C3"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Risk map of Antarctic ice catchment basins. Map of Antarctica showing the 18 ice-sheet drainage basins as used in this analysis (thin black lines; ref. 84) as well as their sea-level potential (in metres sea-level equivalent, m SLE), illustrated by the size of the respective circles. Nested circles show the critical temperature levels at which the strongest ice loss occurs in the model simulations (circle colour) as well as the fraction of ice volume lost in the long term upon transgression of those thresholds with respect to the initial ice volume of the basin (circle size). Background shading shows the bedrock topography (tan–brown above sea level, white–blue below sea level); ice shelves are highlighted by grey shading. AP, Antarctic Peninsula. Observed Antarctic topography from the Bedmap2 dataset (ref. 95).",
+ "w": 1800,
+ "h": 1902
+}

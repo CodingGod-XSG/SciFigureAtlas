@@ -1,0 +1,35 @@
+{
+ "id": "MY6K1R34JX22X",
+ "title": "Plasma pTau217 concentrations in different age groups",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Prevalence of Alzheimer's disease pathology in the community",
+ "authors": "Aarsland D, Sunde AL, Tovar-Rios DA, Leuzy A, Fladby T, Zetterberg H, Blennow K, Tan K, De Santis G, Yakoub Y, Arslan B, Huber H, Pola I, Grötschel L, Di Molfet, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09841-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BA6D13",
+  "#EB73AF",
+  "#F5E2B2",
+  "#E9C799",
+  "#E6348E",
+  "#F3A8CE",
+  "#E6AB02",
+  "#69A722"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Plasma pTau217 concentrations in different age groups. Individual dots represent plasma pTau217 concentrations (n = 2,537 participants from HUNT3 and n = 8,949 participants from HUNT4 70+). Percentages (95% confidence interval) are estimates of how many in each age group have AD neuropathology, defined by plasma pTau217 concentration of 0.63 pg ml−1 or more. The lower cut-off of 0.40 pg ml−1 is also shown. The horizontal line in each box represents the median, and bottom and top edges delineate the second and third quartiles. The bottom whisker represents the first quartile, and the top whisker denotes the fourth quartile. Concentrations above 3 pg ml−1 are not shown.",
+ "w": 1800,
+ "h": 1116
+}

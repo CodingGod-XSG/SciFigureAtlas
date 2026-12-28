@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7YE77DLW",
+ "title": "The percentage of deltas that meet the strategy-specific thresholds across various combinations of physical characteristics following an SSP2-4.5 scenario",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Physical limits of sea-level rise adaptation in global river deltas",
+ "authors": "Lasch KG, Nienhuis JH, Winter G, Haasnoot M",
+ "url": "https://doi.org/10.1038/s41467-026-69517-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D7E5A3",
+  "#ECB8AA",
+  "#177C84",
+  "#9ABCDD",
+  "#A4D6C8",
+  "#C04B27",
+  "#282F68",
+  "#AA9933"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The percentage of deltas that meet the strategy-specific thresholds across various combinations of physical characteristics following an SSP2-4.5 scenario. Physical characteristics are geomorphic area of the whole delta (less than 100 km2 or greater than 100 km2) and flood extent (less than 50% or greater than 50%) of the total geomorphic area. The outline of each circle implies 100% of deltas and the white space within the radar plot represents deltas that do not meet any of the strategy-specific thresholds.",
+ "w": 1523,
+ "h": 1007
+}

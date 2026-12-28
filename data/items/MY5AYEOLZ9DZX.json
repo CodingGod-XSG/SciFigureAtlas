@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEOLZ9DZX",
+ "title": "Empirically derived RPs of of maximum 10-min 10-m average wind speeds within a radius of 100 km for a selection of 18 coastal cities",
+ "types": [
+  "1001",
+  "0505"
+ ],
+ "topics": [
+  "Tropical Cyclone",
+  "Sea Level & Coast",
+  "Urban & Population"
+ ],
+ "venue": "Science Advances",
+ "year": 2022,
+ "paper": "A globally consistent local-scale assessment of future tropical cyclone risk",
+ "authors": "Bloemendaal N, de Moel H, Martinez AB, Muis S, Haigh ID, van der Wiel K, Haarsma RJ, Ward PJ, Ward PJ, Roberts MJ, Dullaart JCM, Aerts JCJH",
+ "url": "https://doi.org/10.1126/sciadv.abm8438",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6C9CBF",
+  "#83B6D7",
+  "#F4DBC9",
+  "#D2527D",
+  "#CAAF21",
+  "#20443C",
+  "#6085A0",
+  "#26767A"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Empirically derived RPs of of maximum 10-min 10-m average wind speeds within a radius of 100 km for a selection of 18 coastal cities. The 18 coastal cities are evenly distributed over the six ocean basins: Eastern Pacific (A), North Atlantic (B), North Indian (C), South Indian (D), South Pacific (E), and Western Pacific (F). The solid line represents the STORM-B RPs (corresponding to the average climate conditions of 1980-2017). The shaded areas indicate the range of RPs of the four STORM-C datasets (corresponding to the average climate conditions of 2015-2050).",
+ "w": 1800,
+ "h": 2349
+}

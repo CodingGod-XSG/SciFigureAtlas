@@ -1,0 +1,38 @@
+{
+ "id": "MY52STINY95EA",
+ "title": "The relative technology contributions and CO2 emissions of the US electricity mix across different scenarios",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Environmental trade-offs of direct air capture technologies in climate change mitigation toward 2100",
+ "authors": "Qiu Y, Lamers P, Daioglou V, McQueen N, de Boer HS, Harmsen M, Wilcox J, Bardow A, Suh S",
+ "url": "https://doi.org/10.1038/s41467-022-31146-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FECB00",
+  "#01B4ED",
+  "#082F6B",
+  "#6AA776",
+  "#2171B3",
+  "#016D2D",
+  "#FA761A",
+  "#9E0202"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "The relative technology contributions and CO2 emissions of the US electricity mix across different scenarios. The scenarios include (a) SSP2-baseline, (b) SSP2-RCP1.9 w/o DACCS (the SSP2 pathway linked with the RCP1.9 climate target, but does not include DACCS as a CDR option), (c) SSP2-RCP1.9 w/ DACCS scenarios and (d) the annual CO2 emissions of the US electricity system under the three scenarios. In the electricity mix panels (a, b, c), the stacked area represents the market shares of the grid mix. “Solar” includes both solar PV and concentrated solar power. “Oil” combines both oil with and without carbon capture and storage (CCS) as oil with CCS accounts for <1% of the grid mix. Other renewables include wave, tidal, and geothermal power. In (c), the red dashed line shows the percentage of the annual electricity generation consumed by DACCS, corresponding to the secondary y-axis.",
+ "w": 1800,
+ "h": 1723
+}

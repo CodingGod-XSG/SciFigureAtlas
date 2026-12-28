@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBXPI25G5",
+ "title": "Discrepancy between the commonly assumed coastal sea-level height in hazard assessments and the measured local sea-level height",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Sea level much higher than assumed in most coastal hazard assessments",
+ "authors": "Seeger K, Minderhoud PSJ",
+ "url": "https://doi.org/10.1038/s41586-026-10196-1",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AB152A",
+  "#F6C2AC",
+  "#DE745C",
+  "#880A23",
+  "#C37883",
+  "#CB4C43",
+  "#EB9274",
+  "#FDD87D"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Discrepancy between the commonly assumed coastal sea-level height in hazard assessments and the measured local sea-level height. Meta-analysis of the most common shortcoming in existing coastal hazard assessments (that is, assuming the geoid to represent local sea-level height), using modern, globally available DEMs (CoastalDEM v.2.1 (ref. 40); FABDEM v.1.0 (ref. 41) and DeltaDTM v.1 (ref. 43)). The difference given is the coastal sea-level height discrepancy for each DEM between assumed coastal sea level (that is, assuming 0 m elevation of the respective geoid-referenced DEM to equal contemporary MSL) and our assessment in which we correctly align coastal elevation to measured mean sea level using the latest MDT data44. On average, global coastal sea level is about 0.3 m higher than commonly assumed in coastal hazard assessments, whereas in Southeast Asia, the discrepancies are the largest, with measured sea level exceeding previous assumed levels by, on average, 0.9–1.1 m. All statistics are computed at 90 m spatial resolution. Colour outlines and grey-shaded areas indicate the regions and subregions (Supplementary Fig. 8). The results were visualized using QGIS v.3.28.6 and shapefiles from ref. 51 (Open Government Licence v.3.0).",
+ "w": 1800,
+ "h": 862
+}

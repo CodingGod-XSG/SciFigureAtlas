@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8WWH2UDT",
+ "title": "BLIP-2’s second-stage vision-to-language generative pre-training, which bootstraps from frozen large language models (LLMs)",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICML",
+ "year": 2023,
+ "paper": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+ "authors": "Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi",
+ "url": "https://arxiv.org/abs/2301.12597",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#147AC3",
+  "#FFF2CB",
+  "#B2C8E7",
+  "#A8CF8D",
+  "#FCD765",
+  "#FAB19B",
+  "#0E3755",
+  "#6389B6"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Figure 3. BLIP-2’s second-stage vision-to-language generative pre-training, which bootstraps from frozen large language models (LLMs). (Top) Bootstrapping a decoder-based LLM (e.g. OPT). (Bottom) Bootstrapping an encoder-decoder-based LLM (e.g. FlanT5). The fully-connected layer adapts from the output dimension of the Q-Former to the input dimension of the chosen LLM.",
+ "w": 1800,
+ "h": 543
+}

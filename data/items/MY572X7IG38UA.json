@@ -1,0 +1,31 @@
+{
+ "id": "MY572X7IG38UA",
+ "title": "Schematic of ice formation processes for the RQL and lean-burn engine configurations",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Substantial aircraft contrail formation at low soot emission levels",
+ "authors": "Voigt C, Märkl R, Sauer D, Dischl R, Renard C, Seeliger K, Yu F, Kaufmann S, Bräuer T, Jurkat-Witschas T, Le Chenadec G, Moreau J, Requena-Esteban E, Bonne N, V, et al",
+ "url": "https://doi.org/10.1038/s41586-026-10286-0",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EBD6B8",
+  "#D6BAA2",
+  "#BA895F",
+  "#C5D9F6",
+  "#6B7468"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Schematic of ice formation processes for the RQL and lean-burn engine configurations. Schematic of contrail formation for most current RQL (top) and lean-burn (bottom) combustor configurations. RQL engines emit large numbers of about 30 nm-sized soot particles, which are preferentially activated into water droplets on cooling, followed by homogeneous freezing and ice crystal growth. The emitted soot particles provide a condensational sink for the co-emitted sulfur, organic and lubrication oil vapours. Lean-burn engines emit substantially fewer soot particles; here, sulfur and organic vapours from fuel components as well as lubrication oil vapours vented into the hot core flow can form new volatile particles, or condense onto existing particles. On further cooling, ice freezes homogeneously in the volatile particles, followed by ice crystal growth mainly from uptake of ambient water vapour. Ambient aerosol may play a minor role in contrail ice formation for existing RQL and lean-burn combustor configurations. Visualization of the graphic was done by R.M., DLR.",
+ "w": 1800,
+ "h": 828
+}

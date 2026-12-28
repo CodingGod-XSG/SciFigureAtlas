@@ -1,0 +1,35 @@
+{
+ "id": "MY572WWHYNM1Z",
+ "title": "Supercooled water and refreezing in a basal crevasse",
+ "types": [
+  "0902"
+ ],
+ "topics": [],
+ "venue": "Nature Geoscience",
+ "year": 2023,
+ "paper": "Crevasse refreezing and signatures of retreat observed at Kamb Ice Stream grounding zone",
+ "authors": "Lawrence JD, Washam PM, Stevens C, Hulbe C, Horgan HJ, Dunbar G, Calkin T, Stewart C, Robinson N, Mullen AD, Meister MR, Hurwitz BC, Quartini E, Dichek DJG, Spe, et al",
+ "url": "https://doi.org/10.1038/s41561-023-01129-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CD866E",
+  "#A01D27",
+  "#48131D",
+  "#C05C3F",
+  "#2B6CAF",
+  "#6AA2BB",
+  "#771229",
+  "#DBB0A2"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Supercooled water and refreezing in a basal crevasse. Background thermal driving contour in the crevasse water column (Supplementary Video 4 Extended Data Fig. 5) is interpolated from white sample points (vehicle track), with a 0 °C contour line demarking the supercooling horizon. Insets a–i illustrate the different ice textures and morphologies in order of encounter (full images in Extended Data Fig. 5); c and g show the onset of marine ice along opposite crevasse sidewalls at nearly the same height. The vehicle path is misaligned by ~5–10 m from the ice profile due to motion south along the long axis of the crevasse (into the page) and accumulated vehicle positioning error (Supplementary Information); however, all data (and the length of ROV Icefin) are to scale; 2× horizontal exaggeration. Source data",
+ "w": 1601,
+ "h": 1423
+}

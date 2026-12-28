@@ -1,0 +1,35 @@
+{
+ "id": "MY52STI9PVSX1",
+ "title": "Percentage change in MHW occurrences linked to climate mode phase",
+ "types": [
+  "0402"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "A global assessment of marine heatwaves and their drivers",
+ "authors": "Holbrook NJ, Scannell HA, Sen Gupta A, Benthuysen JA, Feng M, Oliver ECJ, Alexander LV, Burrows MT, Donat MG, Hobday AJ, Moore PJ, Perkins-Kirkpatrick SE, Smale, et al",
+ "url": "https://doi.org/10.1038/s41467-019-10206-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#893F7F",
+  "#7EC86D",
+  "#129532",
+  "#6377B0",
+  "#DE84A0",
+  "#B3B027",
+  "#413681",
+  "#A14422"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Percentage change in MHW occurrences linked to climate mode phase. The percentage of days experiencing MHWs during positive or negative phases of a climate mode, for each case-study region. The black horizontal line indicates the median percentage over the full period irrespective of the phase of the modes. Values above (below) this bar indicate the climate mode phase enhances (suppresses) the likelihood of MHW occurrences. Values are only shown when significant at the 5% level (based on a Monte Carlo sampling, see Methods). The median deviates from 10% because the MHW definition includes a 5-day threshold and the climatological period used for calculation of MHWs (1982–2012) differs from the full length of the analyzed time series (1982–2016). Climate modes associated with the various indices are described in the Methods (“Climate indices as metrics for climate mode drivers”)",
+ "w": 1800,
+ "h": 1022
+}

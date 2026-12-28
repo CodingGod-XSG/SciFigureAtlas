@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R2H0NSZY",
+ "title": "Winner–loser species trait replacements along landscape-scale gradients of forest loss",
+ "types": [
+  "0501",
+  "0201"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2025,
+ "paper": "Winner-loser plant trait replacements in human-modified tropical forests",
+ "authors": "Pinho BX, Melo FPL, Ter Braak CJF, Bauman D, Maréchaux I, Tabarelli M, Benchimol M, Arroyo-Rodriguez V, Santos BA, Hawes JE, Berenguer E, Ferreira J, Silveira J, et al",
+ "url": "https://doi.org/10.1038/s41559-024-02592-5",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4CD94",
+  "#5CAAA4",
+  "#38968F",
+  "#77ABCD",
+  "#3F4593",
+  "#F2A866",
+  "#D5473C",
+  "#EDDDB7"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Winner–loser species trait replacements along landscape-scale gradients of forest loss. a,b, We show the results at the largest analysed spatial scale (2,000 m radius buffers) in six Neotropical forest regions (line colours), for the two traits with stronger and more consistent responses at the community level (Fig. 3): wood density (a) and seed mass (b). We consider winner or loser species as those whose abundance-weighted distribution (that is, niche centroid) along forest loss gradients significantly deviate positively (winner, green circles and boxplots) or negatively (loser, yellow circles and boxplots) from a random-dispersal expectation, respectively, while neutral species (beige points) are those non-significantly related to forest loss. Model-fit lines illustrate the linear relationships between tree species’ niche centroids and their functional traits (n = 765 species–region combinations for 484 species occurring in at least five plots in a region). Both model-fit lines and boxplots illustrating winner–loser trait differences are weighted by species total abundance across plots for each species–region combination, which performed better than non-weighted analyses. In the scatterplots, significant trait effects are illustrated by solid lines and non-significant effects by dashed lines, with shaded areas indicating 95% confidence intervals. Boxplots indicate the median (centre line), 25–75% quartiles (box edges), <1.5 times the interquartile range (whiskers) and extreme values (dots). Black dashed lines in the zero y-intercepts separate species with positive and negative deviation of observed niche centroid from random expectation (that is, standardized effect sizes, SES). In addition, we show the relative position of winners and losers of forest loss in a multiv",
+ "w": 1800,
+ "h": 987
+}

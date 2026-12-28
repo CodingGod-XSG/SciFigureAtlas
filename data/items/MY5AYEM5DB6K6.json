@@ -1,0 +1,36 @@
+{
+ "id": "MY5AYEM5DB6K6",
+ "title": "SHAP interpretation of the XGB surrogate",
+ "types": [
+  "0206",
+  "0905"
+ ],
+ "topics": [
+  "Machine Learning",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "DFT-based machine-learning for the rational design of magnetocaloric high-entropy alloys",
+ "authors": "Cui Z, Romero-Muñiz C, Law JY, Franco V",
+ "url": "https://doi.org/10.1038/s41467-026-77123-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5BAEB8",
+  "#F16C67",
+  "#BD8384",
+  "#3DBCC8",
+  "#80BCC3",
+  "#E68885"
+ ],
+ "hues": [
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "SHAP interpretation of the XGB surrogate. Pearson-correlation matrix between the selected Magpie descriptors and the key magnetocaloric proxies: a feature–feature correlations, b proxy–proxy correlations and c correlations between features and proxies. d Global SHAP feature importance averaged over six key targets (Efort,Efhex,mort,mhex,ΔEstr,ΔVratio), (Upper: normalised feature-importance share (%). Lower: global mean |SHAP| values used to rank features), identifying atomic mass, covalent radius and unfilled states as dominant drivers. Colours in d indicate normalised feature importance. e, f SHAP summary plots for mort and ΔVratio, ranking features by their impact. Dot colours indicate min–max normalised feature values within each descriptor, because the descriptors have different units and numerical ranges. g, h, SHAP dependence plots illustrating the non-linear impact of the most influential descriptors on mort and ΔVratio, separate numerical colour bars indicate the values of the most corresponding interacting descriptors. Feature codes follow Table 3.",
+ "w": 1800,
+ "h": 1591
+}

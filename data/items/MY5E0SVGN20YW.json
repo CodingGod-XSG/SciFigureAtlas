@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0SVGN20YW",
+ "title": "Monthly distribution of severe weather or climate events on days they co-occurred with 8 + hour outages among counties with 3 years of data",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Precipitation",
+  "Snow & Ice",
+  "Temperature & Heat",
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Spatiotemporal distribution of power outages with climate events and social vulnerability in the USA",
+ "authors": "Do V, McBrien H, Flores NM, Northrop AJ, Schlegelmilch J, Kiang MV, Casey JA",
+ "url": "https://doi.org/10.1038/s41467-023-38084-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0F3F60",
+  "#C0A539",
+  "#E1E086",
+  "#A0611B",
+  "#376762",
+  "#6FC7D5",
+  "#A09232",
+  "#7E1800"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Monthly distribution of severe weather or climate events on days they co-occurred with 8 + hour outages among counties with 3 years of data. a Isolated severe weather and climate events (n = 11,310 county-days). b Multiple severe weather and climate event combinations (n = 2,846 county-days). An isolated event was a county-day where only a single severe weather or climate event occurred and multiple events were county-days where more than one event occurred. We defined a county exposed to lightning if a lightning flash happened, tropical cyclone if the county was within 100 km of a cyclone path, wildfire if the county intersects a ≥ km2 wildfire, anomalous heat if temperatures exceed 24 °C and that is above the 85th percentile, anomalous cold if temperatures are below 0 °C and below the 15th percentile, snowfall if snow accumulation > 1 inch, and heavy precipitation if precipitation > 85th percentile. Power outage data was purchased from PowerOutage.us.",
+ "w": 1800,
+ "h": 1089
+}

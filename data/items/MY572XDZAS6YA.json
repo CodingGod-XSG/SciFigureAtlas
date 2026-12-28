@@ -1,0 +1,37 @@
+{
+ "id": "MY572XDZAS6YA",
+ "title": "SC-CO2 distributions vary with the choice of near-term discount rates",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Comprehensive evidence implies a higher social cost of CO&lt;sub&gt;2&lt;/sub&gt;",
+ "authors": "Rennert K, Errickson F, Prest BC, Rennels L, Newell RG, Pizer W, Kingdon C, Wingenroth J, Cooke R, Parthum B, Smith D, Cromar K, Diaz D, Moore FC, Müller UK, Pl, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05224-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E35655",
+  "#72B5B2",
+  "#FBDAB9",
+  "#F5881C",
+  "#4C79A8",
+  "#B8606D",
+  "#E3A3A5",
+  "#EA8781"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "SC-CO2 distributions vary with the choice of near-term discount rates. Distributions of the SC-CO2 based on RFF-SP scenario samples, a stochastic, growth-linked discounting framework, uncertainty in the FaIR climate and BRICK sea-level models, and uncertainty in climate damage parameters. Colours correspond to near-term average discount rates of 3.0% (blue), 2.5% (orange), 2.0% (red, our preferred specification) and 1.5% (teal). Dashed vertical lines highlight mean SC-CO2 values. Box and whisker plots along the bottom of the figure depict the median of each SC-CO2 distribution (centre white line), 25%–75% quantile range (box width), and 5%–95% quantile range (coloured horizontal lines) values. All SC-CO2 values are expressed in 2020 US dollars per metric tonne of CO2.",
+ "w": 1598,
+ "h": 1164
+}

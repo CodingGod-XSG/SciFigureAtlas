@@ -1,0 +1,35 @@
+{
+ "id": "MY572X9H0DD33",
+ "title": "Statistical downscaling research from its conceptual foundations in climate and hydrology to its integration with artifi",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "New horizons in statistical downscaling and AI approaches for sustainable km-scale climate simulations",
+ "authors": "Chun KP, Aragão L, Olmo ME, Nguyen VD, Risanto CB, Bettolli ML, Ezber Y, Toker E, Varotsos KV",
+ "url": "https://doi.org/10.1038/s41612-026-01424-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0C76A0",
+  "#78206E",
+  "#021F54",
+  "#084962",
+  "#51164A",
+  "#2C83A7",
+  "#8F4987"
+ ],
+ "hues": [
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Statistical downscaling research from its conceptual foundations in climate and hydrology to its integration with artificial intelligence (AI) and generative modelling frameworks.",
+ "w": 1800,
+ "h": 954
+}

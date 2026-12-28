@@ -1,0 +1,36 @@
+{
+ "id": "MY5AYEOTCEYNN",
+ "title": "Classification of streamflow trends into accelerating, decelerating, wetting, and drying quadrants",
+ "types": [
+  "0201",
+  "0202"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Climate and land management accelerate the Brazilian water cycle",
+ "authors": "Chagas VBP, Chaffe PLB, Blöschl G",
+ "url": "https://doi.org/10.1038/s41467-022-32580-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A1B9D8",
+  "#168BC2",
+  "#075F9B",
+  "#69A5D0",
+  "#D56541",
+  "#D5A732",
+  "#6B81BA",
+  "#489650"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Classification of streamflow trends into accelerating, decelerating, wetting, and drying quadrants. a Symbols without borders indicate flood and drought flow trends of n = 886 stations. Hotspots (Northern Amazonia – NA, Southern Amazonia – SA, Southern Brazil – SB, and Brazilian Highlands – BH) are indicated by colors. Symbols with borders represent the median trend of each hotspot, and the error bars indicate the median temporal uncertainty of the trend estimates. b Classification of regional trends, with darker colors indicating higher areal fraction per bin.",
+ "w": 1800,
+ "h": 818
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDBC2CTJX",
+ "title": "Biogeochemical characteristics of coastal interfaces",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Water Quality & Sediment",
+  "Sea Level & Coast",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Representing the function and sensitivity of coastal interfaces in Earth system models",
+ "authors": "Ward ND, Megonigal JP, Bond-Lamberty B, Bailey VL, Butman D, Canuel EA, Diefenderfer H, Ganju NK, Goñi MA, Graham EB, Hopkinson CS, Khangaonkar T, Langley JA, M, et al",
+ "url": "https://doi.org/10.1038/s41467-020-16236-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#714E26",
+  "#27A8DF",
+  "#61C3E2",
+  "#A8B120",
+  "#739239",
+  "#8ED1E9",
+  "#C8CE23",
+  "#B8B07C"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Biogeochemical characteristics of coastal interfaces. a Two-way exchange of water and materials between terrestrial and marine environments drive gradients in geochemical constituents (e.g., ions, carbon, nutrients), plant distribution, and ecosystem functions (e.g., carbon storage, greenhouse gas emissions, sediment accumulation). b Biogeochemical reaction rates generally occur at more rapid timescales (e.g., hours to days) in aquatic systems such as rivers compared to soils and sediments (years to millennia). c Likewise, the residence time of biogeochemical components is short in aquatic environments such as estuaries and the surface ocean compared to the deep ocean and its sediments. d Coastal interface biogeochemistry is complicated by an abundance of hot spots and moments for diverse reactions across scales that can significantly alter expected reaction rates and residence times.",
+ "w": 1800,
+ "h": 906
+}

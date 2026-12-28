@@ -1,0 +1,39 @@
+{
+ "id": "MY52K4S5NHPZ4",
+ "title": "Testing the ability to predict whether a given model will perform above or below average at any given location",
+ "types": [
+  "0601",
+  "0206"
+ ],
+ "topics": [
+  "River & Basin",
+  "Flood"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Global prediction of extreme floods in ungauged watersheds",
+ "authors": "Nearing G, Cohen D, Dube V, Gauch M, Gilon O, Harrigan S, Hassidim A, Klotz D, Kratzert F, Metzger A, Nevo S, Pappenberger F, Prudhomme C, Shalev G, Shenzis S,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07145-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5A67E",
+  "#B51F73",
+  "#C6DE9C",
+  "#A8D171",
+  "#DA6DA7",
+  "#CD388B",
+  "#E7A1C7",
+  "#F1C3DB"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Fig. 5 | Testing the ability to predict whether a given model will perform above or below average at any given location. a,b, Confusion matrices of out-of-sample predictions about whether F1 scores from GloFAS (a) and the AI model (b) at each gauge are above or below the mean F1 score from the same model over all gauges. The numbers shown on the confusion matrices are micro- averaged precision and recall, and the colours serve as a visual indication of these same numbers. c, Correlations between F1 scores and HydroATLAS catchment attributes that have the highest feature importance ranks from these trained score classifier models. GloFAS simulation data from the Climate Data Store33.",
+ "w": 1586,
+ "h": 1554
+}

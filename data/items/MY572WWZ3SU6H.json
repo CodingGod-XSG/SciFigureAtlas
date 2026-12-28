@@ -1,0 +1,35 @@
+{
+ "id": "MY572WWZ3SU6H",
+ "title": "CUE–SOC relationship",
+ "types": [
+  "0202"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Microbial carbon use efficiency promotes global soil carbon storage",
+ "authors": "Tao F, Huang Y, Hungate BA, Manzoni S, Frey SD, Schmidt MWI, Reichstein M, Carvalhais N, Ciais P, Jiang L, Lehmann J, Wang YP, Houlton BZ, Ahrens B, Mishra U, H, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06042-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#431753",
+  "#424786",
+  "#346C8E",
+  "#684B7E",
+  "#F2E530",
+  "#2D9B86",
+  "#6D6597",
+  "#5E98A3"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "CUE–SOC relationship. a,b, The CUE–SOC relationship that emerged from the meta-analysis of 132 measurements (a) and data assimilation using the microbial model with 57,267 globally distributed vertical SOC profiles (b). The black lines and statistics shown are the partial coefficients from mixed-effects model regressions (see Extended Data Tables 1 and 2 for details).",
+ "w": 1591,
+ "h": 810
+}

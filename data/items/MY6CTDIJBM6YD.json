@@ -1,0 +1,35 @@
+{
+ "id": "MY6CTDIJBM6YD",
+ "title": "Task and model architecture used to study attention",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Human Behaviour",
+ "year": 2026,
+ "paper": "Optimized feature gains explain and predict successes and failures of human selective listening",
+ "authors": "Griffith IM, Hess RP, McDermott JH",
+ "url": "https://doi.org/10.1038/s41562-026-02414-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#35939C",
+  "#87C4CB",
+  "#D55F27",
+  "#519442",
+  "#057C7B",
+  "#B3D7E3",
+  "#DD5C88",
+  "#68ADBB"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Task and model architecture used to study attention. a, Selective listening task. Listeners and models first heard an excerpt of a target talker’s voice (the cue), then heard a mixture of a different excerpt of the target talker’s speech superimposed with other sounds (the mixture) and then reported the word uttered by the target talker at the midpoint of the excerpt. b, Computational framework for modelling attention. A feedforward model of the auditory system (blue), comprising a simulation of the cochlea followed by a neural network, took binaural audio as input and produced word labels as output. Each convolutional block of the model consisted of layer normalization, convolution, rectified linear activation and pooling operations. When processing the mixture, the activations of the auditory model were multiplied by scalar gains (green). The gains were determined by sigmoidal functions that operated on the average activations of a cue stimulus (orange), obtained by passing the cue stimulus through the same model of the auditory system. c, Example application of multiplicative gains in the model. Intuitively, the sigmoidal gain functions should enable gains to be high for features that have high activations in the cue, allowing these features to be passed through the auditory system, enhancing the representation of the target talker. d, Operations within a convolutional block of the model. Feature gains were applied immediately prior to the beginning of the subsequent model block. Each block began with a normalization operation, such that multiplicative gains were followed by normalization. ReLU, rectified linear unit activation function.",
+ "w": 1800,
+ "h": 1483
+}

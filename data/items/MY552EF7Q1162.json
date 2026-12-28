@@ -1,0 +1,37 @@
+{
+ "id": "MY552EF7Q1162",
+ "title": "Cumulative ice sheet mass change and anomalies in SMB and dynamics",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "Mass balance of the Greenland and Antarctic ice sheets from the 1970s to 2023",
+ "authors": "Otosaka IN, Shepherd A, Amory C, Horwath M, Ivins ER, King MD, Nowicki S, Payne AJ, Rignot E, Sørensen LS, Schlegel NJ, Simon KM, Smith BE, Sutterley TC, van de, et al",
+ "url": "https://doi.org/10.1038/s41597-026-08088-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B3C3F3",
+  "#B595E3",
+  "#E3BBED",
+  "#94B1E0",
+  "#B85CCF",
+  "#4369DF",
+  "#B9494A",
+  "#D6AA50"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Cumulative ice sheet mass change and anomalies in SMB and dynamics. The shadings represent the associated uncertainties. The dashed lines show the results from a previous ice sheet mass balance assessment2.",
+ "w": 1800,
+ "h": 2188
+}

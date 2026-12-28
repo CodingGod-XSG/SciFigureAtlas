@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYENTOMYOC",
+ "title": "Monthly long-term water temperature trends in Lake Michigan",
+ "types": [
+  "0603"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Seasonal overturn and stratification changes drive deep-water warming in one of Earth's largest lakes",
+ "authors": "Anderson EJ, Stow CA, Gronewold AD, Mason LA, McCormick MJ, Qian SS, Ruberg SA, Beadle K, Constant SA, Hawley N",
+ "url": "https://doi.org/10.1038/s41467-021-21971-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ED9878",
+  "#A11328",
+  "#C94841",
+  "#F9CCB4",
+  "#F6B396",
+  "#8BBFDA",
+  "#2062A3",
+  "#DA7253"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Monthly long-term water temperature trends in Lake Michigan. Monthly warming or cooling trends from the 1990–2019 record as a function of depth in the water column. For a given depth, monthly trends are normalized by the maximum of the trend magnitudes at that depth. Therefore, the darkest red and darkest blue colors represent the greatest warming and cooling rates, respectively, for a given depth. Dots indicate confidence intervals on the trend that do not include zero for 1.96 (gold circle), 1.645 (half-gold circle), and 1 (white circle) standard deviations.",
+ "w": 1513,
+ "h": 454
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5CA8LVVTE7K",
+ "title": "Regional modern ocean hydrography and location of cores discussed in the study",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "790,000 years of millennial-scale Cape Horn Current variability and interhemispheric linkages",
+ "authors": "Rigalleau V, Lamy F, Ruggieri N, Sadatzki H, Arz HW, Barker S, Lembke-Jene L, Wegwerth A, Knorr G, Venancio IM, Pinho TML, Tiedemann R, Winckler G",
+ "url": "https://doi.org/10.1038/s41467-025-58458-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8BC9E5",
+  "#694A97",
+  "#E34122",
+  "#5464A6",
+  "#E9652D",
+  "#F4EEAC",
+  "#6489BD",
+  "#F09238"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Regional modern ocean hydrography and location of cores discussed in the study. Map of the Drake Passage region with mean annual sea surface temperature from the World Ocean Atlas (based on 2005–2017 average observations)75. Yellow dots mark sediment core locations and the red dot indicates the location of the main record introduced in this study. MD07-3128 is located at the same location as Site U1542. White transparent arrows are schematic representations of major surface currents; the Antarctic Circumpolar Current (ACC), the South Pacific Current (SPC), the Cape Horn Current (CHC), the Humboldt Current (HC), and the Malvinas Current (MC). Dashed lines represent altimetry-derived ACC fronts30; Northern Boundary (NB), Subantarctic Front (SAF), Polar Front (PF), and Southern ACC front (SACCF). Maps were created in Ocean Data View76.",
+ "w": 1800,
+ "h": 1347
+}

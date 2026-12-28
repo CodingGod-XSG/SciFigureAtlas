@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6HBW1NFG",
+ "title": "General workflow for the fully automated synthesis of modified peptides on the Chemputer",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Universal peptide synthesis via solid-phase methods fused with chemputation",
+ "authors": "Zero J, Tyler TJ, Cronin L",
+ "url": "https://doi.org/10.1038/s41467-025-62344-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#66B2B2",
+  "#ECA375",
+  "#8E613F",
+  "#EBD388",
+  "#1C3154",
+  "#A11818",
+  "#1A7B3F",
+  "#04928C"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "General workflow for the fully automated synthesis of modified peptides on the Chemputer. Reagents used during SPPS, and the accompanying procedures, are translated into a digital χDL script. A digital graph is then generated with the necessary modules to carry out the synthetic operations, and a physical platform is assembled accordingly. Finally, with the digital and physical requirements met, the platform can then execute the requisite synthetic operations, including SPPS, resin cleavage, ether precipitation, and subsequent desired chemical modifications, in a single automated procedure. Fmoc-AAn-OH = 9-fluorenylmethoxycarbonyl protected amino acids; HATU hexafluorophosphate azabenzotriazole tetramethyl uranium, DIPEA N,N-diisopropylethylamine, TIPS triisopropylsilane, TFA trifluoroacetic acid, DMF N,N-dimethylformamide, DCM dichloromethane.",
+ "w": 1800,
+ "h": 1156
+}

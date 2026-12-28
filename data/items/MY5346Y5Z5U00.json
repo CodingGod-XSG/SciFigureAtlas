@@ -1,0 +1,39 @@
+{
+ "id": "MY5346Y5Z5U00",
+ "title": "Relationship of the proportion of transpiration derived from deep soil moisture between current values and its future response",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Drought",
+  "Soil Moisture",
+  "Evapotranspiration"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Climate change reduces extent of temperate drylands and intensifies drought in deep soils",
+ "authors": "Schlaepfer DR, Bradford JB, Lauenroth WK, Munson SM, Tietjen B, Hall SA, Wilson SD, Duniway MC, Jia G, Pyke DA, Lkhagva A, Jamiyansharav K",
+ "url": "https://doi.org/10.1038/ncomms14196",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A5D853",
+  "#FA8C62",
+  "#E48CC2",
+  "#67C1A5",
+  "#8DA0CA",
+  "#8AC7B1",
+  "#F0B59E",
+  "#CBA281"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Relationship of the proportion of transpiration derived from deep soil moisture between current values and its future response. Current values refer to transpiration derived from soil moisture at >20 cm depth; future response refers to the change between values under RCP8.5 for 2070–2100 and current values. Regional responses are summarized for each GCM by locally weighted polynomial regressions (lines) and 90% data clouds (shaded areas) for all areas that meet either current and/or future classification (Fig. 1; turquoise, South America; orange, Eastern Asia; purple, Western & Central Asia; pink, Western Mediterranean; green, North America). Coloured diamonds are median GCM for each region and error bars indicate the GCM range.",
+ "w": 1172,
+ "h": 891
+}

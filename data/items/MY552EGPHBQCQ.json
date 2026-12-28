@@ -1,0 +1,37 @@
+{
+ "id": "MY552EGPHBQCQ",
+ "title": "Data provenance and classification pathways of the HK-BFETD",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "Hong Kong building function and energy typology dataset for urban energy modeling",
+ "authors": "Li Y, Zhao H, Su G, Meng Y, Zhang Y, Li Y, Ding R, Chen Z, Yan J",
+ "url": "https://doi.org/10.1038/s41597-026-07921-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3E7E7E",
+  "#E9C7AE",
+  "#73B9D5",
+  "#4A8A56",
+  "#F9EAB0",
+  "#CD5C32",
+  "#F0C217",
+  "#76A1B2"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Data provenance and classification pathways of the HK-BFETD. Sankey diagram showing the quantitative flow of 341,153 building footprints through the rule engine, LLM, VLM, and machine-learning inference modules.",
+ "w": 1800,
+ "h": 1035
+}

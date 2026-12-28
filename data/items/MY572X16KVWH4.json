@@ -1,0 +1,36 @@
+{
+ "id": "MY572X16KVWH4",
+ "title": "Locations where IFM are being implemented following some of the IFM goals for adaptation and mitigation to altered fire regimes",
+ "types": [
+  "1004",
+  "0103"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Integrated fire management as an adaptation and mitigation strategy to altered fire regimes",
+ "authors": "Oliveras Menor I, Prat-Guitart N, Spadoni GL, Hsu A, Fernandes PM, Puig-Gironès R, Ascoli D, Bilbao BA, Bacciu V, Brotons L, Carmenta R, de-Miguel S, Gonçalves, et al",
+ "url": "https://doi.org/10.1038/s43247-025-02165-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3C85C",
+  "#ADCAF0",
+  "#ECEA92",
+  "#47741D",
+  "#B4E459",
+  "#28C229",
+  "#AF6E2F",
+  "#61B650"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Locations where IFM are being implemented following some of the IFM goals for adaptation and mitigation to altered fire regimes. Some geographical locations may contain several initiatives. See Supplementary Table S1 for a complete list.",
+ "w": 1800,
+ "h": 958
+}

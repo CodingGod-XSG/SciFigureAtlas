@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4TIXIVC6",
+ "title": "Performance comparison of process-based (E-HYPE) and hybrid models (E-HYPE integrated with GLM, QM, RF and LSTM) in pred",
+ "types": [
+  "0505"
+ ],
+ "topics": [
+  "Streamflow"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Hybrid approaches enhance hydrological model usability for local streamflow prediction",
+ "authors": "Du, Pechlivanidis",
+ "url": "https://doi.org/10.1038/s43247-025-02324-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F56E8B",
+  "#FAB647",
+  "#90BC62",
+  "#704C9D",
+  "#FBD4C3",
+  "#F7A7B8",
+  "#B8CE95",
+  "#FCCE89"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Fig. 2 | Performance comparison of process-based (E-HYPE) and hybrid models (E-HYPE integrated with GLM, QM, RF and LSTM) in predicting streamflow total volume (SMAE), high extremes (NSE) and low extremes (logNSE). The cumulative distribution of model performance is shown using the SMAE (a), NSE (b), and logNSE (c) metrics (see Methods). Perfect performance corresponds to 0 for SMAE and 1 for NSE and logNSE. The grey line represents E-HYPE, while colored",
+ "w": 1800,
+ "h": 841
+}

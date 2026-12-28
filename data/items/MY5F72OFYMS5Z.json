@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72OFYMS5Z",
+ "title": "Land-use change of major land types over time compared to 2020 for five scenarios",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Agriculture & Food",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Overcoming global inequality is critical for land-based mitigation in line with the Paris Agreement",
+ "authors": "Humpenöder F, Popp A, Schleussner CF, Orlov A, Windisch MG, Menke I, Pongratz J, Havermann F, Thiery W, Luo F, V Jeetze P, Dietrich JP, Lotze-Campen H, Weindl I, et al",
+ "url": "https://doi.org/10.1038/s41467-022-35114-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E5AB01",
+  "#8B4513",
+  "#AD017E",
+  "#5653A2",
+  "#9E99C7",
+  "#CC3333",
+  "#53991A",
+  "#42B6C4"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Land-use change of major land types over time compared to 2020 for five scenarios. a show results at global level over time. b shows results at regional level for 2050 and 2100. Cropland includes food, non-food, and feed crops. Bioenergy includes 2nd generation bioenergy (fast growing grasses and trees such as miscanthus and poplar). Pasture includes rangeland and managed pasture areas. Timber refers to timber plantations for wood production. Aff NDC includes prescribed re/afforestation according to National Determined Contributions (NDCs) towards the objectives of the Paris Agreement. Aff CO2-Price refers to endogenous re/afforestation-based on the underlying scenario-specific CO2 price trajectory. Secondary forest includes modified and regrown forest, e.g., following wood harvest or cropland abandonment. Primary forest is intact forest without signs of human intervention. Urban land includes built-up area. Other natural land is a residual category, which includes among others non-forest ecosystems, deserts, and shrublands.",
+ "w": 1800,
+ "h": 1316
+}

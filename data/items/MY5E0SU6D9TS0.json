@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SU6D9TS0",
+ "title": "Ecohydrological zones of the Okavango Delta",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Phenology is the dominant control of methane emissions in a tropical non-forested wetland",
+ "authors": "Helfter C, Gondwe M, Murray-Hudson M, Makati A, Lunt MF, Palmer PI, Skiba U",
+ "url": "https://doi.org/10.1038/s41467-021-27786-4",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#14C041",
+  "#123379",
+  "#E9EBAC",
+  "#196066",
+  "#228F56",
+  "#50C05A",
+  "#9ED481",
+  "#E1E06E"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Ecohydrological zones of the Okavango Delta. The map illustrates the spatial distribution and extent of the three main zones in 2019, based on a 25-year flood record and frequency-determined floodplain vegetation communities71, 72.",
+ "w": 1800,
+ "h": 1503
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY552EGFFBFF5",
+ "title": "Sankey diagram visualizing the frequency of species in phytoplankton samples collected in FMEP, Shenzhen Bay from 2019 to 2021",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "A dataset on spatiotemporal variation of phytoplankton communities in the mangrove wetland of Shenzhen Bay",
+ "authors": "Chen Z, Zheng Z, Wang W, Yao R, Chen Y, Li J, Huang S, Xie K, Wang J, Lei A, Zhou H",
+ "url": "https://doi.org/10.1038/s41597-025-05357-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFA966",
+  "#DD7065",
+  "#FE6F00",
+  "#FBA993",
+  "#C61203",
+  "#FBCEBA",
+  "#AADFE8",
+  "#4A77C7"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Sankey diagram visualizing the frequency of species in phytoplankton samples collected in FMEP, Shenzhen Bay from 2019 to 2021. The horizontal ordinate of the Sankey diagram at the bottom were taxonomic units at different taxonomy levels. The thickness of each branch presented the frequency of species in their relevant taxonomic units.",
+ "w": 1800,
+ "h": 2168
+}

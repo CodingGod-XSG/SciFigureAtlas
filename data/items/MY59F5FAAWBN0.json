@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5FAAWBN0",
+ "title": "Continental patterns in bee species richness and record volume across three global bee datasets",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A curated and integrated dataset for exploring global bee-plant interactions",
+ "authors": "Noori S, Hughes AC, Vasconcelos TNC, Ascher JS, Miller JT, Gaugel SM, Ostwald MM, Dorey JB, Gonzalez VH, Martins AC, Orr MC, Seltmann KC",
+ "url": "https://doi.org/10.1038/s41597-026-06970-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E5A76C",
+  "#6D9EC6",
+  "#EAD671",
+  "#D27979",
+  "#5BA578",
+  "#72C5C8",
+  "#EFD6B2",
+  "#DFB894"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Continental patterns in bee species richness and record volume across three global bee datasets. Donut rings summarize the percentage contribution by continent. The inner ring (a) shows bee species richness from the Ascher & Pickering (2024) checklist (>21,000 species). The middle ring (a,b) shows bee species richness (a) and occurrence record counts (b) from Dorey et al. (2023a) (>11,000 species). The outer ring (a,b) shows bee species richness (a) and georeferenced bee–plant interaction record counts (b) from GloBI (4,560 bee species). (c) Country-level completeness of bee species richness in GloBI for countries with >50 bee species represented, ordered by coverage rate. Orange indicates species present in GloBI; grey indicates expected species absent from GloBI.",
+ "w": 1800,
+ "h": 2013
+}

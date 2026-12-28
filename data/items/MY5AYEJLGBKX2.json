@@ -1,0 +1,41 @@
+{
+ "id": "MY5AYEJLGBKX2",
+ "title": "Schematic of the workflow to create FloodPop and related datasets",
+ "types": [
+  "0108",
+  "0104"
+ ],
+ "topics": [
+  "Flood",
+  "River & Basin",
+  "Sea Level & Coast",
+  "Urban & Population"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "High-resolution estimates of the US population in fluvial or coastal flood hazard areas",
+ "authors": "Gold AC, Steinberg-McElroy I",
+ "url": "https://doi.org/10.1038/s41597-025-05717-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A01D49",
+  "#4260AD",
+  "#036451",
+  "#A3C3DB",
+  "#4B2D81",
+  "#D489AE",
+  "#8888BE",
+  "#6D559F"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Schematic of the workflow to create FloodPop and related datasets.",
+ "w": 1800,
+ "h": 2067
+}

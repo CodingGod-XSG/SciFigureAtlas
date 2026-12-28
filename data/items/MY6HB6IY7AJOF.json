@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6IY7AJOF",
+ "title": "Architecture of SLAT framework",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Spatial-linked alignment tool (SLAT) for aligning heterogenous slices",
+ "authors": "Xia CR, Cao ZJ, Tu XM, Gao G",
+ "url": "https://doi.org/10.1038/s41467-023-43105-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7BAC9",
+  "#A6537F",
+  "#EBB680",
+  "#9E7D43",
+  "#F15D58",
+  "#499484",
+  "#DF859B",
+  "#4E6499"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Architecture of SLAT framework. The SLAT algorithm can be divided into three main steps: model, represent and align. We model omics data from two single-cell spatial slices as low dimensional representations X1∈RN1×M,X2∈RN2×M obtained via SVD-based cross-dataset decomposition, where N1,N2 are cell numbers of each slice and M is the SVD dimensionality. We use spatial coordinates of the cells to build K-neighbor spatial graphs G1=(V1,E1,X1),G2=(V2,E2,X2) in each slice, respectively. The neighbor size can be set dynamically to adjust for uneven spatial resolution across technologies. To encode local and global spatial information, SLAT uses L-layer lightweight graph convolution networks to propagate and aggregate information across the spatial graph into cell embeddings X^1,X^2, which are then projected into alignment space Z1,Z2 with a multi-layer perceptron trained adversarially against a discriminator fD(Z) to align the two graphs by minimizing their Wasserstein distance (see “Methods”). Node labels with the same letters (e.g., A1, A2) represent corresponding cells in different slices.",
+ "w": 1800,
+ "h": 1425
+}

@@ -1,0 +1,31 @@
+{
+ "id": "MY57QDTIV6V21",
+ "title": "The exposure-response curves between daily mean temperature (over 0–1 lag days) and injury deaths by intention and mechanism",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Temperature-related mortality in China from specific injury",
+ "authors": "Hu J, He G, Meng R, Gong W, Ren Z, Shi H, Lin Z, Liu T, Zeng F, Yin P, Bai G, Qin M, Hou Z, Dong X, Zhou C, Pingcuo Z, Xiao Y, Yu M, Huang B, Xu X, Lin L, Xiao, et al",
+ "url": "https://doi.org/10.1038/s41467-022-35462-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BBDEEC",
+  "#E3191B",
+  "#CC8D96"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The exposure-response curves between daily mean temperature (over 0–1 lag days) and injury deaths by intention and mechanism. The solid lines (red) denote the relative risk of injury deaths compared to 0 °C. The shaded areas denote the 95% confidence interval. A conditional logistic regression with cross-basis function was used to estimate the province-specific temperature-injury deaths association adjusted for relative humidity, PM2.5 concentration and public holiday, which were pooled in a multivariate meta-analysis. The statistical tests were two-sided. RR, relative risk.",
+ "w": 1800,
+ "h": 1009
+}

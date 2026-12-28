@@ -1,0 +1,40 @@
+{
+ "id": "MY54H868T3IYS",
+ "title": "Geophysics-informed framework for resolving streamflow sources in a headwater catchment",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "River & Basin",
+  "Streamflow",
+  "Geology & Tectonics",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Geophysics-informed hydrologic modeling reveals contrasting regolith and bedrock responses of headwater catchments to warming",
+ "authors": "Xiong C, Chen H",
+ "url": "https://doi.org/10.1126/sciadv.aeh0536",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A8B775",
+  "#EA4737",
+  "#BFDA8F",
+  "#A2E6F8",
+  "#6ABB6C",
+  "#2E9639",
+  "#897F4F",
+  "#871D0C"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Geophysics-informed framework for resolving streamflow sources in a headwater catchment. (A) Map of the Treeline headwater catchment within the Dry Creek Experimental Watershed, Idaho, USA, showing the catchment boundary, nine seismic survey lines, weather station, and streamflow gauging station. (B) Conceptual 3D block diagram of the Treeline site showing topography, a representative seismic survey line (geophone array), and partitioning of precipitation into quickflow, and subsurface flow contributing to streamflow. (C) Conceptual relation between P-wave velocity and subsurface geologic units, showing regolith, fractured bedrock, and fresh bedrock as low-, intermediate-, and high-velocity domains, respectively, with base realization hydraulic conductivities of K1=1.3×10−2 m hour−1, K2=2.9×10−4 m hour−1, and K3=3.3×10−5 m hour−1. (D) Seismic P-wave velocity section used to delineate the three subsurface domains and attribute regolith- and bedrock-sourced streamflow.",
+ "w": 1800,
+ "h": 1404
+}

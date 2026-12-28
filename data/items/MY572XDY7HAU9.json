@@ -1,0 +1,38 @@
+{
+ "id": "MY572XDY7HAU9",
+ "title": "RFF-SP socioeconomic scenarios and the resulting climate system projections",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Carbon & Emissions",
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Comprehensive evidence implies a higher social cost of CO&lt;sub&gt;2&lt;/sub&gt;",
+ "authors": "Rennert K, Errickson F, Prest BC, Rennels L, Newell RG, Pizer W, Kingdon C, Wingenroth J, Cooke R, Parthum B, Smith D, Cromar K, Diaz D, Moore FC, Müller UK, Pl, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05224-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F2E3AC",
+  "#6B9654",
+  "#E7C961",
+  "#D1615E",
+  "#86B5B0",
+  "#5779A3",
+  "#E39344"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "red"
+ ],
+ "best": 1,
+ "caption": "RFF-SP socioeconomic scenarios and the resulting climate system projections. a–c, Probabilistic socioeconomic projections for global population (a), per capita GDP growth rates (b), and carbon dioxide emission levels (c) from the RFF-SP scenarios. d–f, Corresponding climate system projections that account for parametric uncertainty in FaIR and BRICK for atmospheric carbon dioxide concentrations (d), global surface temperature changes relative to the 1850–1900 mean (e), and global mean sea-level changes relative to 1900 (f). In all panels, solid centre lines depict the median outcome, with darker shading spanning the 25%–75% quantile range and lighter shading spanning the 5%–95% quantile range.",
+ "w": 1800,
+ "h": 1195
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4V7SXPPC",
+ "title": "Different spatial aggregation units used for the extraction of sub-basin and river reach attributes of HydroATLAS",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2019,
+ "paper": "Global hydro-environmental sub-basin and river reach characteristics at high spatial resolution",
+ "authors": "Linke S, Lehner B, Ouellet Dallaire C, Ariwi J, Grill G, Anand M, Beames P, Burchard-Levine V, Maxwell S, Moidu H, Tan F, Thieme M",
+ "url": "https://doi.org/10.1038/s41597-019-0300-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#77B200",
+  "#F3A200",
+  "#86B8F6",
+  "#FD7864",
+  "#F6DE6D",
+  "#BD9C7A",
+  "#488DB4",
+  "#70D950"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Different spatial aggregation units used for the extraction of sub-basin and river reach attributes of HydroATLAS. Panel (a) shows the flow directions of every pixel from which the river network (red lines) and sub-basins are derived. Other panels show the spatial zones of: (b) sub-basins; (c) sub-basin pour points; (d) reach catchments; (e) river reaches; and (f) reach pour points. Individual zones are identified by different solid colors, while light background shades are for orientation only.",
+ "w": 1800,
+ "h": 1661
+}

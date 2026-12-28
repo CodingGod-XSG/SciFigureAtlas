@@ -1,0 +1,38 @@
+{
+ "id": "MY552E8KB218J",
+ "title": "Groundwater geochemistry and age dating",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Groundwater",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Hydrogen and dark oxygen drive microbial productivity in diverse groundwater ecosystems",
+ "authors": "Ruff SE, Humez P, de Angelis IH, Diao M, Nightingale M, Cho S, Connors L, Kuloyo OO, Seltzer A, Bowman S, Wankel SD, McClain CN, Mayer B, Strous M",
+ "url": "https://doi.org/10.1038/s41467-023-38523-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9900CB",
+  "#00CBFE",
+  "#FDCB00",
+  "#FE0000",
+  "#0303FF",
+  "#BBB8FC",
+  "#4444FF",
+  "#7880FC"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Groundwater geochemistry and age dating. a Piper diagram of hydrochemical facies of each groundwater sample (circles) visualizing calcium/sodium mass ratio used as a proxy for geochemical evolution, i.e., residence time/age. Na: sodium, K: potassium, Ca: calcium, Mg: magnesium, Cl−: chloride, SO42−: sulfate, CO32−: carbonate, HCO3−: bicarbonate b Ca/Na ratio decreases with increasing residence time (14CDIC uncorrected age, BP: before present). 14C: 14carbon, DIC: dissolved inorganic carbon. Samples that accumulate in the plot around 40k yrs BP (detection limit of method) may be much older. 3H-positive samples (circles with crosses) comprise meteoric water past 1952 (H-bomb) and corroborate the age trend. c Schematic timeline and summary of water aging.",
+ "w": 1800,
+ "h": 979
+}

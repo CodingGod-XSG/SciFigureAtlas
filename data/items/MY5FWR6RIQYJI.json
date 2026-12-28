@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR6RIQYJI",
+ "title": "Atmospheric CDR by enhanced weathering with US agriculture",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Transforming US agriculture for carbon removal with enhanced weathering",
+ "authors": "Beerling DJ, Kantzas EP, Lomas MR, Taylor LL, Zhang S, Kanzaki Y, Eufrasio RM, Renforth P, Mecure JF, Pollitt H, Holden PB, Edwards NR, Koh L, Epihov DZ, Wolf A, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08429-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B3C1E3",
+  "#E7AEE2",
+  "#CAD4A4",
+  "#D07B33",
+  "#E59D97",
+  "#91AEE1",
+  "#C390D4",
+  "#567BC8"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Atmospheric CDR by enhanced weathering with US agriculture. a, Net annual cumulative CDR by EW as constrained by 1 Gt yr−1 and 2 Gt yr−1 rock extraction scenarios, 2020–2070 (annual crushed basalt application of 40 t ha−1). The shaded area shows the 90% uncertainty envelope due to differences in the mineralogy of basalt sourced from the supply states. b, Mean (with 90% confidence limits) annual CDR rates of the top ten states (2 Gt rock yr−1 scenario). c,d, Spatial patterns of net annual CDR rates per hectare in 2040–2050 (c) and in 2060–2070 (d) for the 2 Gt rock yr−1 by 2070 scenario. All simulations are illustrative for crushed basalt with a particle size P80 of 100 µm, that is, 80% of particles less than or equal to 100 µm diameter; previous work indicates that particle size has a relatively minor effect on net CDR over decadal timescales11. All CDR figures are net and account for the CO2 emissions penalty associated with mining, grinding, transporting and distributing rock dust. e,f, Sankey diagrams illustrating the main transfer pathways of crushed rock from basalt source states to recipient cropland states in 2040 (e) and 2070 (f), for the 2 Gt yr−1 rock extraction by 2070 scenario; only fluxes greater than 20 Mt yr−1 are shown for clarity.",
+ "w": 1800,
+ "h": 2365
+}

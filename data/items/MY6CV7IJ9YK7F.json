@@ -1,0 +1,37 @@
+{
+ "id": "MY6CV7IJ9YK7F",
+ "title": "The impact of interventions on SARS-CoV-2 transmission dynamics",
+ "types": [
+  "1002",
+  "0601",
+  "0303"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "Transmission heterogeneities, kinetics, and controllability of SARS-CoV-2",
+ "authors": "Sun K, Wang W, Gao L, Wang Y, Luo K, Ren L, Zhan Z, Chen X, Zhao S, Huang Y, Sun Q, Liu Z, Litvinova M, Vespignani A, Ajelli M, Viboud C, Yu H",
+ "url": "https://doi.org/10.1126/science.abe2424",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8DB5C4",
+  "#6AA3BC",
+  "#CA785F",
+  "#D9A99A",
+  "#C25D42",
+  "#428DB9",
+  "#B43C2A",
+  "#B0D2E5"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The impact of interventions on SARS-CoV-2 transmission dynamics. (A) Violin plot of the generation interval distributions stratified by time from symptom onset to isolation or presymptomatic quarantine, based on an ensemble of 100 realizations of the sampled transmission chains. (B) Same as (A) but for the serial interval distributions. (C) Same as (A) but for the fraction of presymptomatic transmission, among all transmission events, with vertical line indicating 50% of presymptomatic transmissions. In (A) to (C), dots represent the mean, and whiskers represent minimum and maximum. (D) Estimated average (across 100 realizations of sampled transmission chains) transmission risk of a SARS-CoV-2–infected individual since time of infection under four intervention scenarios: the red solid line represents an uncontrolled epidemic scenario modeled after the early epidemic dynamics in Wuhan before lockdown, and the dashed lines represent scenarios where quarantine and case isolation are in place and mimic phases I, II, and III of epidemic control in Hunan. The shapes of these curves match those of the generation interval distributions in each scenario, and the areas under the curve are equal to the ratios of the baseline/effective basic reproduction numbers (R0/R0E). (E) Same as in (D) but with time since symptom onset on the x axis [colors are the same as in (D)]. The vertical line represents symptom onset. (F) Reduction (percentage) in the basic reproduction number as a function of mean time from symptom onset (or from peak infectiousness for asymptomatic cases) to isolation τiso (x axis) and fraction of SARS-CoV-2 infections being isolated (y axis). The distribution of onset to isolation follows a normal distribution with mean τiso and standard deviation of 2 days. The dashe",
+ "w": 1800,
+ "h": 1318
+}

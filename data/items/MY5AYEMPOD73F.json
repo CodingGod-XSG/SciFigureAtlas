@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEMPOD73F",
+ "title": "Damage and protection cost curves for top 100 urban clusters with the largest area",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Flood",
+  "Sea Level & Coast"
+ ],
+ "venue": "Scientific Data",
+ "year": 2018,
+ "paper": "Damage and protection cost curves for coastal floods within the 600 largest European cities",
+ "authors": "Prahl BF, Boettle M, Costa L, Kropp JP, Rybski D",
+ "url": "https://doi.org/10.1038/sdata.2018.34",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#97CDE1",
+  "#96CE8D",
+  "#0571BA",
+  "#00A44F",
+  "#ACDAAC",
+  "#358EC7",
+  "#24AF62",
+  "#69ACD3"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Damage and protection cost curves for top 100 urban clusters with the largest area. (a) Normalized damage curves, where each curve has been divided by the damage at a hypothetical 12 m flood height. (b) Normalized protection cost curves, where each curve has been divided by the protection cost at the 12 m height. The curves for the cities of Rotterdam (Rot), Copenhagen (Cop), London (Lon), and Bristol (Bris) have been highlighted.",
+ "w": 1517,
+ "h": 2044
+}

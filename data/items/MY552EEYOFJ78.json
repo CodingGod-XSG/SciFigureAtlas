@@ -1,0 +1,37 @@
+{
+ "id": "MY552EEYOFJ78",
+ "title": "ENSO correlation skill in different sensitivity experiments",
+ "types": [
+  "0603",
+  "0601"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Tropical basin interactions reduce spring predictability barrier of ENSO in a deep learning model",
+ "authors": "Zhou L, Zhang RH",
+ "url": "https://doi.org/10.1126/sciadv.aeb0901",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8D0B24",
+  "#C53D3C",
+  "#F8C0A3",
+  "#E38166",
+  "#ADD2E6",
+  "#6BACD1"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "ENSO correlation skill in different sensitivity experiments. Niño3.4 SST anomaly correlation skill of predictions initiated in each calendar month from 1983 to 2023 for (A) EIndPacAtl, (B) EPac, (C) EIndPac, and (D) EPacAtl experiments. Contours indicate skill values exceeding 0.5.",
+ "w": 1800,
+ "h": 1807
+}

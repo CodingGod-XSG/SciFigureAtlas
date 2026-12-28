@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6KKVXCVF",
+ "title": "A summary of our DAO",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Siamese foundation models for crystal structure prediction",
+ "authors": "Wu L, Huang W, Jiao R, Huang J, Liu L, Zhou Y, Sun H, Liu Y, Sun F, Ren Y, Wen JR",
+ "url": "https://doi.org/10.1038/s41467-026-72362-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9D5BD",
+  "#6C9CC8",
+  "#9FB7DF",
+  "#53474D",
+  "#B0D7E9",
+  "#EF9992",
+  "#DDC19E"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "A summary of our DAO.a The pretraining process and downstream validation of our two complementary foundation models: DAO-G and DAO-P. b The mix-supervised pretraining for DAO-P. It involves a diffusion-based CSP loss (self-supervised) to estimate the lattice noise and fractional coordinates score, and an exponential energy loss (supervised) aiming at recovering the intermediate energy at each timestep along the diffusion trajectory. c The two-stage pretraining pipeline for DAO-G. In Stage I, DAO-G is pretrained using a diffusion-based CSP loss on the original dataset. Then, DAO-P is employed to relax unstable structures. In Stage II, DAO-G is continually pretrained on the relaxed dataset.",
+ "w": 1800,
+ "h": 778
+}

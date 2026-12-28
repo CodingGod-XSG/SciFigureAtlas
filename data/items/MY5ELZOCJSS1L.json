@@ -1,0 +1,37 @@
+{
+ "id": "MY5ELZOCJSS1L",
+ "title": "Spatial autocorrelation signal of forest cover and temperature across elevation",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Land-use change interacts with climate to determine elevational species redistribution",
+ "authors": "Guo F, Lenoir J, Bonebrake TC",
+ "url": "https://doi.org/10.1038/s41467-018-03786-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9E7BF",
+  "#C5C98F",
+  "#066306",
+  "#D89A04",
+  "#3C791C",
+  "#6FA467",
+  "#E4B23B",
+  "#F5DA9E"
+ ],
+ "hues": [
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Spatial autocorrelation signal of forest cover and temperature across elevation. a General pattern of forest cover (%) and temperature (°C) per 100 m elevational band for 140 global mountain ranges. b The associated autocorrelation function (ACF) displaying the elevational autocorrelation signal of the proportion of forest cover and temperature along the elevational gradient. Lines and shade each represent the mean and ± 0.5 S.D. boundaries. For details on calculation refer to Supplementary Methods",
+ "w": 1800,
+ "h": 929
+}

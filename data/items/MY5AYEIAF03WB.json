@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEIAF03WB",
+ "title": "Global inland water N2O emissions for the 2010s",
+ "types": [
+  "0703",
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Increased nitrous oxide emissions from global lakes and reservoirs since the pre-industrial era",
+ "authors": "Li Y, Tian H, Yao Y, Shi H, Bian Z, Shi Y, Wang S, Maavara T, Lauerwald R, Pan S",
+ "url": "https://doi.org/10.1038/s41467-024-45061-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BEE5F6",
+  "#F7CB76",
+  "#3180AD",
+  "#76BEC6",
+  "#D7B676",
+  "#609A56",
+  "#C68386"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Global inland water N2O emissions for the 2010s.The colored arrows represent N2O emissions as follows: green, emissions from streams and rivers; blue, emissions from small and large lakes; pink, emissions from small and large reservoirs. The colored numbers represent N2O fluxes as follows: bold black numbers, the emissions in the 2010s; bold red numbers, the increased emissions during the 1850s-2010s; italic white numbers with green, blue, and pink background colors represent total N2O emissions from rivers, lakes, and reservoirs, respectively. The unit for all numbers is Gg N yr−1. The graph was drawn using the Adobe Illustrator 2020.",
+ "w": 1800,
+ "h": 936
+}

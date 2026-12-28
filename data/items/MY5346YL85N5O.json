@@ -1,0 +1,37 @@
+{
+ "id": "MY5346YL85N5O",
+ "title": "Legume pre-crop effect on main crop yield as a function of yield level and among global regions",
+ "types": [
+  "0202",
+  "0403"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global systematic review with meta-analysis reveals yield advantage of legume-based rotations and its drivers",
+ "authors": "Zhao J, Chen J, Beillouin D, Lambers H, Yang Y, Smith P, Zeng Z, Olesen JE, Zang H",
+ "url": "https://doi.org/10.1038/s41467-022-32464-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7607D7",
+  "#D4BBF3",
+  "#B49AF3",
+  "#A507B3",
+  "#9371F1",
+  "#6D46F0",
+  "#4A0EEB",
+  "#01B3AB"
+ ],
+ "hues": [
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Legume pre-crop effect on main crop yield as a function of yield level and among global regions. a The log yield response ratio (yield of crops following legumes vs. non-legumes) decreased with increasing yield level with a more pronounced pre-crop effect at low N fertilizer rate. b Legume pre-crop effect on main crop yield across global regions. The dashed horizontal and vertical lines in a were drawn at lnRR = 0 and averaged grain yield (standardized grain yield = 0), respectively. Standardized grain yields were calculated by observed values minus mean and divided by one standard deviation. The solid line and shading area in a represent the smoothed conditional average response and the 95% confidence interval (CI) fitted by local weighted regression using “loess” function in R. Dots and error bars in b represent overall effect sizes from a meta-analysis and 95% CIs. For each region, the numbers denote the total observations with the number of studies in parentheses. Yield benefits differ significantly among global regions, as indicated by non-overlapping CIs.",
+ "w": 1800,
+ "h": 1120
+}

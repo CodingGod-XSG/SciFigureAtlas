@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYENC5FOK9",
+ "title": "Comparison of FPM covering the Tokyo prefecture with aerial imagery from GSI and modified optical imagery from Planet",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Flood",
+  "Tropical Cyclone"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Rapid flood and damage mapping using synthetic aperture radar in response to Typhoon Hagibis, Japan",
+ "authors": "Tay CWJ, Yun SH, Chin ST, Bhardwaj A, Jung J, Hill EM",
+ "url": "https://doi.org/10.1038/s41597-020-0443-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#65C7FD",
+  "#CE977C",
+  "#3F5D84",
+  "#184852",
+  "#74BFDD",
+  "#538A95",
+  "#CC3D42",
+  "#F2BAA8"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Comparison of FPM covering the Tokyo prefecture with aerial imagery from GSI and modified optical imagery from Planet. The yellow polygon indicates the SAR footprint and white rectangles indicate the extents of zoomed-in panels on the right. The FPM (12 Oct, UTC 20:43) shows agreement with aerial imagery (13 Oct, UTC 02:00) where open water floods over low-lying crop fields (1a,1b) and river banks (2a,2b), and floods from double bounce over carparks (1a,1b) were appropriately detected. The water bodies detected were also similar to those inferred from optical imagery (13 Oct, UTC 01:30) based on dark blue and cyan areas in the FCC of reflectance (3b) and blue areas in the NDWI (3c).",
+ "w": 1800,
+ "h": 1405
+}

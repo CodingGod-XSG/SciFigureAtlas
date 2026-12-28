@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R2CUXNS2",
+ "title": "Lithospheric thickness estimates and seismic velocity anomalies for carbonated silicate magmas, carbonatites and carbonatite-hosted REE deposits",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "The global distribution of CO&lt;sub&gt;2&lt;/sub&gt;-rich magmas is determined by lithospheric thickness",
+ "authors": "Bowman EE, Gibson SA, Sui S, Lebedev S",
+ "url": "https://doi.org/10.1038/s41561-026-01990-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C3E6F4",
+  "#FCE3B9",
+  "#87CDE9",
+  "#3CA379",
+  "#48235C",
+  "#327D81",
+  "#E2CF3E",
+  "#9BAF48"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Lithospheric thickness estimates and seismic velocity anomalies for carbonated silicate magmas, carbonatites and carbonatite-hosted REE deposits. a, Box-and-whisker plots showing covariations between mafic (>5 wt% MgO) silicate magmas, lithospheric thickness (left-side y axis) and seismic velocity anomalies (dVs) at 110 km (right-side y axis). Boxes are coloured according to median CO2 content of each magma type, calculated using the SiO2–CO2 parameterization of Dasgupta et al.38. Box-and-whisker plot lines correspond to median lithospheric thickness estimates, boxes demarcate the 25th and 75th percentiles (interquartile range, IQR) of the data, and whiskers represent the minimum and maximum values excluding outliers (>1.5 × IQR). Dashed blue lines (whiskers), the blue box (IQR) and the solid blue line (median) correspond to the box-and-whisker plot of carbonatites. Abbreviations and sample sizes (n) are as follows: kimberlite (n = 52), olivine lamproite (Ol. lamproite, n = 35), ultramafic lamprophyre (UML, n = 22); melilitite (Mel., n = 42); melilititic nephelinite (Melilititic neph., n = 97), nephelinite (Neph., n = 117), basanite (n = 312), alkali basalt (Alk. bas., n = 358); subalkaline basalt (Subalk. bas., n = 297). b, Frequency histogram showing lithospheric thickness (left-side y axis) and dVs values at 110 km (right-side y axis) for carbonatites (blue) and associated REE deposits (orange). For both plots, dVs at 110 km is calculated from lithospheric thickness estimates according to the dVs–lithospheric thickness correlation shown in Extended Data Fig. 2. Data sources for samples in both a and b are listed in Methods and Supplementary Data 1.",
+ "w": 1800,
+ "h": 929
+}

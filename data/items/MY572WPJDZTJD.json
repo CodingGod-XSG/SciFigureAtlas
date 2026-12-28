@@ -1,0 +1,37 @@
+{
+ "id": "MY572WPJDZTJD",
+ "title": "Proportion of geographic range threatened at different global warming levels",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Threats of global warming to the world's freshwater fishes",
+ "authors": "Barbarossa V, Bosmans J, Wanders N, King H, Bierkens MFP, Huijbregts MAJ, Schipper AM",
+ "url": "https://doi.org/10.1038/s41467-021-21655-w",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F99E3A",
+  "#BD3785",
+  "#FCDEBD",
+  "#E1A5C8",
+  "#D47DAF",
+  "#C85A9A",
+  "#FBC78E",
+  "#FAB366"
+ ],
+ "hues": [
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Proportion of geographic range threatened at different global warming levels. The violin plots show the proportion of geographic range threatened by future climate extremes for 11,425 freshwater fish species, different warming levels and two dispersal assumptions. For each species and warming level, the mean across the different scenarios (GCM–RCP combinations) is calculated. Within each violin, the white boxes show the interquartile range as well as the median, while diamonds represent the mean. Source data are provided as a Supplementary Data 1.",
+ "w": 1513,
+ "h": 1035
+}

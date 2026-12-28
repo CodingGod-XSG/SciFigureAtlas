@@ -1,0 +1,36 @@
+{
+ "id": "MY58KDC383WNW",
+ "title": "Burned area observations and climate drivers",
+ "types": [
+  "1001",
+  "0101"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Spatial and temporal expansion of global wildland fire activity in response to climate change",
+ "authors": "Senande-Rivera M, Insua-Costa D, Miguez-Macho G",
+ "url": "https://doi.org/10.1038/s41467-022-28835-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C67074",
+  "#51458C",
+  "#1D2E68",
+  "#925788",
+  "#E9F359",
+  "#EB8951",
+  "#F5BB45",
+  "#98534F"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Burned area observations and climate drivers. a 1996–2016 maximum annual burned area (BAmax) and monthly burned area time series for selected regions. b Average monthly precipitation percentage from the annual total for the fire season (PPFS). c Average monthly temperature anomaly from the annual mean for the fire season (TAFS).",
+ "w": 1800,
+ "h": 1241
+}

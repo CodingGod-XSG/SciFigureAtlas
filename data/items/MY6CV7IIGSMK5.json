@@ -1,0 +1,37 @@
+{
+ "id": "MY6CV7IIGSMK5",
+ "title": "Transmission chains, contact patterns, and transmission kinetics of SARS-CoV-2 in Hunan, China, based on case and contact-tracing data from Hunan, China",
+ "types": [
+  "1002",
+  "0202",
+  "0403"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "Transmission heterogeneities, kinetics, and controllability of SARS-CoV-2",
+ "authors": "Sun K, Wang W, Gao L, Wang Y, Luo K, Ren L, Zhan Z, Chen X, Zhao S, Huang Y, Sun Q, Liu Z, Litvinova M, Vespignani A, Ajelli M, Viboud C, Yu H",
+ "url": "https://doi.org/10.1126/science.abe2424",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D2937C",
+  "#4583B8",
+  "#A2CEDD",
+  "#71B3CC",
+  "#1C556B",
+  "#328E6C",
+  "#C24F3E",
+  "#C8C59A"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 2,
+ "caption": "Transmission chains, contact patterns, and transmission kinetics of SARS-CoV-2 in Hunan, China, based on case and contact-tracing data from Hunan, China. (Top left) One realization of the reconstructed transmission chains, with a histogram representing overdispersion in the distribution of secondary infections. (Top right) Contact matrices of community, social, extended family, and household contacts reveal distinct age profiles. (Bottom) Earlier isolation of primary infections shortens the generation and serial intervals while increasing the relative contribution of transmission in the presymptomatic phase.",
+ "w": 1800,
+ "h": 1402
+}

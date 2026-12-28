@@ -1,0 +1,35 @@
+{
+ "id": "MY572WXBHYHM8",
+ "title": "Summaries of included cohorts",
+ "types": [
+  "0601"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Child wasting and concurrent stunting in low- and middle-income countries",
+ "authors": "Mertens A, Benjamin-Chung J, Colford JM, Hubbard AE, van der Laan MJ, Coyle J, Sofrygin O, Cai W, Jilek W, Rosete S, Nguyen A, Pokpongkiat NN, Djajadi S, Seth A, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06480-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EF7E4F",
+  "#7601A8",
+  "#47039F",
+  "#DB5C68",
+  "#FBA636",
+  "#9F189D",
+  "#0D0786",
+  "#C13A82"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Summaries of included cohorts. a, Number of observations (in thousands) across cohorts by age in months. b, Mean WLZ by age in months for each included cohort. Cohorts are sorted by geographical region and overall mean WLZ. The country and the start date of each cohort are included. GMS, Growth Monitoring Study; IRC, Immune Response Crypto. c, Number of observations included in each cohort. d, Overall wasting prevalence by cohort, defined as the proportion of measurements with WLZ < –2.",
+ "w": 1800,
+ "h": 1355
+}

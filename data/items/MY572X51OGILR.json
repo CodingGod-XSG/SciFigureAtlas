@@ -1,0 +1,38 @@
+{
+ "id": "MY572X51OGILR",
+ "title": "Comparison of CO2 abatement potentials, abatement costs and technology contributions under different policy scenarios",
+ "types": [
+  "0402",
+  "0301"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Technological pathways for cost-effective steel decarbonization",
+ "authors": "Wu X, Meng J, Liang X, Sun L, Coffman D, Kontoleon A, Guan D",
+ "url": "https://doi.org/10.1038/s41586-025-09658-9",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEECB8",
+  "#E7AD5D",
+  "#CB5B3A",
+  "#4352A0",
+  "#FAEB94",
+  "#8A75B6",
+  "#8BA8CE",
+  "#70AC48"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Comparison of CO2 abatement potentials, abatement costs and technology contributions under different policy scenarios. a,b, Global CO2 emissions and production costs of all steel plants during 2020–2050 under the least-cost pathways with varying policy strengths (late, medium and early). The numbers in yellow, green and purple indicate differences between adjacent scenarios: cumulative CO2 abatement and average abatement cost (a) and increases in total production cost (b), corresponding to the areas between neighbouring solid lines. c, Abatement potentials and abatement costs of different decarbonization technologies worldwide and in major regions over 2020–2050 under the late, medium and early scenarios, compared with reference pathways without policy intervention.",
+ "w": 1800,
+ "h": 1625
+}

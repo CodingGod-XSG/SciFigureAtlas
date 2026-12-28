@@ -1,0 +1,40 @@
+{
+ "id": "MY53MBX8IEC7I",
+ "title": "Projected surface ecosystem C:P using a data-derived statistical model",
+ "types": [
+  "0504",
+  "0102"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Ocean",
+  "Climate Projection"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2022,
+ "paper": "Global patterns and predictors of C:N:P in marine ecosystems",
+ "authors": "Tanioka T, Garcia CA, Larkin AA, Garcia NS, Fagan AJ, Martiny AC",
+ "url": "https://doi.org/10.1038/s43247-022-00603-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBDEB3",
+  "#F0A340",
+  "#C8785D",
+  "#D6A594",
+  "#B84F2F",
+  "#82A2C0",
+  "#0AADC1",
+  "#7E1923"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Projected surface ecosystem C:P using a data-derived statistical model. a Difference in surface ecosystem C:P estimated for the 2090 s and 2010s projected using a data-derived statistical model coupled to sea surface temperature, surface nitrate concentration, nutricline, and nutrient limitation type of small phytoplankton from CESM2-LENS under the shared socioeconomic pathways SSP3-7.0 and historic scenarios, respectively. b Model agreement on the sign of change in C:P amongst 2000 randomly generated model projections based on the posterior distribution of the GAM parameters. 100%+ represents the case when all 2000 models predict the positive change in C:P, and 100% represents the case when all models predict the negative change in C:P. Note that 50%+/50%- corresponds to the minimum agreement between 2000 models. Violin plots for change in c C:P and d model agreement for regions separated by latitude. Regions: Polar (|Latitude| ≥ 65°), Subpolar (45° ≤ |Latitude| < 65°), Subtropical (15° ≤ |Latitude| < 45°), and Tropical (|Latitude| < 15°).",
+ "w": 1800,
+ "h": 1258
+}

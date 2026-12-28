@@ -1,0 +1,36 @@
+{
+ "id": "MY5GCKXD16J5I",
+ "title": "The co-location of disappearing and novel bioclimates for plants, butterflies, and birds across Great Britain for 2070",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Future scenarios for British biodiversity under climate and land-use change",
+ "authors": "Cooke R, Burton VJ, Brown C, Harrower CA, White SM, Huntingford C, Dunford-Brown R, Fox R, Harrison PA, Hui C, Massimino D, Purvis A, Robinson EL, Rodger J, Isa, et al",
+ "url": "https://doi.org/10.1038/s41467-026-70064-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9F3447",
+  "#4279B0",
+  "#742D45",
+  "#7C9DBE",
+  "#9E4F61",
+  "#B06E7B",
+  "#3F5A86",
+  "#9AB6D2"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "The co-location of disappearing and novel bioclimates for plants, butterflies, and birds across Great Britain for 2070.Disappearing bioclimates (≥10% dissimilarity between a focal current bioclimate and all future bioclimates across Britain—looking forward) and novel bioclimates (≥10% dissimilarity between all current bioclimates across Britain and a focal future bioclimate—looking backward) are shown for plants (1002 species), butterflies (56 species), and breeding birds (219 species). The projections for all panels are for 2060–2080 (centred on 2070; the final time slice and thus where patterns are most apparent) under Representative Concentration Pathways (RCP) (a) 2.6 and (b) 8.5 (extremes of low and high emission scenarios). The percentages are the area of Britain covered by disappearing bioclimates (blue) or novel bioclimates (red). The Jaccard similarity index (J = intersection/union; J = purple/(blue + red + purple)) indicates the spatial overlap compared to the combined area of disappearing and novel bioclimates. For full results across time slices and RCPs for disappearing bioclimates see Supplementary Figs. 5–7 and for novel bioclimates Supplementary Figs. 8–10.",
+ "w": 1670,
+ "h": 2400
+}

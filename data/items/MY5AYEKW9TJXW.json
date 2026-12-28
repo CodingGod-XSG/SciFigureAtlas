@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEKW9TJXW",
+ "title": "General characteristics of stalled and non-stalled track points of global tropical cyclone (TC)",
+ "types": [
+  "1002",
+  "0503"
+ ],
+ "topics": [
+  "Precipitation",
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global stalled tropical cyclones in a changing climate",
+ "authors": "Deng Z, Villarini G, Yang W, Vecchi GA, Wang Z",
+ "url": "https://doi.org/10.1038/s41467-026-71320-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCB7AC",
+  "#AAC1DE",
+  "#0707EE",
+  "#6870CE",
+  "#95A3DA",
+  "#E25D50",
+  "#DA7B77",
+  "#986074"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "General characteristics of stalled and non-stalled track points of global tropical cyclone (TC).The two-dimensional kernel density estimations of (a) translation speed against absolute turning angle, (e) rainfall area against rainfall intensity at 6-hourly timescale, (f) rolling 24 h rainfall area against rolling 24 h rainfall, and (g) the overlap area against overlap ratio for the stalled and non-stalled TC track points (see Methods). The kernel density estimations of (b) maximum sustained wind (MSW) (kt). c, d Histograms of the frequency of the stalled and non-stalled TC track points in the seasonal cycle. The monthly ratios of stalled track points to total ones are shown above each bar, expressed as a percentage. Values of the areal mean rolling 24 h rainfall fields between the 70th and 99th percentiles are shown in (h), with the shading denoting the 95% confidence intervals of each percentile. Global TC basins are shown in panels i, with the latitude and/or longitude of key boundary points shown in red. The NI, WP, EP, NA, SI, SP, NH, SH, and GLO represent the North Indian, Western North Pacific, Eastern North Pacific, North Atlantic, South Indian, South Pacific, North Hemisphere, South Hemisphere, and Global basins, respectively.",
+ "w": 1800,
+ "h": 1391
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY52STH842R1F",
+ "title": "Spatial distribution of PhenoCam data across ecological regions of North America",
+ "types": [
+  "0103",
+  "0203"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Scientific Data",
+ "year": 2018,
+ "paper": "Tracking vegetation phenology across diverse North American biomes using PhenoCam imagery",
+ "authors": "Richardson AD, Hufkens K, Milliman T, Aubrecht DM, Chen M, Gray JM, Johnston MR, Keenan TF, Klosterman ST, Kosmala M, Melaas EK, Friedl MA, Frolking S",
+ "url": "https://doi.org/10.1038/sdata.2018.28",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBCB9C",
+  "#9BD7E1",
+  "#76C6EA",
+  "#03AE6D",
+  "#B2D589",
+  "#9AADD7",
+  "#FCDA64",
+  "#DAD794"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of PhenoCam data across ecological regions of North America. Background map illustrates USA Environmental Protection Agency Level I Ecoregions35. Data counts have been aggregated to a spatial resolution of 4°, and the size of each circle corresponds to the number of years of data. Sites in Hawaii (6 site years), Panama (5 site years), and Europe (15 site years) are not shown.",
+ "w": 1800,
+ "h": 1354
+}

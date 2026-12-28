@@ -1,0 +1,36 @@
+{
+ "id": "MY5AYEMS4H3EC",
+ "title": "Fast, slow and total changes in surface sensible heat flux for five drivers of climate change",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Sensible heat has significantly affected the global hydrological cycle over the historical period",
+ "authors": "Myhre G, Samset BH, Hodnebrog Ø, Andrews T, Boucher O, Faluvegi G, Fläschner D, Forster PM, Forster PM, Kasoar M, Kharin V, Kirkevåg A, Lamarque JF, Olivié D, R, et al",
+ "url": "https://doi.org/10.1038/s41467-018-04307-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AEE1D8",
+  "#86CDC2",
+  "#63B6AB",
+  "#EDDBAC",
+  "#3D978E",
+  "#024237",
+  "#17736B",
+  "#CBA55E"
+ ],
+ "hues": [
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Fast, slow and total changes in surface sensible heat flux for five drivers of climate change. The fast changes are shown for CO2 × 2, CH4 × 3, SOLAR + 2%, BC × 10, SO4 × 5, in a–e, slow changes in f–j and total changes in k–o. Note that the figure shows reduced sensible heat from the surface to the atmosphere and the contribution of sensible heat to increase in global-mean precipitation and thus –dSH according to Eq. 1. Results are shown for the multi-model mean of the PDRMIP models",
+ "w": 1800,
+ "h": 1982
+}

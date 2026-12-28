@@ -1,0 +1,38 @@
+{
+ "id": "MY572X8H32I23",
+ "title": "Storm-type contributions shape temporal patterns of heavy rainfall in four Texas cities",
+ "types": [
+  "0303",
+  "0203"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Divergent urban storm response to convective, frontal and tropical systems",
+ "authors": "Sui X, Nielsen-Gammon J, Yang ZL, Niyogi D",
+ "url": "https://doi.org/10.1038/s41586-026-10479-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#719ECE",
+  "#EC665D",
+  "#B8CFE7",
+  "#67BE5C",
+  "#AC8AC8",
+  "#FAC2AB",
+  "#FF9E49",
+  "#9CC0CE"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Storm-type contributions shape temporal patterns of heavy rainfall in four Texas cities. a, Occurrence of high-reflectivity grid cells (≥40 dBZ) contributed by five storm types, aggregated over 23 warm seasons across all altitudes (1995–2017). The storm types include single-cell storms, isolated storms, tropical systems, warm-frontal storms and cold-frontal storms. The corresponding contributions of ≥40 dBZ (and ≥20 dBZ) grid cells from each storm type are summarized in Extended Data Table 3. b, Monthly and interannual distributions of the 50 most intense storms per city, ranked by the number of high-reflectivity grid cells over urban areas during each storm event.",
+ "w": 1800,
+ "h": 1091
+}

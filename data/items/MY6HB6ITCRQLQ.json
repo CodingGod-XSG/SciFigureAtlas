@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6ITCRQLQ",
+ "title": "Schematic representation of the sampling devices deployed to collect modern planktonic Foraminifera from the global ocea",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Scientific Data",
+ "year": 2023,
+ "paper": "The FORCIS database: A global census of planktonic Foraminifera from ocean waters",
+ "authors": "Chaabane S, de Garidel-Thoron T, Giraud X, Schiebel R, Beaugrand G, Brummer GJ, Casajus N, Greco M, Grigoratou M, Howa H, Jonkers L, Kucera M, Kuroyanagi A, Mei, et al",
+ "url": "https://doi.org/10.1038/s41597-023-02264-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#089489",
+  "#827444",
+  "#026CA3",
+  "#1C7775",
+  "#084D5A",
+  "#146222",
+  "#569BA8",
+  "#CEA664"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Schematic representation of the sampling devices deployed to collect modern planktonic Foraminifera from the global ocean at different depth levels, from a “snapshot” to an averaged time record, and integrated into the FORCIS database. CPR and plankton pump are sampling mainly the living planktonic Foraminifera living (yellow dots) in the upper ocean. The sediment trap is collecting mainly dead Foraminifera fluxes (white dots). The plankton net and multinet are sampling larger depth ranges. Arrows indicate resolution of the depth level(s).",
+ "w": 1800,
+ "h": 1414
+}

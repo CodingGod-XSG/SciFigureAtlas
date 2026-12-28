@@ -1,0 +1,38 @@
+{
+ "id": "MY5GCKWS1TNUH",
+ "title": "Ice-wedge polygon tundra, a widespread landform in the Arctic, transitions from poorly drained low-centered polygons (le",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Permafrost thaw, uneven subsidence and projected drying of ice-wedge polygon tundra",
+ "authors": "Painter SL, Gao B, Abolt CJ",
+ "url": "https://doi.org/10.1038/s41467-026-80197-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#276631",
+  "#715440",
+  "#74A3BB",
+  "#4A6981",
+  "#5C86A0",
+  "#BBE0F5",
+  "#597644",
+  "#344866"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Ice-wedge polygon tundra, a widespread landform in the Arctic, transitions from poorly drained low-centered polygons (left) to well-drained high-centered polygons (right) as subsurface ice wedges melt. Artist renderings (top two images) are reproduced from Painter et al., PNAS, 2023, 120 (8) e2212171120, under a CC BY 4.0 license. Aerial imagery in the bottom right panel is courtesy of the United States Fish and Wildlife Service (USFWS). Aerial image on the bottom left is courtesy of David Safine/USFWS.",
+ "w": 1800,
+ "h": 1227
+}

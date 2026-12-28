@@ -1,0 +1,35 @@
+{
+ "id": "MY53MBV7P8JPY",
+ "title": "Composites of extreme and moderate El Niño events in the CESM2 Large Ensemble",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "An eastward-propagating coupled mode amplifying the early growth of extreme El Niño events",
+ "authors": "Liang Y, Xie SP, Fedorov A, Peng Q, Miyamoto A",
+ "url": "https://doi.org/10.1126/sciadv.aee0444",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B0172B",
+  "#F3A281",
+  "#FAD0B8",
+  "#DB6C55",
+  "#92C5DE",
+  "#5E1119"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Composites of extreme and moderate El Niño events in the CESM2 Large Ensemble. (A) Hovmöller diagram of SST anomalies (shading) and surface wind stress anomalies (arrows), composited for 34 extreme El Niño events from 10 ensemble members during 1980 to 2019. (B) As in (A), but for 98 moderate El Niño events. Anomalies are averaged in the equatorial band (5°N to 5°S) and a 3-month running mean is applied. Only signals statistically significant at the 95% confidence level are shown. The precursory warm SST signal in the western-central equatorial Pacific during boreal winter-spring before El Niño is markedly weaker in (B) than in (A).",
+ "w": 1800,
+ "h": 886
+}

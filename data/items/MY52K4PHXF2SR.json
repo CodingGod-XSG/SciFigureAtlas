@@ -1,0 +1,35 @@
+{
+ "id": "MY52K4PHXF2SR",
+ "title": "Internal climate variability can obscure forced changes in intervariable dependence",
+ "types": [
+  "0102"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Advancing research on compound weather and climate events via large ensemble model simulations",
+ "authors": "Bevacqua E, Suarez-Gutierrez L, Jézéquel A, Lehner F, Vrac M, Yiou P, Zscheischler J",
+ "url": "https://doi.org/10.1038/s41467-023-37847-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ECD8A8",
+  "#8E5712",
+  "#A7DDD4",
+  "#73C3B5",
+  "#096F37",
+  "#D8B670",
+  "#014921",
+  "#C08939"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Fig. 4 | Internal climate variability can obscure forced changes in intervariable dependence. a Ensemble mean (MPI-GE model) change in Spearman correlation (ΔρS) between summertime mean temperature and mean precipitation in a 2 °C warmer world relative to preindustrial conditions. b Uncertainty in ΔρS due to",
+ "w": 1800,
+ "h": 1369
+}

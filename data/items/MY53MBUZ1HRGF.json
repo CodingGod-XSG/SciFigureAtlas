@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBUZ1HRGF",
+ "title": "A structural equation model of treatment effects on biomass temporal stability",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Climate warming reduces the temporal stability of plant community biomass production",
+ "authors": "Ma Z, Liu H, Mi Z, Zhang Z, Wang Y, Xu W, Jiang L, He JS",
+ "url": "https://doi.org/10.1038/ncomms15378",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E58978",
+  "#93D1D0",
+  "#E0D269",
+  "#BAD5ED",
+  "#F80404",
+  "#F2C2B2",
+  "#D84544"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "A structural equation model of treatment effects on biomass temporal stability. The structural equation model considered all plausible pathways through which experimental treatments influence community biomass temporal stability. Red and black arrows represent significant positive and negative pathways, respectively, and grey dashed arrows indicate nonsignificant pathways. Bold numbers indicate the standard path coefficients. Arrow width is proportional to the strength of the relationship. R2 represent the proportion of variance explained for each dependent variable in the model. *P<0.05, **P<0.01, ***P<0.001; χ2=7.27, P=0.03; root mean square error of approximation (RMSEA)=0.30, P=0.03; Akaike information criteria (AIC)=334.90.",
+ "w": 1800,
+ "h": 1254
+}

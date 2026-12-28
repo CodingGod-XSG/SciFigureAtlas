@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8L365ZSS",
+ "title": "Effect of mitigation on the global emergence in drivers of ecosystem stress",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Ocean",
+  "Vegetation & Ecosystem",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Rapid emergence of climate change in environmental drivers of marine ecosystems",
+ "authors": "Henson SA, Beaulieu C, Ilyina T, John JG, Long M, Séférian R, Tjiputra J, Sarmiento JL",
+ "url": "https://doi.org/10.1038/ncomms14682",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0101FF",
+  "#FF0101",
+  "#E7667D",
+  "#B7B4FC",
+  "#7877FE",
+  "#FC8E92",
+  "#FABBBF",
+  "#8741B9"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Effect of mitigation on the global emergence in drivers of ecosystem stress. The proportion of the ocean in each year 1900–2100 affected by multiple stress (>1 driver) and quadruple stress (all 4 drivers) in the ‘business-as-usual' scenario (RCP8.5) and a mitigation scenario (RCP4.5). Shaded areas represent ±1 inter-model s.d.",
+ "w": 1520,
+ "h": 1186
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY58KDCO5FBAF",
+ "title": "Changes in the sensitivity of ecosystem water use efficiency to wind speed (∂WUEeco/∂Wind) and relative contributions of climatic factors",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Water Resources",
+  "Soil Moisture",
+  "Carbon & Emissions"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Wind stilling shapes grassland water use efficiency by enhancing soil moisture retention",
+ "authors": "Wu H, Fu C, Ciais P, Mekonnen ZA, Zhang L, Zhu Q, Mao J, Chen J, Wang D, Yang G",
+ "url": "https://doi.org/10.1126/sciadv.aee4995",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCDAC7",
+  "#A56D66",
+  "#549EC8",
+  "#E0755A",
+  "#AFD4E8",
+  "#4C1C3F",
+  "#85AFD4",
+  "#EC8F6E"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Changes in the sensitivity of ecosystem water use efficiency to wind speed (∂WUEeco/∂Wind) and relative contributions of climatic factors. (A to C) Joint distributions of ∂WUEeco/∂Wind and SM trends under four future emission scenarios, with corresponding probability density distributions shown for each axis. The coefficient ∂WUEeco/∂(Wind/SM) in (A) denotes the sensitivity of WUEeco to the interactions between wind speed and SM across the four scenarios, expressed as the median value ±1 SD. (D) Relative contributions (%) of climatic factors (CO2, wind speed, air temperature, solar radiation, air pressure, precipitation, and VPD) to the increases in WUEeco, estimated from reanalysis datasets and CMIP6 simulations for the historical period (1983–2014) and future projections (2015–2100) under the four emission scenarios.",
+ "w": 1800,
+ "h": 752
+}

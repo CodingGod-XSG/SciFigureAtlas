@@ -1,0 +1,35 @@
+{
+ "id": "MY5E0SU74SW8X",
+ "title": "Sites with OSL and radiocarbon (14C) ages from substrates of seasonally flooded areas (dark green shade) across the Amazon River basin",
+ "types": [
+  "0108"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Rainfall and sea level drove the expansion of seasonally flooded habitats and associated bird populations across Amazonia",
+ "authors": "Sawakuchi AO, Schultz ED, Pupim FN, Bertassoli DJ, Souza DF, Cunha DF, Mazoca CE, Ferreira MP, Grohmann CH, Wahnfried ID, Chiessi CM, Cruz FW, Almeida RP, Ribas, et al",
+ "url": "https://doi.org/10.1038/s41467-022-32561-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#896757",
+  "#B3B17E",
+  "#A18C6A",
+  "#7E97BC",
+  "#529ED6",
+  "#214170",
+  "#446788",
+  "#754E42"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Sites with OSL and radiocarbon (14C) ages from substrates of seasonally flooded areas (dark green shade) across the Amazon River basin. Sites sampled in this study can be observed in more detail in Fig. 2. Geographical coordinates of samples and ages data are shown in Supplementary Data 1. The Tigre Perdido, Diamante and Paraíso caves correspond to sites with paleoprecipitation reconstructions presented in Figs. 7 and 8.",
+ "w": 1800,
+ "h": 1277
+}

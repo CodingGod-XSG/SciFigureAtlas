@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDCCKA4OD",
+ "title": "Mechanism and summary of surface salinification at 40–50°S",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Subtropical gyre expansion causes Southern Ocean salinification contrary to freshening predictions",
+ "authors": "Yu L, Toole JM",
+ "url": "https://doi.org/10.1038/s41467-026-75775-2",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FECCC6",
+  "#FEEDB8",
+  "#F3877D",
+  "#F1A19C",
+  "#F46064",
+  "#D89027",
+  "#B8D6EE",
+  "#1723AF"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Mechanism and summary of surface salinification at 40–50°S.a Mechanism schematic. Broad brown arrows, poleward gyre shifts; broad red arrows, poleward salt advection; red shading, the salinification band. S(35)/STF and S(34)/SAF isohalines (proxies for the Subtropical and Subantarctic Fronts) are shown for 2004–2008 (black dashed) and 2020–2024 (magenta dashed). ψ(0) (thin black solid), gyre-edge separatrix from the Helmholtz transport streamfunction; ACC (light blue arrows), Antarctic Circumpolar Current. Central annotation summarizes the amplification mechanism. b Poleward migration of S(35) (upper, red) and S(34) (lower, blue): monthly anomalies with seasonal cycle removed (thin), 25-month running mean (thick), and linear trend fitted to unsmoothed monthly values (dashed). Annotated slopes in ° decade−1 with 95% confidence intervals. c SSS averaged over the fixed 40–50°S band (upper) and the front-following Subantarctic Zone (SAZ; lower); formatting as in (b); trends in decade−1. The nearly threefold difference between frames reflects the concentrated salinity change at fixed latitudes as the sharpened front migrates poleward through the 40–50°S band.",
+ "w": 1800,
+ "h": 1376
+}

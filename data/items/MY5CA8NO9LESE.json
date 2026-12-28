@@ -1,0 +1,40 @@
+{
+ "id": "MY5CA8NO9LESE",
+ "title": "The D-O dynamical system",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Ocean",
+  "Carbon & Emissions",
+  "Atmosphere & Circulation",
+  "Geology & Tectonics"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Volcanism-induced collapse and recovery of the Atlantic meridional overturning circulation under glacial conditions",
+ "authors": "Vettoretti G, Hu RJ, Bethke I, Krüger K, Sigl M, Outten S, Lin J, Nuterman R, Svensson A, Ditlevsen P, Jochum M",
+ "url": "https://doi.org/10.1126/sciadv.adx2124",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4B9F0",
+  "#488CE9",
+  "#FA9953",
+  "#1825F2",
+  "#F9320B",
+  "#7B087E",
+  "#8453AA",
+  "#E412DE"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "The D-O dynamical system. The proposed configuration of the underlying dynamics in the complex climate model at CO2 = 230 ppm with a high CO2 nullcline. At this high CO2, the system has a stable fixed point where a system without noise would stabilize to a fixed level of AMOC (orange fixed point). When the system control parameter (the CO2 nullcline) is lowered from high to mid (or raised from low to mid), the system goes through a Hopf bifurcation at the location of the saddle node and the system can then oscillate between strong and weak AMOC states (a D-O oscillator). In the complex climate simulations presented here, we propose that the climate model would remain in a fixed strong AMOC state in the absence of internal climate variability (noise). The atmospheric and ocean climate variability can create a noise-induced cycle between AMOC states (the light blue trajectory). A volcanic-induced transition (the red trajectory) can push the system through a tipping point prematurely and induce a transition to a lower AMOC state well before reaching the area of the saddle node tipping point (it would then recover back to the upper manifold). The internal variability can also inhibit the volcanic event from transitioning to the low AMOC state. The abscissa is the Southern Ocean forcing as in (19).",
+ "w": 1800,
+ "h": 1410
+}

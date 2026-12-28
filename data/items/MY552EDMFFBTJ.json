@@ -1,0 +1,38 @@
+{
+ "id": "MY552EDMFFBTJ",
+ "title": "Layer-averaged hydrographic anomalies of water mass properties",
+ "types": [
+  "0304",
+  "0301"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2026,
+ "paper": "Wind-triggered Antarctic sea-ice decline preconditioned by thinning Winter Water",
+ "authors": "Spira T, du Plessis M, Haumann FA, Giddy I, Narayanan A, Silvano A, Swart S",
+ "url": "https://doi.org/10.1038/s41558-026-02601-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5D98C6",
+  "#E24947",
+  "#98C4DE",
+  "#FE9734",
+  "#C35F95",
+  "#646AB2",
+  "#FBD7C4",
+  "#E07A65"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Layer-averaged hydrographic anomalies of water mass properties. a, The monthly Southern Ocean SIA anomaly. b–d, The spatially weighted 12-month rolling mean of CT (b), SA (c) and Brunt-Väisälä frequency (stratification) (d) anomalies. The red, blue and yellow lines in b and c show the vertically averaged anomalies for the summertime ML, WW and CDW, respectively. In d, the purple and green full lines show the stratification across the top and bottom of the WW boundary, that is, the ML–WW boundary and WW–CDW boundary, respectively. CDW is defined as from the WW lower boundary to 300 m. The dot-dashed indigo line shows the stratification difference between the mean summertime ML and mean CDW, and is measured using the right-hand y axis. The background blue and red stripes represent austral winter (JJA) and summer (DJF), respectively. The vertical dashed black line denotes the start of the transition from high SIA to low SIA (August 2015).",
+ "w": 1800,
+ "h": 1131
+}

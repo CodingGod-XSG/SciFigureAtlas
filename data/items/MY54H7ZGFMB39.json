@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7ZGFMB39",
+ "title": "Global viral protein-sharing network",
+ "types": [
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Single-virus genomics reveals hidden cosmopolitan and abundant viruses",
+ "authors": "Martinez-Hernandez F, Fornas O, Lluesma Gomez M, Bolduc B, de la Cruz Peña MJ, Martínez JM, Anton J, Gasol JM, Rosselli R, Rodriguez-Valera F, Sullivan MB, Acin, et al",
+ "url": "https://doi.org/10.1038/ncomms15892",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3E81A3",
+  "#628B9D",
+  "#B8BB69",
+  "#3E9481",
+  "#69A1BF",
+  "#85B8C6",
+  "#A57752",
+  "#D1C489"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Global viral protein-sharing network. A total of 5,539 partial and full-length genomes, and 634,497 relationships (edges) from GOV2, environmental phage from Genbank, archaeal and bacterial viral references (indicated by a black star, *), and vSAGs (this study, indicated by a black dot •, bold font) were included in the analyses. Only viral clusters—with each viral cluster indicated by unique colours—including ≥1 vSAG sequences are represented. Edges between nodes indicate a statistically significant weighted pairwise similarity between the protein profiles of each node (see Methods) with similarity scores ≥1. Viral clusters (italic font) are determined by applying the Markov Cluster Algorithm (MCL) to the edges2. vSAG 37-F6 is indicated by a red star.",
+ "w": 1800,
+ "h": 1625
+}

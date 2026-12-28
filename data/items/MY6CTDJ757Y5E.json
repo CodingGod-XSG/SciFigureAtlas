@@ -1,0 +1,36 @@
+{
+ "id": "MY6CTDJ757Y5E",
+ "title": "Phylogenetic reconstruction of the SARS-CoV-2 pandemic on the continent of Africa",
+ "types": [
+  "1002",
+  "0801"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "A year of genomic surveillance reveals how the SARS-CoV-2 pandemic unfolded in Africa",
+ "authors": "Wilkinson E, Giovanetti M, Tegally H, San JE, Lessells R, Cuadros D, Martin DP, Rasmussen DA, Zekri AN, Sangare AK, Ouedraogo AS, Sesay AK, Priscilla A, Kemi AS, et al",
+ "url": "https://doi.org/10.1126/science.abj4336",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D13889",
+  "#4989C5",
+  "#D0619B",
+  "#D893B4",
+  "#915DA3",
+  "#F1B3D9",
+  "#A3CECC",
+  "#466B83"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "teal"
+ ],
+ "best": 2,
+ "caption": "Phylogenetic reconstruction of the SARS-CoV-2 pandemic on the continent of Africa. (A) Time-resolved maximum likelihood tree containing 8746 high-quality African SARS-CoV-2 near-full-genome sequences analyzed against a backdrop of global reference sequences. VOIs and VOCs are highlighted on the phylogeny. (B) Sources of viral introductions into African countries characterized as external introductions from the rest of the world versus internal introductions from other African countries. (C) Total external viral introductions over time into Africa. (D) The number of viral imports and exports into and out of various African countries depicted as internal (between African countries, in pink) or external (between African and non-African countries, in blue and gray).",
+ "w": 1800,
+ "h": 1457
+}

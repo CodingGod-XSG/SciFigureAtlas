@@ -1,0 +1,38 @@
+{
+ "id": "MY572XD69Z84L",
+ "title": "Marginal temperature equivalent changes (M) in relative humidity for a range of heat stress indices (HSIs) and atmospheric conditions",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Temperature & Heat"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2023,
+ "paper": "Commonly used indices disagree about the effect of moisture on heat stress",
+ "authors": "Simpson CH, Brousse O, Ebi KL, Heaviside C",
+ "url": "https://doi.org/10.1038/s41612-023-00408-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#277E8E",
+  "#3C4E8A",
+  "#FBE725",
+  "#22A585",
+  "#472373",
+  "#60C965",
+  "#8DD547",
+  "#C2DF24"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Marginal temperature equivalent changes (M) in relative humidity for a range of heat stress indices (HSIs) and atmospheric conditions. A high value of M (yellow) indicates that a large change in relative humidity is required to change an HSI by the same amount as a unit change in temperature. Conditions in the hatched area did not occur from 1992 to 2022, according to ERA5.",
+ "w": 1800,
+ "h": 1099
+}

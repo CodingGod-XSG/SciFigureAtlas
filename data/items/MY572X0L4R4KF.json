@@ -1,0 +1,37 @@
+{
+ "id": "MY572X0L4R4KF",
+ "title": "Map of the Last Ice Area (red contour) as defined by the World Wildlife Fund",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Revisiting the Last Ice Area projections from a high-resolution Global Earth System Model",
+ "authors": "Fol M, Tremblay B, Pfirman S, Newton R, Howell S, Lemieux JF",
+ "url": "https://doi.org/10.1038/s43247-025-02034-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#96CEB4",
+  "#FEFC8F",
+  "#B83625",
+  "#F5C3CA",
+  "#E7E49A",
+  "#C9B681",
+  "#80B09A",
+  "#BE614E"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Map of the Last Ice Area (red contour) as defined by the World Wildlife Fund.The map includes the Queen Elizabeth Islands (QEI, red), the region north of the Canadian Arctic Archipelago (LIA-N, green) and part of the CAA-South (yellow), with major gates connecting the LIA-N, the QEI, the CAA-S (orange) and Northern Baffin Bay (white). These include the QEI-In gates [Ballantyne Strait (Ball.), Wilkins Strait, Prince Gustaf Adolf Sea (Pr. G.A.), Peary Channel, Sverdrup Channel (Sv.), and Eureka Sound], the QEI-Out gates [Fitzwilliam Strait (Fitz.), Byam Martin Channel (Byam M.), Penny Strait, Cardigan Strait and Hell Gate (Hell)], Fram Strait, Nares Strait, Jones Sound, Lancaster Sound, Amundsen Gulf (Amund.) and M’Clure Strait. The Tuvaijuittuq Marine Protected Area (in the LIA-N) is hashed and the Remnant Arctic Multi-Year Sea Ice and the Northeast Water Polynya ecoregion is dotted.",
+ "w": 1800,
+ "h": 1093
+}

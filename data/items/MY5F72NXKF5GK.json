@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72NXKF5GK",
+ "title": "Study site. a Full spatial extent of the Chao Phraya and Mekong basins, together with the dams operated in 2016 (blue-fi",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Reservoir & Dam"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Solar energy and regional coordination as a feasible alternative to large hydropower in Southeast Asia",
+ "authors": "Siala K, Chowdhury AK, Dang TD, Galelli S",
+ "url": "https://doi.org/10.1038/s41467-021-24437-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D0FC74",
+  "#A66F04",
+  "#74DEFA",
+  "#EF0806",
+  "#AAB1EB",
+  "#E2E50D",
+  "#353892",
+  "#C3EF9F"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Study site. a Full spatial extent of the Chao Phraya and Mekong basins, together with the dams operated in 2016 (blue-filled dots) and planned (red circles) by all riparian countries. These dams are modeled by the hydrologic–hydraulic model VIC-Res. The bar chart in top right corner shows planned hydropower capacities over the period 2020–2037, with color scale indicating riparian countries (L Laos, T Thailand, Ca Cambodia, M Myanmar, and Ch China). b Spatial representation of the power system infrastructure for each province of Thailand, Laos, and Cambodia. Segments, triangles, and squares represent high-voltage transmission lines, provinces, and import/export nodes. The pie charts overlapping the provinces indicate their existing generation capacities, proportionate to the size scale shown in the left panel. The pie charts at bottom right corner show the country-wise total existing capacities. All components of the power grid were operational in 2016.",
+ "w": 1800,
+ "h": 1422
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4RT2X2PD",
+ "title": "Seasonal patterns of CH4 emissions",
+ "types": [
+  "0603"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Global methane emissions from rivers and streams",
+ "authors": "Rocher-Ros G, Stanley EH, Loken LC, Casson NJ, Raymond PA, Liu S, Amatulli G, Sponseller RA",
+ "url": "https://doi.org/10.1038/s41586-023-06344-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#452D72",
+  "#440555",
+  "#2C7B8D",
+  "#4AB574",
+  "#415489",
+  "#E5E436",
+  "#649CA8"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Fig. 3 | Seasonal patterns of CH4 emissions. Left: total monthly CH4 emissions for each latitudinal band (10° bins), with the colour representing total river area. Right: total yearly emissions for each latitudinal band. In the left panel, the y axis is square-root transformed, and the colour scale is log transformed.",
+ "w": 1800,
+ "h": 1310
+}

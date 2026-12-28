@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBWZSWVBC",
+ "title": "Projected future bleaching scenarios",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Emergent increase in coral thermal tolerance reduces mass bleaching under climate change",
+ "authors": "Lachs L, Donner SD, Mumby PJ, Bythell JC, Humanes A, East HK, Guest JR",
+ "url": "https://doi.org/10.1038/s41467-023-40601-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ED5A28",
+  "#F8D0B5",
+  "#EDB424",
+  "#A74D6E",
+  "#1D86ED",
+  "#F0B59B",
+  "#F29170",
+  "#EE744A"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Projected future bleaching scenarios. Future projections of accumulated heat stress (greyscale upper panels; DHW—degree heating weeks) and mass coral bleaching conditions (lower panels) are shown for four shared socioeconomic pathways (SSP) with Paris Agreement (a, SSP1–2.6), middle-of-the-road (b, SSP2–4.5), middle-high (c, SSP3–7.0), and worst-case (d, SSP5–8.5) emissions scenarios. Ensemble projections are based on downscaled sea surface temperatures from 17 Global Circulation Models (GCMs). High-frequency bleaching is considered to occur when at least two bleaching events (i.e., DHW events >8 °C-weeks) are projected to occur in any given decade. Projections of DHW (upper panels, greyscale shading) and bleaching (lower panels, lines) are shown for four simulated increases in thermal tolerance: 0.0, 0.1, 0.2, and 0.3 °C/decade (coloured lines). A fixed thermal tolerance (yellow dashed line) is the null hypothesis, the most-likely historic rate of change in thermal tolerance according to the most parsimonious model is 0.1 °C/decade (bold line), and more rapid shifts beyond the most-likely historic rate are also shown (purple and blue dashed lines). DHW is displayed as an ensemble mean across all GCMs, while bleaching trajectories are shown as the ensemble mean ± SE. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1366
+}

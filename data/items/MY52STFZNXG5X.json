@@ -1,0 +1,36 @@
+{
+ "id": "MY52STFZNXG5X",
+ "title": "Spatial relationships between environmental changes and favorability shifts in variable contributions under SSP370 for the mid-century period (2041–2070)",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Machine Learning",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Explainable artificial intelligence reveals spatially divergent effects of global change on mammals",
+ "authors": "Song L, Frazier AE, Kedron P, Araujo DSA, Cui D, Enquist BJ, Hinojo-Hinojo C, Krieger JM, Maitner BS, Merow C, Moulatlet GM, Nikolopoulos EI, Roehrdanz PR",
+ "url": "https://doi.org/10.1038/s41467-026-78677-5",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#53B5B7",
+  "#424D86",
+  "#B166A2",
+  "#4D91A4",
+  "#95D0D2",
+  "#7880A8"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Spatial relationships between environmental changes and favorability shifts in variable contributions under SSP370 for the mid-century period (2041–2070).Changes in environmental variables and SHAP-based favorability shifts are categorized as “drop” or “rise” depending on whether values decrease or increase, respectively; areas with no change are masked. Favorability shifts are defined as the difference in SHAP values between the baseline period (1981–2010) and mid-century (2041–2070), and averaged across all relevant species that inhabit a given grid cell and include that variable in their distribution model. a Bivariate map showing changes in annual mean temperature (BIO1) and corresponding favorability shifts over baseline-favorable areas, defined as grid cells where the variable had a positive SHAP value at baseline (1981–2010). b Bivariate map showing changes in forest coverage (FOR) and associated favorability shifts over baseline-favorable areas. In both panels, rising SHAP values (magenta and purple) indicate increasing favorability for species, and declining values (gray and teal) indicate reduced favorability. The inset table presents area-weighted medians and interquartile ranges (25th–75th percentile) for each combination zone. Species richness is categorized as low, medium, or high based on the 33rd and 66th percentiles and is symbolized by the darkening hue of the four colors on the bivariate map. World boundaries were derived from Natural Earth public-domain data using the R package rnaturalearth48. Maps for 2011–2040 and 2071–2100 are provided in Suppl. Fig. S13. Maps for all 16 variables across the three climate scenarios (SSP126, SSP370, and SSP585) and three time periods (2011–2040, 2041–2070, and 2071–2100), over both baseline-favorable and baseline-",
+ "w": 1800,
+ "h": 2006
+}

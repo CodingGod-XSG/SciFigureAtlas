@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYENO1BTXJ",
+ "title": "Discharge characteristics of wet and dry periods and flood years",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Flood",
+  "Streamflow",
+  "River & Basin",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Seven centuries of reconstructed Brahmaputra River discharge demonstrate underestimated high discharge and flood hazard frequency",
+ "authors": "Rao MP, Cook ER, Cook BI, D'Arrigo RD, Palmer JG, Lall U, Woodhouse CA, Buckley BM, Uriarte M, Bishop DA, Jian J, Webster PJ",
+ "url": "https://doi.org/10.1038/s41467-020-19795-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#018571",
+  "#A45F19",
+  "#0505FA",
+  "#F9090B",
+  "#014E42",
+  "#A5A5FB",
+  "#2D2AF9",
+  "#F94143"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Discharge characteristics of wet and dry periods and flood years. a Superposed epoch analysis (SEA) showing higher than normal flows in historical and instrumental period flood years (in year t+0) between 1780 and 2004 C.E. than would be expected by chance. The response is the 5th, 50th, and 95th percentiles of mean flow across 1000 unique draws of 10 flood years at random out of 16. The horizontal dotted lines indicate the threshold required for epochal anomalies to be statistically significant using random bootstrapping at three different statistical thresholds. These thresholds were calculated by compositing 10,000 draws of 10 years at random (or ‘pseudo-flood years’) from the reconstruction between 1780 and 2004 C.E. b Recurrence intervals (in years) of discharge greater than the 2007 C.E. flood year JAS discharge calculated from 1000 draws of 30 years with replacement form the instrumental data (1956–2011 C.E.), the reconstructions (over the instrumental period, 1956–2004 C.E.), and the full 42 ensemble member CMIP5 RCP8.5 simulation suite between 2050–2074 C.E. and 2075–2099 C.E. The median recurrence interval for each dataset is noted below each boxplot. The median recurrence interval for instrumental discharge between 1956–2004 C.E. and 1956–1998 C.E. remains 4.35 (Supplementary Fig. 11).",
+ "w": 1800,
+ "h": 642
+}

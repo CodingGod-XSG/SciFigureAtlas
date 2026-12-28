@@ -1,0 +1,39 @@
+{
+ "id": "MY57QDTRFQS1S",
+ "title": "Projected regional changes in annual precipitation extremes (Rx1day) under the SSP2-4.5 and SSP5-8.5 scenarios",
+ "types": [
+  "0302",
+  "0107"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Robust intensification of projected regional precipitation extremes over Africa",
+ "authors": "Akinsanola AA, Taguela TN, Bobde V",
+ "url": "https://doi.org/10.1038/s41467-026-73246-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D9ABD1",
+  "#FFD1D0",
+  "#A88073",
+  "#C7C7FE",
+  "#D993B8",
+  "#C6C17D",
+  "#F71920",
+  "#FEB8B8"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Projected regional changes in annual precipitation extremes (Rx1day) under the SSP2-4.5 and SSP5-8.5 scenarios. a–i Weighted area-averaged time series of Rx1day (mm day−1) over nine African regions. The black, blue, and red solid lines represent the CMIP6 ensemble mean (EnsMean) for the historical, SSP2-4.5, and SSP5-8.5 scenarios, respectively. The time series are computed as annual anomalies relative to the historical mean (1985–2014), followed by application of a 10-year running mean. Shaded areas indicate EnsMean ± 1 standard deviation, illustrating intermodel spread for both historical and future projections. j Topography (m) derived from the GTOPO30 digital elevation model.",
+ "w": 1800,
+ "h": 1365
+}

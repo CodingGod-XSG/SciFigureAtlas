@@ -1,0 +1,33 @@
+{
+ "id": "MY552EEJSYVK5",
+ "title": "Suitability and land-use/-cover of the potentially cultivable land and potentially available cropland",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Scientific Data",
+ "year": 2022,
+ "paper": "Global inventory of suitable, cultivable and available cropland under different scenarios and policies",
+ "authors": "Schneider JM, Zabel F, Mauser W",
+ "url": "https://doi.org/10.1038/s41597-022-01632-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6E8C3",
+  "#35978F",
+  "#ED8A62",
+  "#A1CDE3"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Suitability and land-use/-cover of the potentially cultivable land and potentially available cropland. The area graph shows the potentially suitable area [km2] and the different land-use/-cover classes (displayed as moving average) considered to distinguish between the potentially cultivable land and the potentially available cropland dependent on the agricultural suitability. Hatched areas indicate the parts of the potentially available cropland already under cultivation37. The potentially cultivable land and potentially available cropland area [km2] for each suitability value is indicated with the dashed and dotted line inserted in the area graph. The two additional line graphs display the cumulative distribution function of the potentially cultivable land (dashed line) and potentially available cropland (dotted line), respectively. They thus visualize the cumulative area share in the total area potentially cultivable and available [%] across the agricultural suitability.",
+ "w": 1800,
+ "h": 1113
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5CS087TS",
+ "title": "The extent to which main soil environmental characteristics are covered across macroecological studies",
+ "types": [
+  "1001",
+  "0101"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Blind spots in global soil biodiversity and ecosystem function research",
+ "authors": "Guerra CA, Heintz-Buschart A, Sikorski J, Chatzinotas A, Guerrero-Ramírez N, Cesarz S, Beaumelle L, Rillig MC, Maestre FT, Delgado-Baquerizo M, Buscot F, Overma, et al",
+ "url": "https://doi.org/10.1038/s41467-020-17688-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6CA744",
+  "#6E0A06",
+  "#EDB84E",
+  "#FEBF00",
+  "#E9CF96",
+  "#9C4A1F",
+  "#C48132",
+  "#4EBB66"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The extent to which main soil environmental characteristics are covered across macroecological studies. Colors (in a and c) correspond to the average χ2 values across all studies considered and environmental conditions calculated based on Mahalanobis distance123–125 (gray color corresponds to outlier conditions: see Methods for more details) within: a and b corresponding to the biodiversity studies and c and d to ecosystem function studies. a and c correspond to the spatial distribution of the χ2 values to 0.50, 0.75, 0.90, 0.95, and 0.975 break points. b and c correspond to boxplots (quantile distribution) of the percentage of area covered (<0.975 χ2) by each study considered across the different IPBES regions. Results show that most studies have, on average, a coverage below 50% of all the regions in the world, with the exception of Central and west Europe (f) and Caribbean (for both biodiversity and function), Central and North-East Asia, and North and South America (for ecosystem functions). a–f correspond to zooms on specific areas of the globe. All supporting data at: 10.6084/m9.figshare.12581306.",
+ "w": 1800,
+ "h": 1403
+}

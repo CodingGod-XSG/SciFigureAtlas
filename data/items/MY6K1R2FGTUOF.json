@@ -1,0 +1,35 @@
+{
+ "id": "MY6K1R2FGTUOF",
+ "title": "Sediment-dwelling macrofaunal density per m2 (median and interquartile range) at each sampled site and time point, before and after collector test-mining impact",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2026,
+ "paper": "Impacts of an industrial deep-sea mining trial on macrofaunal biodiversity",
+ "authors": "Stewart ECD, Wiklund H, Neal L, Bribiesca-Contreras G, Drennan R, Boolukos CMB, King LD, Rabone M, Valls Domedel G, Serpell-Stevens A, Arias MB, Dahlgren TG, Ho, et al",
+ "url": "https://doi.org/10.1038/s41559-025-02911-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EAE3BA",
+  "#D09EA6",
+  "#97CEC6",
+  "#68A28B",
+  "#7EB79F",
+  "#1C855F",
+  "#B56A80",
+  "#5B2569"
+ ],
+ "hues": [
+  "teal",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Sediment-dwelling macrofaunal density per m2 (median and interquartile range) at each sampled site and time point, before and after collector test-mining impact. The bars and circles indicate medians and data points, respectively. Outliers are denoted by stars. Boxes indicate the interquartile range (25th–75th percentile) and whiskers indicate lower and upper quartiles. Shaded area highlights samples taken following the collector test. Sample sizes (n): C5A FFE = 4, C5A FFW = 2, C5A NFE = 4, C5A PRZ = 5, C5A CTA = 4, C5D FFE = 4, C5D FFW = 3, C5D NFE = 4, C5D CTA = 4, C7A FFW = 5, C7A NFE = 5, C7A CTA = 10, C7B FFW = 5, C7B NFE = 5, C7B plume = 5, C7B track = 10.",
+ "w": 1595,
+ "h": 1211
+}

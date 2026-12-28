@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEHOILGMI",
+ "title": "Wintertime differences in ocean stratification between high- and low-sea ice years in Ryder Bay",
+ "types": [
+  "1002",
+  "0603"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Ocean",
+  "Carbon & Emissions"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Sea ice controls net ocean uptake of carbon dioxide by regulating wintertime stratification",
+ "authors": "Droste ES, Bakker DCE, Venables HJ, Jones EM, Meredith MP, Dall'Olmo G, Hoppema M, Legge OJ, Lee GA, Queste BY",
+ "url": "https://doi.org/10.1038/s43247-025-02395-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FE796C",
+  "#214661",
+  "#98D1FA",
+  "#AE2F0E",
+  "#080572",
+  "#3C5576",
+  "#6FD9CE",
+  "#8795CD"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Wintertime differences in ocean stratification between high- and low-sea ice years in Ryder Bay.a Sea ice types in Ryder Bay between 1997 and 2020. Transparency gives a qualitative indication of the fraction of spatial sea ice coverage. High- or low-stratification years are marked in blue and red, respectively. Vertical lines separate the seasons. b Percentage of years with ≥80% fast sea ice cover on a day of year, calculated separately for high- or low-stratification years. We have included all available sea ice data up until 2022. c–g Mean stratification in the top 100 m, MLD, salinity, mCDW contribution, and meltwater contribution for high- and low-stratification years, respectively. Dashed lines indicate 30-day running means for 1997-2020, with filled areas indicating 1−σ. Full lines are 30-day running means between 2011 and 2020. Filled vertical areas in the background indicate the seasons.",
+ "w": 1800,
+ "h": 1819
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8V6UO8VA",
+ "title": "SATLASPRETRAIN is a large-scale remote sensing dataset",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICCV",
+ "year": 2023,
+ "paper": "SatlasPretrain: A Large-Scale Dataset for Remote Sensing Image Understanding",
+ "authors": "Favyen Bastani, Piper Wolters, Ritwik Gupta, Joe Ferdinando, Aniruddha Kembhavi",
+ "url": "https://arxiv.org/abs/2211.15660",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5B965A",
+  "#A87F72",
+  "#585B90",
+  "#59BC59",
+  "#405F2E",
+  "#5B5BD6",
+  "#BAA081",
+  "#7792CE"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Figure 1: SATLASPRETRAIN is a large-scale remote sensing dataset. Its labels are relevant to many important planet monitoring applications, including water resource monitoring, tracking deforestation, detecting wind turbines for infrastructure mapping, tracking glacier loss, detecting floods, tracking urban expansion, and detecting vessels for tackling illegal fishing.",
+ "w": 1800,
+ "h": 565
+}

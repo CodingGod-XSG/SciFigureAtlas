@@ -1,0 +1,36 @@
+{
+ "id": "MY57QDWUJKX82",
+ "title": "Patterns of genetic diversity and bottleneck signatures across the pinnipeds",
+ "types": [
+  "0804",
+  "0601"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Demographic histories and genetic diversity across pinnipeds are shaped by human exploitation, ecology and life-history",
+ "authors": "Stoffel MA, Humble E, Paijmans AJ, Acevedo-Whitehouse K, Chilvers BL, Dickerson B, Galimberti F, Gemmell NJ, Goldsworthy SD, Nichols HJ, Krüger O, Negro S, Osbo, et al",
+ "url": "https://doi.org/10.1038/s41467-018-06695-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCD7C2",
+  "#E9714E",
+  "#92BDDA",
+  "#2F6FB1",
+  "#6199CD",
+  "#FCDF95",
+  "#BD242C",
+  "#F8B496"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Patterns of genetic diversity and bottleneck signatures across the pinnipeds. The phylogeny shows 30 species with branches colour coded according to breeding habitat and tip points coloured and sized according to their IUCN status and global abundance respectively. a Shows two genetic diversity measures, allelic richness (Ar) and observed heterozygosity (Ho), which have been standardised by randomly sub-sampling ten individuals from each dataset 1000 times with replacement and calculating the corresponding mean. b Shows the proportion of loci in heterozygosity-excess (prophet-exc) calculated for the TPM80 model (see Methods for details). c Summarises the ABC model selection results, with posterior probabilities corresponding to the bottleneck versus non-bottleneck model. The raw data are provided in Supplementary Tables 2 and 3",
+ "w": 1800,
+ "h": 1010
+}

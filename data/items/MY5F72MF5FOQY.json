@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72MF5FOQY",
+ "title": "Rate of change in glacial lake area and total population",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Glacial lake outburst floods threaten millions globally",
+ "authors": "Taylor C, Robinson TR, Dunning S, Rachel Carr J, Westoby M",
+ "url": "https://doi.org/10.1038/s41467-023-36033-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A4D4A1",
+  "#5D9AB3",
+  "#FBB979",
+  "#B9482A",
+  "#9E8458",
+  "#E78889",
+  "#53A753",
+  "#79C077"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Rate of change in glacial lake area and total population. Rates of population change between 1990 and 2020 and glacial lake area change between 1990 and 2018 as a absolute population exposed to GLOFs and b percentage of national population exposed to GLOFs in each country. Countries are colour coded according to Mountain Range. While our study only considers contemporary GLOF danger, this highlights that variable changes in population and lake conditions may lead to very different danger scores in the near future. HMA High Mountains Asia, PNW Pacific North West, HAOC High Arctic and Outlying Countries.",
+ "w": 1800,
+ "h": 842
+}

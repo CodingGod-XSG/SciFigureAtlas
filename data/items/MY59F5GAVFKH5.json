@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5GAVFKH5",
+ "title": "Modeled area and global distribution of cropland",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Global phosphorus shortage will be aggravated by soil erosion",
+ "authors": "Alewell C, Ringeval B, Ballabio C, Robinson DA, Panagos P, Borrelli P",
+ "url": "https://doi.org/10.1038/s41467-020-18326-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BF9000",
+  "#EFEBAC",
+  "#957E57",
+  "#1E4B81",
+  "#39618F",
+  "#AB986B",
+  "#75593C",
+  "#CEC18B"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Modeled area and global distribution of cropland. The chromatic scale represents the cropland ratio fraction of cropland from total land per pixel of the modeled land. The gray color indicates the cropland areas that were excluded from the modeling due to data unavailability. The insert panel illustrates the simulated versus total cropland area according to the harmonization of land-use LUHa.v1 database73.",
+ "w": 1800,
+ "h": 1002
+}

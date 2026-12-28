@@ -1,0 +1,39 @@
+{
+ "id": "MY53MBSSXETYR",
+ "title": "Correlation matrix showing Pearson’s r between variables at TS with proxy data grouped by category",
+ "types": [
+  "0206"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Paleoclimate",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Aquatic plant wax hydrogen and carbon isotopes in Greenland lakes record shifts in methane cycling during past Holocene warming",
+ "authors": "McFarlin JM, Axford Y, Kusch S, Masterson AL, Lasher GE, Osburn MR",
+ "url": "https://doi.org/10.1126/sciadv.adh9704",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3AB4D1",
+  "#5EBCD9",
+  "#BAE1ED",
+  "#85CBE0",
+  "#17B7CC",
+  "#2C677D",
+  "#5697A8",
+  "#11354E"
+ ],
+ "hues": [
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Correlation matrix showing Pearson’s r between variables at TS with proxy data grouped by category. Showing elemental data, including total nitrogen (TN), total sulfur (TS), total organic carbon (TOC), and total inorganic carbon (TIC); indicators of general productivity rates, including abundances of ephippia of Daphnia spp. carapaces and chironomid head capsules per gram sediment; redox indicators sensitive to hypolimnetic oxygen, including the ratio of iGDGT-0 to crenarchaeol (0:cren), fractional abundances of brGDGT-IIIa as a percent relative to all brGDGT isomers (IIIa %) (26); and plant wax measurements, including abundance of C23 and C29 n-alkanes in μg/g TOC, and δ2H values of C23 and C29 n-alkanes; where dark brown represents r = −1, white represents r = 0, bright blue represents r = 1, and an “x” over the box indicates the relationship is not significant (P > 0.05).",
+ "w": 1373,
+ "h": 1338
+}

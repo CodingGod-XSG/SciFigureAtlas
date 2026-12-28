@@ -1,0 +1,39 @@
+{
+ "id": "MY572XBZ5BK0K",
+ "title": "Far future marine conditions",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Projected declines in zooplankton energy supporting Northwest European Shelf ecosystems",
+ "authors": "Tyldesley E, Banas NS, Wakelin S, Johns DG, Jardine JE, Searle K, Daunt F, Bull C, Krivtsov V, Heath MR, Speirs DC",
+ "url": "https://doi.org/10.1038/s43247-026-03840-1",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5A674",
+  "#E26152",
+  "#AF6081",
+  "#45A283",
+  "#814F8E",
+  "#B9DC60",
+  "#6BC270",
+  "#F8A340"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Far future marine conditions. Bias-corrected far future (2090–2100) mean decadal sea surface temperature, salinity and winter nitrate concentration for each climate projection model. The past ocean conditions are taken from the Northwest European Shelf model reanalysis provided by the Copernicus Marine Service. ROAM-HAGEM2, RECICLE-IPSL and RECICLE-GFDL are the regionally downscaled climate projection models that have been bias-corrected for this study. See Table 1.",
+ "w": 1800,
+ "h": 1511
+}

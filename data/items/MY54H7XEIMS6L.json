@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7XEIMS6L",
+ "title": "The rise of health impact attribution",
+ "types": [
+  "0405"
+ ],
+ "topics": [],
+ "venue": "Nature Climate Change",
+ "year": 2025,
+ "paper": "Health losses attributed to anthropogenic climate change",
+ "authors": "Carlson CJ, Mitchell D, Gibb R, Stuart-Smith RF, Carleton T, Lavelle TE, Lippi CA, Lukas-Sithole M, North MA, Ryan SJ, Shumba DS, Chersich M, New M, Trisos CH, et al",
+ "url": "https://doi.org/10.1038/s41558-025-02399-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BF3E26",
+  "#CCB59D",
+  "#9F96CC",
+  "#919036",
+  "#DE8B07",
+  "#D86B5C",
+  "#514A8E",
+  "#17154F"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The rise of health impact attribution. a, The distribution of research effort by health impact and geography of the affected population. The map is divided by World Health Organization global regions. Circle size is proportional to the number of applicable studies focused on each region, ranging from 7 in the Americas to 14 in Europe. b–e, The distribution of studies across years (b) and study focus (c–e). Some studies are in multiple categories.",
+ "w": 1800,
+ "h": 1179
+}

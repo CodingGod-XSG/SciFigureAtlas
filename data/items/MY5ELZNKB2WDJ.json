@@ -1,0 +1,36 @@
+{
+ "id": "MY5ELZNKB2WDJ",
+ "title": "Maps of the inter-regional correlations between Sea Surface Temperature and Wave Power",
+ "types": [
+  "0802"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "A recent increase in global wave power as a consequence of oceanic warming",
+ "authors": "Reguero BG, Losada IJ, Méndez FJ",
+ "url": "https://doi.org/10.1038/s41467-018-08066-0",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#73B4DD",
+  "#DA2819",
+  "#B8D8ED",
+  "#99C4DF",
+  "#EFAEA8",
+  "#DE5C51",
+  "#E17E76"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Maps of the inter-regional correlations between Sea Surface Temperature and Wave Power. Spatial map of the correlations between the regionally-averaged seasonal time series of Sea Surface Temperature and Wave Power for the periods a 1948–2008 and b 1979–2008. The arrows size and color indicate the maximum correlation coefficient between the regional Sea Surface Temperature in the origin region (from) with the seasonal Wave Power in the target region (to). Only the correlations that are significant at the 95% level are shown. The correlation coefficients correspond to the maximum values in Table 1. The ocean sub-basins correspond to: extratropical North Pacific (ETNP), tropical Pacific (TPAC), extratropical South Pacific (ETSP), extratropical North Atlantic (ETNA), tropical Atlantic (TATL), extratropical South Atlantic (ETSA), tropical Indian Ocean (TIOC) and extratropical South Indian Ocean (ETSI). Equivalent results for the time series during the satellite era (1979–2008) and the non-autocorrelated residuals can be found in the Supplementary Tables 3 to 6",
+ "w": 1800,
+ "h": 1477
+}

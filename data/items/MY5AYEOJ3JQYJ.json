@@ -1,0 +1,32 @@
+{
+ "id": "MY5AYEOJ3JQYJ",
+ "title": "Flood fatalities (FFs) at the NUTS 3 level across the FFEM-DB study areas",
+ "types": [
+  "0104"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2022,
+ "paper": "Developing a large-scale dataset of flood fatalities for territories in the Euro-Mediterranean region, FFEM-DB",
+ "authors": "Papagiannaki K, Petrucci O, Diakakis M, Kotroni V, Aceto L, Bianchi C, Brázdil R, Gelabert MG, Inbar M, Kahraman A, Kılıç Ö, Krahn A, Kreibich H, Llasat MC, Lla, et al",
+ "url": "https://doi.org/10.1038/s41597-022-01273-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AEC6F0",
+  "#78A1E8",
+  "#1E62D6",
+  "#417ADC",
+  "#809AC4",
+  "#637FAF",
+  "#2F518D"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Flood fatalities (FFs) at the NUTS 3 level across the FFEM-DB study areas.",
+ "w": 1800,
+ "h": 1071
+}

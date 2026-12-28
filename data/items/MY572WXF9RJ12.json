@@ -1,0 +1,37 @@
+{
+ "id": "MY572WXF9RJ12",
+ "title": "From geographic to climate space",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "The geography of climate and the global patterns of species diversity",
+ "authors": "Coelho MTP, Barreto E, Rangel TF, Diniz-Filho JAF, Wüest RO, Bach W, Skeels A, McFadden IR, Roberts DW, Pellissier L, Zimmermann NE, Graham CH",
+ "url": "https://doi.org/10.1038/s41586-023-06577-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8CB1C7",
+  "#A9573F",
+  "#F8E4C2",
+  "#699CB1",
+  "#ECB681",
+  "#A1864B",
+  "#E09265",
+  "#F5D0A1"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "From geographic to climate space. a,b, Scores of the first and second principal components (PC1 and PC2) mapped across the world. c, Climatic information represented in a two-dimensional coordinate plane in which the x axis and y axis are represented by PC1 and PC2 and each point represents the climatic information of each geographic location (n = 13,312 geographic cells). d, Using the gridded climatic space created with PC1 and PC2 (c), the duality between climate and geographic spaces is shown by matching colours between climate and geographic grids, in which similarity in colour tone indicates similarity in climatic condition. The duality between geographic and climate space refers to the relationship between geographic and climate space: a given climatic condition (climate cell in climate space) is observed in several geographic locations, and several geographic locations belong to a unique climate condition. e, Climate area representing the sum of land surface area of a given climatic condition (that is, climate cell). f, Climate isolation representing the average geodesic distance among climate fragments (that is, geographic cells connected to each other that occur within a single climate).Source data",
+ "w": 1800,
+ "h": 1719
+}

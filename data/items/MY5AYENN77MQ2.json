@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYENN77MQ2",
+ "title": "Seasonality of the most dominant multivariate CEs per region",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Precipitation",
+  "Drought",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Global hotspots for the occurrence of compound events",
+ "authors": "Ridder NN, Pitman AJ, Westra S, Ukkola A, Do HX, Bador M, Hirsch AL, Evans JP, Di Luca A, Zscheischler J",
+ "url": "https://doi.org/10.1038/s41467-020-19639-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9A64A",
+  "#DB2D1D",
+  "#E1F4B2",
+  "#B28D48",
+  "#90DFC0",
+  "#F07F02",
+  "#F9DAAB",
+  "#E06B5E"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Seasonality of the most dominant multivariate CEs per region. Values are relative to the total number of events in the month with the most occurrences. CEs are grouped into those containing a precipitation-related combinations, including the hazards high precipitation (highP), high probability of large hail (hail), strong winds (wind), high streamflow (highQ), and low SPI (drought); and b temperature and precipitation-related hazard pairs consisting of high temperatures (T), low precipitation (lowP), heatwaves (HW), meteorological drought (drought), and extreme McArthur forest fire index values (FFDI).",
+ "w": 1800,
+ "h": 2215
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HGQV7QB",
+ "title": "The methodological framework and main data source to develop the CH4 emission map",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Structural shifts in China's oil and gas CH&lt;sub&gt;4&lt;/sub&gt; emissions with implications for mitigation efforts",
+ "authors": "Luo J, Wang H, Li H, Zheng B",
+ "url": "https://doi.org/10.1038/s41467-025-58237-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF2CC",
+  "#71309F",
+  "#01B051",
+  "#EC7D2F",
+  "#4874CB",
+  "#EB99A7",
+  "#F19D5F",
+  "#48C378"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "The methodological framework and main data source to develop the CH4 emission map.The blue boxes represent different segments of the oil and gas sectors from upstream to downstream, the green boxes indicate activity data, the orange boxes show methods for spatial allocation, the purple boxes represent the final presentation resolution of emissions, and the gray percentages indicate the proportion of emissions in 2022.",
+ "w": 1800,
+ "h": 1110
+}

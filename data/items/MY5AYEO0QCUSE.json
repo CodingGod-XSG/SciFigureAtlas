@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEO0QCUSE",
+ "title": "Location of the seven study regions across High Mountain Asia, glacier mass budget estimates for all available different",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "High Mountain Asian glacier response to climate revealed by multi-temporal satellite observations since the 1960s",
+ "authors": "Bhattacharya A, Bolch T, Mukherjee K, King O, Menounos B, Kapitsa V, Neckel N, Yang W, Yao T",
+ "url": "https://doi.org/10.1038/s41467-021-24180-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#967560",
+  "#BCBB86",
+  "#F8B9A0",
+  "#AD9773",
+  "#EF9477",
+  "#F2694B",
+  "#E43A2B",
+  "#79C0C8"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Location of the seven study regions across High Mountain Asia, glacier mass budget estimates for all available different periods and associated glacier surface elevation change rates (for each pixel and the longest available period) for each study site. Vertical gray lines mark the start date (1964) of the study period on pie charts. High mass loss is especially evident in Tien Shan (regions 1 and 2) and Central Himalaya (region 5). Especially the Eastern Pamir (region 7), but also Central Tibetan Plateau (region 3) experienced longer periods of near zero mass changes which are now over (Figure prepared by Owen King).",
+ "w": 1800,
+ "h": 1365
+}

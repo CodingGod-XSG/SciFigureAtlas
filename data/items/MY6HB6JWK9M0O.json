@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6JWK9M0O",
+ "title": "Architecture of graph neural networks",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Inverse design of glass structure with deep graph neural networks",
+ "authors": "Wang Q, Zhang L",
+ "url": "https://doi.org/10.1038/s41467-021-25490-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D1D930",
+  "#8ABBE3",
+  "#ACCFEC",
+  "#D69687",
+  "#6A90B1",
+  "#3E5C76",
+  "#941004",
+  "#515415"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Architecture of graph neural networks. Starting from the glass graph with nodes as atoms and edges as interatomic interactions, the graph networks are stacked with N layers, allowing messages passing through hop-N neighboring layers around each atom. Finally, a readout layer is set up to get the property (regression) or the possibility of belonging to a class (classification). The processing procedure inside a GNN layer is highlighted in the lower panel.",
+ "w": 1800,
+ "h": 1122
+}

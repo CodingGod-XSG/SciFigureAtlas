@@ -1,0 +1,39 @@
+{
+ "id": "MY552EHJQGVG6",
+ "title": "Evaluations of simulated runoff totals with GRFR Reach Hydro daily runoff32,33: (a) calibration years (1981–2000) and (b) validation years (2001–2019)",
+ "types": [
+  "0106",
+  "0103"
+ ],
+ "topics": [
+  "Reservoir & Dam",
+  "Streamflow"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "Monthly hydropower generation data for Western Canada to support Western-US interconnect power system studies",
+ "authors": "Son Y, Bracken C, Broman D, Voisin N",
+ "url": "https://doi.org/10.1038/s41597-025-05098-2",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8CB5D5",
+  "#ACCAE3",
+  "#3387A0",
+  "#41A5B6",
+  "#60BDC5",
+  "#236889",
+  "#16406D",
+  "#C1787A"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Evaluations of simulated runoff totals with GRFR Reach Hydro daily runoff32,33: (a) calibration years (1981–2000) and (b) validation years (2001–2019). The red dots indicate the locations of hydropower plants as illustrated in Fig. 2. The northern portion of the Fraser River Basin is missing due to the spatial extent of the applied meteorological forcings, covering up to the dashed orange line.",
+ "w": 1800,
+ "h": 1311
+}

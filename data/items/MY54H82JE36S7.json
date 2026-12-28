@@ -1,0 +1,37 @@
+{
+ "id": "MY54H82JE36S7",
+ "title": "Long- and short-term processes that contribute to sudden scour hole formation",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Extreme river flood exposes latent erosion risk",
+ "authors": "Barneveld HJ, Frings RM, Mosselman E, Venditti JG, Kleinhans MG, Blom A, Schielen RMJ, Toonen WHJ, Meijer D, Paarlberg AJ, van Denderen RP, de Jong JS, Beemster, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09305-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F5DA8A",
+  "#B84E06",
+  "#ED6D01",
+  "#92BFDF",
+  "#C0E3F7",
+  "#538DBB",
+  "#833403",
+  "#C87939"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Long- and short-term processes that contribute to sudden scour hole formation. a, Geological timescale, with typical uplift and subsidence rates of horsts and grabens up to centimetres per century; rivers incise into horsts. b, Engineering timescale in which natural rivers (upper panel) are engineered (lower panel) and sediment transport is modified, leading to incision rates up to centimetres per year. c, Event timescale during which flow conditions change rapidly and erosion and deposition processes develop fast; labels d, e and f along the plot line refer to moments of the processes in panels d, e and f, respectively. d, Armoured bed with increasing suspended load from upstream and developed small sand dunes. Underneath the armour, a thin mixture of gravel and sand overlays a thick layer of fine sand. e, Increased flow disrupting the armour and forming gravel dunes. f, Rapid development of scour hole in fine sands58,59.",
+ "w": 1800,
+ "h": 958
+}

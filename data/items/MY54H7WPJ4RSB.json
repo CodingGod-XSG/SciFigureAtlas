@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7WPJ4RSB",
+ "title": "The synergy and trade-off networks at the goal level",
+ "types": [
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Intranational synergies and trade-offs reveal common and differentiated priorities of sustainable development goals in China",
+ "authors": "Xing Q, Wu C, Chen F, Liu J, Pradhan P, Bryan BA, Schaubroeck T, Carrasco LR, Gonsamo A, Li Y, Chen X, Deng X, Albanese A, Li Y, Xu Z",
+ "url": "https://doi.org/10.1038/s41467-024-46491-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4898F",
+  "#EFCC82",
+  "#CE1435",
+  "#E59A08",
+  "#2F943B",
+  "#91C895",
+  "#ECA3B0",
+  "#F5DAB5"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "The synergy and trade-off networks at the goal level. a, c The absolute value of Spearman correlation coefficient R (ABS(R)) among goals at the national level. (a) is for synergy and (c) is for trade-off. Taking Fig. 2a as an example, the width of the colored line indicates the arithmetic mean of ABS(R) among goals calculated from the indicator pairs in Fig. 1a. The width of the arc represents the cumulative value of each line width for that goal. The number outside the circle is the scale of the goal. (b) and (d): the ratio of the number of the selected indicator pairs out of the total number of all possible combinations among goals (short for Ratio). b Is for synergy and (d) is for trade-off. Different colors indicate different SDGs following the official UN color palette.",
+ "w": 1800,
+ "h": 1848
+}

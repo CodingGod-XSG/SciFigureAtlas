@@ -1,0 +1,38 @@
+{
+ "id": "MY572X5XH85V9",
+ "title": "Molar mineral chemistry of mafic minerals in Volcán Wolf magmas",
+ "types": [
+  "0502"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Ocean"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Annual-to-millennial fluctuations in the physical properties of crystal-rich magma storage zones",
+ "authors": "Higgins O, Stock MJ, Geist D, Neave DA, Buisman I, Bernard B, Gleeson M",
+ "url": "https://doi.org/10.1038/s43247-025-02982-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AE3C3B",
+  "#53C041",
+  "#4372BF",
+  "#D89D9D",
+  "#253D68",
+  "#B57D7F",
+  "#722729",
+  "#541B1B"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Molar mineral chemistry of mafic minerals in Volcán Wolf magmas. a Plagioclase [XAn], b clinopyroxene [XMg], and c olivine [XFo]. Calculated mineral–melt equilibria indicate that macrocrysts are predominantly out of equilibrium with low-Al carrier melts. Mineral compositions from equilibrium experiments relevant to Volcán Wolf37,38 are shown at the top of each panel. For plagioclase (a), published data from mid-ocean ridge (MOR)15 and ocean-island9,47 basalts are shown for comparison; red violins are measured XAn from plagioclase macrocrysts and grey violins are the predicted equilibrium XAn20 for carrier melts.",
+ "w": 1800,
+ "h": 2156
+}

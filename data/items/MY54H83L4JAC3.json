@@ -1,0 +1,38 @@
+{
+ "id": "MY54H83L4JAC3",
+ "title": "Severity of pelagic lake sediment heatwaves",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Lake sediment heatwaves under global warming",
+ "authors": "Woolway RI, Shi H, Tan Z, Jansen J",
+ "url": "https://doi.org/10.1038/s41561-026-01986-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#66C2A6",
+  "#FB8B60",
+  "#8BA0C8",
+  "#E85380",
+  "#D8A99B",
+  "#C5806E",
+  "#891929",
+  "#B06053"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Severity of pelagic lake sediment heatwaves. a, The proportion of pelagic sediment heatwaves (PHW) globally that are categorized as moderate, strong, severe and extreme during the historic (1980–2010) and future (2071–2100) periods. Results for the latter are shown under SSP 1–2.6, SSP 3–7.0 and SSP 5–8.5. b–d, The spatial patterns in the proportion of strong (b), severe (c) and extreme (d) lake sediment heatwaves under SSP 5–8.5. Basemaps in b–d generated with M_Map51,52.",
+ "w": 1800,
+ "h": 1278
+}

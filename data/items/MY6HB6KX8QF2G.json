@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6KX8QF2G",
+ "title": "The architecture of scGNN",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "scGNN is a novel graph neural network framework for single-cell RNA-Seq analyses",
+ "authors": "Wang J, Ma A, Chang Y, Gong J, Jiang Y, Qi R, Wang C, Fu H, Ma Q, Xu D",
+ "url": "https://doi.org/10.1038/s41467-021-22197-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E9BCB6",
+  "#4DA8C9",
+  "#B6DEEA",
+  "#FE0404",
+  "#95B65D",
+  "#FEC105",
+  "#95B9D7",
+  "#F84342"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "The architecture of scGNN.It takes the gene expression matrix generated from scRNA-Seq as the input. LTMG can translate the input gene expression data into a discretized regulatory signal as the regularizer for the feature autoencoder. The feature autoencoder learns a dimensional representation of the input as embedding, upon which a cell graph is constructed and pruned. The graph autoencoder learns a topological graph embedding of the cell graph, which is used for cell-type clustering. The cells in each cell type have an individual cluster autoencoder to reconstruct gene expression values. The framework treats the reconstructed expression as a new input iteratively until converging. Finally, the imputed gene expression values are obtained by the feature autoencoder regularized by the cell–cell relationships in the learned cell graph on the original pre-processed raw expression matrix through the imputation autoencoder. LTMG is abbreviated for the left-truncated mixed Gaussian model.",
+ "w": 1800,
+ "h": 1379
+}

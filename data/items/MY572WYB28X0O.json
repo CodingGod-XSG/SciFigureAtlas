@@ -1,0 +1,35 @@
+{
+ "id": "MY572WYB28X0O",
+ "title": "The map of the three-band reflectance index in Lake Geneva on September 6, 2021",
+ "types": [
+  "0108"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2024,
+ "paper": "Combined Earth observations reveal the sequence of conditions leading to a large algal bloom in Lake Geneva",
+ "authors": "Irani Rahaghi A, Odermatt D, Anneville O, Sepúlveda Steiner O, Reiss RS, Amadori M, Toffolon M, Jacquet S, Harmel T, Werther M, Soulignac F, Dambrine E, Jézéque, et al",
+ "url": "https://doi.org/10.1038/s43247-024-01351-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3C5478",
+  "#99BAE1",
+  "#DBDBA3",
+  "#C7CB77",
+  "#0F2D63",
+  "#B4D1EF",
+  "#7DA8D7",
+  "#7D9A1E"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "The map of the three-band reflectance index in Lake Geneva on September 6, 2021.The map is calculated from Sentinel-2 MSI remote sensing reflectance products at three red and Near-InfraRed (NIR) wavelengths (665, 704, and 740 nm)15,90. This optical index is a proxy for chlorophyll-a concentration (Cchl-a). The obtained values on the map suggest large regions with approximately Cchl-a > 50 mg m−3 (Supplementary Fig. 6). The red square, red triangle, red star, and blue diamond indicate the location of the offshore LéXPLORE research platform, the historical SHL2 monitoring site, the near-shore Buchillon station, and a near-lake meteorological station at Changins, respectively. The orange circles show the water sampling locations a few days after the bloom’s peak. Rhône (in) and Rhône (out) are the lake’s main river inflow and outflow, respectively, with La Dranse (in) being the second largest inflow. The gray dots indicate major cities around the lake. Topographic features on the map are from the Swiss Federal Office of Topography (SwissTopo).",
+ "w": 1800,
+ "h": 1337
+}

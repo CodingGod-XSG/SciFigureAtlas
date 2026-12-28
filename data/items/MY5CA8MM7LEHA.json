@@ -1,0 +1,37 @@
+{
+ "id": "MY5CA8MM7LEHA",
+ "title": "Distribution of energy across birds, earthworms and arthropods in rainforest food webs across aboveground and belowground compartments",
+ "types": [
+  "0802"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Rainforest transformation reallocates energy from green to brown food webs",
+ "authors": "Potapov AM, Drescher J, Darras K, Wenzel A, Janotta N, Nazarreta R, Kasmiatun, Laurent V, Mawan A, Utari EH, Pollierer MM, Rembold K, Widyastuti R, Buchori D, H, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07083-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DB74A8",
+  "#6BCBED",
+  "#FCC747",
+  "#F4DCBF",
+  "#00D085",
+  "#91DE8D",
+  "#A9E6A9",
+  "#C5F2C1"
+ ],
+ "hues": [
+  "green",
+  "purple",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Distribution of energy across birds, earthworms and arthropods in rainforest food webs across aboveground and belowground compartments. Connecting lines on the food-web diagram represent average energy fluxes. Fluxes are classified into strong (solid lines) and weak (dotted lines), on the basis of an arbitrary threshold of 5 mW m−2. The opacity of the lines scales with flux values. Food-web nodes include basal resources (displayed with black drawings/diagrams on the left) and consumer trophic guilds (coloured points), grouped into canopy arthropods (blue), birds (green), soil arthropods (pink) and earthworms (yellow). Sizes of consumer nodes are proportional to node fresh biomasses (square root scale). Nodes are ordered horizontally according to the trophic position (continuous variable; nodes were slightly jittered to avoid overlaps but the general order remains) and vertically according to the ecosystem stratification (positions within the four major animal groups/colours are random). Exemplary dominant taxonomic groups in the major trophic levels (primary consumers, omnivores and primary predators, top predators) are shown with text. The scheme summarizes data across all rainforest sites (n = 8). Illustrations of a plant seedling, litter, fungi, bacteria, soil organic matter, ant, spider, springtail, mite, diptera larvae, millipede, earthworm, centipede and bird were drawn by S. Meyer. Source Data",
+ "w": 1800,
+ "h": 1760
+}

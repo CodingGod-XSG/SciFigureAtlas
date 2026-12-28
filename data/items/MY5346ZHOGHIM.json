@@ -1,0 +1,36 @@
+{
+ "id": "MY5346ZHOGHIM",
+ "title": "Schematic of the TWP-warming-driven teleconnection regulating Antarctic mass gain",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Multiyear tropical warm pool warming drives slowdown in Antarctic mass loss",
+ "authors": "Wang Y, Ding Q, Li X, Ballinger TJ, Nakayama Y, Topál D, Steig EJ",
+ "url": "https://doi.org/10.1038/s41586-026-10912-x",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6F9FC3",
+  "#81B5D7",
+  "#E4B084",
+  "#FD0303",
+  "#095C14",
+  "#488078"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Schematic of the TWP-warming-driven teleconnection regulating Antarctic mass gain. TWP warming (red oval) excites a poleward-propagating Rossby-wave train (red dashed arrows), inducing a dipole circulation characterized by a high-pressure anomaly over EA (solid black contour) and an upstream low-pressure anomaly (dashed black contour). The high-pressure anomaly is dynamically reinforced and maintained by eddy-mean flow feedbacks (orange dashed double arrow). This circulation pattern facilitates efficient moisture transport from subtropical source regions (green boxes) towards QW by means of ARs, resulting in enhanced snowfall (green shading) and surface mass accumulation. The circulation and precipitation patterns are derived from MCA3.",
+ "w": 1800,
+ "h": 1094
+}

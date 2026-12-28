@@ -1,0 +1,39 @@
+{
+ "id": "MY5ELZOR8D6YH",
+ "title": "Sites and samples of the four marine sediment cores analyzed",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Ocean",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Holocene shifts in marine mammal distributions around Northern Greenland revealed by sedimentary ancient DNA",
+ "authors": "Schreiber L, Ribeiro S, Jackson R, Kvorning AB, Nota K, O'Regan M, Pearce C, Seersholm F, Seidenkrantz MS, Zimmermann HH, Lorenzen ED",
+ "url": "https://doi.org/10.1038/s41467-025-59731-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5BAD61",
+  "#D8604E",
+  "#E59993",
+  "#E7C17C",
+  "#93B1CA",
+  "#3A92C3",
+  "#986EAC",
+  "#699ABD"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Sites and samples of the four marine sediment cores analyzed. a Map of Greenland showing the localities of the cores, indicated by colored circles: Melville Bay 26G (red; 75° N; LK21-IC-st26-GC1); Hall Basin 24PC (purple; 82° N; Ryder19-24-PC1); Lincoln Sea 12-GC (blue; 83° N; Ryder19-12-GC1); North-East Greenland 73G (green; 79° N; DA17-NG-ST07-073G). Data from NOAA National Centers for Environmental Information, U.S. Department of Commerce, distributed as a U.S. Government Work (public domain). b Holocene air temperature reconstruction based on the oxygen isotopic signature (δ¹⁸O) at the Agassiz ice cap, as compared to the pre-industrial (1850-1900 CE) average29,56. c Each sediment core was subsampled for DNA across its length. Triangles indicate the estimated median age of each sample based on the age-depth models of each core (Melville Bay 26G: this study; Hall Basin 24PC: this study; Lincoln Sea 12-GC56; North East Greenland 73G57); filled triangles indicate samples processed with hybridization capture; empty triangles indicate samples subjected to shotgun sequencing.",
+ "w": 1800,
+ "h": 2313
+}

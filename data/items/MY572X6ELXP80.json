@@ -1,0 +1,37 @@
+{
+ "id": "MY572X6ELXP80",
+ "title": "Modern Atlantic temperature and salinity",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Relatively warm deep-water formation persisted in the Last Glacial Maximum",
+ "authors": "Wharton JH, Kozikowska E, Keigwin LD, Marchitto TM, Maslin MA, Ziegler M, Thornalley DJR",
+ "url": "https://doi.org/10.1038/s41586-025-10012-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDEA9D",
+  "#769ECF",
+  "#A3D7ED",
+  "#446BB2",
+  "#FFF8C7",
+  "#FFCE70",
+  "#FEB050",
+  "#F57F2D"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "Modern Atlantic temperature and salinity. a,b, Meridional sections showing the thermal (a) and haline (b) structure of the Atlantic. The inset in a shows the transect (red box) used to derive these sections. Hydrographic data are from World Ocean Atlas 2023 (WOA23)7,8 and were plotted using Ocean Data View44. Open circles show the locations of sediment cores from the Northwest Atlantic used in this study. Modern deep-ocean water-mass geometry is well resolved in salinity space (b). AAIW, Antarctic Intermediate Water.",
+ "w": 1607,
+ "h": 1239
+}

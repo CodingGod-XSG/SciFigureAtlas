@@ -1,0 +1,35 @@
+{
+ "id": "MY6HY8XAVZ3ZR",
+ "title": "The extended LSTM (xLSTM) family",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "NeurIPS",
+ "year": 2024,
+ "paper": "xLSTM: Extended Long Short-Term Memory",
+ "authors": "Maximilian Beck, Korbinian Pöppel, Markus Spanring, Andreas Auer, Oleksandra Prudnikova, Michael Kopp, Günter Klambauer, Johannes Brandstetter, et al",
+ "url": "https://arxiv.org/abs/2405.04517",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ED6B93",
+  "#5284AB",
+  "#80A4C0",
+  "#F5BECE",
+  "#EF9CB6",
+  "#624457"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Figure 1: The extended LSTM (xLSTM) family. From left to right: 1. The original LSTM memory cell with constant error carousel and gating. 2. New sLSTM and mLSTM memory cells that introduce exponential gating. sLSTM offers a new memory mixing technique. mLSTM is fully parallelizable with a novel matrix memory cell state and new covariance update rule. 3. mLSTM and sLSTM in residual blocks yield xLSTM blocks. 4. Stacked xLSTM blocks give an xLSTM architecture.",
+ "w": 1800,
+ "h": 829
+}

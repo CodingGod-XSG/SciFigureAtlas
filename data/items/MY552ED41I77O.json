@@ -1,0 +1,35 @@
+{
+ "id": "MY552ED41I77O",
+ "title": "Percent contributions of each driver to the variability in modelled gas supply over time between 2020–2100 for the C1-C3 scenarios",
+ "types": [
+  "0303"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Global fossil fuel reduction pathways under different climate mitigation strategies and ambitions",
+ "authors": "Achakulwisut P, Erickson P, Guivarch C, Schaeffer R, Brutschin E, Pye S",
+ "url": "https://doi.org/10.1038/s41467-023-41105-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FB8C61",
+  "#8C9FCB",
+  "#FFD82E",
+  "#A5D853",
+  "#66BFA4",
+  "#09306C",
+  "#E68CC3",
+  "#E5C495"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Percent contributions of each driver to the variability in modelled gas supply over time between 2020–2100 for the C1-C3 scenarios. A different colour is used for each driver. In each panel, the drivers are ranked in order of decreasing relative contribution across all time, from bottom to top. (“eAFOLU” = CO2 sequestration by the Agriculture, Forestry, and Other Land Use sector; “RE supply” = primary energy supply from non-biomass renewables; “Others” = remaining, unexplained variance, which can include interactions between the drivers shown.) The “industry use” variable includes both fossil- and bio-based gases.",
+ "w": 1800,
+ "h": 624
+}

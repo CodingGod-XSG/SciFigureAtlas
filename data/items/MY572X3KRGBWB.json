@@ -1,0 +1,38 @@
+{
+ "id": "MY572X3KRGBWB",
+ "title": "Radiogenic isotope compositions of samples across Afar",
+ "types": [
+  "0201",
+  "0503"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Mantle upwelling at Afar triple junction shaped by overriding plate dynamics",
+ "authors": "Watts EJ, Rees R, Jonathan P, Keir D, Taylor RN, Siegburg M, Chambers EL, Pagli C, Cooper MJ, Michalik A, Milton JA, Hincks TK, Gebru EF, Ayele A, Abebe B, Gern, et al",
+ "url": "https://doi.org/10.1038/s41561-025-01717-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDFACA",
+  "#FCD6A7",
+  "#038EB8",
+  "#BFEAF9",
+  "#E3B238",
+  "#87B45A",
+  "#016380",
+  "#63712B"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Radiogenic isotope compositions of samples across Afar.a, 206Pb/204Pb versus 208Pb/204Pb. b, 143Nd/144Nd versus 87Sr/86Sr. Samples are classified by their rift position, indicated by their symbol colour and shape (RSR, blue circles; MER, green squares; GoA, yellow diamonds). Error bars show the uncertainty associated. Black error bars are the average uncertainty of the dataset; grey are the maximum uncertainty. Uncertainties for data points in a are smaller than the symbols. The global mantle endmember compositions (including depleted mid-ocean-ridge-basalt mantle (DMM) and prevalent mantle (PREMA)) are shown as fields behind from refs. 5,49. The histograms show the distribution of all data analysed in our study, including our >130 data points.",
+ "w": 1477,
+ "h": 2400
+}

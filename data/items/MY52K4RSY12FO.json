@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4RSY12FO",
+ "title": "Main drivers of CH4 concentrations in streams",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "River & Basin"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Global methane emissions from rivers and streams",
+ "authors": "Rocher-Ros G, Stanley EH, Loken LC, Casson NJ, Raymond PA, Liu S, Amatulli G, Sponseller RA",
+ "url": "https://doi.org/10.1038/s41586-023-06344-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DB864A",
+  "#4FA14F",
+  "#D5AB3C",
+  "#4790D6",
+  "#D55C5C",
+  "#88ADBC",
+  "#F6926B",
+  "#A8C969"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 2,
+ "caption": "Fig. 2 | Main drivers of CH4 concentrations in streams. a, The 20 most important variables in the random forest model. The x axis shows the median importance across all monthly models (n = 12), with error lines representing standard deviation (s.d.); note the square-root transformation of the x axis. The line inside each bar is the partial dependence, which represents the marginal effect of a given feature (x axis) on predicted CH4 concentrations (y axis). These lines are a simplification of a more detailed version (Supplementary Information).",
+ "w": 1800,
+ "h": 1437
+}

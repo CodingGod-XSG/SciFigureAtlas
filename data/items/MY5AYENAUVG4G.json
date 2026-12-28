@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYENAUVG4G",
+ "title": "Evapotranspiration is most sensitive to warming in the eastern US",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Evapotranspiration",
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Evapotranspiration depletes groundwater under warming over the contiguous United States",
+ "authors": "Condon LE, Atchley AL, Maxwell RM",
+ "url": "https://doi.org/10.1038/s41467-020-14688-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8171AB",
+  "#F8DA87",
+  "#A7D99E",
+  "#502C80",
+  "#F4AB66",
+  "#ED7B4E",
+  "#340A52",
+  "#674F99"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Evapotranspiration is most sensitive to warming in the eastern US.a Map of Baseline annual evapotranspiration (ET) and the annual change in ET (warming – Baseline) for each of the warming scenarios; 1.5 °C (b), 2 °C (c), and 4 °C (d). All maps are for the final year of simulation. Aggregated ET changes normalize by the degree of warming (Change in ET/degrees of warming) (e) are summarized by the major US watersheds in the domain colored by their rank with respect to average baseline aridity (f).",
+ "w": 1800,
+ "h": 905
+}

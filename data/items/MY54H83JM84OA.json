@@ -1,0 +1,38 @@
+{
+ "id": "MY54H83JM84OA",
+ "title": "Littoral and pelagic lake sediment heatwaves",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Lake sediment heatwaves under global warming",
+ "authors": "Woolway RI, Shi H, Tan Z, Jansen J",
+ "url": "https://doi.org/10.1038/s41561-026-01986-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#66256B",
+  "#4C1445",
+  "#89AED5",
+  "#774797",
+  "#ABC9E3",
+  "#6CA7B7",
+  "#7E74C5",
+  "#DBA79B"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Littoral and pelagic lake sediment heatwaves. Key characteristics of littoral and pelagic sediment heatwaves during the historic period and their relationship with surface heatwave conditions. a, The average duration of sediment heatwaves in the littoral (left) and pelagic (right) zones. b, Compares the duration of littoral and pelagic sediment heatwaves with the duration of lake surface heatwaves and the proportion of stratified days. c,d, Similar to a and b but for the average intensity of heatwaves. e,f, Similar to a and b but for the total number of heatwave days per year. g, The difference in the average duration of sediment heatwaves between the littoral and pelagic zones (littoral minus pelagic; days). Negative values indicate longer-duration heatwaves in the pelagic zone relative to the littoral zone. h, The difference in the average intensity of sediment heatwaves between the littoral and pelagic zones (littoral minus pelagic; K). Positive values indicate more intense heatwaves in the pelagic zone relative to the littoral zone. i, The difference in the total number of sediment heatwave days per year between the littoral and pelagic zones (littoral minus pelagic; days). Negative values indicate a greater total number of heatwave days in the pelagic zone relative to the littoral zone. Basemaps in a,c,e,g–i generated with M_Map51,52.",
+ "w": 1800,
+ "h": 1412
+}

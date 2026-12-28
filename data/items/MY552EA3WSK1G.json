@@ -1,0 +1,38 @@
+{
+ "id": "MY552EA3WSK1G",
+ "title": "Spatial and latitudinal trends in summer convective precipitation intensity",
+ "types": [
+  "1001",
+  "0603"
+ ],
+ "topics": [
+  "Precipitation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Rapid intensification of summer convective precipitation in New England",
+ "authors": "Kodero JM, Lee JE",
+ "url": "https://doi.org/10.1126/sciadv.aea9008",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#35608C",
+  "#473580",
+  "#219E88",
+  "#4FC16D",
+  "#460251",
+  "#BCDB35",
+  "#7699B0",
+  "#A1C5C9"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Spatial and latitudinal trends in summer convective precipitation intensity. (A) Station-based trends in mean convective precipitation intensity (mm hour−1 decade−1) during summer (JJAS, 1980–2020), based on NOAA U.S. Hourly Precipitation Dataset. (B) Same as (A) but over New England (yellow rectangle), black dots indicate statistical significance at P < 0.05 (C) Time series of the P95 of daily mean convective precipitation intensity by latitude, aggregated into 2° bins across the northeastern United States [black boxed region in (A)]. The y axis denotes the lower bound of each latitude bin (e.g., 35 represents 35°N to 36°N). Each grid cell shows the annual P95 value for that latitude bin and year.",
+ "w": 1800,
+ "h": 1397
+}

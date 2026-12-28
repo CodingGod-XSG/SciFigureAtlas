@@ -1,0 +1,40 @@
+{
+ "id": "MY572XBVRQWAU",
+ "title": "Predicted joint evolution of dynamic topography and mantle temperature",
+ "types": [
+  "0107",
+  "0102"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Geology & Tectonics",
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "The deep Earth origin of the Great Unconformity",
+ "authors": "Dhungana S, Flament N",
+ "url": "https://doi.org/10.1038/s41586-026-11156-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CECFFF",
+  "#FFAFAF",
+  "#BA6F49",
+  "#82B0C9",
+  "#ADADFE",
+  "#D39E80",
+  "#22699B",
+  "#FE8F8F"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Predicted joint evolution of dynamic topography and mantle temperature. a,b, Dynamic topography at 640 Ma (a) and 440 Ma (b). c,d, Mantle temperature anomaly at 2,677 km depth at 640 Ma (c) and 440 Ma (d). In a–d, cyan lines represent mid-ocean ridges and transform faults, and magenta lines represent subduction zones with triangles on the overriding plate. Transparent grey polygons represent continental blocks, with labels as follows: AMZ, Amazonia; ANT, Antarctica; AUS, Australia; BAL, Baltica; CON, Congo; IND, India; KAL, Kalahari; LAU, Laurentia; NCC, North China; SF, São Francisco; SIB, Siberia; and WAC, West Africa. The green lines with diamonds are great circle transects A–A′ shown in e and f. The length of the great circle depends on its latitudinal position. Robinson projection at the surface of Earth. e,f, Cross-sections of temperature anomalies and dynamic topography across Laurentia (transect A–A′) at 640 Ma (e) and 440 Ma (f). Polar projections of longitude and depth. The colour bar in e is the temperature anomaly scale for c–f. Black arrows are velocity vectors. The amplitude of dynamic topography (not to scale) is represented above the cross-sections with positive amplitudes in red, negative amplitudes in blue, and reported values at A and A′. The black solid line indicates a depth of 2,667 km.",
+ "w": 1800,
+ "h": 1754
+}

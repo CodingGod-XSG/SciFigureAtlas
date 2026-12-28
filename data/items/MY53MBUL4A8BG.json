@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBUL4A8BG",
+ "title": "Viral modules and their association with environmental conditions",
+ "types": [
+  "0802"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Arctic Ocean virus communities and their seasonality, bipolarity, and prokaryotic associations",
+ "authors": "Calayag AM, Priest T, Oldenburg E, Muschiol J, Popa O, Wietz M, Needham DM",
+ "url": "https://doi.org/10.1038/s41467-025-61568-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E9C194",
+  "#BFDFA1",
+  "#6665AD",
+  "#C492BA",
+  "#D6762C",
+  "#B4C171",
+  "#71B43F",
+  "#F9D8C1"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Viral modules and their association with environmental conditions. a Sum of cVCR of all vOTUs per module over time; note separate y-axis for M5. b Two-sided Spearman’s rank correlation coefficients between abundances (cVCR) of viral modules and environmental parameters, with significance levels of correlations indicated by asterisks. c Count of prokaryotic and viral members of each major module. d Chord diagram showing the taxonomy of bacterial ASVs in each module. The taxa along the arc are colored based on their corresponding phylum.",
+ "w": 1800,
+ "h": 880
+}

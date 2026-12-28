@@ -1,0 +1,36 @@
+{
+ "id": "MY552EGC768QZ",
+ "title": "Distribution of sites per type and phase",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Understanding the spread of agriculture in the Western Mediterranean (6th-3rd millennia BC) with Machine Learning tools",
+ "authors": "Castiello ME, Russo E, Martínez-Grau H, Jesus A, Prats G, Antolín F",
+ "url": "https://doi.org/10.1038/s41467-024-55541-y",
+ "fig": "Fig. 10",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#90D3C1",
+  "#73A99A",
+  "#FEF392",
+  "#CBC274",
+  "#BCE8A8",
+  "#96B885"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Distribution of sites per type and phase. The Alluvial diagram shows the distribution of sites per site type (left) and per phase (right). Source data can be found at 10.5281/zenodo.14253277.",
+ "w": 1800,
+ "h": 1765
+}

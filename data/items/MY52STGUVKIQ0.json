@@ -1,0 +1,39 @@
+{
+ "id": "MY52STGUVKIQ0",
+ "title": "Species occupancy range distribution and loss",
+ "types": [
+  "1002",
+  "0504",
+  "0501"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Regional uniqueness of tree species composition and response to forest loss and climate change",
+ "authors": "van Tiel N, Fopp F, Brun P, van den Hoogen J, Karger DN, Casadei CM, Lyu L, Tuia D, Zimmermann NE, Crowther TW, Pellissier L",
+ "url": "https://doi.org/10.1038/s41467-024-48276-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#24689A",
+  "#C4A599",
+  "#79A3AA",
+  "#DBD746",
+  "#5CA5E2",
+  "#22947D",
+  "#BA5F19",
+  "#4BB678"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Species occupancy range distribution and loss. a Distributions of species occupancy range sizes globally (gray) and constrained to forests (at least 10% tree cover, color) for species in each forest biome. b Boxplot of relative range reduction across species in each forest biome with the center line showing the median, the box limits the quartiles, the whiskers 1.5 times the interquartile range, and the points the outliers. The distributions and boxplots are computed for n = 6810 species for Tropical Moist Broadleaf Forests, n = 588 species for Tropical Coniferous Forests, n = 1101 species for Tropical Dry Broadleaf Forests, n = 54 species for Boreal Forests, n = 1744 species for Temperate Broadleaf Forests, n = 178 species for Temperate Conifer Forests and n = 580 species for Mediterranean Forests. c Global map of median species range size constrained to forests, created with QGIS110. The gray base map corresponds to all areas for which model predictors were available. d Plot of species’ median latitude against range size constrained to forests, colored by point density, where red indicates the highest density. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1805
+}

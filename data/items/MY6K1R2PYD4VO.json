@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R2PYD4VO",
+ "title": "Mass-specific growth rates of different microbial groups",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Soil fungi remain active and invest in storage compounds during drought independent of future climate conditions",
+ "authors": "Canarini A, Fuchslueger L, Schnecker J, Metze D, Nelson DB, Kahmen A, Watzka M, Pötsch EM, Schaumberger A, Bahn M, Richter A",
+ "url": "https://doi.org/10.1038/s41467-024-54537-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#74A2C6",
+  "#F6E6AA",
+  "#EB9761",
+  "#A3594C",
+  "#7D3325",
+  "#5088B7",
+  "#E67D39",
+  "#AC7D55"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Mass-specific growth rates of different microbial groups. a Gram-positive and b Gram-negative bacterial markers and c fungal markers, as well as d) the ratio of fungal to bacterial growth rates at peak drought and recovery (‘Drought’ and ‘Recovery’). Statistical results are reported for significant p-values (for a full report see Supplementary Table 4). Box centre line represents median, box limits the upper and lower quartiles, whiskers the 1.5x interquartile range, while separated points represent potential outliers. The sample size ‘n’ represents biologically independent samples (n = 4 replicates). (n = 4 replicates). Colour indicates treatment. Source data are provided with this paper.",
+ "w": 1800,
+ "h": 1800
+}

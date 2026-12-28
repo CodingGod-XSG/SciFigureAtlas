@@ -1,0 +1,39 @@
+{
+ "id": "MY54H85D5U24U",
+ "title": "RATTES model results (lines) with 95% confidence intervals (shading) for silt-sized sediment",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Sea Level & Coast",
+  "Water Resources"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Reservoir sedimentation diminishes water storage and coastal delta resiliency",
+ "authors": "Eckland AC, Foster MA, Hurst AA, Beyene MT, Overeem I",
+ "url": "https://doi.org/10.1038/s41467-026-76986-3",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C4D1F4",
+  "#1A9E75",
+  "#7370B2",
+  "#D85E03",
+  "#00007E",
+  "#87541E",
+  "#104571",
+  "#92CFBD"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "RATTES model results (lines) with 95% confidence intervals (shading) for silt-sized sediment. a Available water capacity (blue) and sediment volume (brown) from 1900 to 2050 for 904 surveyed sites and 56,213 unsurveyed reservoirs. b Mean trap efficiency for reservoirs. Annotated numbers indicate the number of reservoirs in each category at years 1900, 1950, 2000, and 2050.",
+ "w": 1800,
+ "h": 1228
+}

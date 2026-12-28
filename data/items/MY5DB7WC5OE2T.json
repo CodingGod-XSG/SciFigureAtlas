@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7WC5OE2T",
+ "title": "Modeled minimum soil cover thickness (L) for biomass burial varies over four orders of magnitude across the US West",
+ "types": [
+  "1001",
+  "0503"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Near-term, geospatial opportunity for biomass carbon storage to address the wildfire and climate crises",
+ "authors": "Clayton LK, Wyckoff AS, Crotty SM",
+ "url": "https://doi.org/10.1126/sciadv.aee6185",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#90B4D0",
+  "#A4725F",
+  "#8C4446",
+  "#A1132A",
+  "#D5A07A",
+  "#D66A55",
+  "#4C7FAD",
+  "#C63E38"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "Modeled minimum soil cover thickness (L) for biomass burial varies over four orders of magnitude across the US West.The center map (G) displays the results of L (m) with a 1-km pixel resolution. Regions where pixels were removed for conditions that nullify the integrity of the modeling are displayed as “No data” (see Materials and Methods). (A to F and H to M) Histograms of L to a maximum of 10 m across spatial regions. The red solid line and Md indicate the truncated distribution median, and the blue dotted line and x¯ indicate the truncated distribution mean. (A) The aggregated distribution across all 11 states in the region of interest, and [(B) to (F) and (H) to (M)] the distributions for each of the 11 states.",
+ "w": 1800,
+ "h": 961
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6INKTGVL",
+ "title": "The framework and flowchart of FIO-ESM v2.0",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Centuries of monthly and 3-hourly global ocean wave data for past, present, and future climate research",
+ "authors": "Song Z, Bao Y, Zhang D, Shu Q, Song Y, Qiao F",
+ "url": "https://doi.org/10.1038/s41597-020-0566-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#58B9D1",
+  "#5480FF",
+  "#01A1FD",
+  "#0123C2",
+  "#A0D561",
+  "#AA7943",
+  "#8547AF",
+  "#9BC0FA"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "The framework and flowchart of FIO-ESM v2.0.",
+ "w": 1800,
+ "h": 875
+}

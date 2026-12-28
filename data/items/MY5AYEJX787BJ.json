@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEJX787BJ",
+ "title": "Schematic diagram depicting sediment and iron (Fe) transfer through Antarctic glacial margins",
+ "types": [
+  "0705",
+  "0702"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Snow & Ice",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Thinning Antarctic glaciers expose high-altitude nunataks delivering more bioavailable iron to the Southern Ocean",
+ "authors": "Winter K, Woodward J, Dunning SA, Jordan JR, Graly JA, Westoby MJ, Henley SF, Raiswell R",
+ "url": "https://doi.org/10.1038/s41467-025-65714-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8E6E58",
+  "#AD461D",
+  "#92B0C4",
+  "#F7AC1E",
+  "#583110",
+  "#5D80AF",
+  "#2573B7",
+  "#B18D6A"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Schematic diagram depicting sediment and iron (Fe) transfer through Antarctic glacial margins. Panel a represents a situation where there are no exposed mountains (like the area to the west of our study site, and a large proportion of Antarctica), so there are no surface sediments rich in dithionite-extractable Fe (FeD). Sediments can only be sourced from the ice/bed interface when glacial thermal conditions permit entrainment. While most sediment will be transported along the bed, as basal load, englacial transport may occur (if glacial conditions permit entrainment into the ice). Panel b represents an ice flow through exposed coastal margin mountains (analogous to much of Dronning Maud Land, including our subaerially exposed study site). Here, sediments derived from weathering and mass movement processes in the mountains are either transported supraglacially or incorporated in ice flow through burial by subsequent snow/rock fall. Just like panel a, sediments are also transported englacially, and along the glacier bed. Whilst both scenarios deliver nutrients to the Southern Ocean, thick ice sheets flowing over buried mountains will mainly transport sediments as basal load, so deposition will be released as subsurface melt close to the grounding line, where light is more limited for photosynthesis (and resultant CO2 drawdown). However, where ice is thinner and bedrock is exposed, more sediments (rich in both FeA and FeD) will be available for entrainment, where a larger percentage of supra-and englacial transport will deliver more nutrient-rich sediment to the open ocean, where it can melt and rain out of free-floating icebergs.",
+ "w": 1800,
+ "h": 812
+}

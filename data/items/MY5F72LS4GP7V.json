@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72LS4GP7V",
+ "title": "Overview of the studied rivers and quantification of meander morphologies and dynamics",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "River & Basin",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Vegetation enhances curvature-driven dynamics in meandering rivers",
+ "authors": "Finotello A, Ielpi A, Lapôtre MGA, Lazarus ED, Ghinassi M, Carniello L, Favaro S, Tognin D, D'Alpaos A",
+ "url": "https://doi.org/10.1038/s41467-024-46292-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCDABB",
+  "#AD8961",
+  "#9A7448",
+  "#81B531",
+  "#C6B188",
+  "#E1D40E",
+  "#189A3D",
+  "#1C6531"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Overview of the studied rivers and quantification of meander morphologies and dynamics. a Global map with locations of selected rivers analyzed in the present study. Colors denote different Normalized Difference Vegetation Index (NDVI) computed from Landsat 7 Collection 1 Tier 1 8-Day NDVI composites. Symbols represent the separation of our dataset into three distinct vegetation classes according to NDVI. The symbol “[*]” indicates a subset of rivers for which migration analysis was carried out, whereas the symbol “[§]” shows data collection provided by Sylvester et al.37. b Planform morphology of selected subsets of unvegetated, semi-vegetated, and vegetated meandering rivers. Each meander in the displayed channel traces is planimetrically scaled with its average half-width. Scale is arbitrary. c Examples of meander-bend segmentation for rivers found in distinct vegetational contexts. The river centerline is highlighted, together with the position of meander inflection points (red dots) computed based on the channel axis curvature (see Methods). d Examples of meandering-river migration trajectories, in yellow, computed through dynamic time warping (DTW) applied to pairs of consecutive river centerlines (see Methods).",
+ "w": 1800,
+ "h": 997
+}

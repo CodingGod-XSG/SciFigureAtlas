@@ -1,0 +1,39 @@
+{
+ "id": "MY52STJ5G5SLL",
+ "title": "Space and time scales of characteristic MHW drivers",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "A global assessment of marine heatwaves and their drivers",
+ "authors": "Holbrook NJ, Scannell HA, Sen Gupta A, Benthuysen JA, Feng M, Oliver ECJ, Alexander LV, Burrows MT, Donat MG, Hobday AJ, Moore PJ, Perkins-Kirkpatrick SE, Smale, et al",
+ "url": "https://doi.org/10.1038/s41467-019-10206-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EDBAC9",
+  "#83B68A",
+  "#A5C999",
+  "#206B36",
+  "#3F478D",
+  "#8D1E2E",
+  "#BA3E5E",
+  "#646FA5"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Space and time scales of characteristic MHW drivers. Schematic identifying the characteristic marine heatwave drivers and their relevant space and time scales. Included are drivers that force locally (through processes affecting the mixed layer temperature budget (red)), and those that act to modulate MHW occurrences from regional or remote sources (climate modes (blue)) via atmospheric and/or oceanic teleconnection processes (green). Each driver is mapped to their relevant time and spatial scales identified from a synthesis of information contained in the literature. The black dashed line outlines the typical scales for MHWs",
+ "w": 1475,
+ "h": 1166
+}

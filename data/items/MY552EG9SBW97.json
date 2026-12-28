@@ -1,0 +1,39 @@
+{
+ "id": "MY552EG9SBW97",
+ "title": "Classic Period Collapse and seasonal rainfall predictability",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Precipitation",
+  "Paleoclimate",
+  "Urban & Population"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Decline in seasonal predictability potentially destabilized Classic Maya societies",
+ "authors": "Braun T, Breitenbach SFM, Skiba V, Lechleitner FA, Ray EE, Baldini LM, Polyak VJ, Baldini JUL, Kennett DJ, Prufer KM, Marwan N",
+ "url": "https://doi.org/10.1038/s43247-023-00717-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BCA433",
+  "#F6B49E",
+  "#84CEBA",
+  "#CC99CC",
+  "#A79EF9",
+  "#F7D0BB",
+  "#E53526",
+  "#DAA620"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Classic Period Collapse and seasonal rainfall predictability. A Predictability of seasonal rainfall distribution, given by relative mean predictability times τpred of 20 detrended proxy realizations for each isotope. The reference value of τpred(ref)=1 (dashed line) indicates transitions between predictable states and states with a predictability that is not larger than expected from a random proxy-surrogate with the same sampling resolution. B A zoomed segment shows τpred, indications of inter-polity war events and the evolution of Maya population size during the CPC, represented by (C) summed probability distributions of dated material in the Maya lowlands (grey) and the Uxbenká region (yellow) as well as (D) the total count of dated urban monuments. E Long-term drying is indicated by higher δ13C values between ca. 600 and 800 CE.",
+ "w": 1800,
+ "h": 1892
+}

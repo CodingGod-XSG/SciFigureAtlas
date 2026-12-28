@@ -1,0 +1,35 @@
+{
+ "id": "MY52STGPLHALH",
+ "title": "Bacterial community evenness decreases with carrying capacity and climatic water contents",
+ "types": [
+  "0201"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Soil bacterial diversity mediated by microscale aqueous-phase processes across biomes",
+ "authors": "Bickel S, Or D",
+ "url": "https://doi.org/10.1038/s41467-019-13966-w",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EDB7B3",
+  "#C27A9B",
+  "#E49083",
+  "#9E2F62",
+  "#490F60",
+  "#FAEAB4",
+  "#D597A8",
+  "#A05F93"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Bacterial community evenness decreases with carrying capacity and climatic water contents. Evenness from two independent studies is shown together with estimated cell density (carrying capacity). Samples were aggregated by latitude, longitude and soil depth (EMP1, n = 484 and DEL4, n = 218). The median and interquartile ranges (colored symbols and bars) are displayed for groups of water contents (bin width: 0.05, number of samples, see Supplementary Table 2). Individual data points are shown for bins containing less than ten samples (small circles) and samples with cell density lower than 1012 m−3 were removed. Evenness predicted by the heuristic model (HM) is calculated using paired values of climatic water content and carrying capacity (evaluated for every sample). Using the joint data of water content and cell density as model input, the HM reproduces the observed tendency of evenness. A locally weighted scatterplot smooth (LOWESS) of modeled evenness is shown for the HM predictions (solid line). Source data are provided as a Source Data file.",
+ "w": 1526,
+ "h": 914
+}

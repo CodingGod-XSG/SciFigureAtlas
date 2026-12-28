@@ -1,0 +1,37 @@
+{
+ "id": "MY54H83T6NQQS",
+ "title": "Conceptual reconstruction of the 1342–1343 floods in Europe",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Cascading continental-scale floods across Europe in 1342-1343",
+ "authors": "Kiss A, Viglione A, Barriendos M, Enzi S, Bauch M, Decker K, Maughan N, Retsö D, Ogilvie A, Bertola M, Soens T, Elleder L, Brázdil R, Pribyl K, Parajka J, Telel, et al",
+ "url": "https://doi.org/10.1038/s41586-026-10888-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D6AE5E",
+  "#EFD2A7",
+  "#B57663",
+  "#D59A97",
+  "#B34038",
+  "#C26E41",
+  "#C49776",
+  "#9E1F28"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Conceptual reconstruction of the 1342–1343 floods in Europe. Sixteen events are rendered as ellipsoids based on historical evidence on floods (161 data points) and meteorological conditions (more than 217 data points), and on modern analogue events for spatial extent (Supplementary Data 1, 2, 4 and 5; Methods). Colours represent the severity of the events. For a dynamic visualization, see Supplementary Video 1.",
+ "w": 1800,
+ "h": 1993
+}

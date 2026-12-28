@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR6EE8SHD",
+ "title": "Seasonal temperature reconstruction",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Seasonal temperatures in West Antarctica during the Holocene",
+ "authors": "Jones TR, Cuffey KM, Roberts WHG, Markle BR, Steig EJ, Stevens CM, Valdes PJ, Fudge TJ, Sigl M, Hughes AG, Morris V, Vaughn BH, Garland J, Vinther BM, Rozmiarek, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05411-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#94D2F9",
+  "#FBD0C7",
+  "#FB9DAD",
+  "#EDB173",
+  "#60ACDA",
+  "#C6BB08",
+  "#73A22B",
+  "#EA3A1C"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Seasonal temperature reconstruction. a,c, Reconstructed summer and winter temperatures at WDC for 1,000-yr averaging (solid red and blue lines). Shaded regions are 1σ and 2σ uncertainty ranges for combined uncertainties arising from analysis, diffusion correction, seasonality of accumulation, precipitation intermittency, isotope-temperature scaling and reconstructed mean temperatures (Methods—Uncertainties in reconstructing temperatures). Also shown are MEBM-calculated temperatures for 80° S (maximum and minimum annual values) and HadCM3 zonal temperatures for 80° S (late-December for summer, mid-August for winter) (ORBIT, GLAC1D and ICE-6G). The 0 ka ORBIT simulation uses pre-industrial settings, a calculation not available for GLAC1D or ICE-6G. Normalization is done at 1 ka when all model runs intersect within 0.05 °C and the ice-sheet configuration is well known. The ICE-6G values at 11 ka for summer and winter (not shown on plots) are −3.93 °C and −10.82 °C, respectively. Coefficient of determinations for model results versus WDC temperatures (Extended Data Fig. 7) are high for summer (HadCM3 ORBIT R2 = 0.93, P ≪ 0.001; MEBM R2 = 0.80, P ≪ 0.001) but not for winter (HadCM3 ORBIT R2 = 0.00, P = 0.85; MEBM R2 = 0.05, P = 0.30). The winter agreement improves if only the period 0–6 ka is considered (HadCM3 ORBIT R2 = 0.74, P = 0.01; MEBM R2 = 0.39, P = 0.02). b,d, Histograms of net temperature changes over the specified time intervals, derived by Monte Carlo analysis accounting for systematic and non-systematic uncertainties (Methods—Trend analysis). e, WDC mean annual temperature with 1σ and 2σ uncertainty bounds30. Extended Data Table 2 shows the amount of variability in the mean annual temperature that can be explained by the summer and winter temperatures. Source data",
+ "w": 1800,
+ "h": 2066
+}

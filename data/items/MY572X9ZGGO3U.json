@@ -1,0 +1,36 @@
+{
+ "id": "MY572X9ZGGO3U",
+ "title": "Global SA, MSA and IA observations from ground stations and ship expeditions",
+ "types": [
+  "1001",
+  "0502"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Role of methanesulfonic acid in atmospheric particle nucleation and growth",
+ "authors": "Baalbaki R, Shen J, Simon M, Klebach H, Ruhl S, DeVivo J, Wang M, Scholz W, Dada L, Rörup B, Stolzenburg D, Manninen HE, Sommer E, Caudillo-Plath L, Marie G, Fr, et al",
+ "url": "https://doi.org/10.1038/s41586-026-10810-2",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E63946",
+  "#399D9E",
+  "#6A4B92",
+  "#2B277A",
+  "#E6D660",
+  "#CD6779",
+  "#852051",
+  "#E69E01"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Global SA, MSA and IA observations from ground stations and ship expeditions. Violin plots showing ground-based and ship-based measurements of SA (red), MSA (green) and IA (purple) at the observatories or along the ship paths indicated on the map. Dates and locations (or titles) are indicated on each plot. The lower plot shows the simultaneous MSA:SA ratio for each site, with a linear y scale. The width of a violin distribution is proportional to the frequency of observation at the corresponding vapour concentration indicated on the y-axis. The white circles represent the median of the distribution and the attached vertical lines span the 25th to 75th percentiles. All data presented here have hourly time resolution. Details of the measurement sites and data sources are provided in Methods.",
+ "w": 1800,
+ "h": 1461
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY572X86LKIK6",
+ "title": "Observed record-breaking jump of Global Marine Surface Air Temperature",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat",
+  "Atmosphere & Circulation",
+  "Geology & Tectonics"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Physical understanding of the extreme global temperature jump in 2023",
+ "authors": "Mex J, Cassou C, Jézéquel A, Bony S, Deser C",
+ "url": "https://doi.org/10.1038/s43247-026-03382-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3A77A8",
+  "#FFD700",
+  "#FFA500",
+  "#B7B8D6",
+  "#BF3C08",
+  "#0000F9",
+  "#00BFFF",
+  "#CA8C60"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Observed record-breaking jump of Global Marine Surface Air Temperature. a Change of Global marine surface temperature during August-September (ASO GMSAT) between two consecutive years for the years 1979-2024 (grey), with strong El-Niño years highlighted in black (dashed for years of volcanic eruptions) and 2023 in red, all in °C (ERA5). b Area-weighted oceanic contributions to GMSATanomalies for the ASO season relative to 1991-2020 in °C (ERA5). The built-up years of strong El Niño years are highlighted in black (dashed for years of volcanic eruptions), with 2023 in red. The oceanic basins represented in different colours (upper-left map) are defined from Fay and McKinley67. Arrows show the size of the jump. c The ENSO cycle (from June-August (JJA) Year [−1] to JJA Year [+1]) assessed from Oceanic Niño Index for the El Niño selected years (light coloured solid lines) and the 2022–24 event (thick black), The ASO season Year [0] is shaded in grey.",
+ "w": 1800,
+ "h": 2231
+}

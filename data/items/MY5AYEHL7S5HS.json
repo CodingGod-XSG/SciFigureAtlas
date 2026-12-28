@@ -1,0 +1,37 @@
+{
+ "id": "MY5AYEHL7S5HS",
+ "title": "Schematics of the two-step teleconnection",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Precipitation",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Future loss of Arctic sea-ice cover could drive a substantial decrease in California's rainfall",
+ "authors": "Cvijanovic I, Santer BD, Bonfils C, Lucas DD, Chiang JCH, Zimmerman S",
+ "url": "https://doi.org/10.1038/s41467-017-01907-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3869B0",
+  "#29437B",
+  "#C49D5A",
+  "#5791C2",
+  "#897345",
+  "#4C6B33",
+  "#84AEC6"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Schematics of the two-step teleconnection. In step 1 (equatorward propagation), Arctic sea-ice loss induced high-latitude changes propagate into tropics, triggering tropical circulation and convection response. Decreased convection and decreased upper-level divergence in the tropical Pacific in turn drive a northward-propagating Rossby wavetrain with anticyclonic flow forming in the North Pacific. This ridge is responsible for steering the wet tropical air masses away from California",
+ "w": 1800,
+ "h": 1394
+}

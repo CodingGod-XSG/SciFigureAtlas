@@ -1,0 +1,34 @@
+{
+ "id": "MY5FAL7PX4KGG",
+ "title": "Schematic stability landscape for ice-sheet destabilization and re-stabilization pathways",
+ "types": [
+  "0904"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Decadal-scale onset and termination of Antarctic ice-mass loss during the last deglaciation",
+ "authors": "Weber ME, Golledge NR, Fogwill CJ, Turney CSM, Thomas ZA",
+ "url": "https://doi.org/10.1038/s41467-021-27053-6",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DA2819",
+  "#01A1D2",
+  "#A9DFEF",
+  "#F3BCB7",
+  "#E2685E",
+  "#35B4DB",
+  "#EB9B96",
+  "#E88077"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Schematic stability landscape for ice-sheet destabilization and re-stabilization pathways. Stability diagram showing non-linear responses to forcing. Black solid lines indicate stable equilibria; black dashed line indicates an unstable equilibrium; small blue arrows denote the direction in which the system moves when it is not on the curve (and therefore not in equilibrium). Pathway 1 (‘destabilization’) and pathway 2 (‘re-stabilization’) both show a non-linear change associated with a critical transition (i.e., from red filled circle to red hollow circle). Pathway 3 (‘destabilization’), shows ‘early escape’ with a tipping point occur prior to reaching the critical threshold. Purple shaded area indicates areas where early warning signals may be detected.",
+ "w": 1621,
+ "h": 1445
+}

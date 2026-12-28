@@ -1,0 +1,37 @@
+{
+ "id": "MY5CA8NGECB7Y",
+ "title": "Stylised net zero pathway showing the data covered by the LTS-SP dataset",
+ "types": [
+  "1003",
+  "1004"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Scientific Data",
+ "year": 2025,
+ "paper": "A dataset of emissions and removals from scenarios and pathways within long-term national climate strategies - the LTS-SP dataset",
+ "authors": "Smith HB, Vaughan NE, Forster J",
+ "url": "https://doi.org/10.1038/s41597-025-04804-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5391CE",
+  "#F6A802",
+  "#F8CA7A",
+  "#F2D2B3",
+  "#DB7970",
+  "#4E768F",
+  "#E6A929"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Stylised net zero pathway showing the data covered by the LTS-SP dataset. Boxes in red are data points covered by the LTS-SP dataset. Headers along the dateline show the years covered by different reporting obligations, including current NGHGIs (2022, soon 2023), current NDCs (2030), and new NDCs due in 2025 (2035). Figure based on Fig. 2, Cross-Chapter Box 8, IPCC AR6 WGIII (ref. 21). Figure depicts a stylised pathway that reaches net zero GHGs in 2050. Alternative pathways are possible and depend on the scenario or pathway design, long-term target, and timing.",
+ "w": 1800,
+ "h": 1194
+}

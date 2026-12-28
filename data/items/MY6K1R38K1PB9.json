@@ -1,0 +1,36 @@
+{
+ "id": "MY6K1R38K1PB9",
+ "title": "Relative risk of HHE occurrences associated with modes of variability in the West region during MAM",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "Synoptic-to-interannual drivers of humid heat variability in equatorial Southeast Asia",
+ "authors": "Hidayat AM, Birch CE, Jackson LS, Schwendike J, Sanchez C, Matthews AJ",
+ "url": "https://doi.org/10.1038/s41612-026-01451-3",
+ "fig": "Fig. 10",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AFD0E3",
+  "#FAAD88",
+  "#1883C0",
+  "#FFC156",
+  "#ED8449",
+  "#AC7250",
+  "#714B2F",
+  "#5C99BC"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Relative risk of HHE occurrences associated with modes of variability in the West region during MAM.a Relative risk of HHE occurrence during the active phases of each mode relative to that mode’s neutral phase for the 1993-2024 period: ENSO (EN: El Niño, LN: La Niña), IOD ( + IOD: positive IOD, -IOD: negative IOD), MJO (M[number]: MJO in phase 1-8), and Kelvin waves (K1: westerlies, K2: divergence, K3: easterlies, K4: convergence). b Relative risk of MJO and Kelvin wave phases conditioned on ENSO state. c As in (b), but conditioned on IOD state. Orange (blue) lines connect the median relative risk of coupled MJO – Kelvin and El Niño - Positive IOD (La Niña – Negative IOD) phases. In all panels, the boxes show the interquartile range, the centre line represents the median, and the whiskers indicate the 2.5th and 97.5th percentiles of the bootstrap distribution. The asterisk (*) symbols above the upper whiskers represent a smaller sample size ( ≤ 10 active years for unconditioned interannual modes; ( ≤ 30 active days for intraseasonal and conditioned phases) for the corresponding composite. Relative risk values are calculated from the 32-year daily climatology from 1993–2024, with statistical uncertainty is assessed using 1000 bootstrap resamples within each active phase category.",
+ "w": 1800,
+ "h": 1978
+}

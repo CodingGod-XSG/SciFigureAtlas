@@ -1,0 +1,36 @@
+{
+ "id": "MY5E0SUQT356C",
+ "title": "Time series in the top left panel show the activity duration of those GRDC station with a mean discharge larger than 10 m3/s from 1970 until 2022",
+ "types": [
+  "0601",
+  "0303"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "Remote Sensing-Based Extension of GRDC Discharge Time Series - A Monthly Product with Uncertainty Estimates",
+ "authors": "Elmi O, Tourian MJ, Saemian P, Sneeuw N",
+ "url": "https://doi.org/10.1038/s41597-024-03078-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4EA6B2",
+  "#BA6267",
+  "#7F42B5",
+  "#34909D",
+  "#A24A4C",
+  "#E4C748",
+  "#9874BC",
+  "#6B9BA2"
+ ],
+ "hues": [
+  "teal",
+  "red",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Time series in the top left panel show the activity duration of those GRDC station with a mean discharge larger than 10 m3/s from 1970 until 2022. The top right panel shows the length of discharge records time series in the RSEG data set. In the top middle panel, the number of active gauge stations in the GRDC and RSEG data sets in nine river basins are compared. The bottom panel shows the number of active GRDC stations by continent, together with the number of gauge stations with remote sensing-based extensions.",
+ "w": 1800,
+ "h": 2235
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72L9VLGVG",
+ "title": "Well water tritium (3H) measurements across the contiguous United States",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Modern groundwater reaches deeper depths in heavily pumped aquifer systems",
+ "authors": "Thaw M, GebreEgziabher M, Villafañe-Pagán JY, Jasechko S",
+ "url": "https://doi.org/10.1038/s41467-022-32954-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F6D17E",
+  "#F3761F",
+  "#D9BC91",
+  "#D59559",
+  "#DC7F3B",
+  "#CD9F7D",
+  "#BE1E1E",
+  "#CF6522"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Well water tritium (3H) measurements across the contiguous United States. a Light yellow shades represent lower tritium activities (below 1 tritium unit), orange shades represent mid-range tritium activities (1–10 tritium units) and red shades represent well waters with high tritium activities (exceeding 10 tritium units; 1 tritium unit is ~0.118 Bq/L). Light grey polygons underlying the yellow-red points are aquifer system boundaries published by GebreEgziabher et al. (ref. 19; data available via https://www.hydroshare.org/resource/d2260651b51044d0b5cb2d293d21af08/). b–o display hydrostratigraphy via cross-sections for n = 14 of the n = 74 aquifer systems that we studied. The presented cross-sections are based on figures and lithologic descriptions presented for the b Boise Valley and Homedale Area within the broader Snake River Plain in ref. 49, c Black Hills Uplift in ref. 50, d Williston Basin in ref. 51, e Eastern Dakota Aquifer System in ref. 52, f Michigan Basin in ref. 53, g Long Island in ref. 54, h Castle Hayne Aquifer System in ref. 55, i Lower Coastal Plain subarea of the broader Floridan Aquifer System in ref. 56, j Garber–Wellington Aquifer System in ref. 57, k Southern High Plains in ref. 58, l Mesilla Valley in ref. 59, m Santa Clara-Calleguas Basin in ref. 60, n Tulare Basin subarea of the broader California Central Valley Aquifer System in ref. 61, and the o Salt Lake Valley in ref. 62. Cross-sections for each of our n = 74 study aquifer systems are presented in Supplementary Figs. 99–240 (locations of each of the n = 74 hydrogeologic cross-sections we examined are displayed in Supplementary Note 8).",
+ "w": 1800,
+ "h": 1143
+}

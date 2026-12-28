@@ -1,0 +1,37 @@
+{
+ "id": "MY57QDV7SXGKQ",
+ "title": "Seasonal patterns of atmospheric composition",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "New seasonal pattern of pollution emerges from changing North American wildfires",
+ "authors": "Buchholz RR, Park M, Worden HM, Tang W, Edwards DP, Gaubert B, Deeter MN, Sullivan T, Ru M, Chin M, Levy RC, Zheng B, Magzamen S",
+ "url": "https://doi.org/10.1038/s41467-022-29623-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A8CCDB",
+  "#C1E5F4",
+  "#F6AEAE",
+  "#DB9595",
+  "#698CD0",
+  "#6A8E9D",
+  "#D44C4C",
+  "#344DD7"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Seasonal patterns of atmospheric composition. Regional seasonal patterns of atmospheric composition are shown for two different time periods: 2002–2011 (black line with gray shading) and 2012–2018 (blue or red). a–c Measurements of Pollution in the Troposphere (MOPITT) carbon monoxide (CO) as column average volume mixing ratio (VMR) in parts per billion (ppb). d–f MOPITT surface CO VMR. g–i Moderate Resolution Imaging Spectroradiometer (MODIS) aerosol optical depth (AOD). Regions are the Pacific Northwest (PNW), Central USA, and the Northeast. The shaded area shows the standard deviation and filled circles represent data means that are significantly different between the two time periods with P values noted for a two-tailed t-test. More complete statistics relevant for the August differences can be found in Table 1. The Northern Hemisphere background CO trend 2002–2018 of −0.50 ppb per year was removed prior to seasonal cycle calculation for (a)–(f).",
+ "w": 1800,
+ "h": 1166
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY6CV7ILBDWAY",
+ "title": "NPI effectiveness under default model settings",
+ "types": [
+  "0403"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2021,
+ "paper": "Inferring the effectiveness of government interventions against COVID-19",
+ "authors": "Brauner JM, Mindermann S, Sharma M, Johnston D, Salvatier J, Gavenčiak T, Stephenson AB, Leech G, Altman G, Mikulik V, Norman AJ, Monrad JT, Besiroglu T, Ge H,, et al",
+ "url": "https://doi.org/10.1126/science.abd9338",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EB909B",
+  "#46806B",
+  "#AB4A57",
+  "#185D93",
+  "#CC5D01",
+  "#89AAC4",
+  "#E3AB7D",
+  "#EEBFB7"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "NPI effectiveness under default model settings. Posterior percentage reductions in Rt with median, 50%, and 95% prediction intervals shown. Prediction intervals reflect many sources of uncertainty, including NPI effectiveness varying by country and uncertainty in epidemiological parameters. A negative 1% reduction refers to a 1% increase in Rt. “Schools and universities closed” shows the joint effect of closing both schools and universities; the individual effect of closing just one will be smaller (see text). Cumulative effects are shown for hierarchical NPIs (gathering bans and business closures), that is, the result for “Most nonessential businesses closed” shows the cumulative effect of two NPIs with separate parameters and icons—closing some (high-risk) businesses, and additionally closing most remaining (non-high-risk but nonessential) businesses given that some businesses are already closed.",
+ "w": 1800,
+ "h": 1009
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6K8V8WZY",
+ "title": "Overview of FoldingDiff",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Protein structure generation via folding diffusion",
+ "authors": "Wu KE, Yang KK, van den Berg R, Alamdari S, Zou JY, Lu AX, Amini AP",
+ "url": "https://doi.org/10.1038/s41467-024-45051-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8AD243",
+  "#34638F",
+  "#248F89",
+  "#D14717",
+  "#3BAE7C",
+  "#88D0E5",
+  "#E8951A",
+  "#7E311A"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Overview of FoldingDiff.a FoldingDiff generates protein backbone structures via a diffusion-based generative model. Generated protein backbones are evaluated for their quality, designability, and diversity. b Protein backbones are represented as a sequence of bond (green) and dihedral (orange) angle sets. c Diffusion models consist of a forward, stochastic noising process and a reverse, learned denoising process. During FoldingDiff’s forward process, noise sampled from a wrapped Gaussian (accounting for the periodicity of angles) is iteratively added to an experimentally observed backbone x0 over T discrete steps, where each timestep t adds a small, incremental amount of noise drawn from qxt∣xt−1 until the angles are indistinguishable from a Gaussian wrapped about [−π,π) at xT. In the reverse process, FoldingDiff is trained to approximate the reverse noise removal procedure pξxt−1∣xt. d Visualization of FoldingDiff’s sampling approach. The heatmap on the left represents a set of angles randomly sampled from [−π,π); these random angles specify a misshapen, unfolded structure represented below the heatmap. FoldingDiff iteratively removes noise from these angles to obtain a structured set of angles depicted in the heatmap on the right, corresponding to the structure in the bottom right colored in rainbow spectrum from N (blue) to C (red) terminus.",
+ "w": 1800,
+ "h": 702
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY54H7ZIRUBOM",
+ "title": "Real-world applications",
+ "types": [
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2019,
+ "paper": "Detecting and quantifying causal associations in large nonlinear time series datasets",
+ "authors": "Runge J, Nowack P, Kretschmer M, Flaxman S, Sejdinovic D",
+ "url": "https://doi.org/10.1126/sciadv.aau4996",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7BACCE",
+  "#FACA9E",
+  "#E29375",
+  "#F06C4A",
+  "#D13225",
+  "#9D060A",
+  "#FAE2C2",
+  "#A3C9DD"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 2,
+ "caption": "Real-world applications. (A) Tropical climate example of dependencies between monthly surface pressure anomalies for 1948–2012 (T = 780 months) in the West Pacific (WPAC; regions depicted as shaded boxes below nodes), as well as surface air temperature anomalies in the Central (CPAC) and East Pacific (EPAC), and tropical Atlantic (ATL) (65). The left panel shows correlation (Corr), and the right panel shows PCMCI in the ParCorr implementation with τmax = 7 months to also capture long time lags. Significance was assessed at a strict 1% level. (B) Cardiovascular example of links between heart rate (B) and diastolic (D) and systolic (S) blood pressure (T = 600) of 13 healthy pregnant women. The left panel shows MI, and the right panel shows PCMCI in the CMI implementation with τmax = 5 heart beats and default parameters kCMI = 60 and kperm = 5 (see table S1). The graphs are obtained by analyzing PCMCI separately for the 13 datasets and showing only links that are significant at the 1% level in at least 80% of the subjects. In all panels, node colors depict autodependency strength and edge colors the cross-link strength at the lag with maximum absolute value. See lag functions in fig. S3 and Materials and Methods for more details on the datasets. Note the different scales in colorbars.",
+ "w": 1800,
+ "h": 1707
+}

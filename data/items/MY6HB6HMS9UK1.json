@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HMS9UK1",
+ "title": "National economic policy design and screening framework for sustainable development",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Balancing national economic policy outcomes for sustainable development",
+ "authors": "Basheer M, Nechifor V, Calzadilla A, Ringler C, Hulme D, Harou JJ",
+ "url": "https://doi.org/10.1038/s41467-022-32415-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#377E91",
+  "#A4A403",
+  "#22A34C",
+  "#C91942",
+  "#D0CE77",
+  "#C3A42D",
+  "#E9D1BE",
+  "#FB879E"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "National economic policy design and screening framework for sustainable development. The framework includes three sub-processes: (1) identification of priorities aligned with the SDGs and associated policy instruments, (2) economy-wide simulation, artificial intelligence-driven multiobjective multi-SDG policy search, and machine learning of sustainability drivers, and (3) multi-sector, multi-actor policy screening and deliberation.",
+ "w": 1800,
+ "h": 1084
+}

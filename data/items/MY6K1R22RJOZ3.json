@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R22RJOZ3",
+ "title": "Power plant unavailability (%) due to low flows at the power plant level under the three climate scenarios",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Drought",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Drought and climate change impacts on cooling water shortages and electricity prices in Great Britain",
+ "authors": "Byers EA, Coxon G, Freer J, Hall JW",
+ "url": "https://doi.org/10.1038/s41467-020-16012-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99B3CC",
+  "#D7E2A7",
+  "#4878A4",
+  "#D76F56",
+  "#214779",
+  "#EDAC70",
+  "#7F9AB4"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Power plant unavailability (%) due to low flows at the power plant level under the three climate scenarios. Boxplots show the distribution ofclimate uncertainty, which is in the order of ±3%. For the majority of power plants and compared to the Baseline scenario (a, d), unavailability doubles in the near future scenario (b, e) and almost triples in the far future scenario (c, f). Most severe impacts occur in the upstream tributaries and smaller rivers. Boxplot notch is the median, the bar is the inter-quartile range (IQR), whiskers extend to 5th and 95th percentiles, dots are outside this range.",
+ "w": 1666,
+ "h": 2400
+}

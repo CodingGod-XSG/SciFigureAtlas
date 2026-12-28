@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72L7TUPMP",
+ "title": "Basin-level virtual water exports in 2050 and 2100 for all sectors",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Future changes in the trading of virtual water",
+ "authors": "Graham NT, Hejazi MI, Kim SH, Davies EGR, Edmonds JA, Miralles-Wilhelm F",
+ "url": "https://doi.org/10.1038/s41467-020-17400-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6AB971",
+  "#07572F",
+  "#7EB4D5",
+  "#AED0E5",
+  "#91CE8E",
+  "#8490BA",
+  "#B1DFAA",
+  "#491F80"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Basin-level virtual water exports in 2050 and 2100 for all sectors. Virtual green water exports (billion m3) a and b, and blue water exports (billion m3), c, d in 2050 and 2100 respectively for the average of five GCM runs for SSP2-RCP6.0. Virtual nonrenewable groundwater exports (billion m3) in 2050 and 2100 for the same averaged GCM runs for SSP2-RCP.6.0 is shown in e and f. All values are considering the exports of agricultural crops only with additional, potentially necessary virtual water imports not considered.",
+ "w": 1800,
+ "h": 2224
+}

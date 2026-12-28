@@ -1,0 +1,38 @@
+{
+ "id": "MY572X038IUJ7",
+ "title": "Future redistributions in the context of global shipping",
+ "types": [
+  "0106",
+  "0802"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Climate-driven global redistribution of an ocean giant predicts increased threat from shipping",
+ "authors": "Womersley FC, Sousa LL, Humphries NE, Abrantes K, Araujo G, Bach SS, Barnett A, Berumen ML, Lion SB, Braun CD, Clingham E, Cochran JEM, de la Parra R, Diamant S, et al",
+ "url": "https://doi.org/10.1038/s41558-024-02129-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#46196D",
+  "#664D88",
+  "#F8EBBC",
+  "#833076",
+  "#EEBAA1",
+  "#A94475",
+  "#931127",
+  "#D25759"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Future redistributions in the context of global shipping. a, Projected change in habitat suitability from baseline (absolute, 2005–2019) for 14 LMEs defined as medium importance, in which the result from a Kruskal–Wallis rank-sum test is shown at top left (χ² = 32.00, P = 5.93 × 10−6). Circles denote individual LME values, the thick line denotes the median and boxes bound the interquartile range (25th to 75th percentile), with whiskers extending to the maximum and minimum values. Upper and lower boundaries of violin plots extend to the maximum and minimum values, respectively, and width represents the density of observations. b, Global distribution of areas of high (yellow) and low (purple) shipping traffic density defined as the total count of vessels from a 2019 monthly average. c–e, These areas are shown in close-up in c–e, respectively. c–e, Areas of high (yellow) and low (purple) shipping traffic density from a 2019 monthly average (left) and areas of habitat suitability gain (red) and loss (blue) predicted from GAMs (right) shown in the national waters in the United States of America, marine region identification (ID), US part of the north Pacific Ocean (c); Sierra Leone, marine region ID, Sierra Leonian part of the north Atlantic Ocean (d); Japan, marine region ID, Japanese part of the eastern China Sea (e).",
+ "w": 1800,
+ "h": 1310
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY59F5E0EJ62G",
+ "title": "Climate change factors associated with wildfire weather and activity",
+ "types": [
+  "0107",
+  "0104"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Multi-decadal increase of forest burned area in Australia is linked to climate change",
+ "authors": "Canadell JG, Meyer CPM, Cook GD, Dowdy A, Briggs PR, Knauer J, Pepler A, Haverd V",
+ "url": "https://doi.org/10.1038/s41467-021-27225-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8C6AD",
+  "#AB172A",
+  "#CD5045",
+  "#E99274",
+  "#B8D9EA",
+  "#72AFD1",
+  "#3076AE",
+  "#DA715B"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Climate change factors associated with wildfire weather and activity. a Near-surface fire weather conditions based on the Forest Fire Danger Index, (b) mid-tropospheric fire weather conditions based on the C-Haines Index, (c) dry lightning conditions as key factors for ignitions, (d) daily maximum temperature, (e) annual rainfall deficit and (f) soil moisture (0–23 cm) associated with dryness of the forest system. Changes are calculated as the changes from 1980–1999 to 2000–2019, calendar years, for all variables except for dry lightning to 2000–2016. Grey areas in (e) and (f) denote areas with insufficient data availability.",
+ "w": 1800,
+ "h": 830
+}

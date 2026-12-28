@@ -1,0 +1,34 @@
+{
+ "id": "MY572X08CO62B",
+ "title": "Correlations of initial soil and climatic properties with biofunctional responses to perturbation",
+ "types": [
+  "0601"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Soil microbiomes show consistent and predictable responses to extreme events",
+ "authors": "Knight CG, Nicolitch O, Griffiths RI, Goodall T, Jones B, Weser C, Langridge H, Davison J, Dellavalle A, Eisenhauer N, Gongalsky KB, Hector A, Jardine E, Kardol, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08185-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E58069",
+  "#EEB19F",
+  "#F2CCC0",
+  "#E45945",
+  "#5F5F9B",
+  "#7D76AA",
+  "#E63933"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Correlations of initial soil and climatic properties with biofunctional responses to perturbation. a, Rank correlations between initial properties and the resistance (left) and resilience (right) of community function following disturbance. Resistance and resilience are quantified as the negative Bray–Curtis dissimilarity of metagenome-derived functional (protein-level) matrices between control and treatment directly following either the disturbance (S1) or 1 month of recovery (S4), respectively. The order of initial properties on the y axis is determined by complete-linkage clustering according to their correlations with resistance–resilience across perturbations. b, Relationship of soil functional measurements (enzyme activities, microbial substrate use, gas fluxes and soil C and N concentrations) and the relative abundance of finest-scale functional categories (proteins) from the metagenomes. Distances among soil samples were calculated for both the relative abundances of all functional categories in the metagenomes and each of the four classes of functional soil measurements. For each treatment and time point, coloured tiles show the rank correlation between these two distance matrices, with asterisks indicating the significance (two-tailed Mantel test, nperm = 999; ***P ≤ 0.001, **P ≤ 0.01, *P ≤ 0.05, ·P ≤ 0.1, uncorrected for multiple testing). Note the different colour scales in a and b. Ammonium, plant available ammonium concentration; C:N ratio, soil carbon:nitrogen ratio; DOC, dissolved organic carbon concentration; DON, dissolved organic nitrogen concentration; MAP, mean annual precipitation; MAT, mean annual temperature; Nitrate, plant available nitrate concentration; Plength, difference between Pmax and Pmin; Pmax, annual precipitation maximum; Pmin, annual",
+ "w": 1800,
+ "h": 897
+}

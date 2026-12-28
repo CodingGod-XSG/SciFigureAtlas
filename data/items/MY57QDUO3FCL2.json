@@ -1,0 +1,36 @@
+{
+ "id": "MY57QDUO3FCL2",
+ "title": "Marine reserve effects on carnivore and herbivore biomass before and after coral bleaching",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Changing role of coral reef marine reserves in a warming climate",
+ "authors": "Graham NAJ, Robinson JPW, Smith SE, Govinden R, Gendron G, Wilson SK",
+ "url": "https://doi.org/10.1038/s41467-020-15863-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99CF94",
+  "#8EBAD8",
+  "#60AC81",
+  "#257CB3",
+  "#349F2E",
+  "#5E9EC8",
+  "#7FC37B"
+ ],
+ "hues": [
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Marine reserve effects on carnivore and herbivore biomass before and after coral bleaching. For fished (top) and protected (bottom) reefs, density curves are the posterior distributions of carnivore (blue) and herbivore (green) biomass before (a) and after bleaching for recovering coral (b) and regime-shifted (c) reefs. Vertical lines indicate median biomass, with short lines indicating median 1994 biomass on post-bleaching (b, c). See Supplementary Figs. 7–9 for pre- and post-bleaching posterior distributions at each reef, Supplementary Fig. 10 for posterior distributions including 2017 survey data, and Supplementary Fig. 11 for observed biomass trends.",
+ "w": 1800,
+ "h": 1040
+}

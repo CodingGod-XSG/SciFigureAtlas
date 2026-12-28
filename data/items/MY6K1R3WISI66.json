@@ -1,0 +1,40 @@
+{
+ "id": "MY6K1R3WISI66",
+ "title": "Macroplastic emissions into the environment (debris and open burned) in kg cap−1 year−1 for the year 2020",
+ "types": [
+  "1001",
+  "0501"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Water Quality & Sediment",
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "A local-to-global emissions inventory of macroplastic pollution",
+ "authors": "Cottom JW, Cook E, Velis CA",
+ "url": "https://doi.org/10.1038/s41586-024-07758-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#88D4B0",
+  "#A372B0",
+  "#8AB0C5",
+  "#F6D8C0",
+  "#E9B795",
+  "#E4EA85",
+  "#A8DF9C",
+  "#40B08B"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Macroplastic emissions into the environment (debris and open burned) in kg cap−1 year−1 for the year 2020.a, Mean macroplastic emissions by country. b, Probability distributions of macroplastic emissions for six global cities >1 million population. c, Country-level macroplastic emissions by income category. Black dots are individual country results in each income category. The lower and upper hinges of the box plots correspond to the first and third quartiles and the central line is the median. Whiskers extend to the data point no further than 1.5 times the interquartile range from the hinge.",
+ "w": 1800,
+ "h": 1315
+}

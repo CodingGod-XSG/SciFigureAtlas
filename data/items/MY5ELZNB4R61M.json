@@ -1,0 +1,37 @@
+{
+ "id": "MY5ELZNB4R61M",
+ "title": "Simplified illustration of soil thermal states for peat profiles along transects from thermokarst bogs to peat plateaus, within and outside historical burn areas",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Wildfire as a major driver of recent permafrost thaw in boreal peatlands",
+ "authors": "Gibson CM, Chasmer LE, Thompson DK, Quinton WL, Flannigan MD, Olefeldt D",
+ "url": "https://doi.org/10.1038/s41467-018-05457-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6C6235",
+  "#A39872",
+  "#9DBFD4",
+  "#299739",
+  "#92835B",
+  "#886317",
+  "#28742E",
+  "#5CAB68"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Simplified illustration of soil thermal states for peat profiles along transects from thermokarst bogs to peat plateaus, within and outside historical burn areas. Taliks are continuously thawed soil layers between the permafrost and the seasonally frozen layers",
+ "w": 1482,
+ "h": 1133
+}

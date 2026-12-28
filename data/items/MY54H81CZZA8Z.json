@@ -1,0 +1,37 @@
+{
+ "id": "MY54H81CZZA8Z",
+ "title": "Impacts of heat stress on supply chains of India food production and Dominican Republic tourism",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Temperature & Heat",
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Global supply chains amplify economic costs of future extreme heat risk",
+ "authors": "Sun Y, Zhu S, Wang D, Duan J, Lu H, Yin H, Tan C, Zhang L, Zhao M, Cai W, Wang Y, Hu Y, Tao S, Guan D",
+ "url": "https://doi.org/10.1038/s41586-024-07147-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A52229",
+  "#4A81B2",
+  "#EFA68C",
+  "#F8C9B4",
+  "#7AABCA",
+  "#A3C6DD"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Impacts of heat stress on supply chains of India food production and Dominican Republic tourism. a–d, Trade flows between India food production sector and upstream (a,c) and downstream (b,d) sectors in 2040 (a,b) and 2060 (c,d). e–h, Trade flows between Dominican Republic tourism sector and upstream (e,g) and downstream (f,h) sectors in 2040 (e,f) and 2060 (g,h). Each bar represents a key trading partner (sector with trade volume above the 50% quartile of trade volumes of the selected sector with all partner sectors) and the length represents the percentage decrease in product flow compared to the base period of 2014. The colours of the bars represent the cohesion level of the particular sector to the Indian food production sector from blue (weak) to red (strong), which is measured by the trade volume between the particular sector and the Indian food production sector. nec, not elsewhere classified.",
+ "w": 1800,
+ "h": 1253
+}

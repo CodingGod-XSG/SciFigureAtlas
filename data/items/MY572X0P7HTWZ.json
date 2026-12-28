@@ -1,0 +1,32 @@
+{
+ "id": "MY572X0P7HTWZ",
+ "title": "A model reconstruction of the Antarctic Ice Sheet at the LIG",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "The Ronne Ice Shelf survived the last interglacial",
+ "authors": "Wolff EW, Mulvaney R, Grieman MM, Hoffmann HM, Humby J, Nehrbass-Ahles C, Rhodes RH, Rowell IF, Sime LC, Fischer H, Stocker TF, Landais A, Parrenin F, Steig EJ,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08394-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#92BDD2",
+  "#DCAB8F",
+  "#457EB0"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "A model reconstruction of the Antarctic Ice Sheet at the LIG.The model is consistent with both our data showing the presence of ice shelves (absence of exposed ocean or sea ice) and data indicating the existence of seaways. a–c, Antarctica (a); close-up of region around SIR (b); close-up of region in Ross Ice Shelf (c). In a–c, blue is grounded ice, pink is ice shelf. b and c show water column thickness contours, with units of metres, for the ocean beneath the ice shelves. d, Time series of modelled magnitude (blue) and rate (red) of sea-level-equivalent mass loss for the shown scenario. Model output maps were plotted using Generic Mapping Tools v.6.",
+ "w": 1800,
+ "h": 1475
+}

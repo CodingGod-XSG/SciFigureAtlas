@@ -1,0 +1,39 @@
+{
+ "id": "MY5FWR67O6VLX",
+ "title": "Vegetation changes of the eastern TP on various timescales and correlation with global climate",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2025,
+ "paper": "Three-and-a-half million years of Tibetan Plateau vegetation dynamics in response to climate change",
+ "authors": "Zhao Y, Qin F, Cui Q, Li Q, Cui Y, Birks HJB, Liang C, Zhao W, Li H, Ren W, Deng C, Ge J, Kong Y, Liu Y, Zhang Z, Zhang J, Cai M, Wei H, Qiu H, Xu H, Yang H, Ch, et al",
+ "url": "https://doi.org/10.1038/s41559-025-02743-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A1B56B",
+  "#D5B856",
+  "#F8C832",
+  "#2F3183",
+  "#317213",
+  "#0B9DC6",
+  "#64BA86",
+  "#176AC5"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Vegetation changes of the eastern TP on various timescales and correlation with global climate. a, Correlation of vegetation records with insolation, ice volume, global surface temperature and CO2 records. From top to bottom: mean June insolation at 30° N (ref. 16); LR04 benthic δ18O stack17; GMST relative to PI values with 1σ uncertainty20; CO2 records including δ11B-based data from the Caribbean103 and eastern tropical Atlantic104 (orange lines, with 2σ error envelopes), low-resolution δ11B record from the equatorial Atlantic105 (blue squares, with 2σ error bars), ice core CO2 measurements from blue ice106 (purple circle) and ice core compilation107 (purple line); and rarefied tree taxa richness, AP%, as well as forest biomes from the Zoige Basin. b, Continuous wavelet transform results of AP% data. The data were resampled at equally spaced 1-kyr intervals and detrended before analysis. AP% shows a persistently strong ~20-kyr cycle, along with progressively strengthened cyclicities of ~40 and 100 kyr. Millennial-scale variabilities become strong after 1.54 Ma. The colour scale indicates the wavelet power, with hotter colours representing stronger power. CLEG, cold evergreen needle-leaved forest; CLMX, cold-temperate evergreen needle-leaved and mixed forest; COEG, cool evergreen needle-leaved forest; and COMX, cool mixed forest.",
+ "w": 1707,
+ "h": 2400
+}

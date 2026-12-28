@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBU69K7YG",
+ "title": "Constraints on planting establishment and the effect size of plant performances",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "A global meta-analysis on the drivers of salt marsh planting success and implications for ecosystem services",
+ "authors": "Liu Z, Fagherazzi S, He Q, Gourgue O, Bai J, Liu X, Miao C, Hu Z, Cui B",
+ "url": "https://doi.org/10.1038/s41467-024-47769-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#99C6E4",
+  "#C0DBF5",
+  "#EBBFBB",
+  "#286342",
+  "#E49F78",
+  "#0069C2",
+  "#CA3341",
+  "#556493"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Constraints on planting establishment and the effect size of plant performances. a Planting establishment is influenced by ecological filters and species characteristics including a series of abiotic and biotic factors. Sankey diagram in which the thickness of the lines between the left and right columns represents the number of studies between the factors and plant genus they involved. b–e Plant survival rates under different propagule types (b), planting season (c), wave force (d) and herbivory (e) (sample sizes = 61, 37, 85 and 7, respectively). Each line represents the difference in survival rate in a planted with seed and seedlings pair (b), planted in spring and autumn season pair (c), planted in the wave-exposed site and sheltered site pair (d), plant in an herbivory and control treatment with grazing exclusion pair (e). In panel (b–e) dots represent means and vertical lines show standard errors. The differences in survival rates were analysed using the Kruskal–Wallis H test using GraphPad Prism 8 (v8.00). The exact P-values are 0.000002, 0.000014, 0.008 and 0.0049, respectively. Asterisks indicate the significance: **P < 0.01; ***P < 0.001. f Overall effect size of factors selected on different plant performance measures in planting efforts. Shown are effect sizes in mean and 95% CIs. Effect sizes are considered significant if their 95% CI does not overlap zero. The first and second numbers in parentheses indicate the number of studies and observations included in each calculation, respectively. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1484
+}

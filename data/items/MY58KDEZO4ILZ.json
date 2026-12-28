@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDEZO4ILZ",
+ "title": "Potential drivers of freshwater salinisation within a hydro(geo)logical landscape",
+ "types": [
+  "0703",
+  "0702"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Common irrigation drivers of freshwater salinisation in river basins worldwide",
+ "authors": "Thorslund J, Bierkens MFP, Oude Essink GHP, Sutanudjaja EH, van Vliet MTH",
+ "url": "https://doi.org/10.1038/s41467-021-24281-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D5E4AA",
+  "#BFD690",
+  "#FEC498",
+  "#A1BF73",
+  "#799556",
+  "#03AEC8",
+  "#70CFEE",
+  "#016FA9"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Potential drivers of freshwater salinisation within a hydro(geo)logical landscape. The drivers are categorised according to hydroclimatic (blue arrows), geographic (green arrows) and human (orange arrows) drivers. Examples of human drivers include polluted return flows from agricultural, domestic, and industrial activities (including mining), as well as road salt applications and saltwater intrusion caused by excessive groundwater withdrawals. Geographic drivers for instance include geological weathering products, atmospheric salt deposition and natural saltwater intrusion through seawater inundation caused by fresh-saline water density difference effects, tides, storm-surges and even long-term transgressions. Hydroclimatic drivers may impact salinisation through changes in discharge (ΔQ) and resulting dilution capacity, as well as through increasing evapo-concentration under increasing evapotranspiration (ΔET) and/or decreasing precipitation (ΔP) or discharge (ΔQ).",
+ "w": 1800,
+ "h": 1337
+}

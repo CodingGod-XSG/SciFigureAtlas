@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R47K473M",
+ "title": "Piecewise Structural Equation Models (SEM) of reef fish alpha stability",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Marine protected areas promote stability of reef fish communities under climate warming",
+ "authors": "Benedetti-Cecchi L, Bates AE, Strona G, Bulleri F, Horta E Costa B, Edgar GJ, Hereu B, Reed DC, Stuart-Smith RD, Barrett NS, Kushner DJ, Emslie MJ, García-Chart, et al",
+ "url": "https://doi.org/10.1038/s41467-024-44976-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3771B5",
+  "#EF8F21",
+  "#E5838A",
+  "#E9B472",
+  "#F6C810",
+  "#E2262E",
+  "#6272B1",
+  "#EF9652"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Piecewise Structural Equation Models (SEM) of reef fish alpha stability. Path diagrams are illustrated for a marine protected areas (MPA) and b open areas (OA). Positive (negative) links are shown in blue (orange), with path size proportional to the standardized regression coefficient. Not significant paths (p > 0.05) are shown in light grey. Numbers within boxes indicate the variance explained by fixed (marginal, left) and total – i.e. fixed and random together – (conditional, right) effects in the model. c Standardized direct and indirect effect sizes (means and 95% Confidence Intervals derived from n = 10,000 bootstrap replicates of the SEM model) of factors influencing alpha and species stability and species asynchrony in MPA (blue) and OA (orange). Effect sizes whose confidence intervals do not overlap with zero (dashed red line) are considered significant. Positive (negative) effect sizes indicate larger (lower) stability or asynchrony in MPAs than open areas. ASYNC: species asynchrony; SP.STAB: species stability; FRIC: functional richness; MHW: marine heatwaves intensity; REM: remoteness. The not significant (p > 0.5) link from remoteness to functional richness was removed from the original MPA path diagram to improve model fit (Fisher’s C statistic: p > 0.05 for both models).",
+ "w": 1800,
+ "h": 1444
+}

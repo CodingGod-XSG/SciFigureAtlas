@@ -1,0 +1,39 @@
+{
+ "id": "MY5346ZK6MUQX",
+ "title": "Responses of AMOC and northern North Atlantic temperature to North Pacific and BIIS meltwater events showing a strong subsurface warming towards the end",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "North Pacific meltwater weakens the Atlantic Meridional Overturning Circulation and preconditions Heinrich Stadial 1",
+ "authors": "Sun C, Zhu J, Otto-Bliesner BL, Brady EC, Macarewich SI",
+ "url": "https://doi.org/10.1038/s41467-026-75199-y",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ADD0E2",
+  "#EFB092",
+  "#2575B2",
+  "#2B4173",
+  "#E3876A",
+  "#F5CEB8",
+  "#BD3434",
+  "#55A5D0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Responses of AMOC and northern North Atlantic temperature to North Pacific and BIIS meltwater events showing a strong subsurface warming towards the end.a Evolution of AMOC strength in the 19 ka control, NP02, and NP02_BIIS01 simulations. The thin light-colored lines represent annual mean values, and the thick dark-colored lines represent 10-year moving average values. b Hovmöller diagram of temperature anomalies in the northern North Atlantic (north of 45°N, excluding the Greenland-Iceland-Norwegian Seas) for the 19 ka control, NP02, and NP02_BIIS01 simulations.",
+ "w": 1800,
+ "h": 1334
+}

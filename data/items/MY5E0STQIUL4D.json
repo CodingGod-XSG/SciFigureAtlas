@@ -1,0 +1,38 @@
+{
+ "id": "MY5E0STQIUL4D",
+ "title": "Spatial distribution of 10-meter 10-minute sustained maximum wind speeds (m/s) at 10 km resolution, derived from applyin",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Tropical Cyclone"
+ ],
+ "venue": "Scientific Data",
+ "year": 2020,
+ "paper": "Estimation of global tropical cyclone wind speed probabilities using the STORM dataset",
+ "authors": "Bloemendaal N, de Moel H, Muis S, Haigh ID, Aerts JCJH",
+ "url": "https://doi.org/10.1038/s41597-020-00720-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F9F8B1",
+  "#FCE094",
+  "#67BDA5",
+  "#CAE79D",
+  "#4BA0AE",
+  "#8BCFA5",
+  "#FBBE71",
+  "#F48857"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of 10-meter 10-minute sustained maximum wind speeds (m/s) at 10 km resolution, derived from applying a 2D-wind parametrization to the synthetic tropical cyclone tracks in STORM. The wind speeds are the average value of 1,000 random realizations of 10,000 years of data (sampled with replacement) and determining RPs using Weibull’s plotting formula to each realization, performed at each coordinate at the 1-in-100-year (a) and the 1-in-1,000-year return period (b), respectively. The return period-analysis is carried out at the basin scale: as such, there is often no smooth transition of wind speed values at the basin boundaries. Inset figures show the distribution of wind speeds around the Philippines (a) and the United States East Coast (b) at the given return period.",
+ "w": 1800,
+ "h": 1455
+}

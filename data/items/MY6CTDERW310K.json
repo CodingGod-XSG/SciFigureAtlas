@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDERW310K",
+ "title": "Illustrative schematics highlighting diverse applications of the device",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Wind-driven device for cooling permafrost",
+ "authors": "Qin Y, Wang T, Yuan W",
+ "url": "https://doi.org/10.1038/s41467-023-43375-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B6D7EC",
+  "#80C5DF",
+  "#158F42",
+  "#B07D4A",
+  "#926331",
+  "#B49571",
+  "#77ABC8",
+  "#4E9394"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Illustrative schematics highlighting diverse applications of the device. a–c Employment of Hall-effect sensors for remote detection of coolant circulation within the tube. Device applications encompass d, e roadway embankments, f pile foundations, g airstrip bases, and h pipeline infrastructures.",
+ "w": 1800,
+ "h": 639
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY552EI1WRAK5",
+ "title": "Observed streamflow trends and their drivers in Brazil (1980–2015)",
+ "types": [
+  "0102",
+  "0104"
+ ],
+ "topics": [
+  "Streamflow",
+  "Flood",
+  "Drought"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Climate and land management accelerate the Brazilian water cycle",
+ "authors": "Chagas VBP, Chaffe PLB, Blöschl G",
+ "url": "https://doi.org/10.1038/s41467-022-32580-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D2594B",
+  "#70B7DC",
+  "#E7987B",
+  "#EFCDBC",
+  "#B31535",
+  "#047FBC",
+  "#7D75B3",
+  "#3196C9"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Observed streamflow trends and their drivers in Brazil (1980–2015).a Change in annual minimum 7-day streamflow (drought flows). b Change in annual maximum daily streamflow (flood flows). Blue and red indicate increasing and decreasing streamflow respectively (in % change relative to the long-term drought or flood flow, per decade). c, d Contributions to streamflow change in terms of coefficients of two panel regressions between streamflow (n = 25,682 for droughts and 27,299 for floods) and mean daily P – E (precipitation minus evaporation), annual minimum 90-day P – E, annual maximum 14-day P – E, and water use. A coefficient of 0.5 indicates that a 1% change in a particular driver leads on average to a 0.5% change in drought or flood flows. Error bars represent the standard error.",
+ "w": 1800,
+ "h": 768
+}

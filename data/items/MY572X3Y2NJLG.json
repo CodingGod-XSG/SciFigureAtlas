@@ -1,0 +1,38 @@
+{
+ "id": "MY572X3Y2NJLG",
+ "title": "Schematic of Australo-Antarctic margin evolution",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "River & Basin",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Extensive fluvial surfaces at the East Antarctic margin have modulated ice-sheet evolution",
+ "authors": "Paxman GJG, Jamieson SSR, Ross N, Bentley MJ, Carter CM, Jordan TA, Cui X, Lang S, Sugden DE, Siegert MJ",
+ "url": "https://doi.org/10.1038/s41561-025-01734-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#11A3D7",
+  "#A27E3B",
+  "#6A8839",
+  "#8FB77D",
+  "#43BEFC",
+  "#B3A657",
+  "#044FFB",
+  "#205E86"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Schematic of Australo-Antarctic margin evolution. a, Before Gondwana break-up (pre-160 Ma), transcontinental fluvial drainage systems flowed from the highlands of interior East Antarctica to the northwestern coast of Australia43. b, Following continental break-up and seafloor spreading onset at ~80 Ma, a small (~200 m) escarpment formed along parts of the southern Australian margin, and an interior drainage network was established on the inland side. In East Antarctica, rivers eroded down to the new base level, forming a low-lying, seaward-dipping coastal plain. c, After ~34 Ma, Australia’s climate became increasingly arid, and the interior drainage network became extinct. A limestone seabed became subaerially exposed during the Miocene, forming the Nullarbor Plain59. Following ice-sheet growth, remnants of the East Antarctic fluvial planation surface were surficially scoured by ice, but the first-order inherited fluvial structure was preserved due to prevailing low subglacial erosion rates in these areas. Contemporaneously, fast-flowing, warm-based ice selectively exploited existing structural weaknesses (red dashed lines) and/or river valleys to erode deep glacial troughs between the flat-surface fragments.",
+ "w": 1411,
+ "h": 2400
+}

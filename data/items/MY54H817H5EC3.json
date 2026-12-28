@@ -1,0 +1,34 @@
+{
+ "id": "MY54H817H5EC3",
+ "title": "Local management scenarios that support coral reef persistence four years postdisturbance",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Ocean",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Coral reefs benefit from reduced land-sea impacts under ocean warming",
+ "authors": "Gove JM, Williams GJ, Lecky J, Brown E, Conklin E, Counsell C, Davis G, Donovan MK, Falinski K, Kramer L, Kozar K, Li N, Maynard JA, McCutcheon A, McKenna SA, N, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06394-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F88AB6",
+  "#BE54A5",
+  "#FAC1D8",
+  "#DCA1CD",
+  "#CD7BB8"
+ ],
+ "hues": [
+  "purple",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Local management scenarios that support coral reef persistence four years postdisturbance. a, Percentage cover of reef-building organisms (hard coral + crustose coralline algae) among reefs surveyed (n = 55) in 2019, four years following the marine heatwave. Colours represent low (≤25th percentile), moderate (>25th and <75th percentile) or high (≥75th percentile) cover. b, Probability of low, moderate or high cover of reef-builders shown in relation to variations in scraper biomass and wastewater pollution. Example scenarios show that simultaneously decreasing wastewater pollution and increasing scraper biomass results in a far greater probability of high reef-builder cover (scenario ‘C’) than achieving either management scenario in isolation (scenarios ‘A’ and ‘B’). The upper (250 kg ha−1) and lower (30 kg ha−1) management scenarios for scraper biomass represented the 92nd and 36th percentiles, respectively. We specifically chose 250 kg ha−1 as it approximates the long-term mean (2003–2019; n = 17) scraper biomass in Kealakekua Bay, a marine protected area in our study region where no fishing has been allowed since 1969 (Supplementary Fig. 11). Similarly, the upper (600,000 l ha−1) and lower (2,500 l h−1) management scenarios chosen for wastewater pollution represented the 95th and 36th percentiles of the 2019 distribution, respectively (Supplementary Fig. 12). Probability values and lines were derived from the top model from ordinal logistic regression modelling (Extended Data Table 3, Methods and Supplementary Information). Colours for low, moderate and high in b are the same as those in a. See Extended Data Table 1 for full list of local land–sea human impacts and environmental factors included in the analysis, including those removed that were highly correlated (r >",
+ "w": 1514,
+ "h": 2400
+}

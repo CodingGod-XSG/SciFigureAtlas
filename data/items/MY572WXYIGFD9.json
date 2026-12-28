@@ -1,0 +1,38 @@
+{
+ "id": "MY572WXYIGFD9",
+ "title": "Projections of changes in climate (100 km radius) and sea ice (150 km radius) conditions around Inuit Nunangat’s 53 communities",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2023,
+ "paper": "Projected decrease in trail access in the Arctic",
+ "authors": "Ford JD, Clark DG, Copland L, Pearce T, IHACC Research Team, Harper SL",
+ "url": "https://doi.org/10.1038/s43247-023-00685-w",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FED0AF",
+  "#4975C4",
+  "#F80403",
+  "#A3BEE4",
+  "#DE251F",
+  "#F4A488",
+  "#E55042",
+  "#EF7A65"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Projections of changes in climate (100 km radius) and sea ice (150 km radius) conditions around Inuit Nunangat’s 53 communities. Projections use the ensemble mean of the five study GCMs for SSP245 (left) and SSP585 (right), and are for year 2015 to 2100. The area range captures the variability across communities in Inuit Nunangat, while the solid line reflects the mean for all areas around communities. a average annual temperature; b percent change in average annual windspeed based on the 2015–2030 average; c annual average sea ice concentration; d annual average sea ice thickness.",
+ "w": 1800,
+ "h": 2147
+}

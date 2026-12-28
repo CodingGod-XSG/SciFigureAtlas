@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR6D5JVXY",
+ "title": "Evolution of the LDG in North Atlantic planktonic foraminifera for the past 24 kyr",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2022,
+ "paper": "Plankton response to global warming is characterized by non-uniform shifts in assemblage composition since the last ice age",
+ "authors": "Strack T, Jonkers L, C Rillo M, Hillebrand H, Kucera M",
+ "url": "https://doi.org/10.1038/s41559-022-01888-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4BBAC",
+  "#289D85",
+  "#F09781",
+  "#35618C",
+  "#D2E126",
+  "#D22B19",
+  "#462371",
+  "#72CD56"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Evolution of the LDG in North Atlantic planktonic foraminifera for the past 24 kyr.a,c, LDGs based on species richness (a) and Shannon diversity (c) for the past 24 kyr expressed as locally fitted polynomial regression lines (LOESS fit) for all samples falling within one millennium. b,d, Differences in species richness (b) and Shannon diversity (d) from the LGM mean of each time series gridded at 1 kyr by 2.5° latitude. Grey dots represent individual samples.",
+ "w": 1800,
+ "h": 1706
+}

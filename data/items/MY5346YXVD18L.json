@@ -1,0 +1,38 @@
+{
+ "id": "MY5346YXVD18L",
+ "title": "Global glacier mass changes from 2000 to 2023",
+ "types": [
+  "1002",
+  "0405"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Community estimate of global glacier mass changes from 2000 to 2023",
+ "authors": "GlaMBIE Team",
+ "url": "https://doi.org/10.1038/s41586-024-08545-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#950B29",
+  "#6C889E",
+  "#FCD8C5",
+  "#F4B49A",
+  "#073B58",
+  "#EE9D80",
+  "#CD5E56",
+  "#DD7F6D"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Global glacier mass changes from 2000 to 2023.Regional and global glacier mass changes from 2000 to 2023 as percentage loss (red slice in the pie chart) based on the glacier mass in 2000 (size of the pie chart). The coloured stripes under each pie chart represent annual specific mass changes (in metre water equivalent) for our combined estimate (indicated with an asterisk) together with combined results from DEM differencing and glaciological observations (Dg), altimetry (A) and gravimetry (G). Regional results are represented for hydrological years, that is, running from 1 October to 30 September in the Northern Hemisphere, 1 April to 31 March in the Southern Hemisphere and over the calendar year in the low latitudes. Global results are aggregated for calendar years. Source Data",
+ "w": 1800,
+ "h": 1240
+}

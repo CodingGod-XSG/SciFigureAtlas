@@ -1,0 +1,38 @@
+{
+ "id": "MY572XCA66QBC",
+ "title": "Future increases in wet-bulb temperature",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Temperature & Heat"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+ "authors": "Deoras A, Wilcox LJ, Samset BH, Stjern CW, Turner AG, Ivanovich CC, Birch CE, Ahmadi S, Allen RJ, MacRae M, Merikanto J, Nabat P, Takemura T, Tsigaridis K, West, et al",
+ "url": "https://doi.org/10.1038/s43247-026-04182-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EBC1AC",
+  "#B21A2D",
+  "#2F7BB6",
+  "#FE02FE",
+  "#DF7055",
+  "#E49F04",
+  "#309D8C",
+  "#E6B968"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Future increases in wet-bulb temperature. Time series of mean 2 m wet-bulb temperature (Tw) anomalies (∘ C) for (a–d) four Indian sub-regions and (e) India as a whole, shown for the historical period (1850–2014; solid black), SSP1-2.6 (solid blue), SSP3-7.0 (solid orange), SSP5-8.5 (solid red), ERA5 (solid magenta), and various RAMIP experiments (dashed coloured lines). The multi-model mean is shown, and is calculated using the available CMIP6 models for each experiment (see “Methods\" for the model list). Shading shows the model spread, calculated as ± 1 standard deviation from the multi-model mean. All anomalies are calculated relative to the 1991–2020 climatology derived from historical and SSP3-7.0 simulations. For RAMIP experiments, the results extend beyond 2049 for the CESM2 model. Full data up to 2100 are unavailable for the SSP3-7.0 experiment for EC-Earth3-AerChem, CNRM-ESM2-1, and NorESM2-LM models.",
+ "w": 1800,
+ "h": 1089
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY572WZBHN82Y",
+ "title": "Distribution and variance decomposition of global GDP impacts",
+ "types": [
+  "0402",
+  "0502"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Temperature & Heat",
+  "Urban & Population"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Climate damage projections beyond annual temperature",
+ "authors": "Waidelich P, Batibeniz F, Rising J, Kikstra JS, Seneviratne SI",
+ "url": "https://doi.org/10.1038/s41558-024-01990-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#90B9FE",
+  "#F9A099",
+  "#D9A534",
+  "#609CFE",
+  "#F4756B",
+  "#C9DEFF",
+  "#EAD3A1",
+  "#484C98"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Distribution and variance decomposition of global GDP impacts. a, Points and the error bars centred around them denote the mean and upper-to-lower-decile range, respectively. ‘Variability and extremes’ comprises the four indicators in b. Labelled grey horizontal lines denote example growth rates in real GDP28. b, Same as a, with ‘variability and extremes’ impacts disaggregated by indicator. c, Variance decomposition for the combined GDP impacts of all climate indicators and for indicator-specific impacts. Indicator-specific decompositions are feasible because impacts in the underlying regression model are additive and hence can be projected separately. For absolute variances and coefficients of variation, see Supplementary Figs. 8 and 9. d, Same as c, with ‘variability and extremes’ disaggregated by indicator. Source data",
+ "w": 1800,
+ "h": 1219
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5FWR54EEFG6",
+ "title": "Recurrent central Arabian humid episodes over the late Miocene to late Pleistocene are associated with increasing region",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Recurrent humid phases in Arabia over the past 8 million years",
+ "authors": "Markowska M, Vonhof HB, Groucutt HS, Breeze PS, Drake N, Stewart M, Albert R, Andrieux E, Blinkhorn J, Boivin N, Budsky A, Clark-Wilson R, Fleitmann D, Gerdes A, et al",
+ "url": "https://doi.org/10.1038/s41586-025-08859-6",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C7FFFF",
+  "#FCDD72",
+  "#EE922F",
+  "#FAD7B6",
+  "#F7EB0F",
+  "#E50930",
+  "#29C3E8",
+  "#052D6D"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Recurrent central Arabian humid episodes over the late Miocene to late Pleistocene are associated with increasing regional aridity and higher Northern Hemisphere meridional temperature gradients. a, Key stages of Northern Hemisphere (NH) cooling, including late Miocene cooling17 associated with ephemeral glaciation35 and ice-rafted debris36, as well as the Pliocene/Pleistocene gradual increase in the Northern Hemisphere in glacial period ice volume46 and the timing of Northern Hemisphere ice-sheet advancement47. b, Latitudinal temperature gradient (°C) calculated using the SST differences between Arabian Sea site ODP 722 and North Atlantic site ODP 98217 (see Methods for calculations). The solid coloured line has shading that varies according to the calculated temperature gradient and the black dashed line is the linear trend line. c, Major global events are shown including the Messinian Salinity Crisis37, restriction of the Central American Seaway and Indonesian Throughflow48, intensification of Walker–Hadley circulation16 and the MPT49. d, Sahara dust flux from North Atlantic marine core 659 indicating high and low inputs, which are indicated by orange to yellow shading, respectively, and the 99% percentile shown in pink shading1. e, SSTs from the Arabian Sea based on an alkenone unsaturation method with warmer to cooler SSTs indicated by red to blue shading, respectively17,33. f, This study; U–Pb-derived ages (filled circles) and U–Th-derived ages using LA-MC-ICP-MS (filled diamonds) and solution MC-ICP-MS (filled squares), with the 95% confidence interval uncertainty indicated by the horizontal error bars. The ages of gypsum ‘crust’ samples are indicated by asterisk symbols and the colours of the filled symbols refer to the individual speleothem isotopic composition",
+ "w": 1800,
+ "h": 1931
+}

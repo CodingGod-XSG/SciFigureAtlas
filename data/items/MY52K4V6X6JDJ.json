@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4V6X6JDJ",
+ "title": "Hydrologic dominance of ponded waters as an indicator of nitrogen removal in the Northeastern United States",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Thresholds of lake and reservoir connectivity in river networks control nitrogen removal",
+ "authors": "Schmadel NM, Harvey JW, Alexander RB, Schwarz GE, Moore RB, Eng K, Gomez-Velez JD, Boyer EW, Scott D",
+ "url": "https://doi.org/10.1038/s41467-018-05156-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A6D5F2",
+  "#7CAFF6",
+  "#EF8D89",
+  "#F5CBB3",
+  "#3B8FF9",
+  "#26F1F6",
+  "#CA1211",
+  "#CD5751"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Hydrologic dominance of ponded waters as an indicator of nitrogen removal in the Northeastern United States. a The cumulative hydrologic dominance index throughout the river network (see Methods) indicates where nitrogen removal is dominated by ponded waters or by streams. Ponded waters are hydrologically dominant when the index is greater than one and streams are hydrologically dominant when the index is less than one. Locations void of ponded waters have an index value of one. Cumulative nitrogen removal is generally dominated by ponded waters in portions of the network at the threshold where this index is greater than the ratio of stream to ponded water biological activities. b Cumulative connectivity of ponded waters to the river network (see Methods). Smaller values indicate locations where upstream ponded waters are more connected with the river network. Larger values correspond with larger deviations from the network. Maps created using data from NHD35 and expressions in the Methods",
+ "w": 1800,
+ "h": 1553
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYELFQMEU1",
+ "title": "Mechanistic schematic for the fingerprints of atmospheric rivers (ARs) on marine heatwaves (MHWs)",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat",
+  "River & Basin",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Detected impacts of atmospheric rivers on marine heatwaves",
+ "authors": "Hu S, Hu S",
+ "url": "https://doi.org/10.1038/s41467-026-74249-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9DBF4",
+  "#F9D0B4",
+  "#327FC2",
+  "#5CA3CB",
+  "#CF7755",
+  "#50609C",
+  "#80B0D9"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Mechanistic schematic for the fingerprints of atmospheric rivers (ARs) on marine heatwaves (MHWs).Seasonally varying fingerprints of ARs on the development of MHWs are detected in the North Pacific and Atlantic (30°–65°N). The impacts of ARs on the underlying ocean temperature exhibit a horseshoe-shaped pattern in boreal summer (a) and a basinwide pattern (b) in boreal winter. The decomposition of AR-induced net surface heat flux (Qnet) anomalies averaged over 30°–65°N is also shown. SW, LW, LH, and SH denote net surface shortwave radiation, net surface longwave radiation, latent heat flux and sensible heat flux, respectively. See text for details. See text for details of the individual heat flux components (W/m2). In panel (a), values inside and outside the parentheses correspond to the negative and positive sea surface temperature (SST) tendency regions, respectively.",
+ "w": 1800,
+ "h": 1156
+}

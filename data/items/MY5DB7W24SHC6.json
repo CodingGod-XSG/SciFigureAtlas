@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7W24SHC6",
+ "title": "Observed distribution of retrogressive thaw slumps (RTSs) and their impacts on carbon release across the Tibetan Plateau",
+ "types": [
+  "1001",
+  "0502"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Abrupt permafrost thaw drives exceptional carbon release across the Tibetan Plateau",
+ "authors": "Jia Y, Zhang C, Mu M, Du X, Song J, Wei Y, Ge Y, Li K, Liu H, Lei P, Peng X, Xia Z, Huang L, Liu R, Wangchuk S, Yang Y, Liu L, Mu C",
+ "url": "https://doi.org/10.1038/s41467-026-74850-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A7DDEC",
+  "#82CFFD",
+  "#5195D6",
+  "#2848A1",
+  "#3279CD",
+  "#7E9038",
+  "#79ADDE",
+  "#BAC5FE"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Observed distribution of retrogressive thaw slumps (RTSs) and their impacts on carbon release across the Tibetan Plateau. a Geographical distribution of in-situ RTSs, carbon release rates (CH4 and CO2) and soil organic carbon content (SOCC), with the background of soil organic carbon stocks at 0–3 m depth within the permafrost area of the Tibetan Plateau33. The study extent is derived from Zou et al., 201761. Orange dots indicate the RTS locations; red, green, and yellow stars represent monitoring sites for CH4, CO2 and SOCC, respectively. b-d Distribution frequencies of observed RTSs with respect to mean annual air temperature b, mean annual precipitation c, and ground ice content at depths of 2–10 m d. The curves show the fitted frequency distribution. e-g Comparisons of growing season mean SOCC in the upper 30 cm e, CH4 release rate f, and ecosystem respiration (Reco) g between control and collapsed areas of RTSs. Notably, CH4 flux data are focused on alpine swamp meadows. The violin plots illustrate the magnitude and distribution density of the measured variables for control and collapsed areas. The boxes represent the median and interquartile ranges, and the shaded areas represent the frequency distribution of the data.",
+ "w": 1800,
+ "h": 1413
+}

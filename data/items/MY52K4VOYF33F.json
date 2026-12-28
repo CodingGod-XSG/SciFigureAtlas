@@ -1,0 +1,40 @@
+{
+ "id": "MY52K4VOYF33F",
+ "title": "Precipitation associated with Storm Boris led to severe flooding and was amplified by anthropogenic climate change",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Precipitation",
+  "Flood",
+  "River & Basin",
+  "Carbon & Emissions"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Evidence from 2024 Storm Boris indicates anthropogenic climate change amplifies floods more than extreme precipitation",
+ "authors": "Miersch P, Dunkl I, Sánchez-Benítez A, Athanase M, Rakovec O, Klotz D, Sippel S, Goessling H, Zscheischler J",
+ "url": "https://doi.org/10.1126/sciadv.aef7703",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A4DCD3",
+  "#5DB1A8",
+  "#80CBC1",
+  "#38958F",
+  "#05564D",
+  "#A9465D",
+  "#2159A2",
+  "#4B92C5"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Precipitation associated with Storm Boris led to severe flooding and was amplified by anthropogenic climate change. The event region used is 12°E to 20°E and 47°N to 52.5°N with event duration from 12 to 16 September 2024. (A) Observed cumulative precipitation (29) at 0.1° resolution. Spatial average: 105 mm; maximum: 398 mm. (B) Return periods for reconstructed runoff peaks [based on the EARLS model (30, 31); Materials and Methods] for 1397 catchments. Flood peaks have return periods above 25 years in 484 catchments (threshold used for later analysis) and above 200 years in 103 catchments. (C) Relative precipitation change between counterfactual simulation with preindustrial greenhouse gas concentrations and factual simulation with observed 2024 greenhouse gas concentrations for the CESM2 climate model. Accumulated precipitation in the counterfactual is 9.3% lower than in the factual, averaged over the event region. (D) Same as (C), but for the ensemble mean of the AWI-CM-1 model. The average accumulated precipitation is 6.4% lower.",
+ "w": 1800,
+ "h": 1190
+}

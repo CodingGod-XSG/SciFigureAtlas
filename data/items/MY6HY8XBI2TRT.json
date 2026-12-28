@@ -1,0 +1,34 @@
+{
+ "id": "MY6HY8XBI2TRT",
+ "title": "Multi-Layer Perceptrons (MLPs) vs",
+ "types": [
+  "0704"
+ ],
+ "topics": [],
+ "venue": "ICLR",
+ "year": 2025,
+ "paper": "KAN: Kolmogorov-Arnold Networks",
+ "authors": "Ziming Liu, Yixuan Wang, Sachin Vaidya, Fabian Ruehle, James Halverson, Marin Soljačić, Thomas Y. Hou, Max Tegmark",
+ "url": "https://arxiv.org/abs/2404.19756",
+ "fig": "Fig. 0",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1211FD",
+  "#FC0C0D",
+  "#BCBBFE",
+  "#FD9C9D",
+  "#FD7677",
+  "#3938FE",
+  "#FFC0C0",
+  "#FD393A"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Figure 0.1: Multi-Layer Perceptrons (MLPs) vs. Kolmogorov-Arnold Networks (KANs)",
+ "w": 1800,
+ "h": 1126
+}

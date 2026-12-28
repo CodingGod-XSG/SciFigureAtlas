@@ -1,0 +1,37 @@
+{
+ "id": "MY572X8M5QFEN",
+ "title": "Atmospheric circulation anomalies associated with 2024 East Antarctic winter heatwave",
+ "types": [
+  "1002"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2026,
+ "paper": "Unprecedented 2024 East Antarctic winter heatwave driven by polar vortex weakening and amplified by anthropogenic warming",
+ "authors": "Tang H, Li S, Jones JM, González-Herrero S, Orr A, Otto FEL, Screen JA, Clem KR, Bozkurt D, Catto JL, Suitters CC, Maclennan ML, Sun Y",
+ "url": "https://doi.org/10.1038/s41612-026-01392-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDE1BD",
+  "#FDC57E",
+  "#7B96C2",
+  "#E38921",
+  "#B2D4E6",
+  "#2F6FAC",
+  "#BB540E",
+  "#F2A74C"
+ ],
+ "hues": [
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Atmospheric circulation anomalies associated with 2024 East Antarctic winter heatwave. a 500 hPa geopotential height anomalies (shadings; unit: gpm) during July 24 to August 9, 2024. b, c Same as (a), but for 200 hPa and 10 hPa geopotential height anomalies, respectively. d Scatterplot between regional-mean T2m anomalies and 10 hPa geopotential height anomalies over Dronning Maud Land during July 24 to August 9 from 1979 to 2024. Blue dots indicate the original data, and red dots the linearly detrended ones. The year 2024 is marked by pentagrams. The linear regression line, its 95% uncertainty intervals, and the Pearson correlation coefficients (r) are also shown. e Daily evolution of 10-hPa zonal wind anomalies averaged over 45°–90°S (blue) and 10-hPa air temperature anomalies averaged over polar cap (60°–90°S) (red) during July–August 2024. The hatched light blue area indicates the study period. f Time–height evolution of standardized geopotential height anomalies (shadings) and air temperature anomalies (contours; from −4 to 4 by 1; solid for positive and dashed for negative, and zero contours are omitted) averaged over Dronning Maud Land during July–August 2024. g Same as f, but for standardized daily SAM index.",
+ "w": 1800,
+ "h": 1552
+}

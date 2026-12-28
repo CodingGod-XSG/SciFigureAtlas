@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6L74GUI9",
+ "title": "The Bayesian behavior framework",
+ "types": [
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Synergizing habits and goals with variational Bayes",
+ "authors": "Han D, Doya K, Li D, Tani J",
+ "url": "https://doi.org/10.1038/s41467-024-48577-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D091A6",
+  "#7F9EC1",
+  "#9C85BF",
+  "#92C77F",
+  "#EFAA85",
+  "#D7916C",
+  "#6EA275",
+  "#EAC5AD"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "The Bayesian behavior framework. a Overview of the behavioral scheme considered in this work. The agent learns to select the optimal action through reinforcement learning using reward signals and performs predictive coding using sensory observations (learning the world models). b Diagram of our framework during training. The entire model is optimized to minimize RL loss and free energy (Eq. (8)). The model’s synaptic weights and biases are updated end-to-end through gradient descent, utilizing memorized experiences. Note that the reward signals affect all networks in learning through backpropagation. c Diagram of our framework during behaving. The goal-directed intention ztq is obtained by active inference with respect to the goal (sampled from the agent’s memorized observations at the positions with maximal reward). The action of the agent is determined by the synergized intention zts, calculated as the inverse variance weighted average of the two intentions. d Iterative process to minimize the corresponding free energy by optimizing the probability density function (PDF) of the posterior intention (i.e., active inference). The active inference process may stop early if the mean variance of zts is small enough to save computation cost. For clarity, a one-dimensional intention is visualized here.",
+ "w": 1800,
+ "h": 1331
+}

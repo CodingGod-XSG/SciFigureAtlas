@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7YSSAA52",
+ "title": "Estimated mortality burden from 501 TCs affecting CONUS during 1930–2015",
+ "types": [
+  "1002",
+  "0303"
+ ],
+ "topics": [
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Mortality caused by tropical cyclones in the United States",
+ "authors": "Young R, Hsiang S",
+ "url": "https://doi.org/10.1038/s41586-024-07945-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#76AA43",
+  "#712F88",
+  "#D65529",
+  "#A02031",
+  "#52BDEB",
+  "#EBB022",
+  "#1171B8",
+  "#D29197"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Estimated mortality burden from 501 TCs affecting CONUS during 1930–2015.a, Total incidence of TCs on CONUS by month. Bar height is sum of average maximum wind speeds for all state-by-storm events. Colours correspond to decades. b, Stacked overlapping excess mortality responses to each storm for all of CONUS. Each storm response aggregates state-level responses nationally, accounting for state-level population and adaptation. Outline colours correspond to the decade when the TC occurred. The upper envelope is the total estimated mortality burden for CONUS resulting from all TCs occurring during the prior 172 months (see Supplementary Fig. 3). c, Official deaths directly resulting from TCs for each month according to NOAA National Hurricane Center and NOAA National Weather Service6,7. The y-axis scale is the same for b and c.",
+ "w": 1800,
+ "h": 1610
+}

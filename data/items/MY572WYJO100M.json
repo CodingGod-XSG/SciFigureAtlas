@@ -1,0 +1,36 @@
+{
+ "id": "MY572WYJO100M",
+ "title": "The ecosystem P budget",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Microbial competition for phosphorus limits the CO&lt;sub&gt;2&lt;/sub&gt; response of a mature forest",
+ "authors": "Jiang M, Crous KY, Carrillo Y, Macdonald CA, Macdonald CA, Anderson IC, Boer MM, Farrell M, Gherlenda AN, Castañeda-Gómez L, Hasegawa S, Jarosch K, Milham PJ, O, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07491-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFD966",
+  "#FFF1CC",
+  "#967565",
+  "#D3B456",
+  "#D4CFA4",
+  "#7C663B",
+  "#BD9E75",
+  "#A78943"
+ ],
+ "hues": [
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The ecosystem P budget. The ecosystem P budget under ambient CO2 (aCO2) (a) and eCO2 (b) treatment, assembled from data collected at EucFACE over 6 years (2013–2018). The light yellow boxes (with square corners) indicate pools (g P per m2), and the dark yellow boxes (with rounded corners) indicate fluxes (g P per m2 per year). Pi, inorganic P; Po, organic P; Pmin, the net P mineralization flux. Annual plant P demand indicates the amount of P needed to support annual biomass production for the respective plant component, and this demand was met by annual plant P resorption and annual plant P uptake. For soil variables with multiple rows, the values indicate data summed over soil depths of 0–10 cm, 10–30 cm and 30–60 cm. Data are treatment mean ± s.d. n = 3.",
+ "w": 1800,
+ "h": 792
+}

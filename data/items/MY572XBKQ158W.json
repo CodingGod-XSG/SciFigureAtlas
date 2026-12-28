@@ -1,0 +1,38 @@
+{
+ "id": "MY572XBKQ158W",
+ "title": "Conceptual oceanographic changes of the AL, NADW and NAC across MIS M2",
+ "types": [
+  "0705",
+  "0702"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Disconnection of the late Pliocene Agulhas Leakage from Atlantic Meridional Overturning Circulation",
+ "authors": "Hou S, Cartagena-Sierra A, Tan N, van der Weijst CMH, Stockhausen M, Liu F, Berke MA, Castañeda IS, Starr A, Peterse F, Sangiorgi F, von der Heydt AS, Sluijs A,, et al",
+ "url": "https://doi.org/10.1038/s41561-026-02055-5",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#237FAF",
+  "#018D75",
+  "#029F98",
+  "#D57F6E",
+  "#8FC8C7",
+  "#66B7B6",
+  "#DED3A4",
+  "#52A196"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Conceptual oceanographic changes of the AL, NADW and NAC across MIS M2.a, At 3,400 ka and during MIS KM5c, the STF was southerly positioned, allowing a strong, low-salinity AL into the Atlantic. NADW formation happened far north, and a large latitudinal SST gradient persisted in the North Atlantic. b, During the MIS M2 peak glaciation, the STF moved equatorward and possibly shut down the AL. A weaker but slightly saltier AL entered the Atlantic. The NAC did not reach far north and sank at lower latitudes; subsequently, North Atlantic SSTs dropped, and its latitudinal gradient collapsed. Intensified NADW formation thus happened at lower latitudes and shoaled the Atlantic thermocline. The reach of the NAC and location of NADW formation are based on Fig. 4 and ref. 28. Colours of the sea surface indicate SST. The vertical profile, represented by the teal-white shading, indicates the water column, and the white shading line indicates the thermocline. The thickness of the arrows indicating currents reflects salinity. It should be noted that all colours and patterns are for descriptive purposes only; thus, there is no quantitative scale. Visualization is based on this study and refs. 27,61. Basemap in a created with tmap74.",
+ "w": 1800,
+ "h": 1817
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY54H827D2PNR",
+ "title": "Assemblage-level patterns in the TSM for amphibians",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Vulnerability of amphibians to global warming",
+ "authors": "Pottier P, Kearney MR, Wu NC, Gunderson AR, Rej JE, Rivera-Villanueva AN, Pollo P, Burke S, Drobniak SM, Nakagawa S",
+ "url": "https://doi.org/10.1038/s41586-025-08665-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3A035",
+  "#E0744D",
+  "#A3DEE8",
+  "#71CAD8",
+  "#E46995",
+  "#B53979",
+  "#F5A3C5",
+  "#98602F"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Assemblage-level patterns in the TSM for amphibians. a–c, The assemblage-level patterns in the TSM for amphibians in the terrestrial (a), aquatic (b) or arboreal (c) microhabitats. TSMs were calculated as the weighted mean difference between CTmax and the predicted operative body temperature in full shade during the warmest quarters of 2006–2015 in each assemblage (1° grid cell; n = 14,090 for terrestrial species; n = 14,091 for aquatic species; n = 6,614 for arboreal species). Black colour depicts areas with no data. Right, the mean latitudinal patterns in TSM in current climates (blue) or assuming 4 °C of global warming above pre-industrial levels (pink), as predicted from generalized additive mixed models. Point estimates are scaled by precision (1/s.e.), with smaller points indicating greater uncertainty. The dashed lines represent the Equator and Tropics.",
+ "w": 1800,
+ "h": 1008
+}

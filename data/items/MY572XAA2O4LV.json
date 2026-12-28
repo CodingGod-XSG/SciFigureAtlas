@@ -1,0 +1,37 @@
+{
+ "id": "MY572XAA2O4LV",
+ "title": "Reference model of rift evolution on Venus",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Recent active rifting on Venus revealed by wide rift flank uplifts",
+ "authors": "Yang X, Gerya TV, Gülcher AJP",
+ "url": "https://doi.org/10.1038/s41561-026-02044-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B0E8CC",
+  "#A37058",
+  "#BCAB69",
+  "#853B3B",
+  "#53080A",
+  "#D0D487",
+  "#C9E3A9",
+  "#1C5CA4"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Reference model of rift evolution on Venus. The displayed model has a granulite crust and a moderate extensional rate of 3 cm yr−1 (model G2 in Extended Data Table 1). a–i, From top to bottom, the rows correspond to viscosity profiles at Y = 0 km, with the crust–mantle interface (Moho) shown in blue (a–c), surface topography (d–f) and topographic profiles at Y = 0 (grey), −128 (orange) and 128 (green) km, respectively (g–i). To improve visibility, the topographic profiles at Y = ±128 km have a ±1-km vertical offset, respectively. From left to right, the columns correspond to model ages of 1.4 (a,d,g), 2.1 (b,e,h) and 2.7 (c,f,i) Myr as shown in the bottom right.",
+ "w": 1800,
+ "h": 1193
+}

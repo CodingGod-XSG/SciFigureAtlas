@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0SUYUONC8",
+ "title": "Six categories of delta adaptation strategies to reduce flood risk and adapt to sea-level rise, defined based on the IPC",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "River & Basin",
+  "Flood",
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Physical limits of sea-level rise adaptation in global river deltas",
+ "authors": "Lasch KG, Nienhuis JH, Winter G, Haasnoot M",
+ "url": "https://doi.org/10.1038/s41467-026-69517-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7EB658",
+  "#0F98D2",
+  "#3B815E",
+  "#51363E",
+  "#2DABD1",
+  "#64A03C",
+  "#AA8331",
+  "#409D92"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Six categories of delta adaptation strategies to reduce flood risk and adapt to sea-level rise, defined based on the IPCC’s four strategies, namely, protect, accommodate, advance and retreat2,31.No strategy represents deltas without implemented flood risk adaptation measures. A protect-open strategy protects inland areas from flooding, but maintains an open connection to the sea by constructing engineered structures, such as levees, along the coast and rivers and (potentially) building storm surge barriers at the river mouths which close during storm surge events. Protect-closed aims to protect inland areas by constructing engineered structures, such a levees, along the coastline, while closing off the connection with the sea, installing pumps to pump water from the river to the sea and using retention areas to store excess river discharge during high river flows. Accommodate adopts a ‘living with water’ concept, whereby at-risk areas are adjusted to reduce the vulnerability to flooding (e.g. through elevating buildings or constructing floating houses). Advance involves the extension of the coastline seaward beyond a coastal lagoon to build flood defences and create new land. Retreat focuses on a planned and permanent relocation of people and assets to reduce exposure to coastal hazards. Supplementary Text 1 provides examples in practice.",
+ "w": 1800,
+ "h": 915
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572X1MBK969",
+ "title": "SWOT measures the amplitudes of internal solitary waves in the Andaman Sea",
+ "types": [
+  "1002",
+  "0108"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Wide-swath satellite altimetry unveils global submesoscale ocean dynamics",
+ "authors": "Archer M, Wang J, Klein P, Dibarboure G, Fu LL",
+ "url": "https://doi.org/10.1038/s41586-025-08722-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4AC8C",
+  "#F8C4AA",
+  "#FCDDCA",
+  "#E48368",
+  "#2174B5",
+  "#5CA3CF",
+  "#A6CEE4",
+  "#D25E4E"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "SWOT measures the amplitudes of internal solitary waves in the Andaman Sea.a, Globe inset shows ocean bathymetry from ETOPO1 data; the black box denotes the Andaman Sea region. The main panel shows DUACS SSHA on 1 February 2024. The two black boxes indicate regions depicted in panels b and c. b, Zoom-in from SWOT cycle 10 descending passes shows internal solitary waves propagating in different directions (delineated by grey arrows) that pass through one another while retaining their shape. The dashed black line indicates the transect shown in d. c, Zoom-in to show more SWOT swaths that capture the intricate wave field of the Andaman Sea. d, An across-swath transect line through a westward-propagating wave packet, with wave amplitudes of 20 cm and wavelengths of approximately 5 km.",
+ "w": 1800,
+ "h": 1213
+}

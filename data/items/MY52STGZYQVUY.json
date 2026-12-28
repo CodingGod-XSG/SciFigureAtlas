@@ -1,0 +1,37 @@
+{
+ "id": "MY52STGZYQVUY",
+ "title": "The density scatterplots comparing MODIS land surface temperature (LST) and in situ ground surface temperature (GST; measured at 3–5 cm depth) for 2019–2023",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "Half-hourly ground surface temperature dataset from 24 sites in Wudaoliang, Qinghai-Tibet Plateau, 2019-2023",
+ "authors": "Zou D, Zhao T, Zhao L, Xing Z, Zhu X, Hu G, Wu T, Wu X, Wu Y, Feng D, Zheng J, Du S, Wang Z, Li N, Wang C, Yao J, Xiao Y, Du E, Liu G",
+ "url": "https://doi.org/10.1038/s41597-026-07925-6",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#471C6A",
+  "#3D4C88",
+  "#30708E",
+  "#330646",
+  "#229989",
+  "#49B970",
+  "#87C94C",
+  "#D81523"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "The density scatterplots comparing MODIS land surface temperature (LST) and in situ ground surface temperature (GST; measured at 3–5 cm depth) for 2019–2023. Panels show results stratified by land-cover type (a–d, alpine desert; e–h, alpine steppe; i–l, alpine meadow), platform (Terra MOD11A1; Aqua MYD11A1; Collection 6.1), and overpass time (daytime versus nighttime). Matched pairs were constructed by selecting valid-quality MODIS retrievals and pairing each overpass with the nearest half-hourly GST observation within ±15 min. Point density is indicated by color.",
+ "w": 1800,
+ "h": 1075
+}

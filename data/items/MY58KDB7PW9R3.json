@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDB7PW9R3",
+ "title": "Composite temporal volatility across all WorldTensor time-varying variables, computed as the cross-variable mean of norm",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A harmonised dataset for Earth system foundation models",
+ "authors": "Rodriguez-Pardo C, Tavoni M",
+ "url": "https://doi.org/10.1038/s41597-026-07913-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6401A5",
+  "#8A0BA2",
+  "#390499",
+  "#AF2C8D",
+  "#D3576A",
+  "#E5795E",
+  "#F2A03E",
+  "#F4E428"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Composite temporal volatility across all WorldTensor time-varying variables, computed as the cross-variable mean of normalised standard deviation, mean absolute year-to-year change, and terminal shift (|late mean−early mean|). Bright regions indicate grid cells where multiple variables changed substantially over the observational record. Hotspots include the Arctic (amplified warming, sea-ice loss), East and South Asia (urbanisation, land-use intensification), and equatorial ocean bands (ENSO variability).",
+ "w": 1800,
+ "h": 1037
+}

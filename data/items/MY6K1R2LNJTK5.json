@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R2LNJTK5",
+ "title": "Effects of growth and biome on species' longevity",
+ "types": [
+  "0501",
+  "0201"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Contrasting pathways to tree longevity in gymnosperms and angiosperms",
+ "authors": "Brienen RJW, Locosselli GM, Krottenthaler S, Gloor E, Wrigley R, Voelker SL, Altman J, Altmanova N, Anderegg LDL, Baliva M, Barua D, Bazant V, Black B, M Brown, et al",
+ "url": "https://doi.org/10.1038/s41467-025-67619-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAACA6",
+  "#65D6D9",
+  "#F07463",
+  "#0DC2C6",
+  "#F78C84",
+  "#688011",
+  "#E5C25E",
+  "#99B267"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Effects of growth and biome on species' longevity. Relationship between species’ radial growth and tree longevity (a) and variation in tree longevity across biomes (b). Lines in the violin plots (a) and the box plots (b) show the median of the groups or biomes. The median and mean tree longevity was 204 years and 296 years (s.e. = 12 years) for angiosperms, and 534 and 717 (s.e. = 47 years) for gymnosperms. Both radial growth and maximum longevity were log10-transformed, and the lines in panel a corresponds to a linear regression. Box plots display the median (central line), upper and lower quartiles (box edges), and whiskers that extend to values within 1.5× interquartile range (IQR). Larger points beyond the whiskers are outliers.",
+ "w": 1800,
+ "h": 909
+}

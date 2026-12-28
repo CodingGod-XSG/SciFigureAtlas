@@ -1,0 +1,36 @@
+{
+ "id": "MY52K4VNEH1HI",
+ "title": "Variation of bankfull river discharge return periods (QBF-RP) across four climate regions: tropical, temperate, cold, and arid",
+ "types": [
+  "0402",
+  "0505"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Global estimation of bankfull river discharge reveals distinct flood recurrences across climate zones",
+ "authors": "Liu Y, Wortmann M, Hawker L, Neal J, Yin J, Santos MS, Anderson B, Boothroyd R, Nicholas A, Smith GS, Ashworth PJ, Cloke H, Gebrechorkos S, Leyland J, Zhang B,, et al",
+ "url": "https://doi.org/10.1038/s41467-026-76433-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#88CCED",
+  "#44AA99",
+  "#DCCC7B",
+  "#CC6778",
+  "#127733",
+  "#AA4699",
+  "#E07E2B",
+  "#33729D"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Variation of bankfull river discharge return periods (QBF-RP) across four climate regions: tropical, temperate, cold, and arid. a Estimated bankfull discharge return periods (QBFest-RP), with colours indicating return period ranges (0–1, 1–2, 2–3, 3–5, 5–10, and ≥10 years); the proportion of sites in each range is given in brackets in the inset legend. b Proportion of gauging stations in each return period category (coloured, colour scale is the same as (a) for each climate region, with observed values shown on the left bar and estimated values on the right bar. c Distribution of observed and estimated return periods (QBFobs-RP, QBFest-RP) in each climate region. The boxplot limits (horizontal lines), from bottom to top, mark the 5, 25, 50, 75, and 95th percentiles, respectively; red squares mark the mean values; labels represent the median. All pairwise differences between climate regions are significant at p < 0.001, for both QBFobs-RP and QBFest-RP, except the Tropical-Temperate comparison for QBFobs-RP (bracket; p < 0.05).",
+ "w": 1800,
+ "h": 1730
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY552E07K0B2Y",
+ "title": "Overview of the river reach concept used in the HydroRIVERS dataset",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Scientific Data",
+ "year": 2019,
+ "paper": "Global hydro-environmental sub-basin and river reach characteristics at high spatial resolution",
+ "authors": "Linke S, Lehner B, Ouellet Dallaire C, Ariwi J, Grill G, Anand M, Beames P, Burchard-Levine V, Maxwell S, Moidu H, Tan F, Thieme M",
+ "url": "https://doi.org/10.1038/s41597-019-0300-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B70DBB",
+  "#1FD2B9",
+  "#BA6766",
+  "#51270C",
+  "#7B62E0",
+  "#063848",
+  "#DA9823",
+  "#769C13"
+ ],
+ "hues": [
+  "purple",
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Overview of the river reach concept used in the HydroRIVERS dataset. Every river reach, depicted by a line segment in a different color, is defined as a stretch of river between two tributaries, or between the start/end of the network and a tributary.",
+ "w": 550,
+ "h": 787
+}

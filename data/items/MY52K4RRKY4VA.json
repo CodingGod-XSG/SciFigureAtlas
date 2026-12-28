@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4RRKY4VA",
+ "title": "Global patterns of CH4 in rivers and streams",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "River & Basin",
+  "Streamflow"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Global methane emissions from rivers and streams",
+ "authors": "Rocher-Ros G, Stanley EH, Loken LC, Casson NJ, Raymond PA, Liu S, Amatulli G, Sponseller RA",
+ "url": "https://doi.org/10.1038/s41586-023-06344-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FB9A6E",
+  "#FFBB87",
+  "#E9696C",
+  "#FFDDA7",
+  "#E68590",
+  "#A4357C",
+  "#50176D"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Fig. 1 | Global patterns of CH4 in rivers and streams. a,b, Modelled yearly average CH4 concentrations (a) and emissions (b) in rivers and streams. Data have been aggregated in hexagonal bins, and the size of each hexagon is rescaled with runoff, to better visualize patterns in areas with high coverage of running waters. Areas with runoff greater than 1,500 mm per year have full-sized",
+ "w": 1800,
+ "h": 1997
+}

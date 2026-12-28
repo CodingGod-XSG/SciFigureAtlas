@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HF0Q7ZY",
+ "title": "Soil organic carbon (SOC) risk framework",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Revisiting the soil carbon saturation concept to inform a risk index in European agricultural soils",
+ "authors": "Breure TS, De Rosa D, Panagos P, Cotrufo MF, Jones A, Lugato E",
+ "url": "https://doi.org/10.1038/s41467-025-57355-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#858327",
+  "#AAA43D",
+  "#C88D23",
+  "#517283",
+  "#D2A649",
+  "#2F4F5F",
+  "#D8B569",
+  "#E1C48B"
+ ],
+ "hues": [
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Soil organic carbon (SOC) risk framework.based on the exposure-hazard-vulnerability risk concept from the Intergovernmental Panel on Climate Change (IPCC)31. Soil organic carbon under agricultural land use is considered exposed. Vulnerability, the mineral-associated organic carbon (MAOC) saturation, determines the magnitude of the exposure. The hazard (soil organic carbon changes, ΔSOC) is the integrated effect of climate change and land use that acts on exposed SOC.",
+ "w": 1141,
+ "h": 1142
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY5F72LLENDLU",
+ "title": "The sensitivity of gross primary production to soil water content and vapor pressure deficit using five Earth System Models",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Soil Moisture",
+  "Vegetation & Ecosystem",
+  "Drought",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Atmospheric dryness reduces photosynthesis along a large range of soil water deficits",
+ "authors": "Fu Z, Ciais P, Prentice IC, Gentine P, Makowski D, Bastos A, Luo X, Green JK, Stoy PC, Yang H, Hajima T",
+ "url": "https://doi.org/10.1038/s41467-022-28652-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#90C4DC",
+  "#663A08",
+  "#A34F1A",
+  "#F7E0BD",
+  "#C57A37",
+  "#D59C58",
+  "#357FB7",
+  "#720320"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "The sensitivity of gross primary production to soil water content and vapor pressure deficit using five Earth System Models. a–j The sensitivity of gross primary production (GPP) to soil water content (SWC) and vapor pressure deficit (VPD) using five Earth System Models. k–t The differences (modeled sensitivity minus observation-based sensitivity) for GPP to SWC (k–o) and VPD (p–t).",
+ "w": 1800,
+ "h": 1149
+}

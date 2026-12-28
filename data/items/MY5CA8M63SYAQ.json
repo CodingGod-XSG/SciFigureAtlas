@@ -1,0 +1,36 @@
+{
+ "id": "MY5CA8M63SYAQ",
+ "title": "Ranking of the yearly sea and sea-ice surface temperature anomalies for the period 1982–2024 for the Arctic (>60°N) and Antarctic (<60°S)",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "Global satellite-based sea and sea-ice surface temperatures since 1982",
+ "authors": "Englyst P, Karagali I, Olsen IL, Gacitúa G, Hayward A, Dasgupta N, Scheller JH, Høyer JL",
+ "url": "https://doi.org/10.1038/s41597-026-07363-4",
+ "fig": "Fig. 15",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FF7E01",
+  "#7D04B1",
+  "#FDCB9E",
+  "#FE8F30",
+  "#FEB16F",
+  "#FFDFC3",
+  "#8B25B3",
+  "#9E4BC3"
+ ],
+ "hues": [
+  "orange",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Ranking of the yearly sea and sea-ice surface temperature anomalies for the period 1982–2024 for the Arctic (>60°N) and Antarctic (<60°S). The anomalies represent the differences between the yearly mean surface temperatures and the average yearly mean surface temperatures of the reference period, 1991–2020, and they are ranked from the warmest to the coldest.",
+ "w": 1800,
+ "h": 2132
+}

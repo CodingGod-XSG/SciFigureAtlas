@@ -1,0 +1,36 @@
+{
+ "id": "MY5FWR6BFI2NY",
+ "title": "Location, genetic ancestry and AMS date of individuals discussed within the text",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Paleoclimate"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2022,
+ "paper": "Dual ancestries and ecologies of the Late Glacial Palaeolithic in Britain",
+ "authors": "Charlton S, Brace S, Hajdinjak M, Kearney R, Booth T, Reade H, Tripp JA, Sayle KL, Grimm SB, Bello SM, Walker EA, Gilardet A, East P, Glocke I, Larson G, Higham, et al",
+ "url": "https://doi.org/10.1038/s41559-022-01883-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4270C5",
+  "#D85F03",
+  "#1A9E76",
+  "#7E9BCD",
+  "#AFCBE9",
+  "#F2C89B",
+  "#61B9A0"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Location, genetic ancestry and AMS date of individuals discussed within the text. a, Map indicating the location of Pleistocene sites discussed within the text and the genetic ancestry of individuals analysed from them. b, NGRIP ice core δ18O values and INTIMATE event stratigraphy (North Greenland Ice Core Project members 2004; ref. 42), genetic ancestry and date of individuals (IntCal20, 95% confidence interval of calibrated radiocarbon dates for directly dated humans). The Gough’s Cave and Höhle Fels specimens are not directly dated and therefore for Höhle Fels specimen the age range shown is the 95% confidence interval of calibrated radiocarbon dates from bones recovered from the same area/context. For the Gough’s Cave specimen, the age range shown is the Bayesian modelled site occupation start and end dates based on AMS dating of the human remains and humanly modified faunal remains (Supplementary Table 7).",
+ "w": 1800,
+ "h": 2042
+}

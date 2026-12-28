@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7W7U0OO2",
+ "title": "Spatiotemporal trends of forest fire activity across central and southern Europe from 2000 to 2025",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Climate-driven upward spread of forest fires in European mountain regions",
+ "authors": "Beloiu M, Loeillot T, Griess VC, Poursanidis D, Petibon F",
+ "url": "https://doi.org/10.1038/s41467-026-72551-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AEDFCF",
+  "#EFE3AB",
+  "#E9C1B5",
+  "#BE9A0A",
+  "#9E1B17",
+  "#36866C",
+  "#C66D69",
+  "#FC0C02"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Spatiotemporal trends of forest fire activity across central and southern Europe from 2000 to 2025.a Classification of fire regimes into three types based on emergence and recurrence patterns: low and emerging, moderate and reoccurring, and high and persistent. b, c Trends in the maximum elevation of forest fires derived from the Z90 and T10 datasets, respectively, are shown separately for each fire regime type. Each point represents a fire occurrence. Solid lines show generalized additive models (GAMs) fits (k = 6) with shaded areas indicating 95% confidence intervals. Histograms below each panel represent annual fire counts per region. The extent of mountain regions was defined following Kapos et al.59, the country borders and the digital elevation model71 were used to enhance the visualization.",
+ "w": 1800,
+ "h": 1660
+}

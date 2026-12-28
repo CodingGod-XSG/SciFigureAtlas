@@ -1,0 +1,36 @@
+{
+ "id": "MY6HB6JCACC4P",
+ "title": "Schematic illustration of DynaMight",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Methods",
+ "year": 2024,
+ "paper": "DynaMight: estimating molecular motions with improved reconstruction from cryo-EM images",
+ "authors": "Schwab J, Kimanius D, Burt A, Dendooven T, Scheres SHW",
+ "url": "https://doi.org/10.1038/s41592-024-02377-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A69CD9",
+  "#E87978",
+  "#3B2B81",
+  "#594983",
+  "#6E5AC1",
+  "#F7A5A4",
+  "#897BC6"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Schematic illustration of DynaMight. Two separate encoders take experimental images from each half set as input, and output a latent vector describing their conformational state. The decoders take the latent vectors together with the coordinates of Gaussian models for the consensus structures for each half set and generate a 3D deformation field for those Gaussians. The deformed models are then projected and compared to the experimental image in the loss function. At the end of the procedure, an approximation to the inverse deformation is used for reconstruction of an improved consensus map for each half set.",
+ "w": 1800,
+ "h": 1211
+}

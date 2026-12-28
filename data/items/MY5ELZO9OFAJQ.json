@@ -1,0 +1,30 @@
+{
+ "id": "MY5ELZO9OFAJQ",
+ "title": "Annual area burned time series for Canada",
+ "types": [
+  "0402"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+ "authors": "Jain P, Barber QE, Taylor SW, Whitman E, Castellanos Acuna D, Boulanger Y, Chavardès RD, Chen J, Englefield P, Flannigan M, Girardin MP, Hanes CC, Little J, Mor, et al",
+ "url": "https://doi.org/10.1038/s41467-024-51154-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBA50A",
+  "#DD5139",
+  "#922666"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Annual area burned time series for Canada. Annual area burned for Canada from the National Burned Area Composite (NBAC; 1986–2022) and NBAC-M3 (Natural Resources Canada, 2023b) datasets. During 2023, 15 Mha burned, compared to the annual mean of 2.1 Mha (1986–2022, dashed line). The next largest annual area burned occurred in 1989 with 6.7 Mha.",
+ "w": 1800,
+ "h": 1179
+}

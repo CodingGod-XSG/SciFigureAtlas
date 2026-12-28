@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDBEJIWP1",
+ "title": "Accounting for interactions between Sustainable Development Goals (SDGs) for water pollution control in China",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Agriculture & Food",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Accounting for interactions between Sustainable Development Goals is essential for water pollution control in China",
+ "authors": "Wang M, Janssen ABG, Bazin J, Strokal M, Ma L, Kroeze C",
+ "url": "https://doi.org/10.1038/s41467-022-28351-3",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CF972B",
+  "#0576B2",
+  "#3F8942",
+  "#05ADD8",
+  "#F9A523",
+  "#DFA278",
+  "#AD2662",
+  "#A1CBDC"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Accounting for interactions between Sustainable Development Goals (SDGs) for water pollution control in China. a Six SDGs that are highly relevant to nutrient pollution in Chinese water systems; b the interactions between SDG 6 “Clean Water and Sanitation”, 14 “Life Below Water” and other SDGs; c six scenarios that may contribute to the achievement of six SDGs that are highly relevant to nutrient pollution in Chinese water systems in 2050. The details of the interactions between SDGs are presented in Figs. 2 and 3 and Supplementary Tables 3, 4. Bold lines in b present the interactions between the SDGs in a that are highly relevant to nutrient pollution in Chinese water systems. “Yes” in c indicates that the scenario includes options that may contribute to meeting the SDGs. “No” in c indicates that the scenario does not include options that may contribute to meeting the SDGs. Six scenarios are explored: baseline SSP5-RCP8.5 (Shared Socio-economic Pathway 5-Representative Concentration Pathway 8.5), and alternative SE (improved sewage treatment), AG (improved nutrient use efficiencies in agriculture), AG + SE (a combination of AG and SE), AG + SE + SFC (sustainable food consumption in addition to AG + SE), and AG + SE + SFC + CLI (climate mitigation in addition to AG + SE + SFC) scenarios.",
+ "w": 1800,
+ "h": 1372
+}

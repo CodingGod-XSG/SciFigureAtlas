@@ -1,0 +1,38 @@
+{
+ "id": "MY52STIO3BMAG",
+ "title": "Evolution of regional temperatures before and after overshoot compared with global temperature stabilization",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Ocean"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Overconfidence in climate overshoot",
+ "authors": "Schleussner CF, Ganti G, Lejeune Q, Zhu B, Pfleiderer P, Prütz R, Ciais P, Frölicher TL, Fuss S, Gasser T, Gidden MJ, Kropf CM, Lacroix F, Lamboll R, Martyr R,, et al",
+ "url": "https://doi.org/10.1038/s41586-024-08020-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBD9C7",
+  "#F6BB9F",
+  "#9FCCDE",
+  "#4FA4B3",
+  "#E1866C",
+  "#CC5C51",
+  "#AD2D37",
+  "#2C4398"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Evolution of regional temperatures before and after overshoot compared with global temperature stabilization. Results for a carbon budget overshoot protocol with the NorESM model4 (a,c,e) and a global temperature-focused protocol (GFDL-ESM2M)49 (b,d,f). a,b, GMST trajectories for dedicated climate stabilization (solid) and overshoot (dashed) scenarios. c,d, Temporal evolution of scaling coefficients of annual regional temperatures with GMST for the global land and ocean areas as well as the North Atlantic Ocean (north of 45° N) and Western and Northern Europe (31-year averaged anomalies relative to 1850–1900). e,f, Regional differences in annual temperature between overshoot and stabilization scenarios over 100 years of long-term GMST stabilization (grey shaded area in a,b). Hatching in e,f highlights grid cells in which the difference exceeds the 95th percentile (is below the 5th percentile) of comparable period differences in piControl simulations (Methods).",
+ "w": 1800,
+ "h": 1309
+}

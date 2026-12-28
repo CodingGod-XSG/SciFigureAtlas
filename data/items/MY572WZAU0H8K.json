@@ -1,0 +1,41 @@
+{
+ "id": "MY572WZAU0H8K",
+ "title": "Relationship between fire emissions and climate anomalies",
+ "types": [
+  "0601",
+  "0904"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Climate Projection",
+  "Precipitation",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Carbon emissions from the 2023 Canadian wildfires",
+ "authors": "Byrne B, Liu J, Bowman KW, Pascolini-Campbell M, Chatterjee A, Pandey S, Miyazaki K, van der Werf GR, Wunch D, Wennberg PO, Roehl CM, Sinha S",
+ "url": "https://doi.org/10.1038/s41586-024-07878-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D6483E",
+  "#F7FCA6",
+  "#F88D0B",
+  "#2A1663",
+  "#9F2B60",
+  "#691768",
+  "#51AEBC",
+  "#F8C835"
+ ],
+ "hues": [
+  "purple",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Relationship between fire emissions and climate anomalies. Mean May–September GFED4.1s CO2 + CO fire emissions as a function of May–September T2M Z-score and January–September precipitation Z-score for each 0.5° × 0.625° forested grid cell during 2003–2023 (using 2003–2022 as a baseline). For individual years, the mean Z-scores across forested grid cells are shown with ‘X’. The projected decadal-mean temperature and precipitation Z-scores for the median CMIP6 model under SSP 2–4.5 are shown by the circles. The CMIP6 Z-scores are calculated using the 2000–2019 period as a baseline but use the reanalysis 2003–2022 standard deviations (see section on ‘Climate data’). The historical and projected T2M and precipitation over the Canadian boreal forests simulated by the CMIP6 ensemble are shown in Supplementary Fig. 12.",
+ "w": 1595,
+ "h": 1066
+}

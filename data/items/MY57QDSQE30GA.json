@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDSQE30GA",
+ "title": "Thresholds and rates of ice sheet change",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Geologically constrained 2-million-year-long simulations of Antarctic Ice Sheet retreat and expansion through the Pliocene",
+ "authors": "Halberstadt ARW, Gasson E, Pollard D, Marschalek J, DeConto RM",
+ "url": "https://doi.org/10.1038/s41467-024-51205-z",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#549DCC",
+  "#93C2DD",
+  "#B50504",
+  "#F5774C",
+  "#FBD397",
+  "#E34E36",
+  "#2A79B5",
+  "#C92219"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Thresholds and rates of ice sheet change. Each point represents one time slice throughout the simulation (best-fit run OC2-HFmedlo-area), with color and size of the plotted points representing the rate of ice sheet change (in m sea-level equivalent/kyr) at each timestep. Ice sheet deglaciation rates (red) are much faster than growth rates (blue) for both the (a) total Antarctic Ice Sheet and b West Antarctic Ice Sheet. The subsurface ocean temperature scaling to the ice sheet model (δTo) is calculated at every timestep using the model matrix weighting scheme, which considers variations in CO2, insolation, and ice sheet configuration (Supplementary Fig. S7).",
+ "w": 1800,
+ "h": 863
+}

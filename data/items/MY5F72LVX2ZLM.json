@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72LVX2ZLM",
+ "title": "Lost opportunities from nonstrategic hydropower development in the Mekong",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Reservoir & Dam",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Science Advances",
+ "year": 2019,
+ "paper": "Planning dam portfolios for low sediment trapping shows limits for sustainable hydropower in the Mekong",
+ "authors": "Schmitt RJP, Bizzi S, Castelletti A, Opperman JJ, Kondolf GM",
+ "url": "https://doi.org/10.1126/sciadv.aaw2175",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#650511",
+  "#EE523A",
+  "#F7A587",
+  "#6BADD4",
+  "#B7D4E9",
+  "#317EBA",
+  "#144989",
+  "#8DC0DC"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Lost opportunities from nonstrategic hydropower development in the Mekong. (A) Trade-offs between hydropower generation and cumulative sediment trapping for different dam sequences. The BAU sequence replicates the past (square markers) and planned future development of dams (diamond markers). The BAU is compared to an optimal sequence starting from a pristine basin, termed PSP (circle markers). The color of each marker indicates the COD year for the BAU, respectively, and the equivalent COD for the PSP sequence (blue hues, past; red hues, future; whitish hues, near past and future). (B) Spatiotemporal sequence of dam development for the BAU sequence. (C) Optimal spatiotemporal sequence of dam development for the PSP sequence. The color of a dam site in (B) and (C) indicates the COD and hence the sequence of dams [colors are equivalent between (A), (B), and (C)]. LSS 2, Lower Se San 2.",
+ "w": 1800,
+ "h": 1683
+}

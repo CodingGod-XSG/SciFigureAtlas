@@ -1,0 +1,35 @@
+{
+ "id": "MY5E0SVCVOT95",
+ "title": "Categorical groundwater (GW) signatures compared to baseflow index (BFI)",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Continental-scale analysis of shallow and deep groundwater contributions to streams",
+ "authors": "Hare DK, Helton AM, Johnson ZC, Lane JW, Briggs MA",
+ "url": "https://doi.org/10.1038/s41467-021-21651-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6C86C3",
+  "#DC217F",
+  "#F6AD22",
+  "#691B30",
+  "#F7CCB4"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Categorical groundwater (GW) signatures compared to baseflow index (BFI).Letters indicate significance at p < 0.05 reported alongside median BFI. Counts of each category are atmospheric signature (pink) n = 401; shallow groundwater GW signature (yellow) n = 71; deep groundwater GW signature (blue) n = 82. Boxplots center line is the median and box limits are the upper and lower quartiles.",
+ "w": 1097,
+ "h": 1099
+}

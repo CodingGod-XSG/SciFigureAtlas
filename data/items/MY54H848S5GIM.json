@@ -1,0 +1,36 @@
+{
+ "id": "MY54H848S5GIM",
+ "title": "The crash in shared rabbit prey in 2013 caused peaks of intraguild predation by lynx on raptorial black kites, but only",
+ "types": [
+  "0301"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Drought and disease trigger novel interactions among top predators",
+ "authors": "Sergio F, Natsukawa H, Tanferna A, Chicano J, Carro F, Soriguer RC, Hiraldo F, Blas J",
+ "url": "https://doi.org/10.1038/s41586-026-11194-z",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00AFEF",
+  "#EC7C30",
+  "#51C6F1",
+  "#B7E6F7",
+  "#73D0F1",
+  "#95DBF4",
+  "#EE9152",
+  "#F1A876"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The crash in shared rabbit prey in 2013 caused peaks of intraguild predation by lynx on raptorial black kites, but only when drought conditions curtailed the availability of alternative lynx prey such as ducks. The density of rabbits (orange line, upper panel) suddenly dropped after 2013 (grey dashed line) as a result of an anthropogenically caused infectious disease. This led to bursts of lynx predation on kites (black line) during drought (orange shading), which levelled down alternative lynx prey such as ducks (blue line, lower panel). Rabbit density was the annual, spring density of rabbits (individuals per hectare), as assessed by distance sampling along standardized survey-transects conducted since 2005. For the years before 2005, rabbit density was estimated by a regression of rabbit density on rabbit occurrence in kite diet (Methods). Duck abundance was assessed by standardized aerial spring counts and is expressed in thousands of individuals (Methods).",
+ "w": 1800,
+ "h": 1813
+}

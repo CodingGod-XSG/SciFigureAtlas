@@ -1,0 +1,32 @@
+{
+ "id": "MY6HB6JOTO1MS",
+ "title": "The proposed neural speech decoding framework",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Machine Intelligence",
+ "year": 2024,
+ "paper": "A neural speech decoding framework leveraging deep learning and speech synthesis",
+ "authors": "Chen X, Wang R, Khalilian-Gourtani A, Yu L, Dugan P, Friedman D, Doyle W, Devinsky O, Wang Y, Flinker A",
+ "url": "https://doi.org/10.1038/s42256-024-00824-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFBEBE",
+  "#BEFFBE",
+  "#3A57C5"
+ ],
+ "hues": [
+  "red",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The proposed neural speech decoding framework. The upper part shows the ECoG-to-speech decoding pipeline. The ECoG decoder generates time-varying speech parameters from ECoG signals. The speech synthesizer generates spectrograms from the speech parameters. A separate spectrogram inversion algorithm converts the spectrograms to speech waveforms. The lower part shows the speech-to-speech auto-encoder, which generates the guidance for the speech parameters to be produced by the ECoG decoder during its training. The speech encoder maps an input spectrogram to the speech parameters, which are then fed to the same speech synthesizer to reproduce the spectrogram. The speech encoder and a few learnable subject-specific parameters in the speech synthesizer are pre-trained using speech signals only. Only the upper part is needed to decode the speech from ECoG signals once the pipeline is trained.",
+ "w": 1800,
+ "h": 707
+}

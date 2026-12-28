@@ -1,0 +1,36 @@
+{
+ "id": "MY572WXMXIKEL",
+ "title": "The worldwide biogeography of annual plant prevalence",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Revising the global biogeography of annual and perennial plants",
+ "authors": "Poppenwimer T, Mayrose I, DeMalach N",
+ "url": "https://doi.org/10.1038/s41586-023-06644-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#259689",
+  "#BADD36",
+  "#EDE62C",
+  "#93D546",
+  "#63C567",
+  "#E2EEA3",
+  "#3E376C"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "The worldwide biogeography of annual plant prevalence. a, A map of the proportion of annual species (among herbaceous species) in each ecoregion. b, The distribution of annual plant proportions among ecoregions. Ecoregions with insufficient data (Methods) are coloured grey, resulting in 682 coloured ecoregions.",
+ "w": 1800,
+ "h": 843
+}

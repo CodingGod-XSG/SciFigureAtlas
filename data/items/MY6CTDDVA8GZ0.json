@@ -1,0 +1,39 @@
+{
+ "id": "MY6CTDDVA8GZ0",
+ "title": "A mechanistic framework elucidating the geomorphic–biogeochemical processes regulating SOC stock changes in agricultural terraces across climate regions",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Coupled geomorphic and climate-driven biogeochemical processes regulate soil organic carbon stocks in agricultural terraces",
+ "authors": "Zhao P, Fallu DJ, Doetterl S, Cucchiaro S, Tarolli P, Pears BR, Lang A, Mainka MF, Ou X, Whitaker J, Wang Z, Brown AG, Six J, Van Oost K",
+ "url": "https://doi.org/10.1126/sciadv.aea8560",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C7EBFC",
+  "#88634D",
+  "#784930",
+  "#A58B6C",
+  "#5F9642",
+  "#4A471F",
+  "#7EBAD3",
+  "#D9C896"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "A mechanistic framework elucidating the geomorphic–biogeochemical processes regulating SOC stock changes in agricultural terraces across climate regions. The magnitude of SOC change due to terracing (∆SOC) is controlled by two key coupled C turnover-geomorphic processes: (i) the replacement of lost topsoil C at cut/erosion positions and (ii) the stabilization of buried SOC at fill/deposition positions within terrace sequences. These interplays are strongly modulated by climate through its influence on plant productivity and soil development, which in turn influences SOC replacement and stabilization within terraces, leading to significant differences in ∆SOC between humid and arid regions. Terracing enhances plant productivity and fresh C inputs, providing a fundamental foundation for changing SOC stocks. In humid regions, higher moisture availability enhances mineral weathering, forming terraced soils rich in reactive metal oxides (Feo, Alo, Mno, Fep, Alp, and Mnp). This provides stronger protection for SOC in terraces. In contrast, limited moisture restricts weathering in arid regions, forming terraced soils rich in base cations (Ca2+, Mg2+, and K+) or highly crystallized oxides (Fed, Ald, and Mnd) with weaker SOC protection. Consequently, terraces in different climate regions differ in their capacity to sequester new plant-derived C, as reflected in regional differences in SOC replacement at the cut/erosion positions and SOC accumulation at the fill/deposition of terrace sequences. This mechanistic framework explains the observed clear shift in terracing effects on SOC stocks—from consistently positive in humid regions to mixed (both positive and negative) outcomes in dry regions.",
+ "w": 1800,
+ "h": 798
+}

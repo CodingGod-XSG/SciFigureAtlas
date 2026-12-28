@@ -1,0 +1,38 @@
+{
+ "id": "MY6HB6I02Z0Z6",
+ "title": "A conceptual diagram of the influence of canopy structure on tree mortality during drought",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Drought",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Tree mortality during long-term droughts is lower in structurally complex forest stands",
+ "authors": "Ma Q, Su Y, Niu C, Ma Q, Hu T, Luo X, Tai X, Qiu T, Zhang Y, Bales RC, Liu L, Kelly M, Guo Q",
+ "url": "https://doi.org/10.1038/s41467-023-43083-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1FB377",
+  "#FFA001",
+  "#F89487",
+  "#EFA566",
+  "#216C4E",
+  "#F44A67",
+  "#03B1F0",
+  "#F7CCAB"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "A conceptual diagram of the influence of canopy structure on tree mortality during drought. The top panel illustrates the potential influence of individual tree size on tree mortality during drought, and the bottom panel illustrates the potential influence of neighborhood canopy structure on tree mortality during drought. ET represents evapotranspiration.",
+ "w": 1800,
+ "h": 1163
+}

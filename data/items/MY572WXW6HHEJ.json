@@ -1,0 +1,38 @@
+{
+ "id": "MY572WXW6HHEJ",
+ "title": "Source regions of moisture and heat during crop failure events",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Agriculture & Food"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2023,
+ "paper": "Land-atmosphere feedbacks contribute to crop failure in global rainfed breadbaskets",
+ "authors": "Li H, Keune J, Smessaert F, Nieto R, Gimeno L, Miralles DG",
+ "url": "https://doi.org/10.1038/s41612-023-00375-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9E9FD",
+  "#FAF4B4",
+  "#F9D60C",
+  "#68BBF4",
+  "#FBE67E",
+  "#F9E045",
+  "#C09069",
+  "#B62011"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Source regions of moisture and heat during crop failure events. Source regions of moisture and heat (blue and red contours) delineate the areas from which the air over the breadbasket was previously moistened (through evaporation, E, blue arrows) and warmed (through surface sensible heat flux, H, red arrows). Source region contributions can be subdivided into the contributions from ocean and surface waters (blue), upwind land (yellow), and local land within the breadbasket (grey). The sum of all contributions is the total import of heat and moisture into the atmosphere over the breadbasket (see Methods). The relative import contributions are bias-corrected with reanalysis and satellite data (see Methods). During crop failure events, the source regions may shift from the climatological ones (compare solid blue and dashed blue lines, and solid red and dashed red lines), and land--atmosphere feedbacks may influence the contribution from upwind and local land (compare light blue and dark blue arrows, and light red and dark red arrows). In particular, dry and hot conditions may trigger land--atmosphere feedbacks that cause a decreasing moisture import but an increasing heat import from upwind and local land.",
+ "w": 1800,
+ "h": 696
+}

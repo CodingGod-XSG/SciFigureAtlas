@@ -1,0 +1,37 @@
+{
+ "id": "MY54H84MEMSMY",
+ "title": "Methane and nitrous oxide emissions for the baseline and scenarios including dietary shifts with and without carbon pricing",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Agriculture & Food",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Food",
+ "year": 2021,
+ "paper": "Short- and long-term warming effects of methane may affect the cost-effectiveness of mitigation policies and benefits of low-meat diets",
+ "authors": "Pérez-Domínguez I, Del Prado A, Mittenzwei K, Hristov J, Frank S, Tabeau A, Witzke P, Havlik P, van Meijl H, Lynch J, Stehfest E, Pardo G, Barreiro-Hurle J, Koo, et al",
+ "url": "https://doi.org/10.1038/s43016-021-00385-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0B6B6",
+  "#E89D87",
+  "#F4DCBD",
+  "#EBD098",
+  "#D34413",
+  "#F8EA6D"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Methane and nitrous oxide emissions for the baseline and scenarios including dietary shifts with and without carbon pricing. a–d, World totals by year and model: annual Mt CH4 (a); annual Mt N2O (b); added warming for CH4 emissions (c); and added warming for total non-CO2 emissions (d). The shading is the range (distribution across models for respective scenario) compared to the average (thick middle line).",
+ "w": 1800,
+ "h": 1370
+}

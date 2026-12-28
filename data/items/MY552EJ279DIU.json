@@ -1,0 +1,36 @@
+{
+ "id": "MY552EJ279DIU",
+ "title": "Overview of the study design and the distribution of the 60 landscapes across the study region",
+ "types": [
+  "0108",
+  "0103"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Relationship of insect biomass and richness with land use along a climate gradient",
+ "authors": "Uhler J, Redlich S, Zhang J, Hothorn T, Tobisch C, Ewald J, Thorn S, Seibold S, Mitesser O, Morinière J, Bozicevic V, Benjamin CS, Englmeier J, Fricke U, Ganuza, et al",
+ "url": "https://doi.org/10.1038/s41467-021-26181-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E4956F",
+  "#D77155",
+  "#FF7484",
+  "#EFB888",
+  "#68A705",
+  "#F7ECB3",
+  "#297004",
+  "#FED96D"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Overview of the study design and the distribution of the 60 landscapes across the study region. The 60 quadrants were selected over gradients of elevation and land-use type within the federal state of Bavaria. The colors show the elevation. The insets show examples of a semi-natural and an urban-dominated landscape. The black dots represent the three plots set up in different habitat types.",
+ "w": 1800,
+ "h": 1335
+}

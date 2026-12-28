@@ -1,0 +1,36 @@
+{
+ "id": "MY5AYEMQYSAJ6",
+ "title": "Long-term mean annual flow map overview",
+ "types": [
+  "0106",
+  "0103"
+ ],
+ "topics": [
+  "Streamflow"
+ ],
+ "venue": "Scientific Data",
+ "year": 2018,
+ "paper": "FLO1K, global maps of mean, maximum and minimum annual streamflow at 1 km resolution from 1960 through 2015",
+ "authors": "Barbarossa V, Huijbregts MAJ, Beusen AHW, Beck HE, King H, Schipper AM",
+ "url": "https://doi.org/10.1038/sdata.2018.52",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#03ACBD",
+  "#EBEFB3",
+  "#54C0B6",
+  "#85CCB6",
+  "#C1DFAF",
+  "#0780B1"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Long-term mean annual flow map overview. The long-term mean annual flow represents the average of the year-specific FLO1K maps for mean AF over the period 1960-2015. The global map has been upscaled using maximum-value resampling by a factor of 20 for clarity of visualization. Insets show the original 1 km resolution. Location of each inset is marked on the global map by a black square.",
+ "w": 1800,
+ "h": 1161
+}

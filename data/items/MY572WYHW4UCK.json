@@ -1,0 +1,38 @@
+{
+ "id": "MY572WYHW4UCK",
+ "title": "Landscape changes in tree canopy cover in the North American boreal",
+ "types": [
+  "1001",
+  "0102"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2024,
+ "paper": "A shift in transitional forests of the North American boreal will persist through 2100",
+ "authors": "Montesano PM, Frost M, Li J, Carroll M, Neigh CSR, Macander MJ, Sexton JO, Frost GV",
+ "url": "https://doi.org/10.1038/s43247-024-01454-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A1D7D1",
+  "#01441A",
+  "#7CC3BC",
+  "#F07A53",
+  "#05685F",
+  "#5BAEA8",
+  "#40968E",
+  "#247D75"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Landscape changes in tree canopy cover in the North American boreal. Recent observations from Landsat reveal patterns in tree canopy cover trends (1984–2020) for 12,422 landscapes. Landscapes classified according to forest gradient class22 show positive median changes are strongest in transitional landscapes.",
+ "w": 1800,
+ "h": 1176
+}

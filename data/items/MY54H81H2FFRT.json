@@ -1,0 +1,38 @@
+{
+ "id": "MY54H81H2FFRT",
+ "title": "Revised conceptual hydrogeological model of Mt Fuji",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Groundwater",
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Water",
+ "year": 2023,
+ "paper": "Revisiting Mt Fuji's groundwater origins with helium, vanadium and environmental DNA tracers",
+ "authors": "Schilling OS, Nagaosa K, Schilling TU, Brennwald MS, Sohrin R, Tomonaga Y, Brunner P, Kipfer R, Kato K",
+ "url": "https://doi.org/10.1038/s44221-022-00001-4",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#421E06",
+  "#DFB3A3",
+  "#8CABD8",
+  "#286DAF",
+  "#CC9B92",
+  "#BB0508",
+  "#F3D9C3",
+  "#C06963"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Revised conceptual hydrogeological model of Mt Fuji.The revised conceptual hydrogeological model of Mt Fuji (revised based on previously published conceptual models7,17,36,42,169) shows a north–southwest cross-section that follows the FKFZ and illustrates the prevailing vertical interactions between the three different principal aquifers (Surficial, Shin-Fuji and Ko-Fuji) and the resulting spring water origins. The contribution of Misaka-Tenshu deep groundwater to the sacred Wakutamaike spring is also illustrated. Blue arrows indicate shallow groundwater, red arrows Ko-Fuji groundwater and yellow arrows Misaka-Tenshu groundwater flow. Background composite map sources: digital elevation model162; red 3D hillshade map163,164.",
+ "w": 1800,
+ "h": 640
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY54H7XADL4EW",
+ "title": "Spatial coverage of the data across the Antarctic",
+ "types": [
+  "0405"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Ocean"
+ ],
+ "venue": "Scientific Data",
+ "year": 2023,
+ "paper": "Introduced and invasive alien species of Antarctica and the Southern Ocean Islands",
+ "authors": "Leihy RI, Peake L, Clarke DA, Chown SL, McGeoch MA",
+ "url": "https://doi.org/10.1038/s41597-023-02113-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AB2E6D",
+  "#5C90BC",
+  "#B24F84",
+  "#7AA2C5",
+  "#D79FBB",
+  "#C6769E",
+  "#9BB9D3"
+ ],
+ "hues": [
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Spatial coverage of the data across the Antarctic. Number of alien species records across the Antarctic and Southern Ocean region. Values and point size indicate the total number of unique alien species or other taxon records per locality. Shaded points indicate the proportion of records currently listed as present (extant) at each locality (purple), versus the proportion of records with an uncertain or absent occurrence status in blue. Point sizes are log-scaled and constrained by a minimum size for localities with fewer than five records, for display. Localities without records with a present occurrence status in the dataset listed in grey text.",
+ "w": 1800,
+ "h": 1792
+}

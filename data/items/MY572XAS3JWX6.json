@@ -1,0 +1,39 @@
+{
+ "id": "MY572XAS3JWX6",
+ "title": "Soil temperature in the soil moisture–temperature feedback",
+ "types": [
+  "0702",
+  "0703"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Soil Moisture"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "Soil heat extremes can outpace air temperature extremes",
+ "authors": "García-García A, Cuesta-Valero FJ, Miralles DG, Mahecha MD, Quaas J, Reichstein M, Zscheischler J, Peng J",
+ "url": "https://doi.org/10.1038/s41558-023-01812-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#643B21",
+  "#F4AC9B",
+  "#BAE3F7",
+  "#99D8F6",
+  "#476717",
+  "#F7C7B1",
+  "#FA8007",
+  "#72CAF4"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Soil temperature in the soil moisture–temperature feedback. During wet and warm conditions, net radiation is mainly released from the soil as latent heat (LE). This process decreases soil temperatures (TSoil) and increases cloud fraction (CF), leading to higher precipitations (P), which may further increase soil moisture (SM). During dry and warm conditions, net radiation is mainly used to raise TSoil, increasing sensible (H) and ground (G) heat fluxes, while LE is constrained by SM. The release of H into the atmosphere increases local and/or remote air temperatures (TAir), leading to vapour pressure deficits (VPDs). High VPD increases the demand for LE, further drying out and warming the soil. + (−) symbols indicate a direct (inverse) relationship, while arrows indicate the direction of the feedback.",
+ "w": 1610,
+ "h": 763
+}

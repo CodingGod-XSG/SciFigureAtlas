@@ -1,0 +1,37 @@
+{
+ "id": "MY572X41O2VAK",
+ "title": "Transient internal waves and seafloor currents excited by iceberg calving and successive iceberg drift",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Calving-driven fjord dynamics resolved by seafloor fibre sensing",
+ "authors": "Gräff D, Lipovsky BP, Vieli A, Dachauer A, Jackson R, Farinotti D, Schmale J, Ampuero JP, Berg E, Dannowski A, Kneib-Walter A, Köpfli M, Kopp H, van der Loo E,, et al",
+ "url": "https://doi.org/10.1038/s41586-025-09347-7",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#239E86",
+  "#2E7394",
+  "#93C1DA",
+  "#FCF4BB",
+  "#99189B",
+  "#DE6759",
+  "#42BB6A",
+  "#F8BC2E"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Transient internal waves and seafloor currents excited by iceberg calving and successive iceberg drift. a, DTS record of a transient IGW train at the eastern fjord wall over 3 h caused by an iceberg calving event. b, Corresponding DAS record, which saturates for the strongest IGW signals. c, DTS deep-seafloor temperature anomaly relative to the median temperature during the passage of two IGW wave wakes (compare with d) caused by a passing iceberg (confirmed from time-lapse imagery). d, Corresponding DAS record with dashed and dotted hyperbolas emphasizing the moveout of the internal wave wakes. The green line marks channel 820 from 7:30 to 8:30 UTC, which is used for f. e, DAS record of a 300-m-long deep-seafloor cable section with coherent harmonic oscillations of a few Hz. f, A spectrogram of channel 820 (within the section marked in green in e) shows vortex-induced vibrations with varying frequencies in the fibre-optic cable from which we calculate current speeds perpendicular to the cable. m.b.s.l., metres below sea level.",
+ "w": 1800,
+ "h": 1468
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R2J9FW11",
+ "title": "Honey bee collected pollen diversity across different latitudes and sampling months",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Honey bee food resources under threat from climate change",
+ "authors": "Quaresma A, Baveco JM, Brodschneider R, Buddendorf WB, Carreck NL, Gratzer K, Hatjina F, Kilpinen O, Roessink I, Vejsnaes F, van der Steen J, Pinto MA, Keller A, et al",
+ "url": "https://doi.org/10.1038/s41467-025-68085-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EEB59B",
+  "#2E6F88",
+  "#EA9587",
+  "#404B85",
+  "#482171",
+  "#41B974",
+  "#76CD54",
+  "#F6D1B4"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Honey bee collected pollen diversity across different latitudes and sampling months. A The map displays the location of sites used for collecting pollen samples collected across the 27 EU countries, including Cyprus and Malta, as well as the French island of Corsica and the Greek islands of Chios, Crete, Lesvos, and Samos, with colour representing observed Effective Species Richness (eH). The underlying map was created using the map_data() function in the R54 package ggplot262. B Boxplots illustrate pollen eH variation by month and latitude. Central Europe shows higher diversity overall (two-sided multifactorial linear model with latitude as quadratic term: F(3, 2 493) = 90.27, p < 0.001, adjusted R² = 0.10), with peak diversity in late summer months (July: adjusted R² = 0.10, F(2, 685) = 37.41, p < 0.001; August: adjusted R² = 0.11, F(2, 512) = 31.40, p < 0.001) compared to early summer (June: adjusted R² = 0.04, F(2, 697) = 16.51, p < 0.001) or spring (May: adjusted R² = 0.04, F(2, 591) = 12.06, p < 0.001). Error ribbons correspond to the standard error (SE) of the fitted linear model. C The proportion of crop pollen across latitudes and months is shown, with crop pollen contributing less than 25% in most regions. However, during peak crop flowering seasons, particularly in Central Europe in May, crop pollen can reach up to 50%. This contribution shifts to Northern latitudes in June and July, but wild plants remain a key resource for honey bees. In (B) and (C), boxplots are based on n = 2 500 (May: n = 595, June: n = 702, July: n = 688, August: n = 515) independent samples (biological replicates; individual honey bee foraging samples collected across sites and months), display the median (centre line), the 25th and 75th percentiles (bounds of the box), and whiskers ext",
+ "w": 1800,
+ "h": 1621
+}

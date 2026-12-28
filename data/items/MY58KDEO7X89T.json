@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDEO7X89T",
+ "title": "Emissions embodied in trade 1998 and 2023",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Global methane footprints growth and drivers 1990-2023",
+ "authors": "Shan Y, Tian K, Li R, Guan Y, Ou J, Guan D, Hubacek K",
+ "url": "https://doi.org/10.1038/s41467-025-63383-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#66AAD7",
+  "#F3D079",
+  "#ACCC82",
+  "#B17FB4",
+  "#E79971",
+  "#AEB057",
+  "#958758",
+  "#2F484D"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Emissions embodied in trade 1998 and 2023.a, b Emission flows in 1998 and 2023. The figures include the emission flows from one country to another (i.e., emissions associated with production in one country which are then consumed in another country), and exclude the emissions where production and consumption happen in the same country. The country groups on the left y-axis are producers, while country groups on the right y-axis are consumers. The flows between the same country group present emissions embodied in trade between different countries within the group.",
+ "w": 1800,
+ "h": 818
+}

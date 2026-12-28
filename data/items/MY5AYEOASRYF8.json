@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEOASRYF8",
+ "title": "Temporal trends in river discharge during 1984–2018",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "River & Basin",
+  "Streamflow"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Recent changes to Arctic river discharge",
+ "authors": "Feng D, Gleason CJ, Lin P, Yang X, Pan M, Ishitsuka Y",
+ "url": "https://doi.org/10.1038/s41467-021-27228-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBE3C5",
+  "#F6CBAA",
+  "#A9D2E4",
+  "#6098BE",
+  "#F9B26E",
+  "#EE7A4F",
+  "#EE937E",
+  "#DF3D2E"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Temporal trends in river discharge during 1984–2018.Arctic rivers show substantial spatial variations in discharge trends. Only rivers with statistically significant trends are mapped (percent/year, p-value<0.05). Trend significance is calculated using the pre-whitening Mann–Kendall test. The mean annual discharge (km3/y) is labeled for ten major river basins (see more details about its change in Supplementary Table 2).",
+ "w": 1800,
+ "h": 1275
+}

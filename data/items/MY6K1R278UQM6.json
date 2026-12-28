@@ -1,0 +1,27 @@
+{
+ "id": "MY6K1R278UQM6",
+ "title": "Vertical transport of MPs",
+ "types": [
+  "0501"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Minimal vertical transport of microplastics in soil over two years with little impact of plastics on soil macropore networks",
+ "authors": "Schefer RB, Koestel J, Mitrano DM",
+ "url": "https://doi.org/10.1038/s43247-025-02237-w",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#867BC9",
+  "#625A93"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Vertical transport of MPs.MPs fragments (cyan) and fibers (violet) after one- (solid bars) and two- (hashed bars) year incubation in the field. The x-axis is presented on a log scale, which compresses higher values and can affect the proportional appearance of the boxplots. Method detection limit (MDL) is shown as black dashed vertical line. In the box plots, line: median, box: lower and upper quartile, whisker: highest and lowest value, empty dots: outlier. Statistical significance for effect of replicate is indicated as follows: p-value < 0.001 ***, <0.01 **, and <0.05 *.",
+ "w": 1800,
+ "h": 1183
+}

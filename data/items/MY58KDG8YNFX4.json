@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDG8YNFX4",
+ "title": "Prediction error in the estimation of air temperature",
+ "types": [
+  "1001",
+  "0202"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Scientific Data",
+ "year": 2018,
+ "paper": "A global dataset of air temperature derived from satellite remote sensing and weather stations",
+ "authors": "Hooker J, Duveiller G, Cescatti A",
+ "url": "https://doi.org/10.1038/sdata.2018.246",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#01A285",
+  "#036C96",
+  "#F7C9B5",
+  "#A1D4E6",
+  "#E98F78",
+  "#56A9B2",
+  "#4F2869",
+  "#335786"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Prediction error in the estimation of air temperature. The top panel provides the root mean square error of prediction (RMSEP) at each station after the stacked generalization procedure declined in both (a) geographic and (b) climatic space. For the climatic space, the mean RMSEP is provided only for bins containing at least 5 stations, while the others remain greyed out. The bottom panel shows the relative contribution of the two individual models to the RMSEP again in (c) geographic and (d) climatic space, with red and blue respectively indicating whether the error is larger for the CSWR model or the GWR model.",
+ "w": 1800,
+ "h": 1343
+}

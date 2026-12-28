@@ -1,0 +1,35 @@
+{
+ "id": "MY53MBSVNPJYE",
+ "title": "Connection stability among SDGs",
+ "types": [
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Critical misalignments in climate pledges reveal imbalanced sustainable development pathways",
+ "authors": "Larosa F, Rhomrassi LA, Hoyas S, Conejero JA, Garcia-Martinez J, Mallor F, Nerini FF, Vinuesa R",
+ "url": "https://doi.org/10.1038/s41467-026-73564-5",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#147393",
+  "#9CD1D2",
+  "#46591F",
+  "#FDB305",
+  "#DE8E21",
+  "#7DBEB7",
+  "#309D6D",
+  "#CE0521"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Connection stability among SDGs.Positive (a) and negative (b) stable connections (over space and time) show that high-income and low-income countries converge in tackling synergies and trade-offs, but the magnitude of their pledges differs. (a) Lower-income parties discuss positive links with less optimism than their high-income counterparts; rectangular shapes indicate the most mentioned interlinkages, and their color refers to environmental (blue), social (yellow), and economic (brown) dimensions. (b) the prevalence of SDG connections per income groups. Trade-offs present a scattered landscape with specific connections for each income group. Agriculture is the most represented sector, and water management is the top-mentioned need.",
+ "w": 1800,
+ "h": 1038
+}

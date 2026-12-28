@@ -1,0 +1,40 @@
+{
+ "id": "MY5CA8MG7EK1S",
+ "title": "Expected temporal changes in Photosynthetically Active Radiation (PAR)",
+ "types": [
+  "0603",
+  "0302"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Climate change impacts on ocean light in Arctic ecosystems",
+ "authors": "Kristiansen T, Varpe Ø, Selig ER, Laurel BJ, Sydeman WJ, Hegglin MI, Wallhead PJ",
+ "url": "https://doi.org/10.1038/s41467-025-64790-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F48E66",
+  "#F7C6A9",
+  "#F6AC84",
+  "#C11C53",
+  "#EF6344",
+  "#E5373F",
+  "#882359",
+  "#70B7CF"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Expected temporal changes in Photosynthetically Active Radiation (PAR).Changes in visible (PAR, Wm−2) annual average light in the ocean for (a) the Northern Bering and Chukchi Sea and (b) the Barents Sea large marine ecosystems for two scenarios of climate change, SSP2-4.5 and SSP5-8.5. Average values are shown as solid lines with 95% confidence intervals in shading. Values are averaged across the LMEs with a 5-year rolling mean. The dashed lines show the relative change in % of PAR under SSP2-4.5 and SSP5-8.5 relative to the 1980–2000 average, with the scale on the right. Heatmaps showing the historical (1980–2000) monthly mean (leftmost column of each heatmap) and future decadal average changes in PAR (Wm−2) for (c) Northern Bering and Chukchi and (d) Barents Seas. Changes relative to historical values (1980–2000) are shown for each decade between 2000 and 2090 at 10-year intervals. Months with no change relative to historical values have no annotated values. Heatmaps depict results for SSP2-4.5, while Supplementary Fig. 4 shows SSP5-8.5.",
+ "w": 1800,
+ "h": 1812
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5CA8MK3AL84",
+ "title": "Monthly burned forest area for fire years (July to June)",
+ "types": [
+  "0603"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Multi-decadal increase of forest burned area in Australia is linked to climate change",
+ "authors": "Canadell JG, Meyer CPM, Cook GD, Dowdy A, Briggs PR, Knauer J, Pepler A, Haverd V",
+ "url": "https://doi.org/10.1038/s41467-021-27225-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F77233",
+  "#FD9D47",
+  "#FFFFCC",
+  "#EB3F26",
+  "#FDBF61",
+  "#D3151C",
+  "#FEECA5",
+  "#FEDD80"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Monthly burned forest area for fire years (July to June).Data: AVHRR-Landgate (1988–2019).",
+ "w": 1800,
+ "h": 1069
+}

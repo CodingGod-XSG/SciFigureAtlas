@@ -1,0 +1,37 @@
+{
+ "id": "MY552ECWMKAM0",
+ "title": "Timing of the first emergence (TFE) of consecutive unprecedented regional drought conditions (during the low-flow season)",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "The timing of unprecedented hydrological drought under climate change",
+ "authors": "Satoh Y, Yoshimura K, Pokhrel Y, Kim H, Shiogama H, Yokohata T, Hanasaki N, Wada Y, Burek P, Byers E, Schmied HM, Gerten D, Ostberg S, Gosling SN, Boulange JES,, et al",
+ "url": "https://doi.org/10.1038/s41467-022-30729-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FACD00",
+  "#EB7C00",
+  "#DF3715",
+  "#961919",
+  "#F1DE26",
+  "#AD5649",
+  "#F1DE9E",
+  "#CEAB3C"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Timing of the first emergence (TFE) of consecutive unprecedented regional drought conditions (during the low-flow season).a Timing of the first onset of consecutive exceedance for equal to or more than five years compared to the historical maximum value (TFE5) under RCP2.6 and RCP8.5 in the 59 regions. The ensemble median results derived from the resampled time series are presented. Only regions in which the ensemble median TFE5 obtained during the 21st century is statistically robust at the ±5% level by the bootstrap test are shown in color (see Methods). Otherwise, regions are shown in gray. The hatched areas indicate robust TFE5 signals; in these regions, more than 95% of the bootstrap ensemble members showed TFE5 during the 21st century. b The cumulative distribution functions (CDFs) of TFE5 occurrences under the two considered RCPs as a function of time, i.e., the likelihood of TFE5 occurrence over time, in three regions with particularly robust TFE5 signals concerning RCP8.5. The CDFs shown as solid lines are estimated from the entire resampled results. Considering the internal variabilities and original ensemble member spreads, the shading represents the uncertainty in the cumulative probability of TFE5 estimated from resampled ensemble member subsets (see Methods). The cumulative probabilities of TFE5 occurrence by 2050 and by the end of the 21st century are given in Supplementary Table 1. The same CDF plots for all regions with the median TFE5 shown in color in a are presented in Supplementary Fig. 11. The regional definitions were derived following the HydroBASINS level-2 product44 (Supplementary Fig. 3).",
+ "w": 1800,
+ "h": 1219
+}

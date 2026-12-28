@@ -1,0 +1,38 @@
+{
+ "id": "MY552ED3TCIYK",
+ "title": "Spatial distribution of groundwater iodine in seven geo-environmental zones throughout China",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Groundwater",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Deficiency and excess of groundwater iodine and their health associations",
+ "authors": "Ma R, Yan M, Han P, Wang T, Li B, Li B, Zhou S, Zheng T, Hu Y, Borthwick AGL, Zheng C, Ni J",
+ "url": "https://doi.org/10.1038/s41467-022-35042-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C2DEA9",
+  "#EA7E6A",
+  "#6A94C4",
+  "#EFA584",
+  "#9CB8CF",
+  "#E2DF47",
+  "#E08C2F",
+  "#F2D7AB"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution of groundwater iodine in seven geo-environmental zones throughout China. a Spatial distribution of groundwater iodine, and its variation with elevation above mean sea level. Roman numerals I to VII indicate the different geo-environmental zones, namely: Northeast Plain-Mountain Zone (I), Huanghuaihai-Yangtze River Delta Plain Zone (II), South China Bedrock Foothill Zone (III), Northwest Loess Plateau Zone (IV), Southwest China Karst Rock Mountain Zone (V), Northwest Arid Desert Zone (VI), and Qinghai-Tibet Plateau Alpine Frozen Soil Zone (VII). Iodine content is classified into <10, 10 ~ 100, 100 ~ 300 and >300 μg/L levels, denoted by the colored symbols listed in the legend. In the lower panel, the gray line (the topographic profile of 35°N in North China) shows the variation in elevation with longitudinal distance eastward from the coast. b, c Characteristics of groundwater iodine profiles with latitudinal distance in the second (b) and third ladders (c) (captured using ArcGIS).",
+ "w": 1800,
+ "h": 1127
+}

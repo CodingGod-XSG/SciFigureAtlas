@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDDAMJMH2",
+ "title": "Topography and measurement network",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Large near-term projected snowpack loss over the western United States",
+ "authors": "Fyfe JC, Derksen C, Mudryk L, Flato GM, Santer BD, Swart NC, Molotch NP, Zhang X, Wan H, Arora VK, Scinocca J, Jiao Y",
+ "url": "https://doi.org/10.1038/ncomms14996",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BFFFFF",
+  "#FFD301",
+  "#FEAA01",
+  "#9999FE",
+  "#F9B934",
+  "#9F0201",
+  "#D0B873",
+  "#C0C0FF"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Topography and measurement network. The circles are the snow telemetry (SnoTel) network of stations utilized in this study. The red circles denote stations with negative trends in annual maximum snow water equivalent (SWEmax). The blue circles indicate stations with positive trends. Linear trends are computed from 1982 to 2010 to facilitate comparison with reanalysis-based estimates (for the period of maximum overlap between SnoTel and the four reanalysis products). All the stations plotted here are at elevations greater than 1,500 m.",
+ "w": 1800,
+ "h": 1232
+}

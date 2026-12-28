@@ -1,0 +1,36 @@
+{
+ "id": "MY5ELZOAQ3CE4",
+ "title": "Daily area burned and extent of extreme fire weather during 2023",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+ "authors": "Jain P, Barber QE, Taylor SW, Whitman E, Castellanos Acuna D, Boulanger Y, Chavardès RD, Chen J, Englefield P, Flannigan M, Girardin MP, Hanes CC, Little J, Mor, et al",
+ "url": "https://doi.org/10.1038/s41467-024-51154-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3A190",
+  "#FDC29B",
+  "#FEF2C0",
+  "#E4808B",
+  "#C7E7B7",
+  "#80B6CF",
+  "#BC9283"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Daily area burned and extent of extreme fire weather during 2023.a Daily area burned in 2023, by province/territory estimated from interpolated day of burn for fires ≥ 500 ha; scale was exaggerated (e.g., × 2) in areas with comparatively low area burned; and b the daily forested area in each province/territory with FWI values exceeding the 95th percentile of FWI (during the fire season). Nunavut is excluded from the plots due to its low total area burned and low forest cover.",
+ "w": 1800,
+ "h": 2126
+}

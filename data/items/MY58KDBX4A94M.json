@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDBX4A94M",
+ "title": "Global patterns of monthly phytoplankton species richness and species turnover",
+ "types": [
+  "1001",
+  "0101"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2019,
+ "paper": "Global pattern of phytoplankton diversity driven by temperature and environmental variability",
+ "authors": "Righetti D, Vogt M, Gruber N, Psomas A, Zimmermann NE",
+ "url": "https://doi.org/10.1126/sciadv.aau6253",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CF4B11",
+  "#4889B2",
+  "#85A6C7",
+  "#F2E596",
+  "#B03610",
+  "#EF8125",
+  "#206D80",
+  "#EFD171"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Global patterns of monthly phytoplankton species richness and species turnover. (A) Annual mean of monthly species richness and (B) month-to-month species turnover projected by SDMs. Latitudinal gradients of (C) richness and (D) turnover. Colored lines (regressions with local polynomial fitting) indicate the means per degree latitude from three different SDM algorithms used (red shading denotes ±1 SD from 1000 Monte Carlo runs that used varying predictors for GAM). Poleward of the thin horizontal lines shown in (C) and (D), the model results cover only <12 or <9 months, respectively.",
+ "w": 1800,
+ "h": 1470
+}

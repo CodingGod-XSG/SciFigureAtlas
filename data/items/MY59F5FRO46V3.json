@@ -1,0 +1,37 @@
+{
+ "id": "MY59F5FRO46V3",
+ "title": "Characteristics of regional energy systems and emissions when global emissions reach net-zero",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Energy systems in scenarios at net-zero CO<sub>2</sub> emissions",
+ "authors": "DeAngelo J, Azevedo I, Bistline J, Clarke L, Luderer G, Byers E, Davis SJ",
+ "url": "https://doi.org/10.1038/s41467-021-26356-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D87599",
+  "#B39FE4",
+  "#5F9CC5",
+  "#297EAF",
+  "#E59FB3",
+  "#75D973",
+  "#9574DB",
+  "#38CD37"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Characteristics of regional energy systems and emissions when global emissions reach net-zero. Scenarios that reach net-zero emissions globally (n = 172 scenarios with all regions) show regional differences in energy use (a), energy sources (b), electrification (c), and net emissions (d). Points represent individual scenarios, with a frequency of scenarios shown along each axis for each region (Asia = blue, Latin America = green, Middle East+Africa = orange, OECD + EU countries = pink, and Eastern Europe+Russia = purple). Colored dashed lines and values indicate medians for each region. Gray dashed lines indicate global reference values for the year shown in gray.",
+ "w": 1800,
+ "h": 1713
+}

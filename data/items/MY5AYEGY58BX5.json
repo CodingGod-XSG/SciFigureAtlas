@@ -1,0 +1,32 @@
+{
+ "id": "MY5AYEGY58BX5",
+ "title": "Sensitivity analysis for different driving factors",
+ "types": [
+  "0602",
+  "0203"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Impact hotspots of reduced nutrient discharge shift across the globe with population and dietary changes",
+ "authors": "Wang X, Daigger G, de Vries W, Kroeze C, Yang M, Ren NQ, Liu J, Butler D",
+ "url": "https://doi.org/10.1038/s41467-019-10445-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4396CF",
+  "#E85324"
+ ],
+ "hues": [
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Sensitivity analysis for different driving factors. Circle size indicates RSI. The larger the circle size, the more sensitive the model output is to the input parameter. Circle colour indicates the relationship between model output and input (orange represents negative while blue represents positive). The sensitivity of aggregated impacts is determined as the average of the RSI of relative individual impacts",
+ "w": 1800,
+ "h": 1762
+}

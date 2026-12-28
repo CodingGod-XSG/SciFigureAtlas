@@ -1,0 +1,36 @@
+{
+ "id": "MY572X9W3HLS0",
+ "title": "Map of bloom characteristics in cold and warm years",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Ubiquitous and expanding glacier algal blooms modelled around the Greenland Ice Sheet",
+ "authors": "Williamson CJ, Tedstone AJ",
+ "url": "https://doi.org/10.1038/s43247-026-03758-8",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CCB280",
+  "#DAC1A5",
+  "#91DADF",
+  "#AD6C84",
+  "#7B4575",
+  "#583266",
+  "#BB927E"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Map of bloom characteristics in cold and warm years. A, B Total net growth (ΣGN) in 2019 (warm) and 2022 (cold). C, D As (A, B), but showing the maximum daily population size PMAX. A–D All values are calculated from the median of the QMC ensemble in each model cell. Ice sheet regions (cyan) from49. Ice sheet surface contours (grey) extracted from ArcticDEM50.",
+ "w": 1800,
+ "h": 2141
+}

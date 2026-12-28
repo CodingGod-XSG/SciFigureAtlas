@@ -1,0 +1,36 @@
+{
+ "id": "MY572XDCQVQKW",
+ "title": "Formic acid abundance from satellite and model",
+ "types": [
+  "0107",
+  "0503"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2021,
+ "paper": "Ubiquitous atmospheric production of organic acids mediated by cloud droplets",
+ "authors": "Franco B, Blumenstock T, Cho C, Clarisse L, Clerbaux C, Coheur PF, De Mazière M, De Smedt I, Dorn HP, Emmerichs T, Fuchs H, Gkatzelis G, Griffith DWT, Gromov S,, et al",
+ "url": "https://doi.org/10.1038/s41586-021-03462-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#6A00A7",
+  "#42039D",
+  "#B63188",
+  "#900EA2",
+  "#0B0685",
+  "#A2A2B8",
+  "#EC8E47",
+  "#588AB8"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Formic acid abundance from satellite and model. a–d, Total formic acid (HCOOH) column (colour scale) derived from IASI satellite observations (a), or simulated by the base version of the model (EMAC(base); b) or by the model that implements the multiphase production of HCOOH (c, EMAC(dioh); d, EMAC(diol)). The HCOOH columns are means over 2010–2012. e, f, Probability histograms of the HCOOH column bias between EMAC simulations and satellite data. For EMAC(base) versus IASI (purple; e, f), the mean column bias over 2010–2012 is −1.97 × 1015 molecules cm−2, the median is −1.59 × 1015 molecules cm−2 and the 1σ standard deviation is 1.64 × 1015 molecules cm−2. For EMAC(dioh) versus IASI (blue; e), the mean is −0.88 × 1015 molecules cm−2, the median is −0.66 × 1015 molecules cm−2 and the 1σ standard deviation is 1.62 × 1015 molecules cm−2. For EMAC(diol) versus IASI (green; f), the mean is 0.99 × 1015 molecules cm−2, the median is 0.97 × 1015 molecules cm−2 and the 1σ standard deviation is 2.16 × 1015 molecules cm−2. A seasonal comparison is provided in Extended Data Figs. 3, 4.Source data",
+ "w": 1800,
+ "h": 1772
+}

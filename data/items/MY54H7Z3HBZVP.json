@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7Z3HBZVP",
+ "title": "London car cumulative CO2eq emissions and energy demand under different policies",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The effect of sustainable mobility transition policies on cumulative urban transport emissions and energy demand",
+ "authors": "Winkler L, Pearce D, Nelson J, Babacan O",
+ "url": "https://doi.org/10.1038/s41467-023-37728-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D62627",
+  "#2178B4",
+  "#2C9D2C",
+  "#FF8112",
+  "#DD5152",
+  "#8E71BF",
+  "#E36F65",
+  "#ECBFB5"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "London car cumulative CO2eq emissions and energy demand under different policies. Cumulative emissions (a) and energy demand (b) between 2020 and 2050 is shown for the baseline case and each policy applied onto the baseline case, as well as the local transport policy for London and a combined case consisting of all policies acting together. Emission projections are compared with the Tyndall Centre’s estimate of the carbon budget (for well below 2 °C and pursuing 1.5 °C)46 multiplied by the historical percentage of London’s emissions from cars47 and the CCC’s cumulative emissions pathway for 1.5 °C for surface transport10 multiplied by the historic percentage of UK surface transport emissions arising from London cars (see Supplementary Note 1). Emissions and energy demand are categorised by their source; the fossil fuel energy and tailpipe emissions from ICEVs (black), the electricity consumed for driving EVs (blue), the well-to-tank emissions from fuels (grey), the embedded emissions and energy from EVs (red) and ICEVs (orange) and the emissions and energy from retrofitting ICEVs with electric engines (purple). Note: the Tyndall carbon budget is in units of MtCO2 and does not account for other greenhouse gases, so it is a slight underestimate of the entire CO2eq budget.",
+ "w": 1800,
+ "h": 1014
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY552EGTTREMD",
+ "title": "Inter-basin connections via land-atmosphere feedback",
+ "types": [
+  "0801",
+  "0802"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "River & Basin",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "River interlinking alters land-atmosphere feedback and changes the Indian summer monsoon",
+ "authors": "Chauhan T, Devanand A, Roxy MK, Ashok K, Ghosh S",
+ "url": "https://doi.org/10.1038/s41467-023-41668-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#79ACD9",
+  "#E197B2",
+  "#BFAF7C",
+  "#DB9088",
+  "#F4D6A3",
+  "#3FBCD1",
+  "#58B4A8",
+  "#A2C5E8"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Inter-basin connections via land-atmosphere feedback. Connections using PCMCI from Land to atmosphere within basin (first column), between atmospheric variables across all basins (second column), and from atmosphere to land within the basin (third column). A link is shown only if it is found statistically significant at 5% level more than 50% of the time (20 years out of 40 years (1981–2020)). Names are variable symbols followed by the basin they belong to for example, LH_G means latent heat flux from Ganga basin. The first and second column of variables are land variables (soil moisture SM, latent heat flux LH, and sensible heat flux SH) and atmosphere variables (precipitation P, temperature T, relative humidity R, wind speed WS, and incoming short wave radiation SR), respectively, links between which represent land-to-atmosphere connections within each basin. Links between next two columns represent atmosphere to atmosphere connections, for example, there is a link from temperature in Ganga basin (T_Go) to that of Mahanadi basin (T_M’). Links in the last column represent downward connections from atmospheric variables to land variables within basin.",
+ "w": 1800,
+ "h": 1278
+}

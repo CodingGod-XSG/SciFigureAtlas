@@ -1,0 +1,35 @@
+{
+ "id": "MY52STHV9AY0N",
+ "title": "PCA variable contributions and intervariable Pearson correlation",
+ "types": [
+  "0206"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Explaining building damage from wildfires in California",
+ "authors": "Bar S, Li S, Banerjee T",
+ "url": "https://doi.org/10.1126/sciadv.aed4197",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#02675F",
+  "#F5E7C2",
+  "#A4DBD3",
+  "#5CAFA4",
+  "#81CBC0",
+  "#D0A443",
+  "#E6CE94",
+  "#A0651A"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "PCA variable contributions and intervariable Pearson correlation. (A) PCA cos2 showing variable contributions to PC1 (weather: tdmean, Srad) and PC2 (vegetation or terrain: EVC, Slope). Variables near the periphery are strongly represented. (B) Pearson correlation matrix of the variables, where green indicates a positive correlation and brown indicates a negative correlation.",
+ "w": 1800,
+ "h": 1003
+}

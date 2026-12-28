@@ -1,0 +1,39 @@
+{
+ "id": "MY572X2JYV75D",
+ "title": "Core sedimentology, inter-core correlations and volume models for lakes Paringa and Mapourika",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Long term carbon export from mountain forests driven by hydroclimate and extreme event driven landsliding",
+ "authors": "Howarth JD, Fitzsimons SJ, Moody A, Wang J, Garnett MH, Croissant T, Densmore AL, Howell A, Hilton RG",
+ "url": "https://doi.org/10.1038/s43247-025-02382-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E1152A",
+  "#F4AB40",
+  "#A88B63",
+  "#F3BB6D",
+  "#68662D",
+  "#F1AB17",
+  "#95702B",
+  "#5D4320"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Core sedimentology, inter-core correlations and volume models for lakes Paringa and Mapourika. a, d Images, visual logs and dry density for the master core from the depocenter of each lake. b, e Examples of the high-resolution correlations that can be traced across the entire lake basins. Lower panels show volumetric models for lakes Paringa (c) and Mapourika (f). Accumulation over four Alpine Fault earthquake cycles is reconstructed in the Windbag Basin of Lake Paringa, while only two cycles are reconstructed in Lake Mapourika. Insets in b and c show the spatial distribution and thickness of co- (red), post- (yellow), inter-seismic (brown) and storm-induced landslide (green) accumulation over the earthquake cycle between the 1717 CE earthquake and 1950.",
+ "w": 1523,
+ "h": 2400
+}

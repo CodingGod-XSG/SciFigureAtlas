@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4VGI7DKN",
+ "title": "Partial dependence plots for the main determinants of plant alpha diversity at different grain sizes",
+ "types": [
+  "0204"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global patterns of vascular plant alpha diversity",
+ "authors": "Sabatini FM, Jiménez-Alfaro B, Jandt U, Chytrý M, Field R, Kessler M, Lenoir J, Schrodt F, Wiser SK, Arfin Khan MAS, Attorre F, Cayuela L, De Sanctis M, Dengler, et al",
+ "url": "https://doi.org/10.1038/s41467-022-32063-z",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EAAF12",
+  "#99C4DF",
+  "#EB3A90",
+  "#EAB236",
+  "#EDBE5D",
+  "#F1CE88",
+  "#EF76AC",
+  "#F6E2B5"
+ ],
+ "hues": [
+  "yellow",
+  "purple",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Partial dependence plots for the main determinants of plant alpha diversity at different grain sizes. These plots show the fitted function of the most influential variables explaining vascular plant alpha diversity at three different spatial grains, while holding all other predictor variables constant at their mean value. The fitted function is the difference between the response value at a given value of each predictor and the mean response value. Each line represents the fitted function for one of the 99 boosted regression tree model runs. Fine, intermediate and coarse grains correspond to 400 m2, 1000 m2 and 1 ha in forests (A) and 10, 100, and 1000 m2 in non-forest ecosystems (B), respectively. Variables are sorted by decreasing relative influence. The rug plots on the x-axis display the distribution of the calibration data. Note the different range of plot sizes between forest and non-forest ecosystems.",
+ "w": 1800,
+ "h": 1025
+}

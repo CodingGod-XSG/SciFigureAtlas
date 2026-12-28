@@ -1,0 +1,36 @@
+{
+ "id": "MY54H85XZ71MY",
+ "title": "Distributions of Maximum Heatwave Area across Global Warming Levels (GWLs)",
+ "types": [
+  "0504"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Recent extreme heatwaves are no match for future events",
+ "authors": "Aglas-Leitner P, Perkins-Kirkpatrick SE, Brunner L, Undorf S, Aglas-Leitner F, Fischer E, Stone DA",
+ "url": "https://doi.org/10.1038/s41467-026-76809-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FD9D2C",
+  "#FDC554",
+  "#FBD675",
+  "#E86D12",
+  "#8D3205",
+  "#D35406",
+  "#B24104",
+  "#FBE79B"
+ ],
+ "hues": [
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Distributions of Maximum Heatwave Area across Global Warming Levels (GWLs).Kernel density estimates of maximum heatwave area for different global warming levels (GWLs) in CMIP6-MME. Area under each curve is normalized to 1. Maximum heatwave area of the observed event is indicated by vertical lines in dark blue (Berkeley Earth) and light blue (ERA5).",
+ "w": 1800,
+ "h": 1640
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572WYRGOCOT",
+ "title": "Case study of a medium-range weather forecast",
+ "types": [
+  "0107",
+  "0108"
+ ],
+ "topics": [
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Neural general circulation models for weather and climate",
+ "authors": "Kochkov D, Yuval J, Langmore I, Norgaard P, Smith J, Mooers G, Klöwer M, Lottes J, Rasp S, Düben P, Hatfield S, Battaglia P, Sanchez-Gonzalez A, Willson M, Bren, et al",
+ "url": "https://doi.org/10.1038/s41586-024-07744-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#37A5AB",
+  "#403E7C",
+  "#385D99",
+  "#3580A3",
+  "#57C8AC",
+  "#A2AAD9",
+  "#7BD4AE",
+  "#A7DEBA"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Case study of a medium-range weather forecast. All forecasts are initialized at 2020-08-22T12z, chosen to highlight Hurricane Laura, the most damaging Atlantic hurricane of 2020. a, Specific humidity at 700 hPa for 1-day, 5-day and 10-day forecasts over North America and the Northeast Pacific Ocean from ERA514, ECMWF-HRES, NeuralGCM-0.7°, ECMWF-ENS (mean), NeuralGCM-ENS (mean), GraphCast3 and Pangu4. b, Forecasts from individual ensemble members from ECMWF-ENS and NeuralGCM-ENS over regions of interest, including predicted tracks of Hurricane Laura from each of the 50 ensemble members (Supplementary Information section I.2). The track from ERA5 is plotted in black.",
+ "w": 1800,
+ "h": 1042
+}

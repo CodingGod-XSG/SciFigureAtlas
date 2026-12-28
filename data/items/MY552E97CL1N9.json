@@ -1,0 +1,33 @@
+{
+ "id": "MY552E97CL1N9",
+ "title": "Change in the arbuscular mycorrhizal (AM) tree dominance distribution between inventory campaigns T1 (1999–2004) and T4 (2014–2019)",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Broad-scale shift in dominance of arbuscular mycorrhizal trees along the Japanese archipelago associated with tree diseases and climate warming",
+ "authors": "Schaefer H, Yamashita N, Hashimoto S, Inagaki Y, Kawanishi A, Chatani S, Shimadera H, Furusawa H, Imaya A",
+ "url": "https://doi.org/10.1038/s41467-026-77711-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9D7E9",
+  "#FFF2CC",
+  "#FBC7A7"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Change in the arbuscular mycorrhizal (AM) tree dominance distribution between inventory campaigns T1 (1999–2004) and T4 (2014–2019).a Plot density by AM tree dominance compared between campaigns T1 and T4 in natural forest plots. b Plot density by AM tree dominance compared between campaigns T1 and T4 in planted forest plots. Plot densities were calculated with kernel density estimation. Ecoregion-specific average marginal effects were computed from generalized linear models (GLMs) 9 and 10. Solid black lines indicate a significantly higher AM tree dominance in T4 compared to that in T1 (p < 0.05; Wald Z-test, two-sided; Supplementary Table 3). In significant cases, the increase in AM tree dominance (average marginal effect with 95% confidence interval) is shown as a percentage. The number of plots that were compared between inventory campaigns is indicated below each ecoregion name. The color under each curve corresponds to the mean AM tree dominance in the analyzed plots of each ecoregion (color legend in Fig. 1c). Source data are provided as a Source data file.",
+ "w": 1800,
+ "h": 1059
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HNUU5CU",
+ "title": "Schematic representation of flowing artesian conditions and groundwater flow and storage in confined aquifers before the year 1910 and after 2010",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Groundwater",
+  "Water Resources"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Widespread aquifer depressurization after a century of intensive groundwater use in USA",
+ "authors": "Hilton A, Jasechko S",
+ "url": "https://doi.org/10.1126/sciadv.adh2992",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B5E3FC",
+  "#9ABD72",
+  "#93BCD5",
+  "#7D9A57",
+  "#71A4BD",
+  "#56772C",
+  "#518196",
+  "#8DD1F5"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 2,
+ "caption": "Schematic representation of flowing artesian conditions and groundwater flow and storage in confined aquifers before the year 1910 and after 2010.(A) Conceptual framework depicting how flowing artesian conditions can arise in wells drilled into unconfined aquifers (top) and confined aquifers (bottom image) [after (84)]. Our analyses focus on the prevalence of flowing artesian conditions in confined aquifers (i.e., top image). (B) Groundwater flow and storage in confined aquifers, as well as concepts and processes relevant to this study. Blue arrows depict groundwater flow directions. Before the year 1910 [i.e., (B) pre-1910], we depict a confined aquifer that is pressurized by recharge at relatively high elevations [see blue arrow in mountainous area on the left side of (A) depicting recharge]. Wells drilled into this confined aquifer have flowing artesian conditions because the hydraulic head in the confined aquifer exceeds the land surface elevation. Farther along the groundwater flow pathway, flow is upward-oriented and groundwater discharges to surface water systems. (C) After the year 2010 [i.e., (C): post-2010], we depict a confined aquifer that has been depressurized by decades of groundwater withdrawals. Wells drilled into this confined aquifer no longer exhibit flowing artesian conditions due to the depressurization of the confined aquifer. Confined aquifers are more susceptible to rapid and high-magnitude water level declines in response to groundwater withdrawals (relative to withdrawals from unconfined aquifers) because of the relatively small storage coefficients that characterize confined aquifers. In its depressurized state, the post-2010 aquifer system is characterized by groundwater flow that is downward-oriented. Ramifications of the depressurization o",
+ "w": 1800,
+ "h": 817
+}

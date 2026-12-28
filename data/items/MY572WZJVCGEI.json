@@ -1,0 +1,38 @@
+{
+ "id": "MY572WZJVCGEI",
+ "title": "The training data and testing sites",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Geology & Tectonics",
+  "Machine Learning"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2024,
+ "paper": "Universal neural networks for real-time earthquake early warning trained with generalized earthquakes",
+ "authors": "Zhang X, Zhang M",
+ "url": "https://doi.org/10.1038/s43247-024-01718-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1E4AA3",
+  "#E61317",
+  "#90A3CB",
+  "#526AA8",
+  "#E64241",
+  "#6F81B3",
+  "#1D1E83",
+  "#E8C7B4"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "The training data and testing sites. The blue dots indicate the collected training earthquakes; the triangles represent the recording stations. The red stars denote the testing sites for earthquake sequences in Osaka, Japan, and Ridgecrest, US, while the red rectangles indicate larger testing areas including 139 relatively large earthquakes (red dots) across Japan and Northern California (US).",
+ "w": 1800,
+ "h": 904
+}

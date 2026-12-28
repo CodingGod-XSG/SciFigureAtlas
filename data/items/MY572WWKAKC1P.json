@@ -1,0 +1,39 @@
+{
+ "id": "MY572WWKAKC1P",
+ "title": "Environmental change in ten Swiss lakes over the past five decades and its implications for plankton networks",
+ "types": [
+  "1002",
+  "0802"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2023,
+ "paper": "Disruption of ecological networks in lakes by climate change and nutrient fluctuations",
+ "authors": "Merz E, Saberski E, Gilarranz LJ, Isles PDF, Sugihara G, Berger C, Pomati F",
+ "url": "https://doi.org/10.1038/s41558-023-01615-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#80B57E",
+  "#2E4796",
+  "#F6D89B",
+  "#EEA162",
+  "#6799C6",
+  "#D46260",
+  "#7977A9",
+  "#E7B38A"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Environmental change in ten Swiss lakes over the past five decades and its implications for plankton networks. a, Study sites belong to the same geographic region. Size and distance are to scale. b, Monthly phosphate concentrations (PO4) and water temperature averaged over the water column. Colours represent single lakes; black line is a smoothing average across lakes; dashed vertical lines indicate periods in the lakes’ histories (end of re-oligotrophication—circa year 2000, and increase in net lake warming—circa 2010). c, Conceptual model of a plankton network in temperate lakes. s, small single cell; l, large single cell; c, colonial (Methods). Non-trophic links encompass facilitation and competition. Trophic links represent predator–prey interactions. Hybrid links can be both trophic and non-trophic; for example, mixotrophic protists can prey on and/or compete with other phytoplankton species. Hybrid and trophic links go from the bottom to the top of the food web, that is, from a primary producer to a grazer (bottom-up, BU) or from top to bottom, that is, from a grazer to a primary producer (top-down, TD).",
+ "w": 1800,
+ "h": 1251
+}

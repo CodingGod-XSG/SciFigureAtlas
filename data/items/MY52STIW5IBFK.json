@@ -1,0 +1,38 @@
+{
+ "id": "MY52STIW5IBFK",
+ "title": "Favorability shifts in the relative contributions of environmental variables for mammal species under SSP370 for the mid-century period (2041-2070)",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Explainable artificial intelligence reveals spatially divergent effects of global change on mammals",
+ "authors": "Song L, Frazier AE, Kedron P, Araujo DSA, Cui D, Enquist BJ, Hinojo-Hinojo C, Krieger JM, Maitner BS, Merow C, Moulatlet GM, Nikolopoulos EI, Roehrdanz PR",
+ "url": "https://doi.org/10.1038/s41467-026-78677-5",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D2B08C",
+  "#7FC1B8",
+  "#96B7D4",
+  "#E2C6A6",
+  "#E56104",
+  "#0C2EC8",
+  "#27896B",
+  "#964E22"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Favorability shifts in the relative contributions of environmental variables for mammal species under SSP370 for the mid-century period (2041-2070).a Workflow illustrating the aggregation of species-level favorability shifts to grid cells, followed by global summaries for each environmental variable (Eqs. 4, 5 in methods). Within each species’ accessible habitat, defined as habitat range plus potential dispersal distance, favorability shifts were calculated separately for areas where the variable was favorable (SHAP values ≥ 0≥0) and unfavorable (SHAP values < 0<0) at baseline (1981–2010) (Fig. 1). b Grid-wise species-average favorability shifts (∆SHAP) over baseline-favorable and baseline-unfavorable areas for all 16 environmental variables. Shaded areas around median points indicate interquartile ranges (25th–75th percentile). A negative favorability shift suggests that a variable becomes less favorable or more unfavorable to species, while a positive shift suggests increasing favorability or decreasing unfavorability. c Median grid-wise favorability shifts (∆SHAP) over baseline-favorable and baseline-unfavorable areas for all variables, grouped by latitudinal band: low (L, 30°S–30°N), middle (M, 30°–60°N/S), and high (H, 60°–90°N/S). Environmental variables are BIO1 (Annual Mean Temperature), BIO2 (Mean Diurnal Range, mean of monthly [max temperature − min temperature]), BIO3 (Isothermality, BIO2/BIO7 × 100), BIO4 (Temperature Seasonality, standard deviation × 100), BIO5 (Max Temperature of Warmest Month), BIO7 (Temperature Annual Range, BIO5 − BIO6), BIO8 (Mean Temperature of Wettest Quarter), BIO9 (Mean Temperature of Driest Quarter), BIO12 (Annual Precipitation), BIO14 (Precipitation of Driest Month), BIO15 (Precipitation Seasonality, coefficient of variation), BI",
+ "w": 1800,
+ "h": 1296
+}

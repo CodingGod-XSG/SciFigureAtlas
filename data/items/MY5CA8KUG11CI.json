@@ -1,0 +1,40 @@
+{
+ "id": "MY5CA8KUG11CI",
+ "title": "Future ENSO change and its effects on the global dengue burden",
+ "types": [
+  "0504",
+  "0205"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Climate Projection",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Rising dengue risk with increasing El Niño-Southern Oscillation amplitude and teleconnections",
+ "authors": "Tian Y, Xu Y, Liang Y, Zhou Z, Susong KM, Chen Y, Joshi K, Campbell AM, Lim A, Lin Q, Ma Z, Wei Y, Yang Y, Sun C, Feng J, He Q, Wang Z, Cazelles B, Guo Y, Liu K, et al",
+ "url": "https://doi.org/10.1038/s41467-025-63655-0",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E79A83",
+  "#ECCFBA",
+  "#B53D3A",
+  "#603B79",
+  "#D59261",
+  "#B96C5C",
+  "#95C3BC",
+  "#895475"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Future ENSO change and its effects on the global dengue burden. Changes in the ENSO amplitude (a) and global mean teleconnection strength (the absolute value of teleconnection) with local temperature (b) and local precipitation (c) between 1940–2019 and 2020–2099 for multiple ensemble members of CMIP6 simulations from four scenarios. The ENSO amplitude was measured as the standard deviation of the DJF NINO3.4 series. We selected 69 out of 88 ensemble members for SSP1-2.6, 105 out of 150 for SSP2-4.5, 101 out of 134 for SSP3-7.0, and 58 out of 94 for SSP5-8.5 because the bias between simulated amplitude and observed amplitude in 1980–2019 is less than 50% of the observed amplitude77. Error bars indicate the median and the 25th–75th percentiles. Source data are provided as a Source Data file. Changes in global dengue cases due to changes in ENSO amplitude (d) and teleconnection strength with temperature (e). Changes in global dengue cases were calculated as the change rate in dengue cases between projected future (2020–2099) and counterfactual future without ENSO evolution under human-induced warming (Methods). Each dot corresponds to one CMIP6 simulation. Lines denote mean values, shaded areas denote the 95% CIs, and the regression lines and 95% CIs are drawn for all simulations and scenarios. The significant level is assessed by a two-tailed test. Source data are provided as a Source Data file. f Changes in global dengue cases due to changes in El Niño and La Niña events between projected future and counterfactual future. The calculation was based on the median values of projected changes in the ENSO amplitude and teleconnection strength across CMIP6 simulations. Dots denote averages, and bars indicate the 95% CIs from 1000 bootstrapping of regression coefficients. SSP1-",
+ "w": 1800,
+ "h": 1299
+}

@@ -1,0 +1,32 @@
+{
+ "id": "MY572WYNIZUWX",
+ "title": "Regime diagram of the main controlling parameters",
+ "types": [
+  "0602"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2024,
+ "paper": "Uplift of the Tibetan Plateau driven by mantle delamination from the overriding plate",
+ "authors": "Xie Y, Balázs A, Gerya T, Xiong X",
+ "url": "https://doi.org/10.1038/s41561-024-01473-7",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EE9392",
+  "#DA975C",
+  "#ED210B",
+  "#F3B7B4"
+ ],
+ "hues": [
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Regime diagram of the main controlling parameters. The three controlling parameters include the convergence rate (vconvergence), the length of the oceanic plate (Loceanic plate) and the thickness of the asthenospheric window. The models are grouped into distinct scenarios according to their evolution by 40 Myr.",
+ "w": 1591,
+ "h": 1235
+}

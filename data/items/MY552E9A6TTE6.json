@@ -1,0 +1,39 @@
+{
+ "id": "MY552E9A6TTE6",
+ "title": "Comparison of modelled and observed glacier mass balance (MB) for the daily and monthly models using the cross-calibrated parameter configuration",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Sea Level & Coast",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Resolving short-term meteorological variability amplifies projected glacier loss and sea-level rise",
+ "authors": "Van Tricht L, Huss M, Zekollari H, Aguayo R, Beer J, van Tiel M, von der Esch A, Farinotti D",
+ "url": "https://doi.org/10.1038/s41467-026-78260-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7570B2",
+  "#D65910",
+  "#7130A0",
+  "#E2A983",
+  "#D6915F",
+  "#AB756E",
+  "#EEC4A5",
+  "#D27639"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Comparison of modelled and observed glacier mass balance (MB) for the daily and monthly models using the cross-calibrated parameter configuration. a Modelled versus observed glacier-wide annual specific mass balance over the period 1980–202437. Only glaciers with at least three years of observations are included (175 glaciers). The larger circles show the mean mass balance within bins of 0.5 m w.e. to better isolate the signal. The grey area shows the mean observed mass balance ±2σ. The number (n) of comparisons is indicated at the bottom of each panel. b As in panel a, but evaluated across glacier elevation bands. c Mean annual modelled region-wide mass balance compared to observations between 2000 and 20241. The comparison relies on observational estimates that include all glaciers, whereas our simulations are restricted to glaciers larger than 5 km2. The larger circles show the mean within bins of 0.5 m w.e., where more than three values are available.",
+ "w": 1800,
+ "h": 664
+}

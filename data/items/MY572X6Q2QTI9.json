@@ -1,0 +1,35 @@
+{
+ "id": "MY572X6Q2QTI9",
+ "title": "Mean annual exposure during 2016–2020 to potentially hazardous heat in carceral facilities within the continental United States",
+ "types": [
+  "1001"
+ ],
+ "topics": [],
+ "venue": "Nature Sustainability",
+ "year": 2024,
+ "paper": "Hazardous heat exposure among incarcerated people in the United States",
+ "authors": "Tuholske C, Lynch VD, Spriggs R, Ahn Y, Raymond C, Nigra AE, Parks RM",
+ "url": "https://doi.org/10.1038/s41893-024-01293-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EFBD3D",
+  "#351247",
+  "#921D16",
+  "#943A55",
+  "#B62E37",
+  "#0FA4BD",
+  "#6C235B",
+  "#D65C29"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Mean annual exposure during 2016–2020 to potentially hazardous heat in carceral facilities within the continental United States. a,b, For each carceral facility (N = 4,078), metrics of potentially hazardous heat measured by: the number of person-days WBGTmax exceeded 28 °C for incarcerated people by state and carceral facility type (a) and the number of days WBGTmax exceeded 28 °C for each carceral facility (b). State names are abbreviated with standard two-letter abbreviations.",
+ "w": 1800,
+ "h": 1261
+}

@@ -1,0 +1,35 @@
+{
+ "id": "MY572X3PO8ZU0",
+ "title": "The climate zones composite lakes hypsography",
+ "types": [
+  "1002",
+  "0705"
+ ],
+ "topics": [],
+ "venue": "Nature Water",
+ "year": 2025,
+ "paper": "A comprehensive framework for integrating lake hypsography and function on a global scale",
+ "authors": "Gudasz C, Vachon D, Prairie YT",
+ "url": "https://doi.org/10.1038/s44221-025-00461-4",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1A6FB9",
+  "#A4DBEE",
+  "#11A408",
+  "#3795D1",
+  "#7CC5EB",
+  "#5AABDE",
+  "#57B255",
+  "#83C7A1"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "The climate zones composite lakes hypsography. The 3D circular representation was created by revolving the area at depth profile (as circular cross-sections, with radius = √area, scaled to km) around the vertical depth axis of the composite lakes of the main climate zones (left panel maps) based on the present Köppen–Geiger climate classification39. a–e, The sub-climate zones were aggregated to reflect the Cold (a), Tropical (b), Temperate (c), Polar (d) and Arid (e) climates. The composite lakes scale is absolute in km. The dark grey on the global maps represents the area of the climate zone coverage39. The 2D graphs show the equivalent hypsographic curve with relative depth (x axis) and relative area at depth (y axis) on a 1:1 scale.",
+ "w": 1800,
+ "h": 850
+}

@@ -1,0 +1,40 @@
+{
+ "id": "MY57QDU977KGT",
+ "title": "Correlations to estimate how the anthropogenic nitrogen pump affects the utilization of dissolved organic phosphorus (DOP)",
+ "types": [
+  "0206"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Streamflow",
+  "River & Basin",
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Atmospheric deposition and river runoff stimulate the utilization of dissolved organic phosphorus in coastal seas",
+ "authors": "Jin H, Zhang C, Meng S, Wang Q, Ding X, Meng L, Zhuang Y, Yao X, Gao Y, Shi F, Mock T, Gao H",
+ "url": "https://doi.org/10.1038/s41467-024-44838-7",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E77E67",
+  "#920D26",
+  "#C4383D",
+  "#F7B696",
+  "#CF8F89",
+  "#B16A67",
+  "#4087BA",
+  "#9AC8DF"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Correlations to estimate how the anthropogenic nitrogen pump affects the utilization of dissolved organic phosphorus (DOP).a Heatmap of Spearman correlations between measured variables, including the average Chlorophyll a over the time during the experimental incubations (Chl aavg), the utilization of dissolved inorganic nitrogen (ΔDIN), the net utilization of DOP (ΔDOP), the potential maximum utilization of DOP (ΔDOP*), and the average activity of alkaline phosphatase over a time course during the incubations (APAavg); n = 3 samples. The blue and red squares represent positive and negative correlations, respectively. The numbers represent the Spearman correlation index. The * and ** indicate 5% (p < 0.05) and 1% (p < 0.01) significant level, respectively (Nonparametric Spearman correlation test (r), two-sided). No adjustments were made for multiple comparisons. b Correlation between treatment-induced change of average APA over time course during incubation ((APAT-avg-APAC-avg)/APAC-avg) and change of DIN:DIP at the beginning of incubation (Δ(N:P)0). APAC-avg = APA in control group; APAT-avg = APA in treatment (aerosol and riverine water additions). The red solid line represents the best fit line of linear regression and the dashed lines represent the 95% confidence interval. p values from a two-sided test are shown. n, number of samples. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 763
+}

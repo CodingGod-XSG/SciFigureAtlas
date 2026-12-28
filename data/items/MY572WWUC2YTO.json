@@ -1,0 +1,39 @@
+{
+ "id": "MY572WWUC2YTO",
+ "title": "Ensemble average continental projections for the African rice system for the 2050s under different SSP × forcing scenarios",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Climate Projection",
+  "Urban & Population",
+  "Agriculture & Food"
+ ],
+ "venue": "Nature Food",
+ "year": 2023,
+ "paper": "Rice availability and stability in Africa under future socio-economic development and climatic change",
+ "authors": "De Vos K, Janssens C, Jacobs L, Campforts B, Boere E, Kozicka M, Havlík P, Folberth C, Balkovič J, Maertens M, Govers G",
+ "url": "https://doi.org/10.1038/s43016-023-00770-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DC2D27",
+  "#FC9273",
+  "#FC9B9A",
+  "#99CBFD",
+  "#CCFECC",
+  "#FCDAC9",
+  "#C1615B",
+  "#D88381"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Ensemble average continental projections for the African rice system for the 2050s under different SSP × forcing scenarios. a, Projected total rice consumption in Mt. b, Projected per capita consumption in kg per person. c, Projected population in million people. d, Projected rice production in Mt. e, Projected rice yields in t ha−1. f, Projected rice extent in Mha. The 2000 levels represent the observed values, which also correspond to the initial state of the modelling sequence. More information on model bias and starting conditions can be found in Supplementary Table 2.",
+ "w": 1800,
+ "h": 1253
+}

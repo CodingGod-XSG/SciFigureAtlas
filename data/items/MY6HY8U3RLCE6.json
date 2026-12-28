@@ -1,0 +1,37 @@
+{
+ "id": "MY6HY8U3RLCE6",
+ "title": "The model framework of TIME-LLM",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICLR",
+ "year": 2024,
+ "paper": "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models",
+ "authors": "Ming Jin, Shiyu Wang, Lintao Ma, Zhixuan Chu, James Y. Zhang, Xiaoming Shi, Pin-Yu Chen, Yuxuan Liang, et al",
+ "url": "https://arxiv.org/abs/2310.01728",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFF2CC",
+  "#FFCCCC",
+  "#C00101",
+  "#0974C1",
+  "#FDD115",
+  "#F58321",
+  "#5E9BCD",
+  "#CB332D"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Figure 2: The model framework of TIME-LLM. Given an input time series, we first tokenize and embed it via 1 patching along with a 2 customized embedding layer. 3 These patch embeddings are then reprogrammed with condensed text prototypes to align two modalities. To augment the LLM’s reasoning ability, 4 additional prompt prefixes are added to the input to direct the transformation of input patches. 5 The output patches from the LLM are projected to generate the forecasts.",
+ "w": 1800,
+ "h": 1100
+}

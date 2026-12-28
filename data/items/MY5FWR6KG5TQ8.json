@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR6KG5TQ8",
+ "title": "Land-use emissions in re-analysed IPCC pathways with model-based and NGHGI-based accounting conventions",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Aligning climate scenarios to emissions inventories shifts global benchmarks",
+ "authors": "Gidden MJ, Gasser T, Grassi G, Forsell N, Janssens I, Lamb WF, Minx J, Nicholls Z, Steinhauser J, Riahi K",
+ "url": "https://doi.org/10.1038/s41586-023-06724-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F4D6BE",
+  "#029D74",
+  "#D35E01",
+  "#A0C9D9",
+  "#8CD2BE",
+  "#ECB88F",
+  "#6FD0E1",
+  "#312B54"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Land-use emissions in re-analysed IPCC pathways with model-based and NGHGI-based accounting conventions. a,b, Land-use emissions pathways before and after alignment to match NGHGIs for 1.5 °C (a) and 2,0 °C (b) pathways. Historical estimates2,3 are shown with carbon-cycle uncertainty (1σ), and the median of scenario pathways are shown with the scenario interquartile range in shaded plumes. Pathways consistent with model-based convention are shown in red, whereas the NGHGI convention is shown in green. c, Comparing the two conventions results in a difference between re-analysed and NGHGI-adjusted pathways—that is, an alignment factor, which evolves as a function of the strength of land-based climate mitigation.",
+ "w": 1800,
+ "h": 977
+}

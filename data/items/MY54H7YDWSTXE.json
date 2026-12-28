@@ -1,0 +1,38 @@
+{
+ "id": "MY54H7YDWSTXE",
+ "title": "A global analysis of the types of physically feasible adaptation strategies for 769 deltas",
+ "types": [
+  "0404"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Physical limits of sea-level rise adaptation in global river deltas",
+ "authors": "Lasch KG, Nienhuis JH, Winter G, Haasnoot M",
+ "url": "https://doi.org/10.1038/s41467-026-69517-7",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9EC7D1",
+  "#D8E4A4",
+  "#1A4585",
+  "#EBB7A9",
+  "#178E71",
+  "#88AF23",
+  "#CC4C2A",
+  "#E2BF3E"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "A global analysis of the types of physically feasible adaptation strategies for 769 deltas. a The percentage of deltas that can adopt each adaptation strategy under the three physical indicator thresholds following an SSP2-4.5 scenario. The outline of the circle implies 100% of deltas (769 deltas). The white space in the radar plot represents deltas that cannot adopt a certain strategy. b The fingerprint of delta adaptation showing the physically feasible strategies per delta, across three physical indicator thresholds. Each column represents an individual delta, with the left columns showing deltas where all strategies are physically feasible across all thresholds, while deltas towards the right are more physically constrained in the strategies they can adopt.",
+ "w": 1800,
+ "h": 2040
+}

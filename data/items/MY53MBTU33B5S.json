@@ -1,0 +1,33 @@
+{
+ "id": "MY53MBTU33B5S",
+ "title": "Overview of the proposed method",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature",
+ "year": 2025,
+ "paper": "Accurate predictions on small data with a tabular foundation model",
+ "authors": "Hollmann N, Müller S, Purucker L, Krishnakumar A, Körfer M, Hoo SB, Schirrmeister RT, Hutter F",
+ "url": "https://doi.org/10.1038/s41586-024-08328-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9AC0D9",
+  "#7CAFCE",
+  "#FF9262",
+  "#FFB4B4"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Overview of the proposed method. a, The high-level overview of TabPFN pre-training and usage. b, The TabPFN architecture. We train a model to solve more than 100 million synthetic tasks. Our architecture is an adaptation of the standard transformer encoder that is adapted for the two-dimensional data encountered in tables.",
+ "w": 1800,
+ "h": 965
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY552EER6PW2E",
+ "title": "Schematics of H. heidelbergensis succession",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Climate effects on archaic human habitats and species successions",
+ "authors": "Timmermann A, Yun KS, Raia P, Ruan J, Mondanaro A, Zeller E, Zollikofer C, Ponce de León M, Lemmon D, Willeit M, Ganopolski A",
+ "url": "https://doi.org/10.1038/s41586-022-04600-9",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#95C7F6",
+  "#F0F3B6",
+  "#80A6D3",
+  "#C7CB90",
+  "#5D89BE",
+  "#76B2F3",
+  "#B5DFFA",
+  "#94AE6A"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Schematics of H. heidelbergensis succession. On the basis of fossil ages, we propose a split of H. heidelbergensis into northern and southern branches (blue shading, habitat suitability) around 850–650 ka. The gradual transition at 300–200 ka of H. heidelbergensis into H. sapiens in southern Africa is supported by fossil and archaeological data in this region and habitat overlap estimates (Fig. 2a). The proposed divergence at 400–300 ka of H. heidelbergensis into Neanderthals in Europe is consistent with recent genetic estimates34. This scenario is also in agreement with Neanderthal whole-genome data44 that suggest a population split between Neanderthal–Denisovan and modern human lineages between 550 and 765 ka and a divergence between Neanderthals and Denisovans around 445–473 ka. Possible eccentricity-modulated windows for early non-coastal north–south migrations occurred around 700 ka and 600 ka during periods of high eccentricity, according to the calculated HSM (see inset time series for 4° × 4° averages centred near 21° N, 31° E and 20° S, 31° E).",
+ "w": 1800,
+ "h": 1113
+}

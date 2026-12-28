@@ -1,0 +1,40 @@
+{
+ "id": "MY57QDVPPOUX6",
+ "title": "Spatial intensity of projected turnovers of environmental variables for mammal species under SSP370 for the mid-century period (2041-2070)",
+ "types": [
+  "0105",
+  "0601"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Explainable artificial intelligence reveals spatially divergent effects of global change on mammals",
+ "authors": "Song L, Frazier AE, Kedron P, Araujo DSA, Cui D, Enquist BJ, Hinojo-Hinojo C, Krieger JM, Maitner BS, Merow C, Moulatlet GM, Nikolopoulos EI, Roehrdanz PR",
+ "url": "https://doi.org/10.1038/s41467-026-78677-5",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#84BEA3",
+  "#CD9775",
+  "#FDC99F",
+  "#FCA65E",
+  "#654A8E",
+  "#D2AD95",
+  "#D35C08",
+  "#95615C"
+ ],
+ "hues": [
+  "orange",
+  "green",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Spatial intensity of projected turnovers of environmental variables for mammal species under SSP370 for the mid-century period (2041-2070).Intensity of turnovers is calculated as the percentage of species in each grid cell (~10 km) projected to experience the corresponding turnovers. For each environmental variable, we only consider species that both inhabit a given grid cell and include that variable in their distribution models for the calculations. Disfavoring turnover refers to a shift from favorable to unfavorable conditions (≥ 0≥0 to < 0<0 SHAP values), while favoring turnover indicates the reverse (Fig. 1). a Median intensity of turnovers (favoring and disfavoring) by latitudinal band: low (L, 30°S–30°N), middle (M, 30°–60°N/S), and high (H, 60°–90°N/S). Environmental variables are BIO1 (Annual Mean Temperature), BIO2 (Mean Diurnal Range, mean of monthly [max temperature − min temperature]), BIO3 (Isothermality, BIO2/BIO7 × 100), BIO4 (Temperature Seasonality, standard deviation × 100), BIO5 (Max Temperature of Warmest Month), BIO7 (Temperature Annual Range, BIO5 − BIO6), BIO8 (Mean Temperature of Wettest Quarter), BIO9 (Mean Temperature of Driest Quarter), BIO12 (Annual Precipitation), BIO14 (Precipitation of Driest Month), BIO15 (Precipitation Seasonality, coefficient of variation), BIO18 (Precipitation of Warmest Quarter), and BIO19 (Precipitation of Coldest Quarter)36,38, FOR (forest coverage), HLU (human land use), and GRA (grassland coverage). b–e Bivariate maps showing intensity of disfavoring and favoring turnovers for BIO1, BIO5, BIO12 and BIO14, respectively. World boundaries were derived from Natural Earth public-domain data using the R package rnaturalearth48. Corresponding maps of the early (2011–2040) and late (2071–2100) periods are provided in Sup",
+ "w": 1800,
+ "h": 1346
+}

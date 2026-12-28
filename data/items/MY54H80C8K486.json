@@ -1,0 +1,38 @@
+{
+ "id": "MY54H80C8K486",
+ "title": "Time scales. a Time scales involved in the critical transition ramping the control parameter λ from λ0 = −2.7 to λc = 0, with a ramping time τr = 133 years and σ2 = 0.3",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Warning of a forthcoming collapse of the Atlantic meridional overturning circulation",
+ "authors": "Ditlevsen P, Ditlevsen S",
+ "url": "https://doi.org/10.1038/s41467-023-39810-w",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0B9A3",
+  "#0273BD",
+  "#ECB222",
+  "#D85319",
+  "#F4D1C2",
+  "#A1132E",
+  "#80338F",
+  "#4E98C8"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Time scales. a Time scales involved in the critical transition ramping the control parameter λ from λ0 = −2.7 to λc = 0, with a ramping time τr = 133 years and σ2 = 0.3. These parameters are obtained as best estimates from the Hadley Centre Sea Ice and Sea Surface Temperature data set (HadISST). The time remaining before tc is shown on top of the plot. The red and orange curves show the time window, Tw, needed in order to detect the increase in variance (red) and autocorrelation (orange) above the pre-ramping values at the 95% confidence level. Close to the bifurcation point, the (quasi-)stationarity approximation becomes less valid, which is indicated by the dashed part of the two curves. It is seen that detecting a significant increase in autocorrelation requires a longer data window than detecting a significant increase in variance. With Tw = 50 years (red dot-dashed line), an increase in variance can only be detected at the 95% confidence level after the red curve is below the 50-year level. The blue curve shows the mean waiting time for a noise-induced transition; when this becomes shorter than the 50-year level, the early-warning signal (EWS) is no longer relevant due to n-tipping occurring before tc. Thus the range of time where an EWS can be applied is indicated by the green band (limited by the crossings of the red and blue curves with the size of the window). b Ten model realizations of the ramped approach to tc, notice a few n-tippings prior to tc. The black (black dashed) curve is the stable (unstable) fixed point of the model. c Increased variance as EWS: Black line is the pre-ramping steady state value, while the dashed lines are the two-standard error uncertainty range for calculating variance within the 50-year data window. The blue and dashed blue curves",
+ "w": 1800,
+ "h": 1285
+}

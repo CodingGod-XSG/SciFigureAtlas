@@ -1,0 +1,37 @@
+{
+ "id": "MY6K1R3J18VK7",
+ "title": "Year of emergence and duration of transient opportunities",
+ "types": [
+  "0502",
+  "0501"
+ ],
+ "topics": [
+  "Ocean",
+  "Vegetation & Ecosystem",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Temporal dynamics of climate change exposure and opportunities for global marine biodiversity",
+ "authors": "Meyer AS, Pigot AL, Merow C, Kaschner K, Garilao C, Kesner-Reyes K, Trisos CH",
+ "url": "https://doi.org/10.1038/s41467-024-49736-6",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C385B4",
+  "#7FC7C7",
+  "#AE0202",
+  "#F69321",
+  "#023C74"
+ ],
+ "hues": [
+  "purple",
+  "teal",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Year of emergence and duration of transient opportunities. Each figure includes both a density plot scaled proportionally to the number of observations and a boxplot for three emission scenarios. a Year of emergence and b duration of transient opportunities closed due to exposure to cold temperatures. c Year of emergence and d duration of transient opportunities closed due to exposure to warm temperatures. Transient opportunities closed due to warm exposure generally arise earlier and last longer than those closed due to cold exposure. All figures show the mean value across nine climate models. Boxplots display the median (centre) and the 25th and 75th percentiles (lower and upper bounds of the box). The upper and lower whiskers extend to ±1.5 times the interquartile range. Outliers beyond the whiskers are not shown. Source Data for this figure can be found in ref. 72.",
+ "w": 1800,
+ "h": 1401
+}

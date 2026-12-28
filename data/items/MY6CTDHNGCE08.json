@@ -1,0 +1,39 @@
+{
+ "id": "MY6CTDHNGCE08",
+ "title": "A digital twin using a memristive neural ODE solver compared with a recurrent ResNet-based digital twin on conventional",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Continuous-time digital twin with analog memristive neural ordinary differential equation solver",
+ "authors": "Chen H, Yang J, Chen J, Wang S, Wang S, Wang D, Tian X, Yu Y, Chen X, Lin Y, Zhu Q, He Y, Wu X, Li Y, Zhang X, Lin N, Xu M, Li Y, Zhang X, Qi X, Wang Z, Wang H,, et al",
+ "url": "https://doi.org/10.1126/sciadv.adr7571",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#77A6CF",
+  "#F2C7AA",
+  "#1CA0E3",
+  "#B290C2",
+  "#B7D482",
+  "#50A499",
+  "#56F4C6",
+  "#69658E"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "A digital twin using a memristive neural ODE solver compared with a recurrent ResNet-based digital twin on conventional digital hardware in terms of data, model, and architecture. (A) Background: The digital twin is a virtual counterpart of a physical asset. For example, environmental sensors of digital twin capture data on atmospheric pressure, temperature, and precipitation. The digital twin models the dynamics of the physical system (e.g., atmospheric physics in this example). (B) Data: Traditional approaches discretize continuous data, while our digital twin processes data in its continuous form. (C) Model: Recurrent ResNet stacks neural network blocks as a finite-depth network to parameterize a discrete time transition. In contrast, we use a neural ODE, equivalent to an infinite-depth network. NNS, neural networks. (D) Architecture: Conventional digital systems frequently perform analog-digital (A/D) conversion, constrained by the von Neumann bottleneck and Moore’s Law slowdown. In contrast, the in-memory neural ODE solver with a memristor array enables fully analog computing without frequent data transfer or ad conversion. CPU, central processing unit; GPU, graphics processing unit; ALU, arithmetic logic unit; DAC, digital-to-analog converter; ADC, analog-to-digital converter; ReLU, rectified linear unit; DRAM, Dynamic Random-Access Memory.",
+ "w": 1800,
+ "h": 1522
+}

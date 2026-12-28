@@ -1,0 +1,38 @@
+{
+ "id": "MY6K1R28T9MTK",
+ "title": "CO2 fluxes separated by climate zones and ecosystem types",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Global CO<sub>2</sub> emissions from dry inland waters share common drivers across ecosystems",
+ "authors": "Keller PS, Catalán N, von Schiller D, Grossart HP, Koschorreck M, Obrador B, Frassl MA, Karakaya N, Barros N, Howitt JA, Mendoza-Lera C, Pastor A, Flaim G, Aben, et al",
+ "url": "https://doi.org/10.1038/s41467-020-15929-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFFFB2",
+  "#90D0CA",
+  "#FDB361",
+  "#729FCF",
+  "#FA7F72",
+  "#7A4137",
+  "#CCCC8F",
+  "#71A89F"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "red"
+ ],
+ "best": 0,
+ "caption": "CO2 fluxes separated by climate zones and ecosystem types. Box = 25th and 75th percentiles, whiskers = 1.5* inter-quartile range. Black line = median. Blue lines represent average estimates of CO2 emissions for inland waters as reported in the literature11, 20, 21. Colours refer to climate zones as defined in Fig. 1. Note that the y-axis is presented on a log10 scale to show a wide range of flux values. Letters indicate significant differences between ecosystem types (Kruskal–Wallis test and Dunn’s post hoc test, P < 0.05).",
+ "w": 1800,
+ "h": 836
+}

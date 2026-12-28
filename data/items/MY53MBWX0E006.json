@@ -1,0 +1,40 @@
+{
+ "id": "MY53MBWX0E006",
+ "title": "Impacts of BSIA variations on spring terrestrial productivity in CMIP6 ESMs",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Snow & Ice",
+  "Agriculture & Food",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Arctic forcing of European spring productivity and agricultural yields linked to Barents Sea ice loss",
+ "authors": "Huang Z, Wang J, Ciais P, Li X, Lau WKM, Zeng N, Yuan W, Dai H, Zhou H, Ding J, Wang M, Yan R, Zhong D, Duan A, Liu Y, Chen JM, Jiang F, Ju W",
+ "url": "https://doi.org/10.1126/sciadv.aei1858",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EFDDB8",
+  "#D29F86",
+  "#1B6D77",
+  "#F1C07B",
+  "#85C79C",
+  "#7E221B",
+  "#AAD7C9",
+  "#B34E28"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Impacts of BSIA variations on spring terrestrial productivity in CMIP6 ESMs.(A) Observed and simulated BSIA variations under historical and future scenarios. Thick lines indicate the multimodel median, and shading represents the interquartile range (25th to 75th percentile). (B) Multimodel median regression coefficients of spring (March to May) GPP onto BSIA on interannual timescales. (C) Regression coefficients of spring FLUXCOM X-BASE GPP onto BSIA. (D) Sensitivity of modeled GPP to temperature in EE ∂GPP∂Temp. (E) Sensitivity of modeled temperature in EE to BSIA variations dTempdBSIA. BSIA values are multiplied by −1 to indicate the BSIA reduction.",
+ "w": 1800,
+ "h": 1204
+}

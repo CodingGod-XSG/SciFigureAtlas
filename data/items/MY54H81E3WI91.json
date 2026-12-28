@@ -1,0 +1,39 @@
+{
+ "id": "MY54H81E3WI91",
+ "title": "Projected evolution of meteorites in Antarctica under climate warming",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Antarctic meteorites threatened by climate warming",
+ "authors": "Tollenaar V, Zekollari H, Kittel C, Farinotti D, Lhermitte S, Debaille V, Goderis S, Claeys P, Joy KH, Pattyn F",
+ "url": "https://doi.org/10.1038/s41558-024-01954-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#970002",
+  "#FE7376",
+  "#F1D27A",
+  "#F79344",
+  "#013466",
+  "#8EB9C9",
+  "#6FA3B8",
+  "#FD5009"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Projected evolution of meteorites in Antarctica under climate warming. a, Antarctic meteorite finds up to 2020 (that is, including January or February 2019, not including 2020) documented in the Meteoritical Bulletin17 (averaged over 5 yr intervals) and predicted future loss rates (averaged over 20 yr intervals) for a low-emissions scenario (Shared Socio-economic Pathway (SSP)1-2.6) and a high-emissions scenario (SSP5-8.5) (Supplementary Fig. 1). Estimates for the two emissions scenarios start to deviate from 2052; therefore loss rates for 2020–2040 are averaged for the two scenarios with the error bar representing the lower and upper estimates. b, The projected number of meteorites remaining at the ice sheet surface in relation to global air temperature increase with respect to pre-industrial levels (1850–1900; Supplementary Fig. 3). The graph displays the average estimate (bold line) and both the lower and upper bounds (grey shading; Methods), and indicates under which temperature increase 25%, 50% and 75% of the meteorites are lost. c, Continent-wide estimate of meteorite stranding zones (MSZs) in 2020 and in 2100 under SSP5-8.5 (both exaggerated with buffers of 10 km for visual clarity). The pie charts show the number of meteorites lost under global air temperature increases relative to pre-industrial values (colour scale) for the regions outlined in grey. In other parts of the Antarctic continent31,32 (that is, in regions that are not within grey boundaries), the total estimated numbers of meteorites are negligible (~0.5% of all meteorites in 2020). d, Unexplored meteorite stranding zones in the Petermann ranges in 2020 (pink) and 2100 (under SSP5-8.5, red). Potential new areas that appear are mostly snow covered (Methods). Background data are false-colour Landsat s",
+ "w": 1800,
+ "h": 1654
+}

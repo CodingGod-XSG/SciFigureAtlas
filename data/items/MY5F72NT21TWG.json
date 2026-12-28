@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72NT21TWG",
+ "title": "Spatial variability of impact from regulation and climate change on local flow regime",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "River & Basin",
+  "Climate Projection",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2017,
+ "paper": "Regulation of snow-fed rivers affects flow regimes more than climate change",
+ "authors": "Arheimer B, Donnelly C, Lindström G",
+ "url": "https://doi.org/10.1038/s41467-017-00092-8",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCBFBF",
+  "#FE0404",
+  "#BAB8FA",
+  "#B00638",
+  "#0AB90D",
+  "#1718F4",
+  "#FD960B",
+  "#FDFC0C"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Spatial variability of impact from regulation and climate change on local flow regime. Seasonal flow regimes in 12 regulated Swedish Rivers under present conditions (black line) and under naturalised conditions with observed climate (green) or projections from climate models (blue and red). Smoothed daily mean values are shown for 30-yr period and the sites have an average regulation degree of 48% (range 25–75%). The map shows the calculated accumulated degree of hydropower regulation in Swedish rivers. The climate impact modelling was based on CMIP5 projections for the RCP 4.5 and 8.5 from: CanESM2, CNRM-CM5, GFDL-ESM2M, EC-EARTH, IPSL-CM5A-MR, MIROC5, MPI-EMS-LR, NorESM1-M, HadGEM2-ES. Each ensemble member was downscaled using RCA62 and bias adjusted using DBS63",
+ "w": 1800,
+ "h": 2087
+}

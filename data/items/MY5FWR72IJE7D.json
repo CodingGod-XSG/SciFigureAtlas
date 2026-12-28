@@ -1,0 +1,39 @@
+{
+ "id": "MY5FWR72IJE7D",
+ "title": "Percent contribution of different crops and crop groups to the total plant-based coverage of dietary energy and nutrient",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Water Quality & Sediment",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Nutrient coverage of China's plant-based food supply can be improved with food system adjustments",
+ "authors": "Li Y, Gerdessen JC, Stomph TJ, Kuijsten A, de Leeuw S, Chang Z, Fan S, Cong WF, van der Werf W",
+ "url": "https://doi.org/10.1038/s43016-026-01349-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#158A79",
+  "#2F8FAC",
+  "#176A3A",
+  "#9FCED6",
+  "#B64418",
+  "#001F5F",
+  "#915CA8",
+  "#F3B572"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Percent contribution of different crops and crop groups to the total plant-based coverage of dietary energy and nutrient needs of the Chinese population under Scenario S1 baseline. This percentage does not depend on whether the estimated average requirement or the recommend nutrient intake is used as a reference intake. Source data",
+ "w": 1800,
+ "h": 1255
+}

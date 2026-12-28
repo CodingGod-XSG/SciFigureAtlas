@@ -1,0 +1,29 @@
+{
+ "id": "MY5346YHG2GGY",
+ "title": "Biodiversity loss has uneven consequences for ecosystem functioning and service provision",
+ "types": [
+  "0403"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2026,
+ "paper": "Biodiversity safeguards ecosystem services and functions worldwide",
+ "authors": "Moffett ER, Gayford JH, Chen L, Morris OF, Shi Y, Somekh L, Stasik N, Purvis A, Woodward G, Pearse WD",
+ "url": "https://doi.org/10.1038/s41559-026-03200-4",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#000F38"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Biodiversity loss has uneven consequences for ecosystem functioning and service provision. a,b, Comparison of biodiversity responses among ecosystem service and function categories, as effect size (Zr) (a) and the number of datasets used to calculate effect size (b). Effect size data are average ±1 standard error (s.e.), calculated on datasets within each ecosystem service category, where a high effect size value indicates a stronger effect of biodiversity on ecosystem service compared with a lower value. See Extended Data Fig. 4 for effect sizes split by study type (experiment versus observation). Higher biodiversity enhanced most ES, from carbon capture to food production, in particular oceanic and terrestrial carbon sequestration were strongly dependent on biodiversity. Conversely, some services, such as hazard regulation, appeared insensitive to biodiversity. Notably, these effects vary by habitat type, spatial grain and study type. Response variables marked with an asterisk (*) are classified as ecosystem functions; all other response variables are ecosystem services11.Source data",
+ "w": 1800,
+ "h": 1552
+}

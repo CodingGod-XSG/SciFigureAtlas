@@ -1,0 +1,41 @@
+{
+ "id": "MY552EF3EDRLI",
+ "title": "Study area, its climatology, and evaluation of the model outputs",
+ "types": [
+  "1002",
+  "0903"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "River & Basin",
+  "Streamflow",
+  "Machine Learning"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Thin and ephemeral snow shapes melt and runoff dynamics in the Peruvian Andes",
+ "authors": "Fyffe CL, Potter E, Miles E, Shaw TE, McCarthy M, Orr A, Loarte E, Medina K, Fatichi S, Hellström R, Baraer M, Mateo E, Cochachin A, Westoby M, Pellicciotti F, et al",
+ "url": "https://doi.org/10.1038/s43247-025-02379-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4250BB",
+  "#AC956A",
+  "#69C2F0",
+  "#D1CA88",
+  "#F0DEAC",
+  "#33598C",
+  "#A2ABEC",
+  "#F60C10"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Study area, its climatology, and evaluation of the model outputs. a Upper Rio Santa catchment and its topography, including the hydrological (red dots) and meteorological stations (yellow dots) used in this study (AG is Artesonraju Glacier, CG is Cuchillacocha Glacier, and SG is Shallap Glacier). The inset map shows the location of the catchment in Peru. Glacier (blue) and debris cover (grey) areas are from ref. 66, lake areas (turquoise) were provided by INAIGEM, and the digital elevation model is an ALOS PALSAR from 2000. b Modelled monthly averaged meteorological conditions and discharge (Q, yellow line) for the catchment, including near-surface air temperature (purple line), precipitation (Pr., dark blue bars for rain and light blue bars for snow), and incoming shortwave radiation (INSW, red line). Conditions are an average over the 2008-2018 modelling period. c Comparison of modelled (2015-2018, red dashes) and remote sensing (2015-2019, blue dashes) derived altitudinal glacier mass balance profile for the entire catchment. The dashed lines are the average mass balance for all the cells in each 100 m elevation band. The shading for the model results (pink) represents +/− the standard deviation of the mass balance per elevation band, whereas the shading for the remote sensing data (light blue) represents the uncertainty of the average. d Comparison of monthly averaged snowline elevations between MODIS (blue lines) and the model (red lines), calculated using an approach following Meier67. Modelled cells are defined as snow-covered when the snow water equivalent is > 10 mm w.e., with the error bars representing when this is varied from >1 mm w.e. (minimum) to >20 mm w.e. (maximum). The MODIS error bars represent the snowline derived using alternate Normalised Differenc",
+ "w": 1800,
+ "h": 1842
+}

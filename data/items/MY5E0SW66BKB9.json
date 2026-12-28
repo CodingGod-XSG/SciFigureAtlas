@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SW66BKB9",
+ "title": "Probability for a positive sea‐level tendency under different emission pathways",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Carbon & Emissions",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Predicting marsh vulnerability to sea-level rise using Holocene relative sea-level data",
+ "authors": "Horton BP, Shennan I, Bradley SL, Cahill N, Kirwan M, Kopp RE, Shaw TA",
+ "url": "https://doi.org/10.1038/s41467-018-05080-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9E1F4",
+  "#A50E15",
+  "#EF3B2C",
+  "#FB6A4A",
+  "#026638",
+  "#67010D",
+  "#CB181D",
+  "#FCBBA1"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Probability for a positive sea‐level tendency under different emission pathways. Maps of selected locations in Great Britain showing the year of probability P > 0.8 for a positive sea‐level tendency under a high‐emission Representative Concentration Pathway (RCP) 8.5 and b low‐emission RCP 2.6 pathways. Current areas of tidal marshes (in green) following ref. 51. Tilbury and Islay are highlighted (black dots in circles)",
+ "w": 1800,
+ "h": 1363
+}

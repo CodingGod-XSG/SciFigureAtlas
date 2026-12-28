@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SV68222U",
+ "title": "Temperature sensitivity of riverine SO42− yield (flux normalized to catchment area)",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "River & Basin",
+  "Snow & Ice"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Temperature sensitivity of the mineral permafrost feedback at the continental scale",
+ "authors": "Walsh EV, Hilton RG, Tank SE, Amos E",
+ "url": "https://doi.org/10.1126/sciadv.adq4893",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#640339",
+  "#F36303",
+  "#40AFA3",
+  "#F3BA03",
+  "#BD0C31",
+  "#2E3960",
+  "#336C90",
+  "#96BB62"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "Temperature sensitivity of riverine SO42− yield (flux normalized to catchment area).(A) All rivers with WRTDS (Weighted Regressions on Time, Discharge, and Season) modeled flux data and (B) close-up of the Mackenzie above Tsiigehtchic dataset. Exponential function (solid lines) and 95% confidence interval (dashed lines) are drawn for rivers where the relationship is statistically significant (P < 0.05). Error bars show the standard error on annual SO42− yield estimates when larger than the point size. See table S1 for locations and site codes.",
+ "w": 1800,
+ "h": 1305
+}

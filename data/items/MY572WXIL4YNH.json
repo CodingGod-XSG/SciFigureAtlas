@@ -1,0 +1,38 @@
+{
+ "id": "MY572WXIL4YNH",
+ "title": "Maximum SLR contribution of the GrIS after warming and subsequent cooling for two different convergence times",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Snow & Ice"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Overshooting the critical threshold for the Greenland ice sheet",
+ "authors": "Bochow N, Poltronieri A, Robinson A, Montoya M, Rypdal M, Boers N",
+ "url": "https://doi.org/10.1038/s41586-023-06503-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3E4785",
+  "#CCE0A4",
+  "#ABD36F",
+  "#1BA57B",
+  "#78CA50",
+  "#41BF61",
+  "#297D85",
+  "#44246D"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Maximum SLR contribution of the GrIS after warming and subsequent cooling for two different convergence times. a, Maximum SLR contribution of the GrIS for PISM-dEBM, for 1,000 years convergence time. Different warming rates are applied for 100 years, followed by various cooling rates for a convergence time of 1,000 years. The temperature is kept constant afterwards for another 100 kyr. b, Same as a but for Yelmo-REMBO. c,d, Same as a,b, respectively, but for a convergence time of 10,000 years. The maximum SLR contribution shows a clear dependence on the overshoot temperature. White regions indicate a present-day-like ice sheet, green–blue regions mark intermediate states and purple corresponds to the near-ice-free state. The grey lines correspond to the scenarios for which the overshoot temperature equals the convergence temperature.",
+ "w": 1800,
+ "h": 1842
+}

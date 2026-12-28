@@ -1,0 +1,41 @@
+{
+ "id": "MY5AYEOCB21PD",
+ "title": "Determinants of evaporative isotopic enrichment of global lakes",
+ "types": [
+  "0203",
+  "0905"
+ ],
+ "topics": [
+  "River & Basin",
+  "Evapotranspiration",
+  "Vegetation & Ecosystem",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Stable isotopes in global lakes integrate catchment and climatic controls on evaporation",
+ "authors": "Vystavna Y, Harjung A, Monteiro LR, Matiatos I, Wassenaar LI",
+ "url": "https://doi.org/10.1038/s41467-021-27569-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7C99B",
+  "#FECED5",
+  "#B1665C",
+  "#8ABD8F",
+  "#4A3D35",
+  "#99C6CD",
+  "#61907E",
+  "#F2D87C"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Determinants of evaporative isotopic enrichment of global lakes. Random forest model results for variables that control the evaporative enrichment in lakes (ΔL-Pδ18O) with respect to climatic zone (a) and lake size (b). Model accuracy was tested using the Mean Decrease Accuracy (MSE, %) and the Mean Decrease Gini (IncNodPur, y-axis). Environmental variables used in the random forest model: Bowen ratio (BR, dimensionless), evapotranspiration (ET, mm), forest coverage in the catchment (Forest, %), groundwater table (GWtab, cm), catchment limnicity (Limn, %), latent heat fluxes (LHF, W/m2), precipitation amount (P, mm), relative humidity (RH, %), lake surface area (Sarea, km2), sensitive heat fluxes (SHF, W/m2), snow coverage in the catchment (Snow, %), solar radiation (S, kJ/m2), air temperature (T, °C), vapor saturation (V, kPa) and wind speed (W, m/s). Model performance by zone and lake size (R2) is presented as % in the legend. Variable importance is indicated by the arrow direction.",
+ "w": 1800,
+ "h": 945
+}

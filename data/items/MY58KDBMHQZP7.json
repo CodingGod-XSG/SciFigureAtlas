@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDBMHQZP7",
+ "title": "The time series of GMSL and individual contributors after 2005",
+ "types": [
+  "0301"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Improved closure of the global mean sea level budget from observational advances since 1960",
+ "authors": "Zheng H, Cheng L, Dangendorf S, Meyssignac B, Barnoud A, Trenberth KE, Fasullo JT, Abraham J",
+ "url": "https://doi.org/10.1126/sciadv.aea0652",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DD7F8B",
+  "#F0B74A",
+  "#60ACDF",
+  "#82B6DB",
+  "#E8A9B1",
+  "#ADD4EE",
+  "#DFAA68",
+  "#F8DFB0"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "The time series of GMSL and individual contributors after 2005.The time series of GMSL as observed by satellite altimetry (A); global mean barystatic sea level based on GRACE/GRACE-FO, satellite laser ranging, L2024, and the component sum in this study (B); global mean thermosteric sea level from different gridded products (C); and the residual between GMSL and sum of contributions (D). The time series are corrected for the mean seasonal cycle relative to 2005–2015. The shadings represent a 90% confidence interval in this study.",
+ "w": 1800,
+ "h": 1078
+}

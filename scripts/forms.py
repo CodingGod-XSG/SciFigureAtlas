@@ -1,0 +1,15 @@
+"""Rebuild the two issue forms from data/taxonomy.json (run after changing the taxonomy)."""
+import json
+from pathlib import Path
+R = Path(__file__).resolve().parent.parent; T = json.loads((R/'data/taxonomy.json').read_text(encoding='utf-8')); q = lambda s: json.dumps(s, ensure_ascii=False)
+types = [f'{c} {n[0]}' for c, n in T['types'].items()]; topics = list(T['topics'])
+def inp(kind, i, label, desc='', req=False, **k): return f'  - type: {kind}\n    id: {i}\n    attributes:\n      label: {q(label)}\n' + (f'      description: {q(desc)}\n' if desc else '') + ''.join(f'      {a}: {q(b)}\n' for a, b in k.items()) + (f'    validations:\n      required: true\n' if req else '')
+def dd(i, label, opts, multi, req, desc=''): return inp('dropdown', i, label, desc, multiple=multi, options=opts) + ('    validations:\n      required: true\n' if req else '')
+add = f'name: Add a figure\ndescription: Share a figure worth learning from. It appears on the site after an automatic licence check.\ntitle: "Add: "\nlabels: ["add-figure"]\nbody:\n' + ''.join([
+ inp('textarea', 'image', 'Figure image', 'Drag the image here and wait for the upload to finish. Up to 6 images from the same paper.', True), dd('origin', 'Where is it from?', ['A published paper (CC BY)', 'My own work, which I release under CC BY 4.0'], False, True),
+ inp('input', 'link', 'Paper link', 'DOI or arXiv address. Title, authors, journal and licence are looked up from it.', placeholder='https://doi.org/10.1038/...'), inp('input', 'number', 'Figure number', placeholder='2'), dd('type', 'Chart type', types, True, True), dd('topic', 'Topic', topics, True, False),
+ inp('input', 'title', 'Figure title', 'A short description of what the figure shows.'), inp('input', 'author', 'Your name as author', 'Only for your own work.'), inp('textarea', 'why', 'Why it is worth copying', 'Layout, colours, how it handles uncertainty: whatever caught your eye.'), inp('textarea', 'caption', 'Original caption'),
+ '  - type: checkboxes\n    id: ok\n    attributes:\n      label: "Check before sending"\n      options:\n        - label: "The figure is CC BY or CC0, and its caption does not credit photos, maps or artwork to someone else."\n          required: true\n'])
+edit = f'name: Edit or remove a figure\ndescription: Correct the title, chart type or topic, add a comment, or ask for a figure to be removed.\ntitle: "Edit "\nlabels: ["edit-figure"]\nbody:\n' + ''.join([
+ inp('input', 'figure_id', 'Figure id', 'Filled in when you come from the site.', True), dd('action', 'What should happen?', ['Change the details below', 'Remove the figure'], False, True), inp('input', 'title', 'Figure title', 'Leave a field empty to keep it as it is.'), dd('type', 'Chart type', types, True, False), dd('topic', 'Topic', topics, True, False), inp('textarea', 'why', 'Why it is worth copying')])
+D = R/'.github/ISSUE_TEMPLATE'; D.mkdir(parents=True, exist_ok=True); (D/'add-figure.yml').write_text(add, encoding='utf-8'); (D/'edit-figure.yml').write_text(edit, encoding='utf-8'); (D/'config.yml').write_text('blank_issues_enabled: true\n', encoding='utf-8'); print('forms written')

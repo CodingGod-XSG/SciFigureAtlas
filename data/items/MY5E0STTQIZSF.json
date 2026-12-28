@@ -1,0 +1,37 @@
+{
+ "id": "MY5E0STTQIZSF",
+ "title": "Conceptual model of the ancient resurfacing of southern Utopia Planitia of Mars",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Layered subsurface in Utopia Basin of Mars revealed by Zhurong rover radar",
+ "authors": "Li C, Zheng Y, Wang X, Zhang J, Wang Y, Chen L, Zhang L, Zhao P, Liu Y, Lv W, Liu Y, Zhao X, Hao J, Sun W, Liu X, Jia B, Li J, Lan H, Fa W, Pan Y, Wu F",
+ "url": "https://doi.org/10.1038/s41586-022-05147-5",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8F7358",
+  "#6AC4E8",
+  "#AF8E73",
+  "#C9AB8C",
+  "#4E98A4",
+  "#6D5136",
+  "#01AAC5",
+  "#335F71"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Conceptual model of the ancient resurfacing of southern Utopia Planitia of Mars.a, During the Late Hesperian to Early Amazonian a catastrophic flood event occurred, leading to the formation of a fining-upwards sequence of conglomerate deposits as the flood discharge subsided, corresponding to the upper VBF. Scale bar, 20 m. b, A resurfacing event probably associated with a transient flood, or long-term reworking by weathering or repeated impacts, occurred in the Amazonian, resulting in a fining-upwards sequence with relatively smaller boulders and cobbles atop the consolidated older sediments. c, The subsequent loss of water to high latitudes resulting from the modern high obliquity of Mars led to the formation of the dry near-surface regolith and dominantly aeolian deposition/erosion processes at present.",
+ "w": 1800,
+ "h": 888
+}

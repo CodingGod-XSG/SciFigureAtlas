@@ -1,0 +1,38 @@
+{
+ "id": "MY54H878KQX6R",
+ "title": "Permafrost temperature and rate of change near the depth of zero annual amplitude",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Permafrost is warming at a global scale",
+ "authors": "Biskaborn BK, Smith SL, Noetzli J, Matthes H, Vieira G, Streletskiy DA, Schoeneich P, Romanovsky VE, Lewkowicz AG, Abramov A, Allard M, Boike J, Cable WL, Chris, et al",
+ "url": "https://doi.org/10.1038/s41467-018-08240-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D8B2EC",
+  "#B8DEF4",
+  "#B500F2",
+  "#F9A601",
+  "#2B59F5",
+  "#32B8F8",
+  "#F06401",
+  "#97E302"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Permafrost temperature and rate of change near the depth of zero annual amplitude. a, b Mean annual ground temperatures for 2014–2016 in the Northern Hemisphere and Antarctica, n = 129 boreholes. c, d Decadal change rate of permafrost temperature from 2007 to 2016, n = 123 boreholes (Eq. 3). Changes within the average measurement accuracy of ~±0.1 °C are coded in green. Continuous permafrost zone (>90% coverage); discontinuous permafrost zones (<90% coverage). Permafrost zones are derived from the International Permafrost Association (IPA) map46. World Borders data are derived from http://thematicmapping.org/downloads/world_borders.php and licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+ "w": 1800,
+ "h": 1244
+}

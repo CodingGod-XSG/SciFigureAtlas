@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYEJV9T9M6",
+ "title": "Evolution of ice volume in individual Antarctic basins",
+ "types": [
+  "0504",
+  "0305"
+ ],
+ "topics": [
+  "River & Basin",
+  "Paleoclimate"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Sequence of abrupt transitions in Antarctic drainage basins before and during the Mid-Pleistocene Transition",
+ "authors": "Wirths C, Hermant A, Stepanek C, Stocker TF, Sutter JCR",
+ "url": "https://doi.org/10.1038/s41467-025-65375-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#919E56",
+  "#AAC674",
+  "#ADAEE5",
+  "#E1A3B3",
+  "#C265A1",
+  "#BDD68E",
+  "#C45657",
+  "#847637"
+ ],
+ "hues": [
+  "green",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Evolution of ice volume in individual Antarctic basins. a Climate index against time (left column) and distribution (right column). Grounded ice volume (left column) of all six model configurations for the b Wilkes, c Amery, d Dronning Maud, e Thwaites, f Ronne, and (g) Ross basin. Average phase space distribution of the grounded ice volume (middle column) of all six model configurations as well as the phase space trajectory for Config. 1 (see Table 1). Distribution of simulated grounded ice volume and type of dynamical behavior during the past 3 Ma (right column). Dashed lines in the right column indicate the mean grounded ice volume at the end of the simulation.",
+ "w": 1800,
+ "h": 1588
+}

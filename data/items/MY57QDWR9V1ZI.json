@@ -1,0 +1,38 @@
+{
+ "id": "MY57QDWR9V1ZI",
+ "title": "Cloud radiative and precipitative effects synergistically explain the sensitivity of gross primary productivity (GPP) to cloud fraction (CF)",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Machine Learning",
+  "Precipitation"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Hydroclimate shapes photosynthetic sensitivity to cloud cover across global terrestrial ecosystems",
+ "authors": "Luo H, Bastos A, Reichstein M, Duveiller G, Kretzschmar J, Quaas J",
+ "url": "https://doi.org/10.1038/s41467-026-69480-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4870B1",
+  "#384A9E",
+  "#77A5CE",
+  "#5E8CC0",
+  "#91BCDB",
+  "#AFD6EA",
+  "#E7352F",
+  "#B10C27"
+ ],
+ "hues": [
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Cloud radiative and precipitative effects synergistically explain the sensitivity of gross primary productivity (GPP) to cloud fraction (CF).a Scatter plot showing the variation in GPP*-to-CF* sensitivity as a linear function of the difference between partial sensitivity of GPP* to standardized precipitation amount (PA*) (βPA) and GPP* to standardized surface incoming shortwave radiation (SWin*) (βSWin), represented as (βPA − βSWin) (Eq. 9 and “Methods”). The data are obtained from daily measurements at FLUXNET, with CF matched from the nearest grid of the European Centre for Medium-Range Weather Forecasts (ECMWF) fifth-generation reanalysis (ERA5). The size of each scatter point represents the length of the data record at each site, with larger points indicating longer measurement periods. Different colors are used to distinguish between different ranges of measurement durations. b As in (a) but with density plot across vegetation grids using 8-daily GPP from FLUXCOM-RS, CF from the moderate resolution imaging spectroradiometer (MODIS) onboard Terra, PA from the Global Precipitation Measurement (GPM) Integrated Multi-satellitE Retrievals for GPM (IMERG), and photosynthetically active radiation (PAR) from the Clouds and the Earth’s Radiant Energy System (CERES). The partial sensitivity of GPP* to PAR* (βPAR) is used instead of βSWin. The color bar shows the Gaussian kernel density estimate. The analysis in (b) is based on the periods between 2001 and 2020. In both (a, b), the linear regressions are represented by the black lines, with the texts displaying the slope of the linear fit, correlation coefficient (R), and P-value from a Student’s t test. The 1:1 line in each subplot is marked with a gray dotted line. The asterisk (*) indicates that the data have been standard",
+ "w": 1800,
+ "h": 713
+}

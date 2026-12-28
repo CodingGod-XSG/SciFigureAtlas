@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDF9QYN30",
+ "title": "Conceptual model of aged and modern carbon pathways to Lakes",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2026,
+ "paper": "Millennial-aged peat carbon outgassed by large humic lakes in the Congo Basin",
+ "authors": "Drake TW, Hemingway JD, Barthel M, de Clippele A, Haghipour N, Wabakanghanzi JN, Van Oost K, Six J",
+ "url": "https://doi.org/10.1038/s41561-026-01924-3",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3E6282",
+  "#5286AB",
+  "#273E01",
+  "#39B549",
+  "#F7B03F",
+  "#4A8A18",
+  "#075932",
+  "#86B96C"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Conceptual model of aged and modern carbon pathways to Lakes. This schematic illustrates potential microbial processes generating CO2 from two distinct sources. Pathways originating from the ancient peat carbon stock are shown in yellow (F14C ~0.4), while pathways from the modern surface forest vegetation are in green (F14C ~1.0). The arrows also indicate relative transport speed: straight arrows represent faster pathways (for example, surface flow) while wavy arrows represent slower pathways (for example, subsurface flow). The figure displays three potential pathways for aged CO2 generation from peat: (1) aerobic respiration, (2) methanogenesis (producing aged CO2 and methane (CH4)) and (3) the oxidation of the aged CH4 derived from methanogenesis. This aged CO2 is transported to the lake, where it mixes with modern CO2 produced from (1) the aerobic respiration of modern forest-derived OC. The lake then acts as a ‘chimney’, releasing this mixed pool of aged and modern CO2 via outgassing and riverine export.",
+ "w": 1601,
+ "h": 1063
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY6CV7IBW2WPM",
+ "title": "The prevalence of different comorbidities across income settings and the proportion of SARS-CoV-2 infections co-occurring with them",
+ "types": [
+  "1002",
+  "0402",
+  "0601"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Science",
+ "year": 2020,
+ "paper": "The impact of COVID-19 and strategies for mitigation and suppression in low- and middle-income countries",
+ "authors": "Walker PGT, Whittaker C, Watson OJ, Baguelin M, Winskill P, Hamlet A, Djafaara BA, Cucunubá Z, Olivera Mesa D, Green W, Thompson H, Nayagam S, Ainslie KEC, Bhat, et al",
+ "url": "https://doi.org/10.1126/science.abc0035",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F16E54",
+  "#6C2B7E",
+  "#F9C089",
+  "#A7337C",
+  "#F6A471",
+  "#FBEEC3",
+  "#CD416E",
+  "#C42E26"
+ ],
+ "hues": [
+  "red",
+  "purple",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "The prevalence of different comorbidities across income settings and the proportion of SARS-CoV-2 infections co-occurring with them. The age distribution of comorbidities relevant as modifiers of COVID-19 disease severity was extracted from Global Burden of Disease 2017 estimates (12) and integrated with estimates of the predicted age distribution of infection in an unmitigated pandemic scenario. For (A) cardiovascular disease (CVD), (B) chronic obstructive pulmonary disease (COPD), (C) diabetes, (D) HIV/AIDS, (E) malnutrition, and (F) tuberculosis, the left heatmap shows the age distribution of these comorbidities across different income settings, expressed as the proportion of the population in that income setting that has the comorbidity. The bar charts (colored according to age group) show the number of infections per 1000 population that co-occur with the respective comorbidity.",
+ "w": 1800,
+ "h": 1285
+}

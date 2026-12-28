@@ -1,0 +1,39 @@
+{
+ "id": "MY572WXXI1QDF",
+ "title": "Yield deficits as a function of heat and moisture import anomalies from ocean, upwind land and local land",
+ "types": [
+  "0202"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Atmosphere & Circulation",
+  "Ocean"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2023,
+ "paper": "Land-atmosphere feedbacks contribute to crop failure in global rainfed breadbaskets",
+ "authors": "Li H, Keune J, Smessaert F, Nieto R, Gimeno L, Miralles DG",
+ "url": "https://doi.org/10.1038/s41612-023-00375-6",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#0F836C",
+  "#A25F19",
+  "#D3BD8A",
+  "#D7DAA9",
+  "#B29B61",
+  "#94894E",
+  "#AE793C",
+  "#479C85"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Yield deficits as a function of heat and moisture import anomalies from ocean, upwind land and local land. Each column describes one possible origin: ocean (a–d), upwind land (e–h) and local (i–l). Each row illustrates one of the four crop types: maize (a, e, i), wheat (b, f, j), soybean (c, g, k) and rice (d, h, l). Heat import anomalies (Himport′, %) from each origin are shown on the x-axis and moisture import anomalies (Pimport′, %) on the y-axis of each plot. Contours illustrate two-dimensional probability densities and the points indicate the centre of gravity of the distributions, as estimated with crop-loss-weighted Gaussian kernels55. Green points and contours are based on all events from energy-limited breadbaskets (EL; Ep/P < 1.0); brown points and contours are based on all events from water-limited breadbaskets (WL; Ep/P > 1.0). Each subplot is further subdivided into four quadrants indicating either positive or negative moisture and heat import anomalies. The brown and green numbers in each quadrant refer to the percentage of all events from water- and energy-limited breadbaskets located in the corresponding quadrant. Note that axes are cropped to [−50,50] (x-axis) and [−50,50] (y-axis) for visualization purposes.",
+ "w": 1800,
+ "h": 1798
+}

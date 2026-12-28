@@ -1,0 +1,38 @@
+{
+ "id": "MY572WWO1JBR4",
+ "title": "Climatic and edaphic variables that affect soil gross N transformation rates globally",
+ "types": [
+  "0803"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Food",
+ "year": 2023,
+ "paper": "Expanding agroforestry can increase nitrate retention and mitigate the global impact of a leaky nitrogen cycle in croplands",
+ "authors": "Elrys AS, Uwiragiye Y, Zhang Y, Abdel-Fattah MK, Chen ZX, Zhang HM, Meng L, Wang J, Zhu TB, Cheng Y, Zhang JB, Cai ZC, Chang SX, Müller C",
+ "url": "https://doi.org/10.1038/s43016-022-00657-x",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#00A500",
+  "#FED557",
+  "#FFEC9C",
+  "#A5C8E8",
+  "#FFF0C2",
+  "#00D3FE",
+  "#017001",
+  "#FEC71D"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Climatic and edaphic variables that affect soil gross N transformation rates globally. a, SEM revealing the influences of MAP, MAT, soil pH, soil total N and soil C/N ratio on gross N transformation rates (GNM, INH4, INO3, GAN, GHN and DNRA) and net NH4+ and NO3− production. The black and red arrows indicate significant positive and negative relationships, respectively, where the significance level was set at α = 0.05. *P< 0.05; **P < 0.01; ***P < 0.001, based on two-tailed tests. The values beside the arrows are standardized coefficients. R2 refers to the proportion of the variance explained by endogenous variables. b,c, Model-averaged importance of the predictors of the effect of the variable on the ratios of GAN to INH4 (b) and soil NO3− to NH4+ (c). The importance is based on the sum of Akaike weights derived from the model selection process using Akaike’s information criterion corrected for small samples. The cut-off is set at 0.8 (dashed line) to differentiate between important and unimportant predictors. Source data",
+ "w": 1800,
+ "h": 991
+}

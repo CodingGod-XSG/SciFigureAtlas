@@ -1,0 +1,38 @@
+{
+ "id": "MY572XA19YKAN",
+ "title": "Climate change impacts will be more severe for plant species used by people",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Climate Projection"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "The forest of knowledge under global change",
+ "authors": "Cámara-Leret R, Roehrdanz PR, Bascompte J",
+ "url": "https://doi.org/10.1038/s41586-026-10741-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5AAFA1",
+  "#CC9F53",
+  "#EDE4B5",
+  "#48927F",
+  "#945C15",
+  "#D7BA86",
+  "#23645D",
+  "#98D4BC"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Climate change impacts will be more severe for plant species used by people. a–h, Baseline (a,e) and future change predictions (b–d,f–h) in the spatial distribution of utilized (a–d) and non-utilized (e–h) plant species richness. Future change predictions show the median across five GCMs for the period 2060–2080 and three SSPs: SSP1–2.6, a policy scenario that achieves climate targets by mid-century (b,f); SSP3–7.0, a scenario with minimal action on climate (c,g); and SSP5–8.5, a worst-case no-policy scenario with no action on climate mitigation (d,h). Plant range models selected for mapping had a minimum of 20 unique occurrence records after cleaning and spatial thinning and a continuous Boyce index value > 0.5.",
+ "w": 1800,
+ "h": 892
+}

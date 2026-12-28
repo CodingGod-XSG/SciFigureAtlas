@@ -1,0 +1,37 @@
+{
+ "id": "MY5ELZP87E7AF",
+ "title": "Relative abundance of significantly discriminating OTUs (P < 0.001) identified using Simper",
+ "types": [
+  "0602"
+ ],
+ "topics": [
+  "Geology & Tectonics"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "The sponge microbiome within the greater coral reef microbial metacommunity",
+ "authors": "Cleary DFR, Swierts T, Coelho FJRC, Polónia ARM, Huang YM, Ferreira MRS, Putchakarn S, Carvalheiro L, van der Ent E, Ueng JP, Gomes NCM, de Voogd NJ",
+ "url": "https://doi.org/10.1038/s41467-019-09537-8",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FA9A9A",
+  "#2078B3",
+  "#6B3E99",
+  "#FEFE9A",
+  "#FF7F01",
+  "#B2DF8A",
+  "#A7C6E5",
+  "#FCBE6E"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Relative abundance of significantly discriminating OTUs (P < 0.001) identified using Simper. Symbols are colour-coded according to prokaryote phylum. Codes on the x-axis represent algae (Alg), chitons (Cht), stony corals (Cor), sea cucumber gut (HlG), sea cucumber mantle (HlX), sediment (Sed), sponge denizens (Den), nudibranch gut (NdG), nudibranch mantle (NdX), flatworms (Plt), soft corals (Sft), sponges (Spo), sea urchins (Urc) and seawater (Wat). The circle size of the OTU is proportional to the mean percentage of sequences per biotope as indicated by the symbol legend in the bottom right corner of the figure. The y-axis shows the OTU id number. The y-axis numbers have been colour coded for the proteobacterial OTUs to identify class assignment; red: JTB23, blue: Gammaproteobacteria, green: Epsilonproteobacteria, orange: Betaproteobacteria and purple: Alphaproteobacteria. Source data are provided as a Source Data file",
+ "w": 1800,
+ "h": 1867
+}

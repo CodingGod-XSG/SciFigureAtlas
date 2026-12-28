@@ -1,0 +1,39 @@
+{
+ "id": "MY58KDDF1V5BK",
+ "title": "Population exposure to the historical 100-year river flood (keeping population constant at 2010 level) downstream of dams",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Flood",
+  "Reservoir & Dam",
+  "Urban & Population",
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Role of dams in reducing global flood exposure under climate change",
+ "authors": "Boulange J, Hanasaki N, Yamazaki D, Pokhrel Y",
+ "url": "https://doi.org/10.1038/s41467-020-20704-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F96A4B",
+  "#6BACD4",
+  "#A41118",
+  "#0B529B",
+  "#EEB2A9",
+  "#D18989",
+  "#B44A4E",
+  "#4776AA"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Population exposure to the historical 100-year river flood (keeping population constant at 2010 level) downstream of dams. a 5-year moving averages of the population living below dams exposed to the historical 100-year river flood for historical (grey line) and future simulations for 2 RCPs and experiments (colour lines). The uncertainty range represent the spread among GCMs. b The 95th and 5th range (whiskers), median (horizontal lines in each bar), and 1st and 3rd quartiles (height of box) and individual mean values among GCMs (markers) of the population exposed to the historical 100-year flood for grid-cells located below dams over the 2070–2099 period.",
+ "w": 1800,
+ "h": 725
+}

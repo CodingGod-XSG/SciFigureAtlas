@@ -1,0 +1,35 @@
+{
+ "id": "MY572X5OXQQUA",
+ "title": "Model-based simulations of Late Tang Dynasty supply network properties",
+ "types": [
+  "0802"
+ ],
+ "topics": [],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Hydroclimatic instability accelerated the socio-political decline of the Tang Dynasty in northern China",
+ "authors": "Kempf M, Depaermentier MLC, Spengler Iii RN, Frachetti MD, Chen F, Luterbacher J, Xoplaki E, Büntgen U",
+ "url": "https://doi.org/10.1038/s43247-025-03038-x",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A42690",
+  "#C84978",
+  "#E06D60",
+  "#95C4EB",
+  "#F1E0A3",
+  "#770AA1",
+  "#F1A655",
+  "#2A0A8E"
+ ],
+ "hues": [
+  "purple",
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Model-based simulations of Late Tang Dynasty supply network properties. Upper panel: accumulative intensity for 53 climatically weighted network bins. Middle panel: travel time for each connection in the 53 bins in hours. Lower panel: IDW (Inverse Distance Weighting) interpolation of the accumulative network vulnerability to drought and flooding events across the bins.",
+ "w": 1800,
+ "h": 2233
+}

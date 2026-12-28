@@ -1,0 +1,37 @@
+{
+ "id": "MY552ED03FAUJ",
+ "title": "Fluoride in groundwater",
+ "types": [
+  "0101"
+ ],
+ "topics": [
+  "Groundwater"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global analysis and prediction of fluoride in groundwater",
+ "authors": "Podgorski J, Berg M",
+ "url": "https://doi.org/10.1038/s41467-022-31940-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5AB4A4",
+  "#329C8C",
+  "#89CDAD",
+  "#0C8874",
+  "#9ED489",
+  "#BBDD5E",
+  "#E2DA28",
+  "#226055"
+ ],
+ "hues": [
+  "teal",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Fluoride in groundwater. a Probability of naturally occurring fluoride in groundwater exceeding the WHO drinking water guideline of 1.5 mg/L. The map was developed by applying the final random forest model to the 12 most statistically important predictor variables. Panel b shows the fluoride data points (n = 402,452) used in analysis and modeling. Closer views of the global map are given for the western U.S. and Mexico (c), eastern South America (d), the southern half of Africa (e), and western South Asia (f). The data sources are listed in Supplementary Table 1 and a large-scale map of the fluoride points is shown in Supplementary Fig. 1 along with large-scale versions of the prediction map focused on each continent in Supplementary Figs. 3–8.",
+ "w": 1800,
+ "h": 1429
+}

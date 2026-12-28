@@ -1,0 +1,37 @@
+{
+ "id": "MY572X8QQKJOK",
+ "title": "Reasons for crossing a systemic transition in the Amazon forest system",
+ "types": [
+  "0203"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Deforestation-induced drying lowers Amazon climate threshold",
+ "authors": "Wunderling N, Sakschewski B, Rockström J, Flores BM, Hirota M, Staal A",
+ "url": "https://doi.org/10.1038/s41586-026-10456-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EB6F62",
+  "#4D0102",
+  "#8ECE86",
+  "#983F3B",
+  "#F0CA6E",
+  "#9D675A",
+  "#F9E59B",
+  "#BD5648"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Reasons for crossing a systemic transition in the Amazon forest system. a, Transitioned area (size of the circle; as a percentage of the entire Amazon basin) across all investigated global warming scenarios dependent on MAP and MCWD without deforestation. The thick red line separates low transition risks from high transition risks in the two-dimensional plane of MAP and MCWD. The colour of the circle depicts the global warming level. b, Transition reason across all investigated emission scenarios without deforestation. The pie chart shows the three transition reasons: MAP, MCWD and network effects (cascading transitions). The inset shows the locations where cascading transitions are the dominant reason for transitioning. c,d, The same analysis of transitioned area (c) and transition reason (d) as in a and b, but including deforestation. The dashed circle in c denotes the average deforested area across all plotted global warming scenarios.",
+ "w": 1800,
+ "h": 1292
+}

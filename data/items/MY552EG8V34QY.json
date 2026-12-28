@@ -1,0 +1,40 @@
+{
+ "id": "MY552EG8V34QY",
+ "title": "Hydrogeologic cross sections of eight regional aquifer systems",
+ "types": [
+  "1001",
+  "0705"
+ ],
+ "topics": [
+  "Groundwater",
+  "Water Quality & Sediment",
+  "Water Resources",
+  "Sea Level & Coast"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Widespread aquifer depressurization after a century of intensive groundwater use in USA",
+ "authors": "Hilton A, Jasechko S",
+ "url": "https://doi.org/10.1126/sciadv.adh2992",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9FBED1",
+  "#422511",
+  "#085542",
+  "#7694A6",
+  "#557585",
+  "#315B5F",
+  "#D7C1A7"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Hydrogeologic cross sections of eight regional aquifer systems. These aquifer systems exemplify a diverse array of lithologies, including carbonate and volcanic rocks, as well as sedimentary aquifers and aquitards. (A) The Columbia Plateau Regional Aquifer System is a basaltic aquifer system overlain by a surficial aquifer unit. (B) The Dakota Aquifer System consists of clastic and carbonate sedimentary rocks overlying endogenous bedrock. (C) The North Atlantic Coastal Plain Aquifer System is a multilayered sedimentary aquifer system overlying bedrock. (D) The Floridan Aquifer System consists of carbonate aquifers with confining and semiconfining sedimentary units. (E) The Mississippi Embayment Regional Aquifer System is characterized by an alluvial surficial aquifer overlying layered clastic sedimentary aquifers and aquitards. (F) The Houston-Galveston Area—within the broader Gulf Coast Regional Aquifer System—consists of layered clastic sedimentary formations that include confining fine-grained sediments. (G) The Roswell Artesian Basin is a carbonate aquifer system overlain by an alluvial aquifer. (H) The Central Valley is an unconsolidated clastic aquifer, where lenses of fine-grained sediments act as local or regional aquitards. Cross sections (A to H) are based on descriptions and figures presented in (24, 85–91). We acknowledge M. GebreEgziabher for help digitizing many of the hydrogeologic cross sections. See section S1 for detailed descriptions of hydrostratigraphy; see figs. S1 to S8 for enlarged versions of each cross section.",
+ "w": 1800,
+ "h": 1518
+}

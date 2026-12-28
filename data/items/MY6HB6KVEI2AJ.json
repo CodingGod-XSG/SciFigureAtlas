@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6KVEI2AJ",
+ "title": "An overview of the NeuroBench algorithm track software architecture",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "The neurobench framework for benchmarking neuromorphic computing algorithms and systems",
+ "authors": "Yik J, Van den Berghe K, den Blanken D, Bouhadjar Y, Fabre M, Hueber P, Ke W, Khoei MA, Kleyko D, Pacik-Nelson N, Pierro A, Stratmann P, Sun PV, Tang G, Wang S,, et al",
+ "url": "https://doi.org/10.1038/s41467-025-56739-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FBE5CC",
+  "#CC0202",
+  "#6BA84F",
+  "#E6943E",
+  "#DB7171",
+  "#D45454",
+  "#D13838",
+  "#D78C8C"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "green"
+ ],
+ "best": 1,
+ "caption": "An overview of the NeuroBench algorithm track software architecture. Users input their model to benchmark and define the task composed of data, processors, accumulators and metrics. These are taken by the benchmark harness runtime to automatically generate benchmark metric results.",
+ "w": 1800,
+ "h": 1001
+}

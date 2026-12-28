@@ -1,0 +1,37 @@
+{
+ "id": "MY5F72NEFMOBO",
+ "title": "Landscape and seascape relationships of ecosystem functional groups",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "A function-based typology for Earth's ecosystems",
+ "authors": "Keith DA, Ferrer-Paris JR, Nicholson E, Bishop MJ, Polidoro BA, Ramirez-Llodra E, Tozer MG, Nel JL, Mac Nally R, Gregr EJ, Watermeyer KE, Essl F, Faber-Langendo, et al",
+ "url": "https://doi.org/10.1038/s41586-022-05318-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AECDEE",
+  "#0D8636",
+  "#E08044",
+  "#7FCCDA",
+  "#0A63C9",
+  "#03AAAC",
+  "#F1B3A2",
+  "#42B5C8"
+ ],
+ "hues": [
+  "teal",
+  "blue",
+  "orange"
+ ],
+ "best": 2,
+ "caption": "Landscape and seascape relationships of ecosystem functional groups. Left, a sample of ecosystem functional groups (EFGs) from the Global Ecosystem Typology distributed across a hypothetical tropical landscape and seascape. Right, the total number of ecosystem functional groups (coloured boxes) within each realm and functional biome listed (the ecosystem functional groups illustrated on the left are represented by white dots). Multidimensional environmental gradients—three examples are shown: temperature, intensity of human use and light and nutrient availability—influence the strength and spatial expression of ecological drivers (resources, ambient environment, disturbance regimes, biotic interactions and human activity) across landscapes and seascapes, and therefore the spatial relationships of ecosystem types.",
+ "w": 1800,
+ "h": 2034
+}

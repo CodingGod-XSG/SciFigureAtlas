@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDEL2W6DA",
+ "title": "The integrated assessment framework of this study",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The global power sector's low-carbon transition may enhance sustainable development goal achievement",
+ "authors": "Peng K, Feng K, Chen B, Shan Y, Zhang N, Wang P, Fang K, Fang K, Bai Y, Zou X, Wei W, Geng X, Zhang Y, Li J",
+ "url": "https://doi.org/10.1038/s41467-023-38987-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8CBAC",
+  "#F2AD22",
+  "#AF1834",
+  "#0C5682",
+  "#F22F2D",
+  "#18AADC",
+  "#DD7A29",
+  "#51AF32"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "The integrated assessment framework of this study. An integrated assessment framework is designed to examine the direct and supply chain effects of power transitions throughout the world on the achievement of regional and global SDGs from 2015 to 2100. This framework includes three main modules: a base module, a scenario module and an SDG simulation module.",
+ "w": 1200,
+ "h": 2400
+}

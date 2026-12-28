@@ -1,0 +1,31 @@
+{
+ "id": "MY5DB7VYXYTB9",
+ "title": "Variations in extracellular polymeric substance carbon (EPS-C) and its contribution to soil organic carbon (EPS-C/SOC) across different bedrock and land use types",
+ "types": [
+  "0501"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Continental-scale drivers of soil microbial extracellular polymeric substances",
+ "authors": "Shi K, Zheng Q, Wang B, Noll L, Zhang S, Hu Y, Ruan H, Wanek W",
+ "url": "https://doi.org/10.1038/s41467-026-70068-0",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8CD2C6",
+  "#FFFFB2",
+  "#FFA500"
+ ],
+ "hues": [
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Variations in extracellular polymeric substance carbon (EPS-C) and its contribution to soil organic carbon (EPS-C/SOC) across different bedrock and land use types. a Box plots of EPS-C in soils from different bedrock types. b Box plots of EPS-C in soils from different land use types. c Box plots of EPS-C/SOC ratio in soils from different bedrock types. d Box plots of EPS-C/SOC ratio in soils from different land use types. Individual data points are displayed as dots with jitter to show distribution. Boxes show the median (middle line), 25th and 75th percentiles (interquartile range), and whiskers represent the 5th and 95th percentiles. Significant differences between groups are indicated on the plot. *p < 0.05, **p < 0.01, ***p < 0.001, NS p > 0.05.",
+ "w": 1800,
+ "h": 1477
+}

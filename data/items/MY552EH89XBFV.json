@@ -1,0 +1,36 @@
+{
+ "id": "MY552EH89XBFV",
+ "title": "of the nanoparticle concentration gradient to the initial growth and survival of new particles at sites across the globe",
+ "types": [
+  "1001",
+  "0405"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "The key role of nanoparticle concentration gradient in aerosol initial growth",
+ "authors": "Cai R, Li X, Li Y, Blichner S, Stolzenburg D, Zha Q, Cai J, Nie W, Yan C, Huang DD, Wang Z, Wu J, Yin R, Sarnela N, Huang W, Tuovinen S, Holm S, Ahonen L, Yao L, et al",
+ "url": "https://doi.org/10.1038/s41467-026-70082-2",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFD14C",
+  "#E74E45",
+  "#66A0D8",
+  "#A0BCDA",
+  "#FDF0C5",
+  "#F1B197",
+  "#C1AC81",
+  "#56748F"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "of the nanoparticle concentration gradient to the initial growth and survival of new particles at sites across the globe. Importance: The pie chart shows the average contribution determined using measured vapor concentration and condensation sink at every site. The inner ring of the pie chart shows the contributions of different mechanisms to sub-3 nm particle growth rate using the measured oxygenated organic molecules (OOMs) and sulfuric acid at seven sites17,21,47–49. The outer ring and label show the fraction of NPF-produced cloud condensation nuclei (CCNNPF, evaluated by the number concentration of 100-nm particles) that would be scavenged without the nanoparticle concentration gradient (NCG), e.g., 95% indicates that the NCG increases the survival probability by a factor of 20. The global map shows the spatial distribution of scavenging aerosols characterized by the condensation sink simulated using NorESM275.",
+ "w": 1800,
+ "h": 1245
+}

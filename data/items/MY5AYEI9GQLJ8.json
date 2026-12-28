@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEI9GQLJ8",
+ "title": "The size of riverine floodplains as a percentage of the total NUTS3-area",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Flood",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Flood insurance is a driver of population growth in European floodplains",
+ "authors": "Tesselaar M, Botzen WJW, Tiggeloven T, Aerts JCJH",
+ "url": "https://doi.org/10.1038/s41467-023-43229-8",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFFF66",
+  "#DAEC66",
+  "#B7DA66",
+  "#92C667",
+  "#6DB667",
+  "#4B9F62",
+  "#269065",
+  "#017B62"
+ ],
+ "hues": [
+  "green",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "The size of riverine floodplains as a percentage of the total NUTS3-area. Dark green colours indicate that a region predominantly consists of floodplains. Regions shown in light green colours have only a small share of their territories consisting of floodplains, or have no floodplains at all.",
+ "w": 1516,
+ "h": 1429
+}

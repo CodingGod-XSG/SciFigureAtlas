@@ -1,0 +1,35 @@
+{
+ "id": "MY6HB6IH01XOT",
+ "title": "Flow chart of the major steps involved in compiling the IBCAO 5.0 grid",
+ "types": [
+  "0701"
+ ],
+ "topics": [],
+ "venue": "Scientific Data",
+ "year": 2024,
+ "paper": "The International Bathymetric Chart of the Arctic Ocean Version 5.0",
+ "authors": "Jakobsson M, Mohammad R, Karlsson M, Salas-Romero S, Vacek F, Heinze F, Bringensparr C, Castro CF, Johnson P, Kinney J, Cardigos S, Bogonko M, Accettella D, Amb, et al",
+ "url": "https://doi.org/10.1038/s41597-024-04278-w",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DD6663",
+  "#F05927",
+  "#4DB2BE",
+  "#F39948",
+  "#1077B0",
+  "#EF9E87",
+  "#EFBFB1",
+  "#41A155"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Flow chart of the major steps involved in compiling the IBCAO 5.0 grid. The orange headings correspond to sections within Methods describing the main compilation procedures. AWS: Amazon Web Services; TID: Type Identification; SID: Source Identification.",
+ "w": 1800,
+ "h": 1743
+}

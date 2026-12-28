@@ -1,0 +1,35 @@
+{
+ "id": "MY5F72M0IZBWZ",
+ "title": "Glacial lake distribution and changes in the Third Pole",
+ "types": [
+  "1001"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Enhanced glacial lake activity threatens numerous communities and infrastructure in the Third Pole",
+ "authors": "Zhang T, Wang W, An B, Wei L",
+ "url": "https://doi.org/10.1038/s41467-023-44123-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B9BEF1",
+  "#7E95DD",
+  "#FEFEBD",
+  "#6084CA",
+  "#98AAF1",
+  "#3763B7",
+  "#C7E6FF",
+  "#0BCAD7"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Glacial lake distribution and changes in the Third Pole.a Maps highlighting the glacial lake expansion rate between 2018 and 2022. The pie charts with different colors and sizes illustrate the number and types of glacial lakes based on the Global Terrestrial Network for Glaciers (GTN-G) regions. The histograms present the frequency of the glacial lakes in terms of their size (b) and elevation (c). The smoothed density distribution of the area change rate for all of the glacial lakes and lakes with detectable changes (error > change area) in 2018–2022 (d) and 1990–2018 (e).",
+ "w": 1800,
+ "h": 1489
+}

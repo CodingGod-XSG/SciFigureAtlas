@@ -1,0 +1,36 @@
+{
+ "id": "MY552EG0EN33Y",
+ "title": "The IceNet model. IceNet receives 50 monthly averaged climate variables as input (Supplementary Table 2), centred on the North Pole",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Seasonal Arctic sea ice forecasting with probabilistic deep learning",
+ "authors": "Andersson TR, Hosking JS, Pérez-Ortiz M, Paige B, Elliott A, Russell C, Law S, Jones DC, Wilkinson J, Phillips T, Byrne J, Tietsche S, Sarojini BB, Blanchard-Wr, et al",
+ "url": "https://doi.org/10.1038/s41467-021-25257-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#08306B",
+  "#B4B4FE",
+  "#A3D1A3",
+  "#8D9ED8",
+  "#007FBE",
+  "#669F5D",
+  "#686EAD",
+  "#0A213C"
+ ],
+ "hues": [
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "The IceNet model. IceNet receives 50 monthly averaged climate variables as input (Supplementary Table 2), centred on the North Pole. IceNet, a deep learning U-Net model, receives these inputs and processes them through a series of convolutional blocks with batch normalisation (Supplementary Table 1). The number to the left of the convolutional blocks denotes the number of feature maps in each convolutional layer, while the number beneath denotes the feature map resolution. IceNet’s outputs are forecasts of three sea ice concentration (SIC) classes (SIC ≤ 15%, 15% < SIC < 80%, and SIC ≥ 80%) for the following 6 months in the form of discrete probability distributions at each grid cell. The latter two ice class probabilities are summed to obtain the sea ice probability, p = P(SIC > 15%).",
+ "w": 1800,
+ "h": 612
+}

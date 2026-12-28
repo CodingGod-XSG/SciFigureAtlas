@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBU5DBIAS",
+ "title": "Sustainability behaviour",
+ "types": [
+  "0801"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "The alignment of companies' sustainability behavior and emissions with global climate targets",
+ "authors": "Cenci S, Burato M, Rei M, Zollo M",
+ "url": "https://doi.org/10.1038/s41467-023-43116-2",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#586E87",
+  "#F2A45A",
+  "#58C6F9",
+  "#FCCB98",
+  "#E37856",
+  "#CDD45A",
+  "#4A92C4",
+  "#8ECBE2"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Sustainability behaviour. Panel a provides a summary view of the distribution of the sustainability initiatives. The panel shows the Sankey diagram of the behavioural matrix (Supplementary Fig. S7). Each line in the diagram represents an activity implemented to meet one of the environment-related SDGs. The SDGs on the right-hand side are coloured based on the most prevalent actions. The thickness of each activity is proportional to the relative representation of the activity in the population. The panel illustrates that most activities are changes of assets in place and modification of procedures implemented to align the company with SDGs 7 and 12. Panel b and c show the sustainability effort by sector, i.e., the number of occurrences of a particular activity (or SDG) divided by the total number of activities (or SDGs) in the sector. Overall, the figure provides an overview of the activities that companies implement to lower their emissions.",
+ "w": 1800,
+ "h": 2057
+}

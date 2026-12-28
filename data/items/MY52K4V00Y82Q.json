@@ -1,0 +1,38 @@
+{
+ "id": "MY52K4V00Y82Q",
+ "title": "Spatiotemporal patterns of heating demand and per capita building emissions, 2013-2017",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "The vicious cycle of extreme cold and global disparities in heating-related carbon emissions",
+ "authors": "Gu X, Chen T, Chandel T, Liu X, Alvarez RM, Sovacool BK, Debnath R",
+ "url": "https://doi.org/10.1038/s41467-026-79147-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5AC8C8",
+  "#ACE3E3",
+  "#BA66AC",
+  "#ACABD1",
+  "#5C93B7",
+  "#3F4C95",
+  "#7AA4C2",
+  "#85D1D3"
+ ],
+ "hues": [
+  "blue",
+  "teal",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Spatiotemporal patterns of heating demand and per capita building emissions, 2013-2017.a A bivariate map of average combustion-related building emissions per capita and population-weighted heating degree days (HDDs) at the subnational level. b Time series of monthly average combustion-related building emissions per capita for each country or region. c Time series of monthly population-weighted HDDs for each country or region. Emissions are expressed in tonnes of carbon dioxide (tCO2) per capita. Notes: Country and region abbreviations denote the European Union (EU), United Kingdom (UK), and United States (US). Subnational regions with zero HDDs throughout the study period are excluded to focus on thermally active zones. Base map administrative boundaries are sourced from the Global Data Lab (GDL) under the MIT License (GDL Shapefiles, version 4, https://globaldatalab.org/). The time axis in (b) should be interpreted using the date labels in (c).",
+ "w": 1800,
+ "h": 1798
+}

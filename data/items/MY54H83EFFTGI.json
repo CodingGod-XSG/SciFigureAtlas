@@ -1,0 +1,38 @@
+{
+ "id": "MY54H83EFFTGI",
+ "title": "Difference in population falling below sea level following 1 m RSLR between the commonly assumed and measured sea-level height",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Urban & Population"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Sea level much higher than assumed in most coastal hazard assessments",
+ "authors": "Seeger K, Minderhoud PSJ",
+ "url": "https://doi.org/10.1038/s41586-026-10196-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8C2AB",
+  "#8A0D24",
+  "#B0182B",
+  "#5C061B",
+  "#FDD87B",
+  "#AECDE6",
+  "#C74D46",
+  "#DC8267"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Difference in population falling below sea level following 1 m RSLR between the commonly assumed and measured sea-level height. Meta-analysis showing the impact of the most-frequently observed errors in existing coastal hazard assessments, that is, omitting or improper alignment of measured coastal sea level to land elevation, using modern, globally available DEMs (CoastalDEM v.2.1 (ref. 40), FABDEM v.1.0 (ref. 41), GLL-DTM v.2 (ref. 42) and DeltaDTM v.1 (ref. 43)). Properly referencing coastal elevation from geoid to local MSL increases global population exposure estimates from 44.0–108.4 million to 102.8–132.2 million people below sea level following 1 m RSLR (that is, by 12–67%). Population estimates are based on WorldPop 2020 (ref. 52) and do not account for future population change. The largest population exposure increase, that is, by 13–96%, is observed in Southeast Asia, where 32.1–46.9 million people (of which 5.0–9.3 million currently already reside below sea level) fall below sea level following 1 m RSLR. All statistics are computed for the respective spatial resolution of the DEMs. Colour outlines and grey-shaded areas indicate the regions and subregions used (Supplementary Fig. 8). All data related to this figure are included in Supplementary Data 3. The results were visualized using QGIS v.3.28.6 and shapefiles from ref. 51 (Open Government Licence v.3.0) and icons modified from Font Awesome Free v.7.1.0 (CC-BY 4.0; https://creativecommons.org/licenses/by/4.0/).",
+ "w": 1800,
+ "h": 878
+}

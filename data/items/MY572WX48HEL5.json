@@ -1,0 +1,40 @@
+{
+ "id": "MY572WX48HEL5",
+ "title": "Location of Lake Chala and other palaeoclimate archives in relation to present-day and projected future climatology over the African continent and adjacent oceans",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Paleoclimate",
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2023,
+ "paper": "Reversed Holocene temperature-moisture relationship in the Horn of Africa",
+ "authors": "Baxter AJ, Verschuren D, Peterse F, Miralles DG, Martin-Jones CM, Maitituerdi A, Van der Meeren T, Van Daele M, Lane CS, Haug GH, Olago DO, Sinninghe Damsté JS, et al",
+ "url": "https://doi.org/10.1038/s41586-023-06272-5",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7EADC3",
+  "#AA1E37",
+  "#B65659",
+  "#F5E8C3",
+  "#DAA9A4",
+  "#C67D7A",
+  "#F7AD46",
+  "#97BDDA"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Location of Lake Chala and other palaeoclimate archives in relation to present-day and projected future climatology over the African continent and adjacent oceans. a, Blue and red hues on the continents show the correlation between annual effective moisture (P − E) and annual temperature (T) in observational data over the period 1980–2021 (Methods), all downscaled to 0.25° resolution for visualization purposes. Correlations with absolute values exceeding 0.4 are statistically significant (P < 0.01). Mean SSTs50 exceeding 23 °C (grey) delineate the tropics. The black and grey dashed lines represent the approximate positions of the ITCZ and CAB in January and July, respectively, and the blue arrows show the dominant seasonal wind directions associated with the respective monsoon systems. The area in eastern Africa delineated with a yellow line is the Horn of Africa region fully dependent on Indian Ocean moisture9. The black dots labelled 1–13 are the locations of lake-based temperature records used to derive a 25-kyr eastern African ensemble reconstruction (1–7), selected SST records from the western Indian Ocean (8–10), a pollen-based temperature record from southeastern Africa (11; all shown in Extended Data Fig. 4) and pollen-based continental moisture records from western tropical Africa (12 and 13)35,36. b, Changes in T (°C), P (mm day−1) and P − E (mm day−1) by the end of the twenty-first century (2081–2100 versus 1995–2014) over the African continent and adjacent oceans, as simulated by the CMIP6 model ensemble under the SSP5-8.5 emissions scenario51.",
+ "w": 1800,
+ "h": 1135
+}

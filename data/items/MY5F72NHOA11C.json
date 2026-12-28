@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72NHOA11C",
+ "title": "Global distributions of intrinsic soil carbon turnover times",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Projected soil carbon loss with warming in constrained Earth system models",
+ "authors": "Ren S, Wang T, Guenet B, Liu D, Cao Y, Ding J, Smith P, Piao S",
+ "url": "https://doi.org/10.1038/s41467-023-44433-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A7CDDA",
+  "#F9D17F",
+  "#FAB256",
+  "#FBE5B4",
+  "#7CA2D6",
+  "#F68841",
+  "#399962",
+  "#6CBFA0"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Global distributions of intrinsic soil carbon turnover times. a, d, g Observation-derived intrinsic soil carbon turnover times (τi) at 1 m depth that are upscaled from 374 data points at 15 °C using the machine learning model for Cfast (a), Cslow (d) and Cpassive (g), respectively. b, e, h Standard deviations of global soil τi estimates derived from different combinations of data sets. c, f, i Latitudinal profiles of soil τi, aggregated at 0.5° latitudinal resolution. The black and red lines indicate observation-derived and ESMs-averaged soil τi, respectively. The pink dashed lines are soil τi specified in each model (Supplementary Table 2). The red shading represents the standard deviation. The x-axis data in c, f, i are log-transformed.",
+ "w": 1800,
+ "h": 1502
+}

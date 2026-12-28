@@ -1,0 +1,35 @@
+{
+ "id": "MY5346YK7UEOX",
+ "title": "Proportion of deviance explained and effect size of each predictor variable in model averaging analyses based on GAMMs",
+ "types": [
+  "0403",
+  "0602"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Biological invasions facilitate zoonotic disease emergences",
+ "authors": "Zhang L, Rohr J, Cui R, Xin Y, Han L, Yang X, Gu S, Du Y, Liang J, Wang X, Wu Z, Hao Q, Liu X",
+ "url": "https://doi.org/10.1038/s41467-022-29378-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FAB216",
+  "#66BE64",
+  "#3B79BE",
+  "#FBCD6A",
+  "#FDEAC1",
+  "#88CC86",
+  "#FCDD99"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Proportion of deviance explained and effect size of each predictor variable in model averaging analyses based on GAMMs.Columns represent individual models and rows represent predictor variables, with smoothing function knot value = 10. Shown in bold are the variables that appear in all five of the most highly supported models in panel A and that have model-averaged 95% confidence intervals that do not overlap zero in panel B. The circle size in panel A represents the proportion of deviance explained by each predictor and any blanks indicate that the predictor is not included in the model. The panel B represents mean effect sizes with 95% confidence intervals of different predictor variables explaining the number of zoonosis events worldwide (n = 10,473, Supplementary Data 4).",
+ "w": 1800,
+ "h": 1811
+}

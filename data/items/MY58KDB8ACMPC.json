@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDB8ACMPC",
+ "title": "Global composite of the first three ICA components derived from all non-static WorldTensor variables (2015), mapped to RGB",
+ "types": [
+  "0105"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A harmonised dataset for Earth system foundation models",
+ "authors": "Rodriguez-Pardo C, Tavoni M",
+ "url": "https://doi.org/10.1038/s41597-026-07913-w",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D195A8",
+  "#C76BCB",
+  "#E3DD44",
+  "#4FBE8F",
+  "#40ADDA",
+  "#746FDD",
+  "#24E6AD",
+  "#E419CE"
+ ],
+ "hues": [
+  "purple",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Global composite of the first three ICA components derived from all non-static WorldTensor variables (2015), mapped to RGB. Distinct colours correspond to coherent eco-climatic regimes, confirming that cross-domain variables jointly capture geographically meaningful structure without supervision.",
+ "w": 1451,
+ "h": 750
+}

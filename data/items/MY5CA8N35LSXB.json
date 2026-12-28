@@ -1,0 +1,35 @@
+{
+ "id": "MY5CA8N35LSXB",
+ "title": "Correlated shifts in airborne eDNA composition reveal temporal assemblages",
+ "types": [
+  "0804"
+ ],
+ "topics": [],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Airborne eDNA captures three decades of ecosystem biodiversity",
+ "authors": "Sullivan AR, Karlsson E, Svensson D, Brindefalk B, Villegas JA, Mikko A, Bellieny D, Siddique AB, Johansson AM, Grahn H, Sundell D, Norman A, Esseen PA, Sjödin, et al",
+ "url": "https://doi.org/10.1038/s41467-025-67676-7",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7CBA90",
+  "#E4D18F",
+  "#90B4D1",
+  "#F3A1A9",
+  "#54A679",
+  "#1E8686",
+  "#235876",
+  "#DCBF5A"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Correlated shifts in airborne eDNA composition reveal temporal assemblages. A Hierarchical clustering of the 2739 genera into 17 temporal clusters by their pairwise log-ratio covariances; stacked bars indicate kingdom membership and the heatmap shows median log-ratio transformed eDNA abundances for calendar weeks 21–41 (increasing from dark blue to bright yellow). Cluster sizes are approximately proportional to their taxon richness, but note that the largest clusters were reduced in size for display. B Taxonomic composition of the clusters from kingdom to order. Protists contain eukaryotes lacking a kingdom classification. Numbered boxes show representative genera for each cluster. Taxonomic groups comprising ≥ 5% of the dataset or a cluster are shown; ribbon and box heights are roughly proportional to rank relative abundances, but the lowest ranks are shown as ties for display. Organism illustrations by Thomas Ågren.",
+ "w": 1800,
+ "h": 1410
+}

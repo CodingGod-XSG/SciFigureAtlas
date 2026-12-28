@@ -1,0 +1,37 @@
+{
+ "id": "MY54H84TKFHGE",
+ "title": "Skill of global MHW forecasts",
+ "types": [
+  "0102"
+ ],
+ "topics": [
+  "Ocean",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Global seasonal forecasts of marine heatwaves",
+ "authors": "Jacox MG, Alexander MA, Amaya D, Becker E, Bograd SJ, Brodie S, Hazen EL, Pozo Buil M, Tommasi D",
+ "url": "https://doi.org/10.1038/s41586-022-04573-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#CC8066",
+  "#D89E8B",
+  "#C26144",
+  "#E2BDB0",
+  "#B5402A",
+  "#6B1024",
+  "#A01E25",
+  "#A37668"
+ ],
+ "hues": [
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Skill of global MHW forecasts. Maps indicate MHW forecast skill, as measured using the SEDI, for the 73-member ensemble of forecasts obtained from six global climate forecast systems for the period 1991–2020. SEDI scores range from −1 (no skill) to 1 (perfect skill). Scores above (below) zero, indicated by grey contours, indicate skill better (worse) than chance, and skill that is significantly better than random forecasts at the 95% confidence level is indicated by black contours. MHW forecasts were initialized every month, with lead times up to 11.5 months; a subset of lead times is shown here. a–d, 1.5 months (a), 3.5 months (b), 6.5 months (c) and 10.5 months (d). Areas with permanent or seasonal sea ice coverage are masked in white.",
+ "w": 1800,
+ "h": 987
+}

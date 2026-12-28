@@ -1,0 +1,37 @@
+{
+ "id": "MY572X393O1GS",
+ "title": "Assessments of short-duration rainfall intensification in the Alps",
+ "types": [
+  "0505"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "npj Climate and Atmospheric Science",
+ "year": 2025,
+ "paper": "A 2°C warming can double the frequency of extreme summer downpours in the Alps",
+ "authors": "Peleg N, Koukoula M, Marra F",
+ "url": "https://doi.org/10.1038/s41612-025-01081-1",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEB3B3",
+  "#B8DBFD",
+  "#1589F9",
+  "#F40808",
+  "#51A6F4",
+  "#87C2F4",
+  "#EC3030",
+  "#EF5858"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Assessments of short-duration rainfall intensification in the Alps.Projected future return periods compared to current return periods under 1 °C (blue) and 3 °C (red) warming scenarios for (a) 10 min and (b) 1 h durations. Line thickness represents the elevation bands, from below 500 m (thin lines) to over 1500 m (thick lines). Changes in return periods over the Alps for 2 °C (red) warming scenarios are presented using star symbols, which represent averages across all elevations and stations in the region.",
+ "w": 1800,
+ "h": 787
+}

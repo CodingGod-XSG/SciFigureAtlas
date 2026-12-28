@@ -1,0 +1,37 @@
+{
+ "id": "MY572X0RE1JNN",
+ "title": "Examples of crevasse field extraction and evolution from ArcticDEM strips",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Increased crevassing across accelerating Greenland Ice Sheet margins",
+ "authors": "Chudley TR, Howat IM, King MD, MacKie EJ",
+ "url": "https://doi.org/10.1038/s41561-024-01636-6",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8B782B",
+  "#6C6322",
+  "#0E344D",
+  "#ECBBA6",
+  "#B68266",
+  "#A77D41",
+  "#CE9584",
+  "#57778E"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Examples of crevasse field extraction and evolution from ArcticDEM strips. a, A 500 × 500 m ArcticDEM sample of a crevassed surface, shaded from lowest (darkest) to highest (lightest) elevation. b, Sample following crevasse extraction, with a colour scale matching c and d. c, Crevasse depths at the head of Anorituup Kangerlua fjord from a 13 April 2016 ArcticDEM strip, overlaid onto a contemporaneous Worldview-1 image. Inset: location of Anorituup Kangerlua fjord (white box) within Greenland, with sectors as defined by ref. 50 coloured to match Figs. 2 and 3. d, Same as c, but for 15 July 2021 after sustained acceleration and retreat. Red box identifies regions of a and b. Panels c and d coordinates are in polar stereographic north (EPSG:3413).",
+ "w": 1800,
+ "h": 891
+}

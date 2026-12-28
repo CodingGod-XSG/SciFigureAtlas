@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEND7KSFI",
+ "title": "Benefits vs Costs at regional level",
+ "types": [
+  "0104"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Flood",
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Economic motivation for raising coastal flood defenses in Europe",
+ "authors": "Vousdoukas MI, Mentaschi L, Hinkel J, Ward PJ, Mongelli I, Ciscar JC, Feyen L",
+ "url": "https://doi.org/10.1038/s41467-020-15665-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3787BF",
+  "#0A3169",
+  "#0A4B98",
+  "#93C3DE",
+  "#64A6CE",
+  "#216FB0",
+  "#B8D6EA",
+  "#0A2547"
+ ],
+ "hues": [
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Benefits vs Costs at regional level. Expected benefit to cost ratios of raising coastal protection per NUTS2 region. Values are shown for two scenarios: Sustainability with RCP4.5 (a) and fossil fuel based development with RCP8.5 (b). Grey colours express areas where the maximum net present value is achieved with the current protection.",
+ "w": 1800,
+ "h": 727
+}

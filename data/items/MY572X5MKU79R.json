@@ -1,0 +1,38 @@
+{
+ "id": "MY572X5MKU79R",
+ "title": "Model-based simulation of land-use suitability during the late Tang Dynasty",
+ "types": [
+  "0802",
+  "0106"
+ ],
+ "topics": [
+  "Agriculture & Food"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Hydroclimatic instability accelerated the socio-political decline of the Tang Dynasty in northern China",
+ "authors": "Kempf M, Depaermentier MLC, Spengler Iii RN, Frachetti MD, Chen F, Luterbacher J, Xoplaki E, Büntgen U",
+ "url": "https://doi.org/10.1038/s43247-025-03038-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B2DA72",
+  "#CDE78C",
+  "#F7F4AF",
+  "#88C25E",
+  "#F6D98D",
+  "#52A848",
+  "#E1BB5B",
+  "#DF5C32"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Model-based simulation of land-use suitability during the late Tang Dynasty. Light green polygon refers to the Tang Dynasty crop production area82. Land-use potential are the accumulative scores of soil properties98,99, topography and climate variables91. The intensity corridors show the highest probability of transportation pathways towards each prefecture center. The bar plot shows the suitability score distribution in percent. Agricultural potential is generally above mean value of 0.5 across the late Tang Dynasty productivity zone (normalized standard scores from 0 to 1; reference period of the climate variables is 1980–2018 CE. Tang towns and prefecture data acquired from CHGIS104,105 (refer to Fig. 1 and Table S1 for site names; see Fig. S13 for data distribution in each prefecture and Fig. S14 for the entire catchment).",
+ "w": 1800,
+ "h": 1518
+}

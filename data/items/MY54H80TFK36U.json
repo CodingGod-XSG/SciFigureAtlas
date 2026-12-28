@@ -1,0 +1,38 @@
+{
+ "id": "MY54H80TFK36U",
+ "title": "Risk of heat mortality for São Paulo, Paris and Bangkok",
+ "types": [
+  "0505",
+  "1003"
+ ],
+ "topics": [
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Rapid increase in the risk of heat-related mortality",
+ "authors": "Lüthi S, Fairless C, Fischer EM, Scovronick N, Ben Armstrong, Coelho MSZS, Guo YL, Guo Y, Honda Y, Huber V, Kyselý J, Lavigne E, Royé D, Ryti N, Silva S, Urban, et al",
+ "url": "https://doi.org/10.1038/s41467-023-40599-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5D43A4",
+  "#7BA0C0",
+  "#892C4F",
+  "#C68B6F",
+  "#DBC74D",
+  "#453F7B",
+  "#1B1473",
+  "#EADCA2"
+ ],
+ "hues": [
+  "blue",
+  "yellow",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Risk of heat mortality for São Paulo, Paris and Bangkok. Risk of heat mortality for São Paulo (Brasil, a, d, g), Paris (France, b, e, h) and Bangkok (Thailand, c, f, i). a–c Relative risk of mortality relative to the location-specific minimum mortality temperatures reported as best linear unbiased predictions (BLUPs) with 95% confidence interval (shaded area). Vertical dotted lines show the log-linear extrapolation used for projections when future temperatures exceed current temperatures. Dashed vertical lines show present-day 99th percentile temperatures. d–f Impact exceedance frequency curves of annual heat mortality fractions for the observed years (black line, markers denote individual years), as well as the climate of 2000 (warming level of 0.7 °C), the climate of 2020 (warming level of 1.2 °C), 1.5 °C warming and 2 °C warming. The modelled impact exceedance frequency curves are reported as the median value over the five single-model initial-condition large ensembles (SMILEs). g–i Modelled magnitude of the annual heat mortality fraction from a 1-in-100 year season for different warming levels. Results are displayed for each SMILE (bars) including uncertainty estimates depicted with the 95% empirical confidence intervals accounting for the internal climate variability (inner whisker) and imprecision of the exposure-response associations (outer whisker). The black horizontal line denotes the median estimate for each global warming level.",
+ "w": 1800,
+ "h": 1649
+}

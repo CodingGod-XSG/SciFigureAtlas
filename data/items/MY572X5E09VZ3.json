@@ -1,0 +1,37 @@
+{
+ "id": "MY572X5E09VZ3",
+ "title": "Distribution of flux tower sites across artificial light intensity in North America and Europe",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2025,
+ "paper": "Widespread influence of artificial light at night on ecosystem metabolism",
+ "authors": "Johnston ASA, Kim J, Harris JA",
+ "url": "https://doi.org/10.1038/s41558-025-02481-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#864DA1",
+  "#35A1A6",
+  "#D6D733",
+  "#723392",
+  "#DCDC5B",
+  "#092935",
+  "#217B82",
+  "#533069"
+ ],
+ "hues": [
+  "purple",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Distribution of flux tower sites across artificial light intensity in North America and Europe. a,d, The location of 86 eddy covariance flux tower sites from FLUXNET2015 (symbols, colours indicate ALAN intensity according to DN (higher values represent greater luminance of light at night) (as in d) displayed over a harmonized global nighttime light map for 2012 (for visualization only) in North America (n = 34) (a) and Europe (n = 52) (d). b,e, The latitudinal distribution of sites with different ALAN intensities for North America (b) and for Europe (e), in 2° N intervals. c,f, The ALAN intensities of selected FLUXNET2015 sites, averaged across site years (the number of years with observational data per site), for North America (c) and Europe (f) according to DN with symbol size indicating number of site years (range: 1–20 years per site between 1992 and 2014, total site years in c is 211 and in f is 412). Basemaps in a and d were generated with QGIS using the harmonized global nighttime light dataset32 under a Creative Commons license CC BY 4.0.",
+ "w": 1800,
+ "h": 1051
+}

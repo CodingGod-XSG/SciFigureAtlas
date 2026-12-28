@@ -1,0 +1,38 @@
+{
+ "id": "MY54H86STP1L4",
+ "title": "Temporal patterns of oceanic indices and their influence on droughts and fires",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Precipitation",
+  "Drought",
+  "Ocean"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "21st Century drought-related fires counteract the decline of Amazon deforestation carbon emissions",
+ "authors": "Aragão LEOC, Anderson LO, Fonseca MG, Rosan TM, Vedovato LB, Wagner FH, Silva CVJ, Silva Junior CHL, Arai E, Aguiar AP, Barlow J, Berenguer E, Deeter MN, Doming, et al",
+ "url": "https://doi.org/10.1038/s41467-017-02771-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FF0000",
+  "#0070BF",
+  "#FDBBB6",
+  "#FE3C3A",
+  "#FD8A85",
+  "#4A98CF",
+  "#2885C8",
+  "#FE6160"
+ ],
+ "hues": [
+  "red",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Temporal patterns of oceanic indices and their influence on droughts and fires. Monthly anomalies of sea surface temperatures (SSTA) as measured by a the Multivariate El Niño index (MEI), b the Pacific Decadal Oscillation (PDO), c the Atlantic Multidecadal Oscillation (AMO). Rainfall anomalies (mm month−1) (d) and monthly cumulative water deficit (CWD) (mm month−1) (e) were calculated based on the monthly mean of all 0.25° grid cells from the Tropical Rainfall Measuring Mission (TRMM) within the limits of the Amazon biome inside the Brazilian Amazon. Fire anomalies (s.d.) (f), were calculated based on the monthly sum of all active fires detected within this geographical limit. Rainfall and fire anomalies were calculated as the departure from the 2003 to 2015 monthly averages, excluding drought years (2005, 2010 and 2015). Red and blue bars indicate respectively positive and negative anomalies for all variables, except rainfall, which is displayed with reverse colours. Shaded areas indicate drought years",
+ "w": 1800,
+ "h": 1472
+}

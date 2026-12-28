@@ -1,0 +1,37 @@
+{
+ "id": "MY54H83U1ZKV1",
+ "title": "Spatiotemporal distribution of floods and weather information in 1342 and 1343",
+ "types": [
+  "0103"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Cascading continental-scale floods across Europe in 1342-1343",
+ "authors": "Kiss A, Viglione A, Barriendos M, Enzi S, Bauch M, Decker K, Maughan N, Retsö D, Ogilvie A, Bertola M, Soens T, Elleder L, Brázdil R, Pribyl K, Parajka J, Telel, et al",
+ "url": "https://doi.org/10.1038/s41586-026-10888-8",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E5C1B6",
+  "#DE9D8A",
+  "#8A5109",
+  "#4899B1",
+  "#D6B364",
+  "#04675F",
+  "#F46D45",
+  "#AF916C"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Spatiotemporal distribution of floods and weather information in 1342 and 1343.a,b, Locations of reported flooding and the affected principal rivers. Ellipses, spatial coverage of the four main floods indicated by documentary evidence in 1342 (a) and 1343 (b). c,d, Locations of reported weather events in 1342 (c) and 1343 (d). Symbol type, flood causes and weather phenomena; colours, seasons; symbol size, event intensity. For details, see Supplementary Data 1a and 2a.",
+ "w": 1800,
+ "h": 1286
+}

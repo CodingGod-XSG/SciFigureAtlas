@@ -1,0 +1,39 @@
+{
+ "id": "MY5CA8LNVSYLQ",
+ "title": "Dominant drivers of retrogressive thaw slump (RTS) susceptibility",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Machine Learning",
+  "Snow & Ice",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Abrupt permafrost thaw drives exceptional carbon release across the Tibetan Plateau",
+ "authors": "Jia Y, Zhang C, Mu M, Du X, Song J, Wei Y, Ge Y, Li K, Liu H, Lei P, Peng X, Xia Z, Huang L, Liu R, Wangchuk S, Yang Y, Liu L, Mu C",
+ "url": "https://doi.org/10.1038/s41467-026-74850-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7CB5FC",
+  "#FCB86C",
+  "#B8D7FE",
+  "#2E909D",
+  "#FCB08E",
+  "#FDDCB6",
+  "#8CC2C3",
+  "#C8E9A0"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Dominant drivers of retrogressive thaw slump (RTS) susceptibility. a Relative importance of environmental variables (climate, topography, permafrost conditions, human activity and soil properties) controlling RTS susceptibility derived from the SHapley Additive exPlanations (SHAP) analysis. The horizontal bars represent the mean absolute SHAP values of each feature, corresponding to the upper x-axis and indicating the overall importance of each feature. Error bars indicate the standard deviation of the mean absolute SHAP values. The dots represent individual samples in the SHAP bee Swarm plot, with their positions along the lower x-axis showing the SHAP value contribution to the model output. Positive SHAP values indicate that the feature increases the predicted RTS susceptibility, whereas negative values indicate that the feature decreases the predicted RTS susceptibility. The color bar indicates the actual feature values of individual samples, with blue representing low values and red representing high values. Active layer thickness (ALT) denotes the thickness of the seasonally thawed layer above permafrost. b Spatial distribution of dominant driver categories. The co-driver category denotes regions where RTSs are jointly modulated by all five drivers. Inset bar charts show the area proportion governed by each dominant driver across different mountainous regions. c Violin plots depicting the probability density of RTS susceptibility per km2 across distinct dominant driver categories. Internal boxes indicate the median and interquartile ranges, with percentages representing the areal fraction corresponding to each driver.",
+ "w": 1800,
+ "h": 1742
+}

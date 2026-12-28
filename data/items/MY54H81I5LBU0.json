@@ -1,0 +1,38 @@
+{
+ "id": "MY54H81I5LBU0",
+ "title": "ENSO effects on winter precipitation",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Precipitation"
+ ],
+ "venue": "Nature Water",
+ "year": 2023,
+ "paper": "Orographic amplification of El Niño teleconnections on winter precipitation across the Intermountain West of North America",
+ "authors": "Stagge JH, Torbenson MCA, Sung K, Phillips B, Kingston DG",
+ "url": "https://doi.org/10.1038/s44221-023-00163-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A1DAD1",
+  "#D6AE7A",
+  "#F9E1BC",
+  "#6C4313",
+  "#E8D19D",
+  "#A993C2",
+  "#6EBCB1",
+  "#A36B25"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "ENSO effects on winter precipitation. a, The top row shows the ENSO variable isolated from the first three climatology variables in equation (1). The ENSO effect is presented as anomalies in logarithm space, as in the model (equation (1)). b, The bottom row shows the ENSO effect as precipitation anomalies (mm) from neutral ENSO conditions (MEI = 0). Brown colours represent drier than typical, while green represents wetter than typical. Each panel corresponds to an MEI value, ranging from left to right, showing strong La Niña to strong El Niño, with the label colour scheme corresponding to Fig. 3.",
+ "w": 1800,
+ "h": 1726
+}

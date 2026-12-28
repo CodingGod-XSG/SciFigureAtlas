@@ -1,0 +1,37 @@
+{
+ "id": "MY53MBXOI62PQ",
+ "title": "Difference between coastal sea-level height and most-used geoids across the globe",
+ "types": [
+  "0106"
+ ],
+ "topics": [
+  "Sea Level & Coast"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Sea level much higher than assumed in most coastal hazard assessments",
+ "authors": "Seeger K, Minderhoud PSJ",
+ "url": "https://doi.org/10.1038/s41586-026-10196-1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7B799",
+  "#E98E70",
+  "#FDDBC7",
+  "#65A4CC",
+  "#A7CFE3",
+  "#C04441",
+  "#322653",
+  "#B38175"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Difference between coastal sea-level height and most-used geoids across the globe. a–c, The still widely used Earth Gravitational Model 1996 (EGM96) shows large deviations from measured coastal sea level, here indicated by the latest available MDT44, especially profound at the regional scale. d–f, The more recent EGM2008 geoid model shows overall improvement over EGM96 and provides globally a slightly better approximation of local coastal sea level. In data-rich countries in the Global North, the global geoids represent coastal sea level relatively well (for example, Eastern United States, Northern Europe and Western Europe), whereas in the more data-sparse Global South, regions such as Latin America, East Africa and the Indo-Pacific, with Southeast Asia and Oceania as global hotspots, the geoids substantially underrepresent actual sea-surface height, ranging from several decimetres up to several metres locally. The vast majority of the evaluated literature assumed the geoid surface (0 m) to represent contemporary local MSL, thereby introducing the above discrepancy as error into their respective coastal hazard and SLR impact assessments. For visualization purposes, the spatial scale of the data shown was resampled to 1° using bilinear resampling, whereas all statistics are given at 90 m spatial resolution. The results were visualized using QGIS v.3.28.6 and shapefiles from ref. 51 (Open Government Licence v.3.0).",
+ "w": 1800,
+ "h": 1439
+}

@@ -1,0 +1,38 @@
+{
+ "id": "MY572WZQ6YYHQ",
+ "title": "Soil texture shapes the relative importance of VPD and soil moisture",
+ "types": [
+  "0601"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Soil Moisture"
+ ],
+ "venue": "Nature",
+ "year": 2024,
+ "paper": "Global influence of soil texture on ecosystem water limitation",
+ "authors": "Wankmüller FJP, Delval L, Lehmann P, Baur MJ, Cecere A, Wolf S, Or D, Javaux M, Carminati A",
+ "url": "https://doi.org/10.1038/s41586-024-08089-2",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#440556",
+  "#21998A",
+  "#FDE724",
+  "#4CBF6F",
+  "#472467",
+  "#444384",
+  "#35668D",
+  "#8AD24B"
+ ],
+ "hues": [
+  "purple",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Soil texture shapes the relative importance of VPD and soil moisture. a–d, Soil texture drives the relative importance of VPD versus the soil moisture (θ) limitation of ecosystem fluxes (that is, the downregulation of gc from its maximum gcmax) and involves implications of future climate on terrestrial ecosystems (Fig. 4). Ecosystems in fine-textured soils (that is, clays (b,d)) are expected to be comparatively more sensitive to VPD than those in coarse soils (that is, sands (a,c)), while ecosystems in coarse-textured soils are expected to be comparatively more sensitive to soil drying than in fine soils because critical soil water potentials (ψsoil) are more negative (note the 10-fold different x-axis limit in a,b), and the gc downregulation is more gradual (softer colour transitions), in fine- than in coarse-textured soils. e,f, The evaporative fraction (EF) from eddy covariance data shows different responses to the two environmental drivers, θ and VPD, for the two contrasting soil textures (sand (e) and clay (f) sites, median of five FN sites). The evaporative fraction declines in both soil textures within a narrow range of soil moisture, but more sharply and at lower absolute water contents in the sand sites than in the clay sites. The simulations of transpiration rate as a function of VPD and θ (red line) agree well with the observed decline in the evaporative fraction around θcrit. The inset plots show the median relative sensitivity of evaporative fraction to VPD and θ, confirming the stronger relative contribution of soil hydraulic limitation in coarse-textured compared to fine-textured soils.",
+ "w": 1800,
+ "h": 1624
+}

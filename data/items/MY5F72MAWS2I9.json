@@ -1,0 +1,39 @@
+{
+ "id": "MY5F72MAWS2I9",
+ "title": "Study area. a Present physiogeography with discussed sediment core locations",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Ocean",
+  "Water Quality & Sediment",
+  "Geology & Tectonics",
+  "Snow & Ice"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Nordic Seas polynyas and their role in preconditioning marine productivity during the Last Glacial Maximum",
+ "authors": "Knies J, Köseoğlu D, Rise L, Baeten N, Bellec VK, Bøe R, Klug M, Panieri G, Jernas PE, Belt ST",
+ "url": "https://doi.org/10.1038/s41467-018-06252-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#93B5CF",
+  "#595D9D",
+  "#7176B4",
+  "#6794A4",
+  "#B6AD76",
+  "#383F7D",
+  "#938950",
+  "#0D1251"
+ ],
+ "hues": [
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Study area. a Present physiogeography with discussed sediment core locations. The outline of maximum extent of the Late Weichselian ice sheet is indicated18. b Site location with detailed bathymetry and shaded relief map with core positions GS14-190-01PC/33-GC08 and available seismic (TOPAS) line shown in c. Distinct morphological features of the slope are visible. Maximum ice sheet limit is shown (beige line). c High-resolution seismic data (TOPAS). Glacial Debris Flows (GDF) are interbedded with glaciomarine sediments. GDFs are characterized by acoustically uniform, transparent seismic signatures. Inset (red rectangle) shows position of piston core GS14-190-01PC penetrating the package of acoustically stratified sediments. The upper 700 cm of the core penetration is marked (stippled white line)",
+ "w": 1800,
+ "h": 1588
+}

@@ -1,0 +1,36 @@
+{
+ "id": "MY552EGM1A9GD",
+ "title": "Noise-induced bistability in Arctic winter radiative regimes",
+ "types": [
+  "0904",
+  "0702"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Stochastic cloud fluctuations drive Arctic winter radiative bistability",
+ "authors": "Lim JS, Feingold G",
+ "url": "https://doi.org/10.1126/sciadv.aeh3823",
+ "fig": "Fig. 8",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2078B4",
+  "#E27BC3",
+  "#CA2A26",
+  "#018080",
+  "#7091AE",
+  "#9467BB",
+  "#18BDCF",
+  "#FF7F10"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Noise-induced bistability in Arctic winter radiative regimes. (A) Probability density, (B) effective drift a(x), and (C) state-dependent diffusion D(x) for observations (black) and six CMIP6 models (colored lines) at 3-hourly resolution (DJF 1998/1999–2013/2014). (D) Schematic illustrating how state-dependent stochastic forcing produces bimodal regimes in surface net longwave radiation. The effective potential Ueff(x) as a function of net longwave radiation FLW,net contains two stable wells corresponding to a clear-sky radiative state (left) and a cloudy radiative state (right). The clear state is characterized by thin or absent clouds and vanishingly low LWP, while the cloudy state corresponds to a thicker stratiform cloud layer with higher LWP. Between these regimes lies a transition region where cloud properties are highly variable. As a result, the system state (ball) undergoes random, noise-driven excursions that occasionally cross the barrier separating the two wells, producing intermittent transitions between clear and cloudy radiative regimes.",
+ "w": 1800,
+ "h": 1590
+}

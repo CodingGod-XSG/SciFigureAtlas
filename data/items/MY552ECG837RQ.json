@@ -1,0 +1,39 @@
+{
+ "id": "MY552ECG837RQ",
+ "title": "Characteristics of detected heatwaves",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Urban & Population",
+  "Climate Projection"
+ ],
+ "venue": "Nature Communications",
+ "year": 2021,
+ "paper": "Current and projected regional economic impacts of heatwaves in Europe",
+ "authors": "García-León D, Casanueva A, Standardi G, Burgstall A, Flouris AD, Nybo L",
+ "url": "https://doi.org/10.1038/s41467-021-26050-z",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A4DDEE",
+  "#E4966A",
+  "#C56153",
+  "#ECC298",
+  "#F8F6BD",
+  "#81394A",
+  "#8BB7C8",
+  "#60D3D5"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Characteristics of detected heatwaves. a Start date (left) and duration (in days, right) of the identified events at the regional level in the four years analysed, where N denotes the number of events identified each year. Grey-shaded areas in the left panel correspond to summer months (JJA). b Total area (as percentage of total number of regions) affected by detected heatwaves (TX90p criterion) in the four years studied. c Annual cumulative observed heat during heatwaves in outdoor environments*, as obtained from the sun version of WBGT. *A Wet Bulb Degree Day (WBDD) index was constructed based on the concept of Heating Degree Days (Spinoni et al., 2015) using a temperature threshold of 26 ºC.",
+ "w": 1800,
+ "h": 1184
+}

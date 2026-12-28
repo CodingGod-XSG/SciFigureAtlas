@@ -1,0 +1,35 @@
+{
+ "id": "MY6HY8VFQHFDE",
+ "title": "An illustration of the shifted window approach for computing self-attention in the proposed Swin Transformer architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "ICCV",
+ "year": 2021,
+ "paper": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+ "authors": "Ze Liu, Yutong Lin, Yue Cao, Han Hu, Yixuan Wei, Zheng Zhang, Stephen Lin, Baining Guo",
+ "url": "https://arxiv.org/abs/2103.14030",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8F0000",
+  "#A56B6A",
+  "#E6E5AE",
+  "#9E4E4D",
+  "#8D2F2F",
+  "#C4928A",
+  "#BF0505"
+ ],
+ "hues": [
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Figure 2. An illustration of the shifted window approach for computing self-attention in the proposed Swin Transformer architecture. In layer l (left), a regular window partitioning scheme is adopted, and self-attention is computed within each window. In the next layer l + 1 (right), the window partitioning is shifted, resulting in new windows. The self-attention computation in the new windows crosses the boundaries of the previous windows in layer l, providing connections among them.",
+ "w": 1537,
+ "h": 590
+}

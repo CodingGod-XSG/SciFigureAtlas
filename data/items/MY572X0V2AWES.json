@@ -1,0 +1,35 @@
+{
+ "id": "MY572X0V2AWES",
+ "title": "Chemostratigraphy and morphostratigraphy of a well-exposed mound",
+ "types": [
+  "0108"
+ ],
+ "topics": [],
+ "venue": "Nature Geoscience",
+ "year": 2025,
+ "paper": "Dichotomy retreat and aqueous alteration on Noachian Mars recorded in highland remnants",
+ "authors": "McNeil JD, Fawdon P, Balme MR, Coe AL, Cuadros J, Turner SMR",
+ "url": "https://doi.org/10.1038/s41561-024-01634-8",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCAE02",
+  "#B0A076",
+  "#94885B",
+  "#F60482",
+  "#FBD392",
+  "#3A5576",
+  "#5E779E",
+  "#FC7C03"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Chemostratigraphy and morphostratigraphy of a well-exposed mound. Three-dimensional Colour and Stereo Surface Imaging System74 (CaSSIS) near-infrared/pan/blue (NPB)/CTX DTM image of the mound, with individual morphostratigraphical units 1–3 illustrated in circles using HiRISE IRB and CaSSIS NPB images. To the right is a stratigraphical column derived from these units, with approximate elevations of unit and subunit boundaries indicated. The stratigraphy shows non-hydrated, mafic material at the base (unit 1), overlain by several hundred metres of saponite/ferrosaponite/nontronite-bearing strata (unit 2), in turn unconformably capped by a thin, non-hydrated mafic material (unit 3). The black lines above individual unit 2 spectra indicate an increasing ‘ferrous’ slope with stratigraphic depth. USGS reference spectra73 for nontronite (N; Nontronite_NG-1a), vermiculite (V; GDS13_Llano) and saponite (S; SapCa-1) are shown on the bottom right. Mound designated #5647 in the mound shapefile database12.",
+ "w": 1800,
+ "h": 1606
+}

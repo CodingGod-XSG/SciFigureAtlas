@@ -1,0 +1,39 @@
+{
+ "id": "MY572X34BS5PJ",
+ "title": "Changes in peak summer NDVI and NDMI in peat areas between the early (1985–1995) and late periods (2005–2015 for High Ar",
+ "types": [
+  "0503"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem",
+  "Precipitation"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Satellite data indicates recent Arctic peatland expansion with warming",
+ "authors": "Crichton KA, Anderson K, Fewster RE, Charman DJ, Garneau M, Väliranta M, Mleczko M, Handley JN, Hodson S, Parker RE, Swindles GT, Blaauw M, Gallego-Sala AV",
+ "url": "https://doi.org/10.1038/s43247-025-02375-1",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8F2B2",
+  "#8E61BA",
+  "#40A2A0",
+  "#253A8A",
+  "#7BB9BD",
+  "#B1CB50",
+  "#C5D97E",
+  "#CBC104"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Changes in peak summer NDVI and NDMI in peat areas between the early (1985–1995) and late periods (2005–2015 for High Arctic, 2010–2020 for Low Arctic), coloured by region. A Temperature and Precipitation for the study sites from ERA5 reanalysis data (Hersbach et al.63), showing mean annual values (Mean Annual Temperature, Mean Annual Precipitation) for the early (lighter shaded) and late (darker shaded) periods, and seasonal mean change between early and late periods for the region means (grouped in 3-months periods). B change in mean NDMI (moisture) and mean NDVI (productivity) between early and late periods. C changes in areal distribution of NDMI and NDVI in peat-areas, with inset graphic to aid interpretation of the figure.",
+ "w": 1800,
+ "h": 1226
+}

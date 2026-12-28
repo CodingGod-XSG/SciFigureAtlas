@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDBZL0Z1N",
+ "title": "Latitudinal trends in phytoplankton richness and selected environmental variables",
+ "types": [
+  "0902"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2019,
+ "paper": "Global pattern of phytoplankton diversity driven by temperature and environmental variability",
+ "authors": "Righetti D, Vogt M, Gruber N, Psomas A, Zimmermann NE",
+ "url": "https://doi.org/10.1126/sciadv.aau6253",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#D7A8AC",
+  "#3B528F",
+  "#1E2176",
+  "#E88D23",
+  "#5E70A2",
+  "#8193B7",
+  "#F4D4AC",
+  "#E41621"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Latitudinal trends in phytoplankton richness and selected environmental variables. (A) Annual mean of monthly species richness (black line) and sea temperature (red line). Shadings indicate the annual amplitude of monthly richness (gray) and temperature (red). (B) Departure of richness (black line) from the linear fit (see Fig. 2A) versus species turnover (blue line) by latitude. Shadings denote ±1 SD from Monte Carlo runs. (C) Net primary production (NPP; green), sea surface wind stress (orange), and mixed-layer depth (slate blue). Shadings indicate the annual amplitude (minimum to maximum of monthly patterns) for each variable.",
+ "w": 1800,
+ "h": 1060
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6KHJSMR0",
+ "title": "scLong, a scRNA-seq foundation model with one billion parameters pretrained on 48 million cells, captures long-range con",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "scLong: a billion-parameter foundation model for capturing long-range gene context in single-cell transcriptomics",
+ "authors": "Bai D, Mo S, Zhang R, Luo Y, Gao J, Yang JP, Wu Q, Rahmani H, Amariuta T, Grotjahn D, Zhong S, Lewis N, Wang W, Ideker T, Xie P, Xing E",
+ "url": "https://doi.org/10.1038/s41467-026-69102-y",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DA5826",
+  "#B8D770",
+  "#FEDF8C",
+  "#347DB2",
+  "#373974",
+  "#D2E3A7",
+  "#7168A8",
+  "#813B39"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "scLong, a scRNA-seq foundation model with one billion parameters pretrained on 48 million cells, captures long-range context across 27,874 genes by employing a dual encoder architecture and leveraging Gene Ontology knowledge. a Model architecture of scLong. scLong generates a representation for each element in a cell’s gene expression vector using three main components: a gene encoder, an expression encoder, and a contextual encoder. The expression encoder, a multi-layer perceptron (MLP), produces a representation vector for each scalar expression value, while the gene encoder utilizes Gene Ontology to derive a representation vector for each gene. These representations are combined for each element and fed into the contextual encoder, which learns context-aware representations that capture inter-element relationships. Specifically, the gene encoder constructs a gene graph from Gene Ontology and applies a graph convolutional network (GCN) to learn gene-specific representations. To capture long-range relationships between genes, the contextual encoder leverages self-attention. To optimize efficiency and representation quality, scLong employs two Performers of different sizes, with high-expression elements processed by a larger Performer for detailed interaction modeling, and low-expression elements by a smaller Performer for efficiency. The outputs from these two encoders are then passed through a final full-length Performer, generating the final scLong representations. b scLong is pretrained by reconstructing masked expression values. For each input cell, we randomly mask a subset of expression values and use scLong to learn representations for both the masked and unmasked elements. The representations of the masked elements are passed to an MLP-based decoder to predict t",
+ "w": 1800,
+ "h": 1585
+}

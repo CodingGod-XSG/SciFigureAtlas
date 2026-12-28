@@ -1,0 +1,39 @@
+{
+ "id": "MY5E0SV10UCCY",
+ "title": "Change in Alpine snow regime",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "River & Basin",
+  "Drought"
+ ],
+ "venue": "Science Advances",
+ "year": 2023,
+ "paper": "Why the 2022 Po River drought is the worst in the past two centuries",
+ "authors": "Montanari A, Nguyen H, Rubinetti S, Ceola S, Galelli S, Rubino A, Zanchettin D",
+ "url": "https://doi.org/10.1126/sciadv.adg8304",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3A17C",
+  "#FEDBC8",
+  "#FAC0A3",
+  "#E8805D",
+  "#C95041",
+  "#67A3CB",
+  "#3B79B4",
+  "#A3C3DE"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Change in Alpine snow regime. Snowmelt (A) and snow fraction (B) trend estimation for the period 1940–2022 from ERA5 Reanalysis bimonthly data (23). Snow fraction is calculated as the ratio between snowfall and total precipitation. Periods where trends are most pronounced are shown here (see figs. S6 and S7 for all periods). Only significant trends (P < 0.1) are shown. The Po River basin boundary is shown in purple.",
+ "w": 1800,
+ "h": 1697
+}

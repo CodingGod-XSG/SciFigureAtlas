@@ -1,0 +1,36 @@
+{
+ "id": "MY5E0STMEQ406",
+ "title": "UK population exposure based on sea-level rise storylines",
+ "types": [
+  "0401"
+ ],
+ "topics": [
+  "Sea Level & Coast",
+  "Flood",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Quantifying UK coastal flood exposure under future sea-level rise to 2300",
+ "authors": "Palmer MD, Savage J, Bates PD, Neal J",
+ "url": "https://doi.org/10.1038/s41467-026-74982-1",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#A50E15",
+  "#DE2C26",
+  "#FA6A4A",
+  "#FB9374",
+  "#F8B7A2",
+  "#FF0101"
+ ],
+ "hues": [
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "UK population exposure based on sea-level rise storylines. Population exposure for a England b Scotland c Wales d Northern Ireland at 2100, 2200 and 2300 for all sea-level rise storylines presented in the text, based on a 1-in-200-year return period. A 0.3 m threshold has been used to characterise the flood area (Supplementary Table 1). Numbers for alternative thresholds are available in the Supplementary Information.",
+ "w": 1800,
+ "h": 1409
+}

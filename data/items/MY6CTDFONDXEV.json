@@ -1,0 +1,38 @@
+{
+ "id": "MY6CTDFONDXEV",
+ "title": "Framework overview. a The prompt guided pretrain-finetune framework",
+ "types": [
+  "0701",
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Multi-channel learning for integrating structural hierarchies into context-dependent molecular representation",
+ "authors": "Wan Y, Wu J, Hou T, Hsieh CY, Jia X",
+ "url": "https://doi.org/10.1038/s41467-024-55082-4",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FEBFB9",
+  "#9EDAFF",
+  "#FFF6A1",
+  "#FFF2CC",
+  "#A5BCD7",
+  "#829CE0",
+  "#F82624",
+  "#1C20F4"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Framework overview. a The prompt guided pretrain-finetune framework. For each downstream task, the model is optimized additionally on the prompt weight selection, locating the best pre-trained channel compatible with the current application. b Molecule contrastive learning (MCD), where the positive samples Gi′ from subgraph masking is contrasted against negative samples Gj by an adaptive margin. c Scaffold contrastive distancing (SCD), where the positive samples Gi′ from scaffold-invariant perturbation is contrasted by against negative samples Gj by an adaptive margin. d Context prediction (CP) channel consists of masked subgraph prediction and motif prediction tasks. e Prompt-guided aggregation module, which conditionally aggregates atom representations into molecule representation by prompt token. It is realized via a multi-head attention with prompt embedding hp being the query.",
+ "w": 1800,
+ "h": 1796
+}

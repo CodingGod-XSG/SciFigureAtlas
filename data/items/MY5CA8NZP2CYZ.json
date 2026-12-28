@@ -1,0 +1,35 @@
+{
+ "id": "MY5CA8NZP2CYZ",
+ "title": "Emissions trajectories that could deliver the Carbon Law for Nature",
+ "types": [
+  "1003",
+  "0303"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Accelerated nature-based mitigation could re-open the window to 1.5 °C with reduced overshoot",
+ "authors": "Wolosin MS, Rockström J, Figueres C, Sanjayan M, Beringer T, Griscom B, Hole DG",
+ "url": "https://doi.org/10.1038/s41467-026-79964-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#77933B",
+  "#E18D49",
+  "#E46C0B",
+  "#95A86B",
+  "#D9AAA9"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Emissions trajectories that could deliver the Carbon Law for Nature. The Carbon Law for Nature pathway for Net AFOLU GHGs (dashed line), and a representative set of sub-pathways to deliver it from reductions in AFOLU non-CO2 emissions (pink), alongside reductions in Gross AFOLU CO2 emissions (orange) and increases in gross AFOLU CO2 removals (dark green) which sum to net AFOLU CO2 emissions pathway (dotted line). A notable proportion of AFOLU gross CO2 emissions and removals (grey dotted lines) are from cycles of tree cutting and regrowth from shifting cultivation and managed forestry. None of the biosphere land sink (light green) is included in these AFOLU pathways. However, we also note that the land sink’s future pathway is uncertain and is expected to weaken over time under our scenario of full delivery of all three rungs of the decarbonization ladder112. Hence, we do not attempt to construct a pathway for the biosphere land sink after 2025. Historical estimates from Friedlingstein et al.29 and Crippa et al.113. Source data are provided as a Source Data file.",
+ "w": 1800,
+ "h": 1539
+}

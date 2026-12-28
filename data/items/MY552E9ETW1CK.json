@@ -1,0 +1,36 @@
+{
+ "id": "MY552E9ETW1CK",
+ "title": "A diagram of the submesoscale negative feedback mechanism regulating MHW severity in a surface-flux-induced event",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Ocean"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Submesoscale feedback suppresses marine heatwaves",
+ "authors": "Dong J, Sun W, Fox-Kemper B, Jing Z, Dong C",
+ "url": "https://doi.org/10.1126/sciadv.aei4624",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#77A6D2",
+  "#3F90C5",
+  "#E3583E",
+  "#BED9EE",
+  "#E5AD8B",
+  "#BF7BA4"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "A diagram of the submesoscale negative feedback mechanism regulating MHW severity in a surface-flux-induced event. When the positive net surface heat flux (Qnet; yellow arrow) drives MHWs, the vertical stratification is also strengthened by the anomalous heat flux, leading to a shallower mixed layer. A shallower mixed layer reduces the release of available potential energy, which weakens the activity of submesoscale processes compared to the regions outside the MHW and hence weakens the submesoscale vertical heat flux (SVHF; red arrow). This subsequently exerts a negative feedback on the heat budget of the heatwave and suppresses its severity. During this process, the background circulation (pink arrow) also tends to diverge the heat accumulated in the heatwave. The figure was created entirely by the authors using Adobe Illustrator.",
+ "w": 1464,
+ "h": 1029
+}

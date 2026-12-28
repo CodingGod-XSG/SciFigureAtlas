@@ -1,0 +1,39 @@
+{
+ "id": "MY57QDUBA350U",
+ "title": "Visualization of the pelagic subnetwork features identified by the WGCNA method",
+ "types": [
+  "0206",
+  "0404"
+ ],
+ "topics": [
+  "Ocean",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2025,
+ "paper": "Unveiling pelagic-benthic coupling associated with the biological carbon pump in the Fram Strait (Arctic Ocean)",
+ "authors": "Ramondenc S, Eveillard D, Metfies K, Iversen MH, Nöthig EM, Piepenburg D, Hasemann C, Soltwedel T",
+ "url": "https://doi.org/10.1038/s41467-024-55221-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#756BB0",
+  "#3282BD",
+  "#FBAC6C",
+  "#9ECAE1",
+  "#E5550F",
+  "#30A255",
+  "#FACBAD",
+  "#93CE9B"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Visualization of the pelagic subnetwork features identified by the WGCNA method. a Pearson correlations between each subnetwork and the environmental data. b Relative abundance of the main orders in each subnetwork. c Inter- and intra-annual changes of subnetworks contribution at the central HAUSGARTEN Observatory. Zooplankton and biogeochemical fluxes (including total particulate matter, POC, PON, bPSi, CaCO3, ∂13 C, and ∂15 N) were estimated from sediment traps. Sinkers (i.e., zooplankton passively sink into the trap) and swimmers (i.e., zooplankton actively swam into the trap) larger than 0.5 mm were individually picked, rinsed, identified, and counted under microscope. All environmental variables (such as NAO for North Atlantic Oscillation, AO for Arctic Oscillation, AMO for Atlantic Multidecadal Oscillation, and ‘u’ and ‘v’ representing the east–west and north–south components of wind, current, and sea-ice velocity, respectively) included in the correlogram were described in Ramondenc et al.29. The colors corresponding to each subnetwork (Sn) are consistent across the subplots.",
+ "w": 1800,
+ "h": 1516
+}

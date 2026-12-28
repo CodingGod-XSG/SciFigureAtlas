@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDBYLJA9W",
+ "title": "Relationships between species richness and temperature or latitude",
+ "types": [
+  "0201"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2019,
+ "paper": "Global pattern of phytoplankton diversity driven by temperature and environmental variability",
+ "authors": "Righetti D, Vogt M, Gruber N, Psomas A, Zimmermann NE",
+ "url": "https://doi.org/10.1126/sciadv.aau6253",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#EAE6B8",
+  "#8B86BD",
+  "#F6BEC0",
+  "#453D93",
+  "#E4140A",
+  "#EE9D9F",
+  "#E15B58"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Relationships between species richness and temperature or latitude. (A) The natural logarithm of the annual mean of monthly phytoplankton richness is shown as a function of sea temperature (k, Boltzmann’s constant; T, temperature in kelvin). Filled and open circles indicate areas where the model results cover 12 or less than 12 months, respectively. Trend lines are shown separately for each hemisphere (regressions with local polynomial fitting). The solid black line represents the linear fit to richness, and the dashed black line indicates the slope expected from metabolic theory (−0.32). The map inset visualizes richness deviations from the linear fit. The relative area of three different thermal regimes (separated by thin vertical lines) is given at the bottom of the figure. Observed thermal (B) and latitudinal (C) ranges of individual species are displayed by gray horizontal bars (minimum to maximum, dots for median) and ordered from wide-ranging (bottom) to narrow-ranging (top). The x axis in (C) is reversed for comparison with (B). Red lines show the expected richness based on the overlapping ranges, and blue lines depict the species’ average range size (±1 SD, blue shading) at any particular x value. Lines are shown for areas with higher confidence.",
+ "w": 1800,
+ "h": 1158
+}

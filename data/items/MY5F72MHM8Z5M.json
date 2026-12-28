@@ -1,0 +1,38 @@
+{
+ "id": "MY5F72MHM8Z5M",
+ "title": "Spatial and temporal characteristics of the microseismic noise recorded by the distributed acoustic sensing observotary (DASO) during the passage of Typhoon Muifa",
+ "types": [
+  "0901"
+ ],
+ "topics": [
+  "Ocean",
+  "Tropical Cyclone"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Monitoring ocean currents during the passage of Typhoon Muifa using optical-fiber distributed acoustic sensing",
+ "authors": "Lin J, Fang S, He R, Tang Q, Qu F, Wang B, Xu W",
+ "url": "https://doi.org/10.1038/s41467-024-45412-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#313994",
+  "#4F74B2",
+  "#F1D5AC",
+  "#F0A985",
+  "#6A93C3",
+  "#80B9D8",
+  "#E97A63",
+  "#A7CDE3"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Spatial and temporal characteristics of the microseismic noise recorded by the distributed acoustic sensing observotary (DASO) during the passage of Typhoon Muifa. a Distance–frequency spectrogram of the upper-quartile spectral power at each channel along the cable, with the corresponding water depth (magenta line) overlain. b Mean time–frequency spectrogram of the DASO data along channels 1253–1256 (marked by the inverted coral triangle in (a)) for the period from 04:00 UTC on September 13 to 02:00 UTC on September 16, 2022. The overlaid solid coral line represents the tide-modulated water depth htide(t) over channels 1253–1256. The dashed black line represents the estimated maximum frequency fmax(t) of the seafloor pressure induced by ocean surface gravity waves at channels 1253–1256. c–e Same as (b), but for channels 2316–2319, 4068–4071 and 5649–5652 (marked by the orange, blue and black inverted triangles in (a) respectively). The solid cyan line in (c) denotes the wind speed observed by the nearby ocean buoy. The solid coral line and dashed black line in (d) represent the same as those in (b) but for channels 4068–4071. The curved gray line in (e) indicates the distance from the centroid of the DASO to the typhoon center, with sizes of the solid circles representing the wind intensity. The two dashed white lines in (c) and (e) indicate the time period when Typhoon Muifa passed over the DASO.",
+ "w": 1800,
+ "h": 2213
+}

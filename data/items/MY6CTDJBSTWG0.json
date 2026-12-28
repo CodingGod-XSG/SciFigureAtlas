@@ -1,0 +1,34 @@
+{
+ "id": "MY6CTDJBSTWG0",
+ "title": "Relative fitness versus date of lineage emergence",
+ "types": [
+  "0203"
+ ],
+ "topics": [],
+ "venue": "Science",
+ "year": 2022,
+ "paper": "Analysis of 6.4 million SARS-CoV-2 genomes identifies mutations associated with fitness",
+ "authors": "Obermeyer F, Jankowiak M, Barkas N, Schaffner SF, Pyle JD, Yurkovetskiy L, Bosso M, Park DJ, Babadi M, MacInnis BL, Luban J, Luban J, Sabeti PC, Lemieux JE",
+ "url": "https://doi.org/10.1126/science.abm1208",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FFACAF",
+  "#F76970",
+  "#C20A10",
+  "#C03B43",
+  "#CB6E73",
+  "#E88186",
+  "#91CB98",
+  "#F6C5C8"
+ ],
+ "hues": [
+  "red",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Relative fitness versus date of lineage emergence. Circle size is proportional to cumulative case count inferred from lineage proportion estimates and confirmed case counts. Inset table lists the 10 fittest lineages inferred by the model. R/RA is the fold increase in relative fitness over the Wuhan (A) lineage, assuming a fixed generation time of 5.5 days.",
+ "w": 1800,
+ "h": 1140
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5AYELSNDRR9",
+ "title": "Convergence and divergence in diurnal variations in evapotranspiration (ET) across environmental conditions",
+ "types": [
+  "1001",
+  "0503"
+ ],
+ "topics": [
+  "Evapotranspiration",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "NASA's ECOSTRESS satellite reveals widespread midday depression in ecosystem evapotranspiration",
+ "authors": "Bu J, Xiao J, Fisher JB, Luo Y",
+ "url": "https://doi.org/10.1038/s41467-026-76873-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#58B3AB",
+  "#895222",
+  "#D6B267",
+  "#F5E4BE",
+  "#8BC8BE",
+  "#E2CA94",
+  "#98693A",
+  "#17B01B"
+ ],
+ "hues": [
+  "yellow",
+  "teal",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Convergence and divergence in diurnal variations in evapotranspiration (ET) across environmental conditions. Midday depression generally occurs during the peak-growing season in temperate regions, while in the tropics, it coincides with times of water shortage. Two-sided two-sample Kolmogorov-Smirnov (KS) statistic test and Cohen’s d effect size value were employed to assess the similarity between two distributions of ET diurnal centroid (CET). The asterisk (**) denotes that the result is statistically significant at the 0.001 significance level. All comparisons marked with ** had p values < 1 × 10⁻³⁰⁰. a Global distribution of energy-limited and water-limited regions following McVicar et al.50. The ratio of mean annual precipitation (P) to mean annual potential ET (PET), P/PET, of 2018–2022 is shown, where regions with ratios >1.0 are referred to as energy limited and regions with ratios <1.0 are referred to as water limited. The distribution of the CET in (b) energy-limited regions in temperate zones, c water-limited regions in temperate zones, d energy-limited regions in tropical zones, and e water-limited regions in tropical zones. For the distribution analyses, sample size represents the number of valid land pixels included in each comparison. The peak-growing and least-active-growing sample sizes were 2,068,140 and 2,067,809 pixels for temperate energy-limited regions, 1,989,844 and 1,997,286 pixels for temperate water-limited regions, 578,941 and 578,909 pixels for tropical energy-limited regions, and 1,041,699 and 1,047,860 pixels for tropical water-limited regions, respectively.",
+ "w": 1800,
+ "h": 1922
+}

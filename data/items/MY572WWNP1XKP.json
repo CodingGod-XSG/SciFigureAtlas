@@ -1,0 +1,40 @@
+{
+ "id": "MY572WWNP1XKP",
+ "title": "Changes of gross N cycling and N2O emission rates (means ± s",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem",
+  "Carbon & Emissions",
+  "Water Quality & Sediment"
+ ],
+ "venue": "Nature Food",
+ "year": 2023,
+ "paper": "Expanding agroforestry can increase nitrate retention and mitigate the global impact of a leaky nitrogen cycle in croplands",
+ "authors": "Elrys AS, Uwiragiye Y, Zhang Y, Abdel-Fattah MK, Chen ZX, Zhang HM, Meng L, Wang J, Zhu TB, Cheng Y, Zhang JB, Cai ZC, Chang SX, Müller C",
+ "url": "https://doi.org/10.1038/s43016-022-00657-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2483C6",
+  "#3A9849",
+  "#D13A4B",
+  "#C59765",
+  "#EF6D94",
+  "#67C9D4",
+  "#6D2920",
+  "#B6D2E7"
+ ],
+ "hues": [
+  "red",
+  "blue",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Changes of gross N cycling and N2O emission rates (means ± s.e.; mg N kg−1 d−1) in terrestrial ecosystems and two unique soil layers in forest ecosystems and in the mineral soil in grasslands and croplands. a, Pattern of global soil gross N cycling and N2O emission rates. b, Pattern of soil gross N cycling and N2O emission rates in the organic soil in forests. c–e, Patterns of gross N cycling rates in the mineral soil in forests (c), croplands (d) and grasslands (e). f, Conceptual diagram of global soil N cycle under different land uses. Differences in GNM (P < 0.0001), INH4 (P = 0.045), INO3 (P = 0.408), GAN (P < 0.0001), GHN (P = 0.393), DNRA (P = 0.004) and N2O emission (P = 0.01) rates among mineral soil horizons of forests, croplands and grasslands were tested using one-way analysis of variance with least significant differences. The different letters next to the numbers indicate significant differences in gross N transformation and N2O emission rates across terrestrial ecosystems at P < 0.05, while the values in parentheses are the number of observations. The P values were obtained by two-tailed tests. The comparisons among terrestrial ecosystems were here confined to mineral soil horizons. SOM, soil organic matter. Source data",
+ "w": 1800,
+ "h": 1531
+}

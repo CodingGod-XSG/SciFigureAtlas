@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6J3S0MYR",
+ "title": "Extended deep learning DFT Hamiltonian (xDeepH) method for studying magnetic materials",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Machine Learning"
+ ],
+ "venue": "Nature Computational Science",
+ "year": 2023,
+ "paper": "Deep-learning electronic-structure calculation of magnetic superstructures",
+ "authors": "Li H, Tang Z, Gong X, Zou N, Duan W, Xu Y",
+ "url": "https://doi.org/10.1038/s43588-023-00424-3",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#3064AA",
+  "#AE8E5C",
+  "#4A80AF",
+  "#4EB3DB",
+  "#78A0BB",
+  "#C5BC8E",
+  "#194181",
+  "#B63F35"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Extended deep learning DFT Hamiltonian (xDeepH) method for studying magnetic materials. a, Workflow of xDeepH. Equivariant neural networks (middle) are used to represent the DFT Hamiltonian HDFT (right) as a function of atomic structure {R} and magnetic structure {M} (left). The neural network models are trained on DFT data on small-size structures (blue dashed box) and applied to study magnetic superstructures, such as magnetic skyrmions. The colored arrows denote magnetic moments. b, Equivariance of HDFT{R},{M} with respect to the E(3)×{I,T} group, where E(3) is the Euclidean group in three-dimensional space, I is the identity operator and T is the time-reversal operator. Transformations of rotation R and time-reversal T are illustrated. The colored balls and arrows denote atoms and magnetic moments, respectively.",
+ "w": 1607,
+ "h": 1400
+}

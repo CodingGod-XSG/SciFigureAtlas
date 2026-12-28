@@ -1,0 +1,38 @@
+{
+ "id": "MY58KDEW9AUH2",
+ "title": "Six types of mammal trophic structures around the world: boreal, temperate, semi-arid, seasonal tropical, humid tropical, and depauperate",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2019,
+ "paper": "Climate shapes mammal community trophic structures and humans simplify them",
+ "authors": "Mendoza M, Araújo MB",
+ "url": "https://doi.org/10.1038/s41467-019-12995-9",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F7E8B1",
+  "#8D924F",
+  "#DFC56F",
+  "#B1CEEC",
+  "#EBD791",
+  "#4E5325",
+  "#A1AC6A",
+  "#CEAA59"
+ ],
+ "hues": [
+  "yellow",
+  "green",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Six types of mammal trophic structures around the world: boreal, temperate, semi-arid, seasonal tropical, humid tropical, and depauperate. For convenience, trophic structures are represented as bipartite networks depicting energy flows between trophic guilds and their main resources. Resources: grass gr, leaves lv, fruits fr, flowers fw, forbes fb, seeds sd, invertebrates inv, fish fs, small vertebrates sv, mammals (1–10 kg) sm, 10–100 kg mm, (>100 kg) lm. Trophic guilds: selective herbivores SH, plant material feeders PF, small carnivores SC, frugivores FR, folivores FL, mixed feeders (being both grazers and browsers), MF, omnivores OM, grazers Gz, piscivores PS, invertebrate feeders IF, large carnivores LC. The size of the nodes for the guilds (white) is proportional to the number of species from the guild in the food web. Arrows represent the fluxes of energy from resources to guilds. The magnitude of the fluxes is represented by the thickness of the arrows and increases with the sum of the estimated percentage of that resource in the diet of all the species in that guild. The size of the nodes for resources (black) is proportional to their total contribution to the web. This contribution is equivalent to the sum of the estimated percentage of that resource in the diet of all species",
+ "w": 1520,
+ "h": 1898
+}

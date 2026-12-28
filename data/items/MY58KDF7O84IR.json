@@ -1,0 +1,37 @@
+{
+ "id": "MY58KDF7O84IR",
+ "title": "The maximum flood lead-time warning based on the ICON_D2_EPS-mHM-RIM2D FEWS chain",
+ "types": [
+  "0108"
+ ],
+ "topics": [
+  "Flood"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "High-resolution impact-based early warning system for riverine flooding",
+ "authors": "Najafi H, Shrestha PK, Rakovec O, Apel H, Vorogushyn S, Kumar R, Thober S, Merz B, Samaniego L",
+ "url": "https://doi.org/10.1038/s41467-024-48065-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#2367AB",
+  "#1C2D8C",
+  "#AF956C",
+  "#46B3C1",
+  "#865814",
+  "#CFAE90",
+  "#957844",
+  "#D4E4B4"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "The maximum flood lead-time warning based on the ICON_D2_EPS-mHM-RIM2D FEWS chain. A maximum lead-time raster-based flood warning map is a geospatial representation that highlights the maximum available time for flood preparedness and response. The lead time is calculated downstream Altenahr gauge based on water levels (WL) exceeding HQ100. a The lead-time map derived from 16 ensemble median water levels (i.e., median over 20 members for each NWP initialisation). b The same but obtained with 16 maximum water levels. These lead-time maps are obtained when three consecutive initialisations exceed the HQ100 for a given 10 m grid cell. Please refer to the “Forecast persistency” section in the “Methods” section for additional details. The red extent delineates the inundation area mapped by the LfU of Rhineland-Palatinate. Supplementary data sources: OSM river, roads and buildings: OpenStreetMap60 contributors 2021 distributed under the Open Data Commons Open Database License (ODbL) v1.0. Hillshade: DTM v0.3 (CC BY)70.",
+ "w": 1800,
+ "h": 1813
+}

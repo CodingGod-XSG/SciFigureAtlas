@@ -1,0 +1,39 @@
+{
+ "id": "MY6K1R2NDM36I",
+ "title": "Exposure and sensitivity to cold snaps and heatwaves across 24 species",
+ "types": [
+  "0501",
+  "0403"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Inconsistent shifts in warming and temperature variability are linked to reduced avian fitness",
+ "authors": "Taff CC, Shipley JR",
+ "url": "https://doi.org/10.1038/s41467-023-43071-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#9088D3",
+  "#6C5BCB",
+  "#84B773",
+  "#C95C47",
+  "#F4E8C1",
+  "#C2EEFA",
+  "#D48773",
+  "#A8CD9E"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Exposure and sensitivity to cold snaps and heatwaves across 24 species. A Distribution of the coldest and hottest 3-day high temperatures experienced during the full nesting cycle for all species sorted by the coldest average temperature within each foraging style. Boxplots indicate median, IQR, and 1.5 times IQR for the coldest (blue) and hottest (red) 3-day period. Blue and red x marks indicate points that are 2 SD below (cold) or above (hot) the mean exposure. B, C Predicted relative fitness for breeding attempts that experienced a 2 SD cold snap (blue) or 2 SD heatwave (red) during incubation (B) or provisioning (C). Point estimates are derived from GAMs that control for spatial patterns, year, and date. Circles show point estimate, lines show 95% CI; open circles indicate no difference from mean reproductive success while closed circles indicate a significant effect of temperature on relative reproductive success. Color bands show the primary foraging strategy that each species uses to provision nestlings. The number of biological replicates (nests) used to derive the values for each species during incubation and provisioning is provided in Table S1.",
+ "w": 1800,
+ "h": 1253
+}

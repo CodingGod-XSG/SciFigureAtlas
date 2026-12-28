@@ -1,0 +1,40 @@
+{
+ "id": "MY572X7D3YUZ4",
+ "title": "Seasonal response of water temperature z-scores during atmospheric heatwaves",
+ "types": [
+  "0201",
+  "0503"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Atmosphere & Circulation",
+  "River & Basin"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "River temperature response to atmospheric heatwaves is modulated by discharge and meltwater",
+ "authors": "van Hamel A, Janzing J, Brunner MI",
+ "url": "https://doi.org/10.1038/s43247-026-03269-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#E34E48",
+  "#EEB2B0",
+  "#EA9995",
+  "#E5807B",
+  "#E36862",
+  "#48BBBB",
+  "#D73227",
+  "#0671AF"
+ ],
+ "hues": [
+  "red",
+  "teal",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Seasonal response of water temperature z-scores during atmospheric heatwaves. a Water temperature and air temperature five-day mean z-scores for all time steps and catchments (in grey) and the maximum five-day mean z-scores during atmospheric heatwaves (in red), with a zoom-in density plot on the right. b Spread in average five-day mean water temperature z-scores during atmospheric heatwaves, categorised by catchment mean elevation and season: December-February (DJF), March-May (MAM), June-August (JJA), September-November (SON). The boxes represent the interquartile range, with the line indicating the median. The whiskers extend to points up to 1.5 times the box range. Outliers are plotted as individual points beyond the whiskers.",
+ "w": 1800,
+ "h": 1800
+}

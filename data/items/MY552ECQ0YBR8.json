@@ -1,0 +1,40 @@
+{
+ "id": "MY552ECQ0YBR8",
+ "title": "Biomes of global tree mortality plots",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "Drought",
+  "Vegetation & Ecosystem",
+  "Precipitation",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Global field observations of tree die-off reveal hotter-drought fingerprint for Earth's forests",
+ "authors": "Hammond WM, Williams AP, Abatzoglou JT, Adams HD, Klein T, López R, Sáenz-Romero C, Hartmann H, Breshears DD, Allen CD",
+ "url": "https://doi.org/10.1038/s41467-022-29289-2",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#97B666",
+  "#A09700",
+  "#EBC55F",
+  "#33791F",
+  "#76A85B",
+  "#D3693E",
+  "#B0E1FF",
+  "#410E58"
+ ],
+ "hues": [
+  "green",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Biomes of global tree mortality plots. Whittaker biome plot of database locations, showing the mean annual temperature (°C) and mean annual precipitation (cm) for all 1303 database plots. Each point represents a plot from the global database where climate-induced tree mortality happened. These mortality locations have occurred in all forested biomes, across a range of 30 °C of mean annual temperatures, and a four-meter annual precipitation gradient. Point color represents elevation, which ranged from sea level to 3488 m. Climate data for mean annual precipitation and mean annual temperature are taken from TerraClimate33 and represent the average over 1970–2000. These data illustrate that whether a site is typically cool, warm, dry, or wet—eventually, a locally extreme hot drought can lead to tree mortality.",
+ "w": 1800,
+ "h": 1801
+}

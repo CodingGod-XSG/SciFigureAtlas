@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEL8TEUUQ",
+ "title": "Revisiting flood impacts through a compound hazard lens",
+ "types": [
+  "0402",
+  "0502",
+  "0603"
+ ],
+ "topics": [
+  "Flood",
+  "Urban & Population"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Compounding hazards increase flood economic losses across Europe",
+ "authors": "Ronco M, Tilloy A, Corbane C, Delforge D, Feyen L, Jäger WS, Matanó A, Paprotny D, Sibilia A, Tiggeloven T, Ward PJ",
+ "url": "https://doi.org/10.1038/s41467-026-73248-0",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F0807F",
+  "#FEB125",
+  "#FFA500",
+  "#9A90DB",
+  "#E9C269",
+  "#FBE4BF",
+  "#F1A4A4",
+  "#7C6EC2"
+ ],
+ "hues": [
+  "yellow",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Revisiting flood impacts through a compound hazard lens. a Seasonal distribution of flood events by hazard pair category, colored by flood type (flash or riverine); overlapping hazard pairs are shown where a single flood contributes to multiple categories. b Share of three mutually exclusive event types across flood-impact classes: “single-flood” (gray), “1 compound hazard” (orange), and “2 + compound hazards” (red). Each bar segment reports the mean log loss for that event type. The impact classes range from no recorded loss, to the lower 50% of losses, 50–10%, 10–1%, and then events with losses in the top 1%, all with respect to the distribution of all observed flood losses. The total number of events per impact class is shown above each bar. The black line overlaid on the stacked bars indicates the cumulative loss distribution. c Temporal evolution of the three event types from 1981 to 2020, with lines showing the Mann–Kendall trend for “single-flood” (gray), “1 compound hazard” (orange), and “2 + compound hazards” (red) events. d Distribution of log-transformed flood losses across the three event types, shown as violin plots; annotated P values correspond to permutation tests comparing the loss distributions.",
+ "w": 1800,
+ "h": 1096
+}

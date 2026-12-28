@@ -1,0 +1,38 @@
+{
+ "id": "MY552EDSUDXP0",
+ "title": "Interannual variations in the atmospheric CO2 growth rate and global CO2 budget",
+ "types": [
+  "0402"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Unprecedented role of tropical South American fires in the record atmospheric CO&lt;sub&gt;2&lt;/sub&gt; growth in 2024",
+ "authors": "Yun J, Pandey S, W Bowman K, Miyazaki K, Liu J",
+ "url": "https://doi.org/10.1126/sciadv.aei3621",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#5CC2C7",
+  "#FD865C",
+  "#F2CF71",
+  "#7D9CB5",
+  "#7C4A31",
+  "#BB9460",
+  "#4E8C91",
+  "#1D5155"
+ ],
+ "hues": [
+  "teal",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Interannual variations in the atmospheric CO2 growth rate and global CO2 budget. Stacked bars show anomalies of global budget components relative to the 2019-to-2024 mean, including fossil fuel emissions, top-down inversion–based fire emissions, and terrestrial and ocean CO2 sinks. The terrestrial sink is derived by subtracting CO-inversion fire emissions from net terrestrial biosphere fluxes estimated by the CO2 inversion. Positive values indicate greater carbon release (or less uptake) relative to the mean, and negative values indicate the opposite. The line shows anomalies of atmospheric CO2 growth rates derived from OCO-2 retrievals following the approach from Pandey et al. (5).",
+ "w": 1800,
+ "h": 835
+}

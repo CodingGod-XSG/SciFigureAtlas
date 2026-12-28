@@ -1,0 +1,37 @@
+{
+ "id": "MY5CA8N1S964F",
+ "title": "Phylogenetic tree and wood density information of global tree species",
+ "types": [
+  "0804"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Ecology & Evolution",
+ "year": 2024,
+ "paper": "The global distribution and drivers of wood density and their impact on forest carbon stocks",
+ "authors": "Mo L, Crowther TW, Maynard DS, van den Hoogen J, Ma H, Bialic-Murphy L, Liang J, de-Miguel S, Nabuurs GJ, Reich PB, Phillips OL, Abegg M, Adou Yao YC, Alberti G, et al",
+ "url": "https://doi.org/10.1038/s41559-024-02564-9",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#1368A9",
+  "#A4CADE",
+  "#48A065",
+  "#467F9F",
+  "#F6C922",
+  "#AE6042",
+  "#CB1B17",
+  "#7AAAC4"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Phylogenetic tree and wood density information of global tree species. The phylogenetic tree was constructed using the R package V.PhyloMaker, with wood density information available for 4,298 species (189 families from 55 orders). Wood density exhibits a strong phylogenetic signal (Pagel’s lambda = 0.92, P < 0.01, Blomberg’s K = 0.01, P < 0.01). The colours of the branches and the grey bars at the tips represent the wood density of each species. To identify orders that have significantly different wood densities compared to all other tree species, we conducted a two-tailed significance test by comparing the order-level wood density with 999 randomized wood density values from the entire phylogenetic tree. The coloured circle surrounding the phylogeny represents different orders. The filled blue/red circles inside the phylogeny indicate orders that show significantly (P < 0.05) lower (blue) or higher (red) wood densities relative to all the species. Numbers inside the circles represent the average wood density of the respective order.",
+ "w": 1800,
+ "h": 1626
+}

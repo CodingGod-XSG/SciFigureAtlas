@@ -1,0 +1,36 @@
+{
+ "id": "MY572XBXHFXT7",
+ "title": "Total WD for Africa in 2020",
+ "types": [
+  "1001",
+  "0104"
+ ],
+ "topics": [],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Spatial and sectoral water demand assessment for the African continent",
+ "authors": "Vanham D, Gunathilake D, Gunasekara B, Tilahun S, Brouziyne Y, Zimale FA, Rawat M, Vanham R, El Hafyani M, Thowfeek A, Kumarasinghe S, Vaca-Jiménez SD, Gerbens-, et al",
+ "url": "https://doi.org/10.1038/s41586-026-11199-8",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDD75C",
+  "#F3AF36",
+  "#C26C1B",
+  "#A64C11",
+  "#7F2007",
+  "#03AB74",
+  "#F8EFB1",
+  "#9DCC77"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Total WD for Africa in 2020.a, Spatial distribution of total WD in m3 yr−1. b, WD of main sectors and subsectors in Mm3. c, WD (Mm3) of main sectors and subsectors at the national level, with the 20 largest WD countries shown in decreasing order (Egypt to Cameroon). DRC, Democratic Republic of the Congo.",
+ "w": 1800,
+ "h": 2150
+}

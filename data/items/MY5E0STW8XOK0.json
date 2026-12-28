@@ -1,0 +1,40 @@
+{
+ "id": "MY5E0STW8XOK0",
+ "title": "Identification of key environmental factors driving NDVI changes in DLBs",
+ "types": [
+  "0905",
+  "0502"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem",
+  "Machine Learning",
+  "Temperature & Heat"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "Tracking lake drainage events and drained lake basin vegetation dynamics across the Arctic",
+ "authors": "Chen Y, Cheng X, Liu A, Chen Q, Wang C",
+ "url": "https://doi.org/10.1038/s41467-023-43207-0",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DAB145",
+  "#385C88",
+  "#FDBF4E",
+  "#482D78",
+  "#471163",
+  "#2E9482",
+  "#89CEE9",
+  "#77C65B"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Identification of key environmental factors driving NDVI changes in DLBs.a The relative importance of predictive variables in explaining NDVI changes in DLBs, assessed using permutation importance and Shapley values. These two methods are superimposed; deep orange represents overlap. Kernel density estimations of Shapley value distributions for b summer air temperature and c slope of annual air temperature. The density of sample distribution is normalized, with yellow indicating the most concentrated regions of data points. The magnitude of Shapley values reflects their impact on NDVI predictions, with negative values representing lower NDVI. Violin plots displaying the distribution of Shapley values for d floodplain status and e thermokarst lake likelihoods, each incorporating internal boxplots to show the statistics – dots: mean; boxes: interquartile range; whiskers: 1.5 times the interquartile range. Sample sizes are indicated below each plot. Importantly, Shapley values can aid in model interpretation and variable selection, but they do not directly reflect the model’s accuracy. The range of Shapley values differs between classification and regression models, making them non-comparable. The emphasis should be placed on analyzing the importance of variables within each model. Refer to Supplementary Fig. S10 for model diagnostics.",
+ "w": 1707,
+ "h": 2400
+}

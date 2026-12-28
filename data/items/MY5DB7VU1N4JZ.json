@@ -1,0 +1,35 @@
+{
+ "id": "MY5DB7VU1N4JZ",
+ "title": "Annual bloom biomass across the Greenland Ice Sheet between 2000 and 2022",
+ "types": [
+  "0303"
+ ],
+ "topics": [
+  "Snow & Ice"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2026,
+ "paper": "Ubiquitous and expanding glacier algal blooms modelled around the Greenland Ice Sheet",
+ "authors": "Williamson CJ, Tedstone AJ",
+ "url": "https://doi.org/10.1038/s43247-026-03758-8",
+ "fig": "Fig. 7",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C24167",
+  "#9A3770",
+  "#DE5B5B",
+  "#722B6D",
+  "#E88770",
+  "#EFB7B0",
+  "#53202D"
+ ],
+ "hues": [
+  "red",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Annual bloom biomass across the Greenland Ice Sheet between 2000 and 2022.A Left axis: Total annual net bloom growth (ΣGN, tonnes dry weight) summed across the Greenland Ice Sheet, peripheral glaciers and ice caps, showing the ensemble median (black line) and inter-quartile range (grey shading). Right axis: Annual surface mass balance over the Greenland ice sheet51. B–H Total annual net bloom growth (ΣGN, tonnes dry weight) by ice sheet sector (Fig. 5) in 400 m elevation bins, excluding peripheral glaciers and ice caps. Vertical black lines show the ensemble’s inter-quartile range in the sum of the sector’s ΣGN.",
+ "w": 1800,
+ "h": 1808
+}

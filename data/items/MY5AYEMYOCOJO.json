@@ -1,0 +1,40 @@
+{
+ "id": "MY5AYEMYOCOJO",
+ "title": "Variations in growth and physiology of lodgepole pine (Pinus contorta) in relation to climate and provenance",
+ "types": [
+  "1002",
+  "0601"
+ ],
+ "topics": [
+  "Urban & Population",
+  "Drought",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2018,
+ "paper": "Northern forest tree populations are physiologically maladapted to drought",
+ "authors": "Isaac-Renton M, Montwé D, Hamann A, Spiecker H, Cherubini P, Treydte K",
+ "url": "https://doi.org/10.1038/s41467-018-07701-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#7BB8DA",
+  "#FBF9BE",
+  "#FCD186",
+  "#FA905B",
+  "#F8B070",
+  "#0E9A70",
+  "#C6602A",
+  "#E1C7A6"
+ ],
+ "hues": [
+  "orange",
+  "yellow",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Variations in growth and physiology of lodgepole pine (Pinus contorta) in relation to climate and provenance. a Growth, functional wood anatomical traits, stable isotope values and δ13C-derived intrinsic water-use efficiency. Lines and standard errors (ribbons) are colored according to the regional population within the species distribution: blue represents the leading edge (northern) population; green represents the central interior population; yellow represents the southern interior population and orange represents the trailing-edge (far southern) population (n = 1170: 4 populations × 5 provenances × 1 tree × 3 sites × 2 blocks × 10 years, minus 3 trees). Grey arrow indicates drought year. b Correlations of growth and physiological traits to climate of seed origin. These were based on total height and diameter at age 32 and were correlated to long-term climates from 1961–1990 (n = 117). c Correlations of growth and physiological traits to annual climate variables at the planting sites. These were based on annual height and basal area increments related to weather on the planting sites over the 10 years (n = 600). d Lodgepole pine distribution (dark grey) in western North America and the experimental design. The map was produced by the authors with ArcInfo 10.1 using vector and raster data from www.naturalearthdata.com (Public Domain)",
+ "w": 1800,
+ "h": 1488
+}

@@ -1,0 +1,39 @@
+{
+ "id": "MY5GCKX65WSIP",
+ "title": "Comparative evaluation of KIST-Ocean’s global 3D ocean simulation skill against that of a persistence forecast",
+ "types": [
+  "0906"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation",
+  "Temperature & Heat"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Data-driven global ocean model resolving atmospherically forced ocean dynamics",
+ "authors": "Kim JH, Kang D, Yang YM, Park JH, Ham YG",
+ "url": "https://doi.org/10.1126/sciadv.aed1225",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AEC9FB",
+  "#8DAFFD",
+  "#D45447",
+  "#F6BCA1",
+  "#2077B4",
+  "#F39779",
+  "#6A8AEE",
+  "#4882B2"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Comparative evaluation of KIST-Ocean’s global 3D ocean simulation skill against that of a persistence forecast. (A) Globally averaged anomaly correlation coefficient (ACC) skill for sea surface temperature (SST), zonal current (UO) at a depth of 145 m, and meridional current (VO) at a depth of 145 m (left to right), computed over 2014–2023. The solid blue and dashed blue lines represent KIST-O_GT (with ground truth prescribed as the surface boundary forcing) and KIST-O_Clim (with climatology prescribed), respectively. The solid gray line denotes the persistence forecast, and thin gray dashed lines indicate the ACC = 0.5 threshold. (B) Same as (A), but for globally averaged root mean square error (RMSE). (C) Globally averaged ACC of KIST-O_GT for all 3D ocean variables, presented as a function of depth and lead time. From left to right: potential temperature (Theta), UO, VO, and salinity. Shading represents the ACC of KIST-O_GT, while contours indicate the ACC = 0.5 threshold for KIST-O_GT (solid blue), KIST-O_Clim (dashed blue), and the persistence forecast (solid gray).",
+ "w": 1800,
+ "h": 1313
+}

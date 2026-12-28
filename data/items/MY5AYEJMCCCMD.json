@@ -1,0 +1,35 @@
+{
+ "id": "MY5AYEJMCCCMD",
+ "title": "Comparison of Tzab06-1 with regional paleoclimate and archaeological records",
+ "types": [
+  "0305"
+ ],
+ "topics": [],
+ "venue": "Science Advances",
+ "year": 2025,
+ "paper": "Classic Maya response to multiyear seasonal droughts in Northwest Yucatán, Mexico",
+ "authors": "James DH, Carolin SA, Breitenbach SFM, Hoggarth JA, Lases-Hernández F, Endsley EA, Curtis JH, Gallup CD, Milbrath S, Nicolson J, Rolfe J, Kwiecien O, Ottley CJ,, et al",
+ "url": "https://doi.org/10.1126/sciadv.adw7661",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#008176",
+  "#EDCC15",
+  "#CC1818",
+  "#D54343",
+  "#E68E8E",
+  "#EA6E6E",
+  "#F00000",
+  "#A8900E"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Comparison of Tzab06-1 with regional paleoclimate and archaeological records. (A) Tzab06-1 (black) below the growth hiatus, highlighted regions as in Fig. 2, with replicated droughts outlined in red. (B) Chaac (15), shifted forward 2 years for comparison, within error of their chronology. (C) YOK-I (16), unshifted. (D) Summed probability density functions of Puuc (green) and Chichén Itzá (yellow) radiocarbon-dated archaeological material (5). (E) Number of Monument Long Count dates (5), in 10-year bins and as individual dates [cross symbols, colored as in (D)].",
+ "w": 1800,
+ "h": 1669
+}

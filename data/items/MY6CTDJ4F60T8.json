@@ -1,0 +1,37 @@
+{
+ "id": "MY6CTDJ4F60T8",
+ "title": "COVID Symptom Study use, reported symptoms, and testing results according to geographic location in the United Kingdom",
+ "types": [
+  "0107"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Science",
+ "year": 2020,
+ "paper": "Rapid implementation of mobile technology for real-time epidemiology of COVID-19",
+ "authors": "Drew DA, Nguyen LH, Steves CJ, Menni C, Freydin M, Varsavsky T, Sudre CH, Cardoso MJ, Ourselin S, Wolf J, Spector TD, Chan AT, COPE Consortium",
+ "url": "https://doi.org/10.1126/science.abc0473",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8884BE",
+  "#604196",
+  "#E8644E",
+  "#238847",
+  "#28346B",
+  "#4B98CA",
+  "#F7B7A1",
+  "#174222"
+ ],
+ "hues": [
+  "blue",
+  "green",
+  "purple"
+ ],
+ "best": 2,
+ "caption": "COVID Symptom Study use, reported symptoms, and testing results according to geographic location in the United Kingdom. Between 24 and 29 March 2020, more than 1.6 million unique individuals downloaded the application and shared clinical and demographic information, as well as daily symptoms and high-intensity occupational exposures (blue map). Population density of those presenting with any symptoms (left purple map) varied according to region, with widespread reports of fatigue, cough, and diarrhea, followed by anosmia and, relatively infrequently, fever (inset). Examination of individuals who reported complex symptoms (right purple map), defined as having cough or fever and at least one other symptom (diarrhea, anosmia, or fever), reveals areas that potentially need more testing. For the subset of the population that received a COVID-19 test (black map), areas with larger proportions of positive tests (orange map) appear to coincide with areas in which high proportions of the population reported complex symptoms. By contrast, some areas with low prevalence of complex symptoms have received higher rates of testing and, consequently, more negative tests (green map). This example of real-time visualization of data captured by the COVID Symptom Study may help public health and government officials reallocate resources, identify areas with unmet testing needs, and detect emerging hotspots.",
+ "w": 1800,
+ "h": 1011
+}

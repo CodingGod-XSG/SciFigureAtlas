@@ -1,0 +1,37 @@
+{
+ "id": "MY5DB7WZ7SOHE",
+ "title": "Weathering intensity of major basins surrounding the Tibetan Plateau, including modern and geological history (15–0 Ma)",
+ "types": [
+  "0904"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Decoupling of Neogene seawater lithium isotopes from uplift-driven weathering",
+ "authors": "Yang Y, Liu Y, Pogge von Strandmann PAE, Jin Z, Galy A, Ye C, Weldeghebriel MF, Yan Z, He J, Gou LF, Deng L, Zhang W, Koutsodendris A, Pross J, Fang X",
+ "url": "https://doi.org/10.1038/s41467-026-71407-x",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4E84BC",
+  "#CD575F",
+  "#F6BCA5",
+  "#E9A28A",
+  "#70ABD2",
+  "#B3D8E9",
+  "#FBD4C0",
+  "#DE886A"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "red"
+ ],
+ "best": 1,
+ "caption": "Weathering intensity of major basins surrounding the Tibetan Plateau, including modern and geological history (15–0 Ma).The silicate weathering intensity (W/D) is calculated as the silicate weathering rate/(chemical weathering rate + physical erosion rate). These findings indicate that the major drainage basins around the Tibetan Plateau are characterized by moderate to low weathering intensity from 15 Ma to the present. The box plots display the distribution of weathering intensity values, where the box spans the interquartile range (IQR, from 25th to 75th percentile), and the central line indicates the median. Data sources: Ganges River, Brahmaputra River, Salween River, Mekong River, Pearl River, and Yangtze River6,80; Yalong River and Jinsha River62; Indus River90; Buha River17,99; pattern of W/D with δ7Li and other rivers worldwide6; and estimated basin-scale weathering intensity in South and Southeast Asia from 15–0 Ma from ref. 65. The W/D ratios during 15–0 Ma are based on the silicate weathering flux (W) calculated from CO2 consumption flux and the reconstructed erosion flux (D).",
+ "w": 1800,
+ "h": 1306
+}

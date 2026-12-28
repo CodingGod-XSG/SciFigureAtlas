@@ -1,0 +1,37 @@
+{
+ "id": "MY52K4TJ6FEKX",
+ "title": "Chord diagram showing performance transitions before and after post- processing",
+ "types": [
+  "0802"
+ ],
+ "topics": [
+  "Streamflow"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Hybrid approaches enhance hydrological model usability for local streamflow prediction",
+ "authors": "Du, Pechlivanidis",
+ "url": "https://doi.org/10.1038/s43247-025-02324-y",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FDC5B0",
+  "#FCEB95",
+  "#78B0B6",
+  "#D3EAA7",
+  "#B1E0D1",
+  "#F3C2E0",
+  "#F88B61",
+  "#E58AC1"
+ ],
+ "hues": [
+  "orange",
+  "teal",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Fig. 3 | Chord diagram showing performance transitions before and after post- processing. The performance for process-based (E-HYPE, left side of the chord) and hybrid models (E-HYPE integrated with GLM, QM, RF and LSTM, right side of the chord) in predicting streamflow total volume (SMAE; a), high extremes (NSE; b), and low extremes (logNSE; c) are presented. The diagram visualizes how stations",
+ "w": 1800,
+ "h": 1454
+}

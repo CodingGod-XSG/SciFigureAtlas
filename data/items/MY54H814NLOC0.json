@@ -1,0 +1,38 @@
+{
+ "id": "MY54H814NLOC0",
+ "title": "Conceptual figure of the impact of different glacier types (land- versus marine-terminating) on oceanography and ecosystem functioning",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Snow & Ice",
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2023,
+ "paper": "Glacier retreat alters downstream fjord ecosystem structure and function in Greenland",
+ "authors": "Meire L, Paulsen ML, Meire P, Rysgaard S, Hopwood MJ, Sejr MK, Stuart-Lee A, Sabbe K, Stock W, Mortensen J",
+ "url": "https://doi.org/10.1038/s41561-023-01218-y",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DDC4AA",
+  "#9EC4DA",
+  "#558D47",
+  "#7DCEED",
+  "#FBD402",
+  "#895633",
+  "#FFF7B5"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Conceptual figure of the impact of different glacier types (land- versus marine-terminating) on oceanography and ecosystem functioning. Illustration of how different glacier types (land- versus marine-terminating) impact oceanography and ecosystem functioning. Meltwater runoff of land-terminating glaciers results in stratified, turbid inner-fjord surface layer characterized by a low productivity dominated by picophytoplankton and bacteria. These are primarily grazed by smaller protozooplankton. Fjords with marine-terminating glaciers are characterized by upwelling of nutrient-rich deep water by subglacial discharge plumes stimulating higher phytoplankton productivity and diatoms which are grazed by larger mesozooplankton, potentially resulting in more efficient transfer to higher trophic levels.",
+ "w": 1800,
+ "h": 872
+}

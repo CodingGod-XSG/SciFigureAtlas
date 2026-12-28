@@ -1,0 +1,38 @@
+{
+ "id": "MY5DB7XI2GUA3",
+ "title": "Overview of KIST-Ocean, including its training and inference processes",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Science Advances",
+ "year": 2026,
+ "paper": "Data-driven global ocean model resolving atmospherically forced ocean dynamics",
+ "authors": "Kim JH, Kang D, Yang YM, Park JH, Ham YG",
+ "url": "https://doi.org/10.1126/sciadv.aed1225",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#4572C4",
+  "#EC7C30",
+  "#FBF6B9",
+  "#E04331",
+  "#AFD8EA",
+  "#C42028",
+  "#F7D18F",
+  "#F7A462"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Overview of KIST-Ocean, including its training and inference processes. (A) Generator architecture. For details on the visual attention network (VAN) stages, down-sampling blocks, and up-sampling blocks, see fig. S12. (B) Discriminator architecture. DW Conv and MP denote depth-wise convolution and max pooling, respectively, while GELU indicates the Gaussian Error Linear Unit activation function. (C) Training process. The model was trained using a generative adversarial network (GAN) framework, in which the generator and discriminator learn in competition. The generator receives ocean and surface boundary forcing variables (denoted as OCN vars and Froc vars, respectively) and simulates ocean variables 5 days ahead. (D) Inference process. The figure illustrates how KIST-Ocean generates future ocean states after training is complete. Maps were generated using the Basemap Toolkit (version 1.2.0).",
+ "w": 1800,
+ "h": 940
+}

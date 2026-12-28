@@ -1,0 +1,37 @@
+{
+ "id": "MY6HB6HKDLNYS",
+ "title": "Hierarchical framework for assessing sustainability of global Golden Inland Waterways (GIWs)",
+ "types": [
+  "0702"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2020,
+ "paper": "Sustainability of global Golden Inland Waterways",
+ "authors": "Wang Y, Chen X, Borthwick AGL, Li T, Liu H, Yang S, Zheng C, Xu J, Ni J",
+ "url": "https://doi.org/10.1038/s41467-020-15354-1",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#ADEAFF",
+  "#BBD9A7",
+  "#FEE6A1",
+  "#FECA03",
+  "#00AFF0",
+  "#8ECC4A",
+  "#0AF9FB",
+  "#E9FA7A"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "yellow"
+ ],
+ "best": 0,
+ "caption": "Hierarchical framework for assessing sustainability of global Golden Inland Waterways (GIWs).The framework integrates three primary sectors, i.e. GIWs exploitation, riverine ecosystem, and regional development. First, the stage of development for each of the GIWs is primarily determined from the regional development sector. Second, regional development would stimulate waterway transport need and require expansion in bearing capacity of specific GIWs. Third, the exploitation ratio is identified in the GIWs exploitation sector for the goal of regional development, but should not exceed a certain threshold due to ecological considerations. Fourth, ecological pressure from engineering practice is assessed in the riverine ecosystem sector to maintain the fundamental ecological services for regional development. Finally, sustainability of GIWs is estimated in terms of the metrics from the three sectors.",
+ "w": 1800,
+ "h": 1809
+}

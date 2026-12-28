@@ -1,0 +1,38 @@
+{
+ "id": "MY5CA8NRMEFQ3",
+ "title": "Global occurrence of local deviations",
+ "types": [
+  "0302"
+ ],
+ "topics": [
+  "Streamflow",
+  "Soil Moisture"
+ ],
+ "venue": "Nature Communications",
+ "year": 2026,
+ "paper": "Regionally divergent drivers behind transgressions of the freshwater change planetary boundary",
+ "authors": "Virkki V, Andersen LS, Te Wierik S, Gerten D, Porkka M",
+ "url": "https://doi.org/10.1038/s41467-026-73051-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B85D27",
+  "#C64398",
+  "#34BFCC",
+  "#CD7AAF",
+  "#8FD5DB",
+  "#BC7247",
+  "#C58D6B",
+  "#D0A991"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "Global occurrence of local deviations. The global occurrence of local deviations is measured by the percentage share of global ice-free land area with dry and wet local deviations, for streamflow (a) and soil moisture (b). Shown is the ensemble median of annual percentage, which is computed as an average of monthly percentages (“Methods”). The occurrence of local deviations in 2019 (mean of 2010–2019) marks the current status of the planetary boundary for freshwater change (PB-FW). The baseline and historical scenario ensemble median and ensemble interquartile range are computed from n = 12 (streamflow) and n = 4 (soil moisture) ensemble members (”Methods”). Benchmark values until year 2005 are taken from the previous PB-FW status estimate by Porkka et al.16.",
+ "w": 1800,
+ "h": 1079
+}

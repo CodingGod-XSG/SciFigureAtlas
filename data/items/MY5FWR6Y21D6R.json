@@ -1,0 +1,37 @@
+{
+ "id": "MY5FWR6Y21D6R",
+ "title": "Magnitude and species diversity of energetic pathways in old-growth forest, logged forest and oil palm",
+ "types": [
+  "1004"
+ ],
+ "topics": [
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature",
+ "year": 2022,
+ "paper": "Logged tropical forests have amplified and diverse ecosystem energetics",
+ "authors": "Malhi Y, Riutta T, Wearn OR, Deere NJ, Mitchell SL, Bernard H, Majalap N, Nilus R, Davies ZG, Ewers RM, Struebig MJ",
+ "url": "https://doi.org/10.1038/s41586-022-05523-1",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C4AE8B",
+  "#A9A176",
+  "#6F8F5D",
+  "#803736",
+  "#3F2052",
+  "#4B7A34",
+  "#99765F",
+  "#AED191"
+ ],
+ "hues": [
+  "green",
+  "orange",
+  "yellow"
+ ],
+ "best": 2,
+ "caption": "Magnitude and species diversity of energetic pathways in old-growth forest, logged forest and oil palm. The size of the circles indicates the magnitude of energy flow, and the colour indicates birds or mammals. S, number of species; E, ESWI, an index of species redundancy and, therefore, resilience (high values indicate high redundancy; see main text). For clarity, guilds with small energetic flows are not shown, but are listed in Supplementary Data 4. Images created by J. Bentley.",
+ "w": 1800,
+ "h": 1258
+}

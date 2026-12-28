@@ -1,0 +1,40 @@
+{
+ "id": "MY552ED7QPVKR",
+ "title": "Species richness for each group of organisms, paleogeography, and paleoceanographic conditions across the Mediterranean",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Paleoclimate",
+  "Sea Level & Coast",
+  "Ocean",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Late Miocene transformation of Mediterranean Sea biodiversity",
+ "authors": "Agiadi K, Hohmann N, Gliozzi E, Thivaiou D, Bosellini FR, Taviani M, Bianucci G, Collareta A, Londeix L, Faranda C, Bulian F, Koskeridou E, Lozar F, Mancini AM,, et al",
+ "url": "https://doi.org/10.1126/sciadv.adp1134",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F8E5B7",
+  "#9DCCE9",
+  "#DCBF8B",
+  "#EAA755",
+  "#DB628A",
+  "#699EB6",
+  "#BFA374",
+  "#259885"
+ ],
+ "hues": [
+  "yellow",
+  "blue",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Species richness for each group of organisms, paleogeography, and paleoceanographic conditions across the Mediterranean basin during the Tortonian, pre-evaporitic Messinian, and Zanclean. The Messinian salinity crisis (MSC) led to a restructuring of the marine biota in the Mediterranean, as shown by the divergent contributions of each group to the post-MSC biota compared to the Tortonian levels. The colors and icons on each bar correspond to those in Fig. 2. Richness values are the medians obtained by our analysis using random subsampling at 80% for the three intervals (full results shown in Fig. 2). The species richness bars are normalized to the Tortonian levels, which are considered the baseline here. Paleogeographic maps are modified on the basis of (92). The locations on the maps of the coral reefs have been approximated on the basis of the occurrences of Porites corals in the revised dataset (35); Porites coral reefs were extensive before the MSC but completely vanished afterward (93, 94). Sea surface temperature (SST) and salinity (SSS) values come from (8, 13, 15, 95, 96). HSL, high sea level; LSL, low sea level.",
+ "w": 1800,
+ "h": 1509
+}

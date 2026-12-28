@@ -1,0 +1,38 @@
+{
+ "id": "MY5AYEOVWL5L2",
+ "title": "Quantitative prediction of atmospheric O2 content using machine learning",
+ "types": [
+  "0305"
+ ],
+ "topics": [
+  "Atmosphere & Circulation",
+  "Machine Learning"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "Reconstructing Earth's atmospheric oxygenation history using machine learning",
+ "authors": "Chen G, Cheng Q, Lyons TW, Shen J, Agterberg F, Huang N, Zhao M",
+ "url": "https://doi.org/10.1038/s41467-022-33388-5",
+ "fig": "Fig. 5",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#87CDF8",
+  "#7230A0",
+  "#C2F8FD",
+  "#ADAAEB",
+  "#736FE8",
+  "#ED0711",
+  "#2C30E7",
+  "#3CB950"
+ ],
+ "hues": [
+  "blue",
+  "purple",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Quantitative prediction of atmospheric O2 content using machine learning. a All curves of support vector regression (SVR) modeling of atmospheric O2 content using global mafic igneous geochemistry data through Monte Carlo simulations (n = 100), with random training label pairs selected pre-2.5 Ga and post-0.5 Ga. b Estimated atmospheric O2 variation through time using mean value of 1000 simulations; the error bar shows 2 standard deviation (2-SD) uncertainties, and the green box represents the atmospheric O2 model of Lyons et al.10. c Multi-step rise model of atmospheric O2 level proposed by Campbell and Allen46, which is linked to supercontinent formations.",
+ "w": 1800,
+ "h": 1664
+}

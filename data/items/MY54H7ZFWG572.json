@@ -1,0 +1,37 @@
+{
+ "id": "MY54H7ZFWG572",
+ "title": "An excerpt of selected WorldPop gridded datasets at 100 m resolution, in plan view and as pseudo 3d stacks",
+ "types": [
+  "0705"
+ ],
+ "topics": [
+  "Urban & Population"
+ ],
+ "venue": "Scientific Data",
+ "year": 2017,
+ "paper": "High resolution global gridded data for use in population studies",
+ "authors": "Lloyd CT, Sorichetta A, Tatem AJ",
+ "url": "https://doi.org/10.1038/sdata.2017.1",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#807935",
+  "#55B898",
+  "#D7C86E",
+  "#C87E56",
+  "#E5E2A0",
+  "#D68B29",
+  "#C3B431",
+  "#0A8647"
+ ],
+ "hues": [
+  "yellow",
+  "orange",
+  "teal"
+ ],
+ "best": 1,
+ "caption": "An excerpt of selected WorldPop gridded datasets at 100 m resolution, in plan view and as pseudo 3d stacks. The village of Dibyanagar, Southern Nepal, and surrounding region. Layers (in ascending order) are topography; slope; country ID; country area; Globcover60 land cover; GPW v4 (ref. 11) population count; GPW v4 (ref. 11) population density; Landsat62 water; and OSM64 water, highways, rail network, railway stations, runways, and heliports.",
+ "w": 1800,
+ "h": 1851
+}

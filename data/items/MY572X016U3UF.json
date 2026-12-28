@@ -1,0 +1,37 @@
+{
+ "id": "MY572X016U3UF",
+ "title": "Change in habitat area and quality within boundaries",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Ocean"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2024,
+ "paper": "Climate-driven global redistribution of an ocean giant predicts increased threat from shipping",
+ "authors": "Womersley FC, Sousa LL, Humphries NE, Abrantes K, Araujo G, Bach SS, Barnett A, Berumen ML, Lion SB, Braun CD, Clingham E, Cochran JEM, de la Parra R, Diamant S, et al",
+ "url": "https://doi.org/10.1038/s41558-024-02129-5",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FCB37B",
+  "#F4695D",
+  "#11318C",
+  "#3D5394",
+  "#3673A0",
+  "#D4466D",
+  "#3D3870",
+  "#6C83AC"
+ ],
+ "hues": [
+  "blue",
+  "red",
+  "orange"
+ ],
+ "best": 0,
+ "caption": "Change in habitat area and quality within boundaries. a, Shifts in mean habitat suitability within LMEs ordered from low (left) to high (right) current habitat suitability, with small grey points reflecting the present-day average (2005–2019) and predicted future averages coloured by decade and scenario. World panels show LMEs with ‘low’ (left, <0.05), ‘medium’ (centre, >0.05, <0.5) and ‘high’ (>0.5) current habitat suitability (see Supplementary Fig. 18a for LME climate zones). b, Change in total area of habitat suitability (million square kilometres) within the north Atlantic, south Atlantic (SA), northwest Indian Ocean (NIO), southwest Indian Ocean (SIO), east Indian Ocean, west Pacific (WP) and east Pacific between present and future predictions, coloured by decade and scenario, with the periods 2046–2055 and 2086–2095 shown in the left and right panels, respectively, and symbols denoting negative (blue minus) and positive (red plus) change.",
+ "w": 1800,
+ "h": 1273
+}

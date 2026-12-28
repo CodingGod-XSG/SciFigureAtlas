@@ -1,0 +1,38 @@
+{
+ "id": "MY552EG2EZU0I",
+ "title": "Hybrid model architecture",
+ "types": [
+  "0704"
+ ],
+ "topics": [
+  "Evapotranspiration",
+  "Machine Learning",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2022,
+ "paper": "A deep learning-based hybrid model of global terrestrial evaporation",
+ "authors": "Koppa A, Rains D, Hulsman P, Poyatos R, Miralles DG",
+ "url": "https://doi.org/10.1038/s41467-022-29543-7",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#B6D7A7",
+  "#A4C1F3",
+  "#DD7E6B",
+  "#C9D9F8",
+  "#EA9999",
+  "#FFEBB3",
+  "#3B781F"
+ ],
+ "hues": [
+  "green",
+  "blue",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Hybrid model architecture. Schematic of the hybrid terrestrial evaporation model, including the representation sub-grid heterogeneity and the difference in the footprints of the deep learning model and the hybrid model. Ei is interception, Ep is potential evaporation, S is the evaporative stress factor, St is transpiration stress, E is actual evaporation, P is precipitation, Rn is net radiation, Ta is air temperature, VOD is vegetation optical depth, VPD is vapor pressure deficit, SWi is incoming shortwave radiation, and CO2 is carbon dioxide. The red arrows indicate modeling steps which are exclusive to the processed-based model, the green arrows are steps which have been added in the hybrid, and the black arrows are steps common to both the models.",
+ "w": 1800,
+ "h": 2295
+}

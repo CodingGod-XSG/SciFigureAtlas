@@ -1,0 +1,36 @@
+{
+ "id": "MY58KDDQMOJ5L",
+ "title": "Percentage change in soil organic carbon (SOC) due to land-use change",
+ "types": [
+  "0703"
+ ],
+ "topics": [
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Communications",
+ "year": 2023,
+ "paper": "A global meta-analysis of soil organic carbon in the Anthropocene",
+ "authors": "Beillouin D, Corbeels M, Demenois J, Berre D, Boyer A, Fallot A, Feder F, Cardinael R",
+ "url": "https://doi.org/10.1038/s41467-023-39338-z",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3B183",
+  "#0192FE",
+  "#A8D18D",
+  "#FEF4BE",
+  "#8AD8C8",
+  "#F5CFB0",
+  "#057AD0"
+ ],
+ "hues": [
+  "orange",
+  "blue",
+  "green"
+ ],
+ "best": 1,
+ "caption": "Percentage change in soil organic carbon (SOC) due to land-use change. The arrows represent the effect of a land-use change on SOC, with the final land-use on the arrowhead side. The arrow sizes are proportional to the magnitude of the SOC change in reference to the initial land-use, with negative effects highlighted in orange and positive effects highlighted in green. The mean SOC changes are noted alongside the arrows. An asterisk indicates a significant effect. The numbers in the disks around each land-use type represent the number of data pairs used to calculate the SOC change. The sizes of land-use pictograms are proportional to their respective mean SOC stock values (t ha−1), as provided by FAO and ITPS (2020)83. Given that the mean initial SOC levels vary across different land-use types, the effect sizes (and the sizes of the arrows) expressed as percent change should be interpreted in relation to these initial levels. Details by sub-category of land-use type are available at https://rpubs.com/dbeillouin/Figure2.",
+ "w": 1800,
+ "h": 1206
+}

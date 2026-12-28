@@ -1,0 +1,38 @@
+{
+ "id": "MY572X5K8SP58",
+ "title": "Study area, site locations, place names, and environmental settings",
+ "types": [
+  "1001",
+  "0108"
+ ],
+ "topics": [
+  "River & Basin"
+ ],
+ "venue": "Communications Earth & Environment",
+ "year": 2025,
+ "paper": "Hydroclimatic instability accelerated the socio-political decline of the Tang Dynasty in northern China",
+ "authors": "Kempf M, Depaermentier MLC, Spengler Iii RN, Frachetti MD, Chen F, Luterbacher J, Xoplaki E, Büntgen U",
+ "url": "https://doi.org/10.1038/s43247-025-03038-x",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#C8B885",
+  "#B4A26A",
+  "#7FC0C7",
+  "#2E85B5",
+  "#411A1E",
+  "#B61419",
+  "#D4F0D0",
+  "#E5362E"
+ ],
+ "hues": [
+  "red",
+  "yellow",
+  "teal"
+ ],
+ "best": 0,
+ "caption": "Study area, site locations, place names, and environmental settings. Topography (A), extent (B), annual average temperature (C) and precipitation (D)91. Yellow River simulation represents the simulated main stem based on topography; Yellow River [NE] is the Natural Earth river centerline dataset (naturalearthdata.com, last accessed 18th of March 2025); the dashed line represents the 400 mm/year isohyet, which is considered to determine the southern boundary of the farming-pastoral transition area and almost coincides with the EASM boundary in China (calculated from CHELSA monthly gridded data from 1980 to 2018 CE91). Tang towns subset from CHGIS104,105; last accessed 5th of April 2025 (see supplementary Table S1 for site names, location and dating. See Table S2 and Fig. S1 for the location of the prefectures).",
+ "w": 1800,
+ "h": 1092
+}

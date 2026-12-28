@@ -1,0 +1,35 @@
+{
+ "id": "MY52K4TVQSB08",
+ "title": "Strength of functional relationships for models and benchmark data",
+ "types": [
+  "0403"
+ ],
+ "topics": [],
+ "venue": "Nature Water",
+ "year": 2023,
+ "paper": "Functional relationships reveal differences in the water cycle representation of global water models",
+ "authors": "Gnann, Reinecke, Stein, Wada, Thiery, Müller Schmied",
+ "url": "https://doi.org/10.1038/s44221-023-00160-y",
+ "fig": "Fig. 4",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#85CBBE",
+  "#A46019",
+  "#DDC17C",
+  "#06836E",
+  "#E1CDA6",
+  "#AEE3D9",
+  "#A67D50",
+  "#F2E1BD"
+ ],
+ "hues": [
+  "teal",
+  "yellow",
+  "orange"
+ ],
+ "best": 1,
+ "caption": "Fig. 4 | Strength of functional relationships for models and benchmark data. a–f, Spearman rank correlations ρs between forcing variables (precipitation (a,c,e), net radiation (b,d,f)) and water fluxes (actual evapotranspiration (a,b), groundwater recharge (c,d) and total runoff (e,f)), divided into different climate regions. Net radiation for LPJmL and PCR-GLOBWB is not available and is estimated as the median of the other models (per grid cell). The lines connecting",
+ "w": 1800,
+ "h": 2042
+}

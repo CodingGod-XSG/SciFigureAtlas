@@ -1,0 +1,39 @@
+{
+ "id": "MY57QDV9T9959",
+ "title": "Comparisons of variable importance from four different models based on the SHAP value",
+ "types": [
+  "0905"
+ ],
+ "topics": [
+  "Precipitation",
+  "Tropical Cyclone",
+  "Machine Learning"
+ ],
+ "venue": "Science Advances",
+ "year": 2024,
+ "paper": "Leading role of Saharan dust on tropical cyclone rainfall in the Atlantic Basin",
+ "authors": "Zhu L, Wang Y, Chavas D, Johncox M, Yung YL",
+ "url": "https://doi.org/10.1126/sciadv.adn6106",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#781C6E",
+  "#AB3253",
+  "#EA7225",
+  "#CB483D",
+  "#F6A81F",
+  "#EEC7B5",
+  "#B2728C",
+  "#E0A172"
+ ],
+ "hues": [
+  "red",
+  "orange",
+  "purple"
+ ],
+ "best": 1,
+ "caption": "Comparisons of variable importance from four different models based on the SHAP value. The variable importance calculated as SHAP value for: (A) Non-DOD models; (B) DOD models; (C) DOD models without geographical locations and month (DOD NoGeo models); and (D) DOD Nogeo models only based on data between 5° and 30° N (DOD NoGeo Tropics). Here, the SHAP value can be interpreted as how individual model prediction reacts to changes in particular features as compared to the mean of prediction. Each listed number is the feature importance, defined as the absolute mean of all SHAP values for a specific feature, and it reflects tropical cyclone rain rate’s sensitivity to each individual feature.",
+ "w": 1800,
+ "h": 1448
+}

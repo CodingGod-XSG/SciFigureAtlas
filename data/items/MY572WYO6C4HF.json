@@ -1,0 +1,39 @@
+{
+ "id": "MY572WYO6C4HF",
+ "title": "Spatial distribution and trends of total reactive nitrogen and NH4T deposition",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Water Quality & Sediment",
+  "Aerosol & Air Quality",
+  "Carbon & Emissions"
+ ],
+ "venue": "Nature Geoscience",
+ "year": 2024,
+ "paper": "Regime shift in secondary inorganic aerosol formation and nitrogen deposition in the rural United States",
+ "authors": "Pan D, Mauzerall DL, Wang R, Guo X, Puchalski M, Guo Y, Song S, Tong D, Sullivan AP, Schichtel BA, Collett JL, Zondlo MA",
+ "url": "https://doi.org/10.1038/s41561-024-01455-9",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#DB5C38",
+  "#1D0B43",
+  "#B53756",
+  "#802A6B",
+  "#4F0F6A",
+  "#F1D07F",
+  "#F17719",
+  "#B77581"
+ ],
+ "hues": [
+  "purple",
+  "orange",
+  "red"
+ ],
+ "best": 0,
+ "caption": "Spatial distribution and trends of total reactive nitrogen and NH4T deposition. a, The average annual total reactive nitrogen (Nr) deposition (dep) in the United States between 2010 and 2019. Solid, dashed and dotted lines show the boundaries of the areas within 50 km, 150 km and 300 km of an NH3-emission hotspot (Supplementary Text 2). The base map was obtained from Natural Earth. b–d, The 2010–2019 trends of annual total Nr deposition (b), NO3T deposition (c) and NH4T deposition normalized by NH3 emission (emis) (d) trends relative to the 2010 level (emis2010). The trends and relative annual change rates are determined using the Mann–Kendall test and Theil–Sen regression with a sample size of 10 (ref. 50). Numbers in the brackets are the 95% confidence intervals of the regressions (mean ± 1.96 s.d.). ‘↑’, ‘↓’ and ‘~’ indicate increasing trend, decreasing trend and no trend, respectively. *Statistically significant trend with P < 0.05 based on the Mann–Kendall test.",
+ "w": 1800,
+ "h": 1225
+}

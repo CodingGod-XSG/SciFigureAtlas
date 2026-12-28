@@ -1,0 +1,39 @@
+{
+ "id": "MY572X691WR9A",
+ "title": "Scaled bottom-up emissions and comparison with top-down and bottom-up estimates",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Carbon & Emissions",
+  "Ocean",
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Nature",
+ "year": 2026,
+ "paper": "Atmospheric microplastic emissions from land and ocean",
+ "authors": "Evangelou I, Bucci S, Stohl A",
+ "url": "https://doi.org/10.1038/s41586-025-09998-6",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#8685B9",
+  "#A57769",
+  "#9DC9E1",
+  "#145EA5",
+  "#DCCBA5",
+  "#76B3D8",
+  "#CEA690",
+  "#529DCC"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "yellow"
+ ],
+ "best": 1,
+ "caption": "Scaled bottom-up emissions and comparison with top-down and bottom-up estimates. a, The scaled bottom-up number emissions (colour shading) and contribution of the land emissions to the simulated values over the ocean (coloured X markers) (Methods section ‘Emission scaling’). b, Total mass emissions with their 90% confidence intervals for land and ocean, for the TD-B, TD-E, BU and scaled BU (indicated as sc-BU) cases.",
+ "w": 1412,
+ "h": 2400
+}

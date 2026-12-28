@@ -1,0 +1,30 @@
+{
+ "id": "MY552EDQ19NKK",
+ "title": "Effect of mit and min",
+ "types": [
+  "0304"
+ ],
+ "topics": [
+  "Drought"
+ ],
+ "venue": "Scientific Data",
+ "year": 2026,
+ "paper": "A global dataset of spatiotemporal drought events from reanalysis and hydrological model data for 1980-2024",
+ "authors": "Šťovíček V, Hanel M, Kumar R, Moravec V, Markonis Y, Cammalleri C, Řehoř J, Trnka M, Rakovec O",
+ "url": "https://doi.org/10.1038/s41597-026-07750-x",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#AF3437",
+  "#CB7B7D",
+  "#D99FA1"
+ ],
+ "hues": [
+  "red"
+ ],
+ "best": 0,
+ "caption": "Effect of mit and min.len parameters on detected drought events using an example runoff time series. Bars represent standardized anomalies (z–scores) over time. Red columns denote periods classified as drought events according to the applied mit (minimum inter–event time), min.len (minimum event length) settings and selected threshold, while grey columns indicate non–event periods.",
+ "w": 1800,
+ "h": 1156
+}

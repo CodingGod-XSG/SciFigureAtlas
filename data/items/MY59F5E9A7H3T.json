@@ -1,0 +1,39 @@
+{
+ "id": "MY59F5E9A7H3T",
+ "title": "Global supply chain analysis of oil crops and their biodiversity impacts from 1995 to 2020",
+ "types": [
+  "0801",
+  "0303"
+ ],
+ "topics": [
+  "Agriculture & Food",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Food",
+ "year": 2026,
+ "paper": "Oil crop supply chains drive rising global biodiversity loss and outsource impacts to the tropics",
+ "authors": "Wang S, Cabernard L, Bruckner M, Ajie MP, Pfister S",
+ "url": "https://doi.org/10.1038/s43016-026-01375-4",
+ "fig": "Fig. 2",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#F3D3B9",
+  "#F3C993",
+  "#71A8DC",
+  "#C13D77",
+  "#A6CDE4",
+  "#ED9C5B",
+  "#D19EE4",
+  "#E7C5F8"
+ ],
+ "hues": [
+  "orange",
+  "purple",
+  "blue"
+ ],
+ "best": 1,
+ "caption": "Global supply chain analysis of oil crops and their biodiversity impacts from 1995 to 2020.a–e, Sankey diagram showing the interconnections of oil crop supply chains in 2020 from five perspectives: types of oil crop cultivated (a), production regions where crops are cultivated (b), consumption regions (c), intermediate product sectors (d)—minor sectors are aggregated for clarity (Supplementary Table 3 provides the full sector list and mapping)—and final-use sectors (e). The width of the flows represents the magnitude of biodiversity impact under the land-use conditions in 2020, measured as potential global species loss (PSLglo). PSLglo is expressed as a percentage (%), representing the proportion of global species (plants and terrestrial vertebrates) facing potential extinction risk due to related land use. f–j, Temporal evolution of biodiversity impacts from 1995 to 2020 corresponding to the five perspectives shown in the Sankey diagram: by oil crop types (f), by production regions (g), by consumption regions (h), by target/intermediate processing sectors (i) and final-use sectors (j). All panels are based on our enhanced supply chain impact mapping that covers most regions with traceable supply chains for food and non-food uses and accounts for 98% of the total biodiversity impacts in 2020. The colour scheme in panels f–j corresponds to the respective categories in the Sankey diagram in panels a–e. The y axis represents the biodiversity impact measured in percent PSLglo under the land-use conditions of the corresponding year. Source data",
+ "w": 1800,
+ "h": 1692
+}

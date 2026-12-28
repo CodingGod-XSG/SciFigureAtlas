@@ -1,0 +1,38 @@
+{
+ "id": "MY53MBWFB9J4R",
+ "title": "Study design and objectives",
+ "types": [
+  "0701"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Vegetation & Ecosystem"
+ ],
+ "venue": "Nature Communications",
+ "year": 2024,
+ "paper": "Experimental warming accelerates positive soil priming in a temperate grassland ecosystem",
+ "authors": "Tao X, Yang Z, Feng J, Jian S, Yang Y, Bates CT, Wang G, Guo X, Ning D, Kempher ML, Liu XJA, Ouyang Y, Han S, Wu L, Zeng Y, Kuang J, Zhang Y, Zhou X, Shi Z, Qin, et al",
+ "url": "https://doi.org/10.1038/s41467-024-45277-0",
+ "fig": "Fig. 1",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#BDD7EE",
+  "#FFF2CD",
+  "#F9D1A7",
+  "#C95D13",
+  "#2B7CBB",
+  "#B6CA8F",
+  "#96BFE6",
+  "#578B3E"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "green"
+ ],
+ "best": 0,
+ "caption": "Study design and objectives. The schematic of the study design illustrates soil sampling from warmed and control plots, followed by comprehensive analyses of soil and microbial properties and mechanisms, and subsequent field model optimization based on lab-derived data/model. The research objectives of this study are to ascertain: (i) the effects of experimental warming on soil priming; (ii) the microbial mechanisms underlying soil priming; and (iii) the potential for incorporating soil priming and associated microbial mechanisms into ecosystem models to enhance model performance and reduce uncertainty. To address these objectives, eight surface soil samples (0–15 cm depth) were collected in 2016 from warmed (targeted continuous heating at +3 °C above ambient temperature) and control plots (n = 4) at a long-term (7-year) experimental warming site in a tallgrass prairie ecosystem in the US Great Plains of Central Oklahoma (34°59’N, 97°31’W). Following geochemical measurements and Dissolved Organic Matter (DOM) analysis, the samples were incubated for one week with ¹³C-labeled wild oat (Avena fatua) straw powder to simulate plant litter decomposition, with additional treatments involving ¹²C-labeled straw and no straw serving as isotopic control and background, respectively. Active degraders in both warming and control samples were identified using qSIP analysis to further explore the microbial mechanisms underlying soil priming. Subsequently, the lab incubation datasets were integrated into a lab-scale Microbial-ENzyme Decomposition (MEND) model to simulate the 7-day incubation period. This lab-MEND model informed the prior parameter range for a separate field-scale MEND (field-MEND) model, which assimilated field warming experiments conducted from 2010 to 2016 to simulat",
+ "w": 1800,
+ "h": 882
+}

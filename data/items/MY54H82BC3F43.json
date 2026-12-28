@@ -1,0 +1,38 @@
+{
+ "id": "MY54H82BC3F43",
+ "title": "Vertically compounding heatwaves",
+ "types": [
+  "1001"
+ ],
+ "topics": [
+  "Temperature & Heat",
+  "Climate Projection"
+ ],
+ "venue": "Nature Climate Change",
+ "year": 2025,
+ "paper": "Subsurface heatwaves in lakes",
+ "authors": "Woolway RI, Kayastha MB, Tong Y, Feng L, Shi H, Xue P",
+ "url": "https://doi.org/10.1038/s41558-025-02314-0",
+ "fig": "Fig. 3",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#934EA3",
+  "#4EAE4A",
+  "#D5A999",
+  "#8EB7E0",
+  "#4A0C1B",
+  "#7998DF",
+  "#A9CDE3",
+  "#CC8773"
+ ],
+ "hues": [
+  "blue",
+  "orange",
+  "purple"
+ ],
+ "best": 0,
+ "caption": "Vertically compounding heatwaves. a, Simulated co-occurrence of lake surface and bottom heatwaves during 1980–2022. b, Temporal changes in concurrent heatwaves, with global summaries for mixed and stratified lakes (inset). c, Projected change in co-occurrence frequency by 2080–2099 under RCP 8.5, relative to 1980–2022. d, Global summaries for RCP 2.6, 6.0 and 8.5. e, Comparison of future changes between mixed and stratified lakes. Solid lines in time series represent global averages; shaded regions show standard deviation. Boxplots (n = 16,455) summarize variability, with the central mark indicating the median and the bottom and top edges of the boxes indicating the 25th and 75th percentiles, respectively. The whiskers extend to the most extreme data points not considered outliers, with trends shown in b upper left. Basemaps in a and c made with Natural Earth.",
+ "w": 1800,
+ "h": 1216
+}

@@ -1,0 +1,37 @@
+{
+ "id": "MY5346XCIOXAU",
+ "title": "Comparison of the temporal variations of global and continental latent heat energy (LE) and net radiation fluxes (Rn) from FLUXCOM with previous estimates",
+ "types": [
+  "0301"
+ ],
+ "topics": [
+  "Atmosphere & Circulation"
+ ],
+ "venue": "Scientific Data",
+ "year": 2019,
+ "paper": "The FLUXCOM ensemble of global land-atmosphere energy fluxes",
+ "authors": "Jung M, Koirala S, Weber U, Ichii K, Gans F, Camps-Valls G, Papale D, Schwalm C, Tramontana G, Reichstein M",
+ "url": "https://doi.org/10.1038/s41597-019-0076-8",
+ "fig": "Fig. 6",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "colors": [
+  "#FD0202",
+  "#F7D6BB",
+  "#E47E23",
+  "#0403FC",
+  "#1A9E85",
+  "#E1AE8A",
+  "#E88A5E",
+  "#F3382F"
+ ],
+ "hues": [
+  "orange",
+  "red",
+  "blue"
+ ],
+ "best": 0,
+ "caption": "Comparison of the temporal variations of global and continental latent heat energy (LE) and net radiation fluxes (Rn) from FLUXCOM with previous estimates. The shaded region across the RS + METEO and RS lines indicate the uncertainty (±1 robust standard deviation) of ensemble members. Note the different axes limits for LE and Rn.",
+ "w": 1800,
+ "h": 1818
+}
