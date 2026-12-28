@@ -4,19 +4,30 @@ A shared collection of well-made scientific figures, sorted by how they are draw
 
 [中文说明](#中文说明)
 
+## Who can do what
+
+| | Browse, search, download | Favourites | Add, edit, remove, undo | Decide who may edit |
+|---|---|---|---|---|
+| Anyone, no account | Yes | In this browser | | |
+| Registered user | Yes | On every computer | Can ask for it | |
+| Editor | Yes | Yes | Yes | |
+| Administrator | Yes | Yes | Yes | Yes |
+
+## Download
+
+Tick figures (or hold Ctrl or Shift and click), choose PNG, JPG or WebP, and press **Download**. Several figures arrive as one zip with `citations.txt`.
+
 ## Add a figure
 
-1. On the site, choose **Add a figure** (or open a new issue here with the "Add a figure" form).
-2. Paste the DOI or arXiv link, give the figure number, choose the chart type, and drag the image in.
-3. Send it. The title, authors, year and licence are looked up for you. If the paper is CC BY, the figure appears on the site a few minutes later and the issue closes itself. If something is wrong, a comment says what to fix; edit the issue and it is checked again.
+1. Sign in and choose **Add a figure**.
+2. Paste the DOI or arXiv link. The title, authors, year and licence are looked up for you.
+3. Drop, paste or choose up to 12 images from that paper, give each a figure number and chart type, and publish.
 
-Members' figures go in directly. A figure from anyone else waits until a member adds the `approved` label.
-
-You can also add a figure you drew yourself, under your own name and CC BY 4.0.
+You can also add a figure you drew yourself, under your own name and CC BY 4.0. If no open licence is registered for a paper, an administrator has to check the article page. Papers with NC or ND licences are always refused.
 
 ## Edit or remove a figure
 
-Open the figure on the site and choose **Suggest an edit**. You can change its chart type, topic, title or note, or ask for it to be removed.
+Open the figure and choose **Edit details**. Every change is listed under **Change history**, where the latest change to a figure can be undone. Editors can undo their own changes, administrators any. Without an account, use **Report a problem**.
 
 ## What can be added
 
@@ -39,7 +50,11 @@ Drawing a new figure with your own data in a similar style needs no permission. 
 
 - One figure is one file, `data/items/<id>.json`, plus two images in `images/`. You can edit the file on GitHub directly; the site rebuilds after each change to `main`, and a mistake in a file stops the build instead of breaking the site.
 - To check everything on your computer: `python scripts/build.py --check`.
-- To let someone in, go to Settings → Collaborators → Add people.
+- To let someone edit, open the account menu on the site, choose **People**, and allow their request. They do not need a GitHub account.
+- Issues sent with the forms still work: a repository member's figure goes in directly, anyone else's waits for the `approved` label.
+- Accounts, sign-ins and the change history live in a small service, `worker/` (Cloudflare Worker with a D1 database). It writes each change here as one commit. `node worker/test.mjs` checks its rules, and `node worker/dev.mjs` runs the whole site on your computer without saving anything.
+- The service needs two things: a D1 database set up from `worker/schema.sql`, and a secret named `GH_TOKEN`, a GitHub fine-grained token for this repository only with Contents read and write. When the token expires, saving stops with a message and everything else keeps working; replace the secret. The site finds the service through `api` in `site/config.js`; when that is empty, adding goes through the GitHub forms.
+- Passwords are stretched in the browser (PBKDF2, 600,000 rounds) and stored only as a salted hash. No e-mail address is collected.
 - Chart types and topics are listed in `data/taxonomy.json`. After changing them, run `python scripts/forms.py` to update the forms.
 - If the licence cannot be confirmed automatically, open the article page. If it says CC BY, add the `approved` label to the issue.
 
@@ -49,9 +64,15 @@ The code is under the MIT licence. The figures are not: each one keeps the licen
 
 这是小组共用的论文配图素材库，按图的画法分类。图来自 Nature、Science 系期刊和 AI 顶会，全部是 CC BY 或 CC0 许可。
 
-**加图**：在网站点“添加图片”，贴 DOI 或 arXiv 链接，填图号，选图类，把图片拖进去，提交。标题、作者、年份和许可会自动查好；许可是 CC BY 的，几分钟后就会出现在网站上。填错了会有评论告诉你改哪里，改完会自动重查。
+**看图和下载**：不用账号。勾选图片（或按住 Ctrl、Shift 点选），选 PNG、JPG 或 WebP，点“下载”。多张会打包，并附上引用信息 `citations.txt`。
 
-**改图、删图**：在网站打开那张图，点“修改信息”。
+**注册**：注册后收藏会跟着账号走。想加图或改图，在账号菜单里申请编辑权限，管理员同意后生效。
+
+**加图**：登录后点“添加图片”，贴 DOI 或 arXiv 链接，把图拖进来，填图号、选图类，发布。许可会自动查。
+
+**改图、删图**：打开那张图，点“修改信息”。所有改动都在“修改记录”里，可以撤销。
+
+**管理**：管理员在账号菜单的“用户管理”里同意申请、调整权限、重置密码或停用账号。
 
 **不能加的**：CC BY-NC、CC BY-ND、普通版权的论文图，以及 IPCC 报告的图。网站是公开的，放这些会侵权；这类图请留在自己的 Eagle 里参考。
 

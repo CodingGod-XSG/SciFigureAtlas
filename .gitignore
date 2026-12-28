@@ -1,3 +1,6 @@
 _site/
 reply.md
 __pycache__/
+node_modules/
+.wrangler/
+.dev.vars

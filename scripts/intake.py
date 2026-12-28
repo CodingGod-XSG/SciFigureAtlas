@@ -76,10 +76,10 @@ def add(f, n, user):
     return done
 def edit(f, n, user):
     i = f.get('Figure id', '').strip(); p = R/f'data/items/{i}.json'
-    if not re.fullmatch(r'[A-Za-z0-9-]+', i) or not p.exists(): raise Fix('That figure id does not exist. Open the figure on the site and use "Suggest an edit".')
+    if not re.fullmatch(r'[A-Za-z0-9-]+', i) or not p.exists(): raise Fix('That figure id does not exist. Open the figure on the site and use "Report a problem".')
     m = json.loads(p.read_text(encoding='utf-8'))
     if f.get('What should happen?', '').lower().startswith('remove'):
-        p.unlink(); [q.unlink(missing_ok=True) for q in (R/f'images/full/{i}.webp', R/f'images/thumb/{i}.webp')]; return [i]
+        p.unlink(); [q.unlink(missing_ok=True) for d in ('full', 'thumb') for q in (R/'images'/d).glob(i + '.*')]; return [i]
     if f.get('Figure title'): m['title'] = f['Figure title'][:200]
     if f.get('Chart type'): m['types'] = codes(f['Chart type'], T['types'])
     if f.get('Topic'): m['topics'] = codes(f['Topic'], T['topics'])

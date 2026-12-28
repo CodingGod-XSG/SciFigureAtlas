@@ -1,2 +1,2 @@
-// Repository that receives contributions, as "account/repository". Filled in when the site goes live.
-window.ATLAS = { repo: "" };
+// repo: where figures are kept. api: address of the account service (worker/); empty means adding goes through GitHub forms.
+window.ATLAS = { repo: "CodingGod-XSG/SciFigureAtlas", api: "" };
