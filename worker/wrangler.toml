@@ -13,6 +13,6 @@ enabled = true
 [[d1_databases]]
 binding = "DB"
 database_name = "scifigure-atlas"
-database_id = ""
+database_id = "5ec0ced3-2baa-48a0-a62c-88a8ad6542da"
 
 # The GitHub key is a secret and never goes in this file:  npx wrangler secret put GH_TOKEN
