@@ -1,8 +1,10 @@
 # SciFigure Atlas
 
+**[Open the site 打开网站 → codinggod-xsg.github.io/SciFigureAtlas](https://codinggod-xsg.github.io/SciFigureAtlas/)**
+
 A shared collection of well-made scientific figures, sorted by how they are drawn. The figures come from Nature and Science family journals and top AI conferences, and every one is openly licensed (CC BY or CC0).
 
-[中文说明](#中文说明)
+[中文说明](#中文说明) · [Desktop app for your own figures 桌面版](https://github.com/CodingGod-XSG/FigureBox)
 
 ## Who can do what
 
@@ -62,6 +64,8 @@ The code is under the MIT licence. The figures are not: each one keeps the licen
 
 ## 中文说明
 
+网址：<https://codinggod-xsg.github.io/SciFigureAtlas/>
+
 这是小组共用的论文配图素材库，按图的画法分类。图来自 Nature、Science 系期刊和 AI 顶会，全部是 CC BY 或 CC0 许可。
 
 **看图和下载**：不用账号。勾选图片（或按住 Ctrl、Shift 点选），选 PNG、JPG 或 WebP，点“下载”。多张会打包，并附上引用信息 `citations.txt`。
@@ -74,6 +78,6 @@ The code is under the MIT licence. The figures are not: each one keeps the licen
 
 **管理**：管理员在账号菜单的“用户管理”里同意申请、调整权限、重置密码或停用账号。
 
-**不能加的**：CC BY-NC、CC BY-ND、普通版权的论文图，以及 IPCC 报告的图。网站是公开的，放这些会侵权；这类图请留在自己的 Eagle 里参考。
+**不能加的**：CC BY-NC、CC BY-ND、普通版权的论文图，以及 IPCC 报告的图。网站是公开的，放这些会侵权；这类图请留在自己的本机图库里参考，比如[桌面版图匣](https://github.com/CodingGod-XSG/FigureBox)。
 
 **再次使用时**：引用论文，写明许可；改动过的要说明。每张图下面的“复制引用”可以直接用。
